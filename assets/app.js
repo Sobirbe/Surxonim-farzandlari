@@ -116,3 +116,30 @@
  var first=location.hash.slice(1);
  show(window.DISTRICT_DATA[first]?first:Object.keys(window.DISTRICT_DATA).sort(function(a,b){return window.DISTRICT_DATA[b].count-window.DISTRICT_DATA[a].count;})[0]);
 })();
+// Sightseeing discovery filters
+(function(){
+ var grid=document.getElementById("sight-grid"); if(!grid) return;
+ var q=document.getElementById("sight-q"), dist=document.getElementById("sight-dist"), cat="";
+ function norm(s){return (s||"").toLowerCase().replace(/[öğşç']/g,function(c){return {"ö":"o","ğ":"g","ş":"s","ç":"c","'":""}[c];});}
+ function apply(){
+  var needle=norm(q.value), shown=0;
+  grid.querySelectorAll(".story-card").forEach(function(card){
+   var ok=(!cat||card.dataset.cat===cat)&&(!dist.value||card.dataset.district===dist.value)
+     &&(!needle||norm(card.dataset.search).indexOf(needle)>-1||norm(card.textContent).indexOf(needle)>-1);
+   card.style.display=ok?"":"none"; if(ok)shown++;
+  });
+  document.getElementById("sight-none").hidden=shown>0;
+ }
+ q.addEventListener("input",apply); dist.addEventListener("change",apply);
+ document.querySelectorAll(".cat-tile").forEach(function(b){b.addEventListener("click",function(){
+  cat=(cat===b.dataset.cat)?"":b.dataset.cat;
+  document.querySelectorAll(".cat-tile").forEach(function(x){x.classList.toggle("sel",x.dataset.cat===cat);});
+  apply(); grid.scrollIntoView({behavior:"smooth"});
+ });});
+ var rnd=document.getElementById("sight-random");
+ if(rnd) rnd.addEventListener("click",function(){
+  var cards=[].slice.call(grid.querySelectorAll(".story-card"));
+  var pick=cards[Math.floor(Math.random()*cards.length)];
+  var link=pick.querySelector("a"); if(link) location.href=link.href;
+ });
+})();

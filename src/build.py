@@ -788,6 +788,30 @@ shunday deb belgilanadi.</p>
 <div class="story-grid">{cards}</div>"""
         self.page(lang, "yodgorliklar/", "Tarixiy yodgorliklar", body, current="yodgorliklar/")
 
+
+    def monument_category(self, m):
+        t = ((m.get("type") or "") + " " + (m.get("era") or "")).lower()
+        if any(k in t for k in ["şarşara", "buloq", "suv ombori"]): return "suv"
+        if any(k in t for k in ["ğor", "dara", "kanon"]): return "gor"
+        if "muzey" in t or "hayvonot" in t: return "muzey"
+        if any(k in t for k in ["ziyorat", "maqbara", "xonaqoh", "masjid", "madrasa"]): return "ziyorat"
+        if any(k in t for k in ["tabiiy", "tabiat", "qöriqxona", "landşaft", "çöl", "toğ", "orol"]): return "tabiat"
+        return "arxeologik"
+
+    def monument_cards(self, lang, items):
+        cards = ""
+        for m in items:
+            terr = self.tmap.get(m.get("district_id"), {})
+            cards += (f'<article class="story-card" data-cat="{self.monument_category(m)}" '
+                      f'data-district="{esc(m.get("district_id") or "")}" '
+                      f'data-search="{esc(normalize(m["name_uz"] + " " + (terr.get("name", {}).get("uz", ""))))}">'
+                      f'{self.monument_img(m)}'
+                      f'<h2><a href="{self.url(lang, "yodgorliklar/" + m["slug"] + "/")}">{esc(m["name_uz"])}</a></h2>'
+                      f'<p class="small">{esc(m.get("era",""))} · {esc(m.get("centuries",""))}</p>'
+                      f'<p class="small"><strong>{self.L(lang, "Manzil", "Манзил", "Адрес", "Address")}:</strong> '
+                      f'{esc(terr["name"][lang]) if terr else ""}</p></article>')
+        return cards
+
     def monument_page(self, lang, m):
         terr = self.tmap.get(m.get("district_id"), {})
         ph = m.get("photo") or {}
@@ -807,23 +831,71 @@ shunday deb belgilanadi.</p>
 <p class="intro">{esc(m.get("description_en","") if lang=="en" and m.get("description_en") else m.get("description_uz",""))}</p>
 {f'<p class="fact"><strong>{"Interesting fact" if lang=="en" else "Qiziqarli fakt"}:</strong> {esc(m.get("fact_en") if lang=="en" else m.get("fact_uz"))}</p>' if m.get("fact_uz") else ""}
 {f'<h2 class="centre">Rivoyat</h2><p>{esc(m["tradition_uz"])}</p>' if m.get("tradition_uz") else ""}
-{f'<h2 class="centre">Manbalar</h2><ul>{srcs}</ul>' if srcs else ""}"""
+{f'<h2 class="centre">Manbalar</h2><ul>{srcs}</ul>' if srcs else ""}
+{self.related_monuments(lang, m)}"""
         self.page(lang, f"yodgorliklar/{m['slug']}/", m["name_uz"], body, current="yodgorliklar/")
 
 
+
+    def related_monuments(self, lang, m):
+        import math
+        same_district = [x for x in self.monuments if x["slug"] != m["slug"] and x.get("district_id") == m.get("district_id")]
+        same_cat = [x for x in self.monuments if x["slug"] != m["slug"] and self.monument_category(x) == self.monument_category(m)
+                    and x not in same_district]
+        nearby = []
+        if m.get("lat") and m.get("lon"):
+            def dist(x):
+                return math.hypot(x["lat"] - m["lat"], x["lon"] - m["lon"]) if x.get("lat") and x.get("lon") else 9e9
+            nearby = sorted([x for x in self.monuments if x["slug"] != m["slug"] and x.get("lat")], key=dist)[:4]
+        people = [p for p in self.atlas if p.get("territory_id") == m.get("district_id")][:6]
+        out = ""
+        if nearby:
+            out += (f'<h2 class="centre">{self.L(lang, "Yaqin atrofdagi maskanlar", "Яқин атрофдаги масканлар", "Места рядом", "Nearby places")}</h2>'
+                    f'<div class="story-grid">{self.monument_cards(lang, nearby)}</div>')
+        rel = (same_district + same_cat)[:6]
+        if rel:
+            out += (f'<h2 class="centre">{self.L(lang, "Bog\'liq maskanlar", "Боғлиқ масканлар", "Связанные места", "Related places")}</h2>'
+                    f'<div class="story-grid">{self.monument_cards(lang, rel)}</div>')
+        if people:
+            out += (f'<h2 class="centre">{self.L(lang, "Shu tumandan chiqqan siymolar", "Шу тумандан чиққан сиймолар", "Люди этого района", "People from this district")}</h2>'
+                    f'<ul class="people">' + "".join(self.person_row(lang, p) for p in people) + "</ul>")
+        return out
+
     def tourism(self, lang):
-        cards = ""
-        for m in self.monuments:
-            terr = self.tmap.get(m.get("district_id"), {})
-            cards += (f'<article class="story-card">{self.monument_img(m)}'
-                      f'<h2><a href="{self.url(lang, "yodgorliklar/" + m["slug"] + "/")}">{esc(m["name_uz"])}</a></h2>'
-                      f'<p class="small">{esc(m.get("era",""))} · {esc(m.get("centuries",""))}</p>'
-                      f'<p class="small"><strong>{self.L(lang, "Manzil", "Манзил", "Адрес", "Address")}:</strong> {esc(terr["name"][lang]) if terr else ""}, {self.L(lang, "Surxondaryo viloyati", "Сурхондарё вилояти", "Сурхандарьинская область", "Surkhandarya region")}</p></article>')
+        import datetime as _dt
+        cats = [("arxeologik", "Arxeologik yodgorliklar", "Археологик ёдгорликлар", "Археологические памятники", "Archaeological sites"),
+                ("ziyorat", "Ziyoratgohlar", "Зиёратгоҳлар", "Святыни", "Shrines"),
+                ("tabiat", "Tabiat maskanlari", "Табиат масканлари", "Природные места", "Nature"),
+                ("suv", "Sharshara va buloqlar", "Шаршара ва булоқлар", "Водопады и источники", "Waterfalls & springs"),
+                ("gor", "Ğorlar va daralar", "Ғорлар ва даралар", "Пещеры и ущелья", "Caves & gorges"),
+                ("muzey", "Muzeylar", "Музейлар", "Музеи", "Museums")]
+        from collections import Counter as _C
+        counts = _C(self.monument_category(m) for m in self.monuments)
+        tiles = "".join(
+            f'<button type="button" class="cat-tile" data-cat="{cid}">{self.L(lang, uz, cy, ru, en)}'
+            f'<span class="count">{counts.get(cid, 0)}</span></button>'
+            for cid, uz, cy, ru, en in cats)
+        featured_slugs = ["sangardak-sharsharasi", "darband-darasi-temir-darvoza", "fayoztepa",
+                          "jarqorgon-minorasi", "zarautsoy-qoyatosh-rasmlari", "sulton-saodat-majmuasi"]
+        featured = [m for slug in featured_slugs for m in self.monuments if m["slug"] == slug]
+        pool = sorted(self.monuments, key=lambda m: m["slug"])
+        today = pool[_dt.date.today().toordinal() % len(pool)] if pool else None
+        terr_opts = "".join(f'<option value="{t["id"]}">{esc(t["name"][lang])}</option>' for t in self.territories)
         body = f"""
-<h1 class="centre">{self.L(lang, "Sayyohlik", "Сайёҳлик", "Туризм", "Sightseeing")}</h1>
-<p class="centre lede">Surxon vohasining diqqatga sazovor joylari</p>
-<div class="story-grid">{cards}</div>"""
-        self.page(lang, "sayyohlik/", "Sayyohlik", body, current="sayyohlik/")
+<h1 class="centre">{self.L(lang, "Surxon vohasini kashf eting", "Сурхон воҳасини кашф этинг", "Откройте Сурханскую долину", "Discover the Surkhan Valley")}</h1>
+<p class="centre lede">{self.L(lang, "Qadimiy tamaddunlar, muqaddas qadamjolar va betakror tabiat maskanlari", "Қадимий тамаддунлар, муқаддас қадамжолар ва бетакрор табиат масканлари", "Древние цивилизации, святыни и уникальная природа", "Ancient civilisations, shrines and unique nature")}</p>
+<form class="home-search" onsubmit="return false">
+<input type="search" id="sight-q" placeholder="{self.L(lang, "Qayerga sayohat qilmoqchisiz?", "Қаерга саёҳат қилмоқчисиз?", "Куда вы хотите поехать?", "Where would you like to go?")}">
+<select id="sight-district"><option value="">{self.L(lang, "Barcha hududlar", "Барча ҳудудлар", "Все территории", "All areas")}</option>{terr_opts}</select>
+<button type="button" id="sight-random">{self.L(lang, "Tasodifiy maskan", "Тасодифий маскан", "Случайное место", "Random place")}</button></form>
+<div class="cat-tiles">{tiles}</div>
+{f'<h2 class="centre">{self.L(lang, "Bugungi maskan", "Бугунги маскан", "Место дня", "Place of the day")}</h2><div class="story-grid">{self.monument_cards(lang, [today])}</div>' if today else ""}
+<h2 class="centre">{self.L(lang, "Vohaning betakror maskanlari", "Воҳанинг бетакрор масканлари", "Главные места долины", "Featured destinations")}</h2>
+<div class="story-grid">{self.monument_cards(lang, featured)}</div>
+<h2 class="centre">{self.L(lang, "Barcha maskanlar", "Барча масканлар", "Все места", "All destinations")} ({len(self.monuments)})</h2>
+<div class="story-grid" id="sight-grid">{self.monument_cards(lang, self.monuments)}</div>
+<p class="empty centre" id="sight-none" hidden>—</p>"""
+        self.page(lang, "sayyohlik/", self.L(lang, "Sayyohlik", "Сайёҳлик", "Туризм", "Sightseeing"), body, current="sayyohlik/")
 
     def contribute(self, lang):
         terr_opts = "".join(f'<option>{esc(t["name"][lang])}</option>' for t in self.territories)
