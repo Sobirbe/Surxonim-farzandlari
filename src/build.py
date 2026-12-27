@@ -495,6 +495,16 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
         terr_opts = "".join(f'<option value="{t["id"]}">{esc(t["name"][lang])}</option>' for t in self.territories)
         occ_opts = "".join(f'<option value="{o["id"]}">{esc(o["name"][lang])}</option>' for o in self.occupations)
         rows = "".join(self.person_row(lang, p) for p in sorted(self.atlas, key=lambda p: name_of(p, lang)))
+        rows += "".join(self.person_row(lang, p) for p in sorted(self.historical, key=lambda p: name_of(p, lang)))
+        rows += "".join(
+            f'<li class="person" data-search="{esc(normalize(m.get("name_uz","") + " " + m.get("name_ru","")))}" data-territory="{esc(m.get("district_id") or "")}" data-occupation="">'
+            f'<span class="avatar" style="--c:#164E43">Y</span><span class="p-main">'
+            f'<a href="{self.url(lang, "yodgorliklar/" + m["slug"] + "/")}">{esc(m.get("name_uz",""))}</a>'
+            f'<span class="p-meta">{esc(m.get("era_uz",""))}</span></span></li>' for m in self.monuments)
+        rows += "".join(
+            f'<li class="person" data-search="{esc(normalize(t["name"]["uz"] + " " + t["name"].get("ru","") + " " + t["name"].get("en","")))}" data-territory="{t["id"]}" data-occupation="">'
+            f'<span class="avatar" style="--c:#B08D57">H</span><span class="p-main">'
+            f'<a href="{self.url(lang, "hudud/" + t["id"] + "/")}">{esc(t["name"][lang])}</a></span></li>' for t in self.territories)
         body = f"""
 <h1 class="centre">{esc(UI['directory'][lang])}</h1>
 <form class="filters" id="directory-filters">

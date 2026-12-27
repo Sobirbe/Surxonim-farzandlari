@@ -1,26 +1,26 @@
-# Coverage report (updated 2026-12-27, after wave 8 + inclusive + HSL)
+# Coverage report (updated 2026-12-27, after wave 9)
 
-Published atlas biographies: 168 (region-only: 3 — Mirzo Kenjabek, Guljanoy Naimova, Sharafuddin Lutfillaev)
+Published atlas biographies: 187 (region-only: 5 — Mirzo Kenjabek, Guljanoy Naimova, Sharafuddin Lutfillaev, Bahodir Xolnazarov, Asad Usmonov)
 Published historical figures: 24
-Candidates held: 227 (219 atlas + 8 historical); withdrawn/rejected: 49
+Candidates held: 258; withdrawn/rejected: 53
 
 | Territory | Published |
 |---|---:|
 | Angor tumani | 5 |
 | Bandixon tumani | 0 |
-| Boysun tumani | 18 |
-| Denov tumani | 26 |
-| Jarqörğon tumani | 14 |
+| Boysun tumani | 21 |
+| Denov tumani | 28 |
+| Jarqörğon tumani | 15 |
 | Muzrabot tumani | 8 |
-| Oltinsoy tumani | 6 |
+| Oltinsoy tumani | 7 |
 | Qiziriq tumani | 2 |
 | Qumqörğon tumani | 8 |
 | Sariosiyo tumani | 11 |
-| Şerobod tumani | 12 |
+| Şerobod tumani | 14 |
 | Şörçi tumani | 14 |
-| Termiz tumani | 7 |
+| Termiz tumani | 9 |
 | Uzun tumani | 10 |
-| Termiz şahri | 24 |
+| Termiz şahri | 30 |
 
 Counts are published biographies, not a measure of a district's talent.
 Wave 4 (thin districts + women + Bandixon) added 45 published: Tog'ay Murod resolved as
@@ -105,3 +105,14 @@ Usmon Umarov (no corroboration), plus all insufficient leads; rejected withdrawn
 Women published: 39 of 168 (32 + 7: Lola Zunnunova, Gulnora Ravshanova,
 Svetlana Kochkurkina, Diana Kan, Saida Mamadalieva, Shahlo Ahmedova,
 Guljanoy Naimova). Bandixon remains zero.
+
+Wave 9 (thin districts + professions) added 19 published (168 -> 187 atlas):
+engineers, physicians, researchers and IT founders predominate. Twelve
+evidence-checked `davlat` records held candidate — merit was an
+appointment/hokim post only (job title alone insufficient); only Yerkin
+Tukumov published among davlat (political-science degree + institute
+directorship). Bahodir Xolnazarov and Asad Usmonov published region-only
+(district not established). Saypulla Tursunov merged into approved
+Sayfulla Tursunov (same person), no duplicate. 19 insufficient held
+candidate, 4 rejected withdrawn. Bandixon still 0, Qiziriq still 2 —
+wave-9 Qiziriq finds were appointment-only.
