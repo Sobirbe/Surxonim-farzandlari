@@ -811,6 +811,504 @@
   ]
  },
  {
+  "id": "erkin-norsafar-erkin-mamadaliyev",
+  "slug": "erkin-norsafar-erkin-mamadaliyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Erkin Norsafar (Erkin Mamadaliyev)"
+  },
+  "aliases": [
+   "Erkin Norsafar",
+   "Erkin Mamadaliyev"
+  ],
+  "territory_id": "qiziriq",
+  "birthplace_wording": "Surxondaryo viloyatining Qiziriq tumanida tug'ilib o'sgan ijodkor",
+  "birth_year": 1974,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Qiziriqdan chiqqan yozuvchi va dramaturg, Yozuvchilar uyushmasi a'zosi (2016). Tug'ilgan qishlog'i manbalarda ko'rsatilmagan."
+  },
+  "achievements": [
+   "100 dan ortiq hikoya va qissalar",
+   "«Mehrob va masxara» to'plami (2024)"
+  ],
+  "works": [
+   "Mehrob va masxara"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://cyberleninka.ru/article/n/bugungi-surxon-nasrida-yangicha-izlanishlar"
+   }
+  ]
+ },
+ {
+  "id": "rano-irkaeva",
+  "slug": "rano-irkaeva",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Ra'no Irkaeva"
+  },
+  "aliases": [
+   "Раъно Иркаева"
+  ],
+  "territory_id": "boysun",
+  "birthplace_wording": "Раъно Файзиевна Иркаева, 1 январи соли 1942 дар ноҳияи Бойсуни вилояти Сурхондарёи Ҷумҳурии Ӯзбекистон таваллуд шудааст",
+  "birth_year": 1942,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Boysundan chiqqan o'zbekzabon yozuvchi va o'qituvchi, Tojikistonda ijod qilgan; «Boysunim» kitobi muallifi."
+  },
+  "achievements": [
+   "«Boysunim» (2012) va boshqa kitoblar",
+   "Tojikiston SSR madaniyat a'lochisi (1988)"
+  ],
+  "works": [
+   "Boysunim"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://tg.wikipedia.org/wiki/%D0%A0%D0%B0%D1%8A%D0%BD%D0%BE_%D0%98%D1%80%D0%BA%D0%B0%D0%B5%D0%B2%D0%B0"
+   }
+  ]
+ },
+ {
+  "id": "shukur-xolmirzayev",
+  "slug": "shukur-xolmirzayev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Shukur Xolmirzayev"
+  },
+  "aliases": [
+   "Шукур Холмирзаев"
+  ],
+  "territory_id": "boysun",
+  "birthplace_wording": "Shukur Xolmirzayev 1940-yil 24-martda Surxondaryo viloyatining Boysun tumanida tugʻilgan",
+  "birth_year": 1940,
+  "death_year": 2005,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Boysundan chiqqan O'zbekiston xalq yozuvchisi (1991), Hamza mukofoti laureati; «Qil ko'prik», «Yo'lovchi», «Olabo'ji» romanlari muallifi."
+  },
+  "achievements": [
+   "O'zbekiston xalq yozuvchisi (1991)",
+   "Hamza nomidagi Davlat mukofoti (1989)"
+  ],
+  "works": [
+   "Qil ko'prik",
+   "Yo'lovchi",
+   "Olabo'ji"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uzlib.org/biografiya/shukur-xolmirzayev"
+   }
+  ]
+ },
+ {
+  "id": "muzaffarbek-toraboyev",
+  "slug": "muzaffarbek-toraboyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Muzaffarbek To'raboyev"
+  },
+  "aliases": [
+   "Музаффарбек Тўрабоев"
+  ],
+  "territory_id": "boysun",
+  "birthplace_wording": "He was born on 5 April 2000 in the Boysun district of the Surkhandarya region",
+  "birth_year": 2000,
+  "death_year": null,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Boysundan chiqqan dzyudochi, jahon chempioni (2022, Toshkent), Parij-2024 Olimpiya bronza medali sohibi."
+  },
+  "achievements": [
+   "Jahon chempioni, -100 kg (2022)",
+   "Olimpiya bronza medali, Parij 2024"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://shaxs.uz/en/persons/muzaffarbek-turoboyev"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://ijf.org/judoka/38880"
+   }
+  ]
+ },
+ {
+  "id": "nasriddin-ismoilov",
+  "slug": "nasriddin-ismoilov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Nasriddin Ismoilov"
+  },
+  "aliases": [],
+  "territory_id": "denov",
+  "birthplace_wording": "1948-yilda Denovda tugʻligan yozuvchi Nasriddin Ismoilov",
+  "birth_year": 1948,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Denovdan chiqqan tarixchi va yozuvchi; Denov tarixiga oid ilk mustaqillik davri kitoblaridan «Denov taronasi» muallifi."
+  },
+  "achievements": [
+   "«Denov taronasi» (1995)",
+   "«Denov guldastasi» (1998)"
+  ],
+  "works": [
+   "Denov taronasi"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Denov_taronasi"
+   }
+  ]
+ },
+ {
+  "id": "sanjar-tursunov",
+  "slug": "sanjar-tursunov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Sanjar Tursunov"
+  },
+  "aliases": [],
+  "territory_id": "denov",
+  "birthplace_wording": "Sanjar Shakirdjanovich Tursunov (1998-yil 18-avgust, Denov, Oʻzbekiston)",
+  "birth_year": 1998,
+  "death_year": null,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Denovdan chiqqan bokschi, jahon chempionati bronza medali sohibi (Gamburg, 2017), Tokio-2020 Olimpiadasi ishtirokchisi."
+  },
+  "achievements": [
+   "Jahon chempionati bronza medali (2017)",
+   "Osiyo chempionati kumush (2019) va bronza (2021)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Sanjar_Tursunov_(bokschi)"
+   }
+  ]
+ },
+ {
+  "id": "rano-uzoqova",
+  "slug": "rano-uzoqova",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Ra'no Uzoqova"
+  },
+  "aliases": [
+   "Раъно Узоқова"
+  ],
+  "territory_id": null,
+  "birthplace_wording": "Ra’no Uzoqova 1916-yil 16-martda Surxondaryo viloyati Jarqoʻrg‘on tumanidagi Oqtepa qishlog‘ida tug‘ilgan",
+  "birth_year": 1916,
+  "death_year": 1947,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Jarqörğondan chiqqan shoira (1916–1947); hayoti davomida «Mardona yuring» to'plami chiqqan, asarlari vafotidan keyin ham qayta-qayta nashr etilgan."
+  },
+  "achievements": [
+   "«Mardona yuring» (1942)",
+   "«Baxt qo'shig'i» saylanma asarlar (2016)"
+  ],
+  "works": [
+   "Mardona yuring",
+   "Baxt qo'shig'i"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://zenodo.org/records/10929688/files/ilm-fan%200908.pdf"
+   }
+  ]
+ },
+ {
+  "id": "habib-abdunazar",
+  "slug": "habib-abdunazar",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Habib Abdunazar"
+  },
+  "aliases": [],
+  "territory_id": "muzrabot",
+  "birthplace_wording": "He was born on 6 December 1968 in the Muzrabod district of the Surkhandarya region",
+  "birth_year": 1968,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Muzrabotdan chiqqan shoir va hikoyanavis."
+  },
+  "achievements": [
+   "«Manzara» (1995), «Anjir guli» (1999), «Gullarni qo'msagan og'och» (2007) to'plamlari"
+  ],
+  "works": [
+   "Manzara",
+   "Anjir guli"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://shaxs.uz/en/persons/habib-abdunazar"
+   }
+  ]
+ },
+ {
+  "id": "sitora-shamsiddin",
+  "slug": "sitora-shamsiddin",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Sitora Shamsiddin"
+  },
+  "aliases": [],
+  "territory_id": "sariosiyo",
+  "birthplace_wording": "Ситора Шамсиддин (Тожиддинова) 1987 йил Сурхондарё вилояти Сариосиё туманида туғилган.",
+  "birth_year": 1987,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Sariosiyodan chiqqan shoira va jurnalist, «Ko'ngildan so'z» kitobi muallifi."
+  },
+  "achievements": [
+   "«Ko'ngildan so'z» she'riy kitobi"
+  ],
+  "works": [
+   "Ko'ngildan so'z"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ziyouz.uz/ozbek-sheriyati/ozbek-zamonaviy-sheriyati/page/7/"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://journal.fledu.uz/wp-content/uploads/sites/3/2019/06/ziyodahon-kodirovna-teshaboeva.pdf"
+   }
+  ]
+ },
+ {
+  "id": "sirojiddin-sayyid",
+  "slug": "sirojiddin-sayyid",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Sirojiddin Sayyid"
+  },
+  "aliases": [
+   "Сирожиддин Саййид"
+  ],
+  "territory_id": "sariosiyo",
+  "birthplace_wording": "Sirojiddin Sayyid (real name Sirojiddin Salohovich Saidov) was born on 30 October 1958 in the village of Kundajuvoz in the Sariosiyo district of the Surxondaryo region.",
+  "birth_year": 1958,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Sariosiyodan chiqqan O'zbekiston xalq shoiri (2006), tarjimon; ilk to'plami «Ruhim xaritasi» (1985)."
+  },
+  "achievements": [
+   "O'zbekiston xalq shoiri (2006)",
+   "«Ruhim xaritasi» (1985) va boshqa to'plamlar"
+  ],
+  "works": [
+   "Ruhim xaritasi"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://shaxs.uz/en/persons/sirojiddin-sayyid"
+   }
+  ]
+ },
+ {
+  "id": "axtamquli",
+  "slug": "axtamquli",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Axtamquli"
+  },
+  "aliases": [],
+  "territory_id": "sariosiyo",
+  "birthplace_wording": "Akhtamquli is the pen name of Akhtamqul Karim, born on 20 March 1964 in the village of Shotirut in the Sariosiyo district of the Surkhandarya region.",
+  "birth_year": 1964,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Sariosiyodan chiqqan shoir va yozuvchi."
+  },
+  "achievements": [
+   "«Bodomginam», «Qirq g'azal» va boshqa she'riy to'plamlar"
+  ],
+  "works": [
+   "Bodomginam",
+   "Qirq g'azal"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://shaxs.uz/en/persons/axtamquli"
+   }
+  ]
+ },
+ {
+  "id": "umida-omonova",
+  "slug": "umida-omonova",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Umida Omonova"
+  },
+  "aliases": [],
+  "territory_id": "sherobod",
+  "birthplace_wording": "Tugʻilgan joyi: Sherobod tumani, Surxondaryo viloyati, Oʻzbekiston",
+  "birth_year": 2006,
+  "death_year": null,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Şeroboddan chiqqan shaxmatchi, FIDE ustasi (2019), Zulfiya nomidagi Davlat mukofoti laureati, yosh toifalarida o'n karra O'zbekiston chempioni."
+  },
+  "achievements": [
+   "FIDE ustasi (2019)",
+   "Zulfiya nomidagi Davlat mukofoti laureati"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Umida_Omonova"
+   }
+  ]
+ },
+ {
+  "id": "rozi-choriyev",
+  "slug": "rozi-choriyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Ro'zi Choriyev"
+  },
+  "aliases": [
+   "Ro'zi Choriyev",
+   "Рўзи Чориев"
+  ],
+  "territory_id": "sherobod",
+  "birthplace_wording": "Ro‘zi Choriyev (Ro‘zi Choriyevich Choriyev) was born on 28 August 1931 in the village of Poshxurd in the Sherobod district of Surxondaryo region and died in Tashkent on 18 February 2004.",
+  "birth_year": 1931,
+  "death_year": 2004,
+  "occupation_id": "sanat",
+  "summary": {
+   "uz": "Şeroboddan chiqqan O'zbekiston xalq rassomi (1987), Hamza mukofoti laureati; «Surxondaryo odamlari» turkumi muallifi."
+  },
+  "achievements": [
+   "O'zbekiston xalq rassomi (1987)",
+   "Hamza nomidagi Davlat mukofoti (1983)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://shaxs.uz/en/persons/ruzi-choriyev"
+   }
+  ]
+ },
+ {
+  "id": "nodir-normatov",
+  "slug": "nodir-normatov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Nodir Normatov"
+  },
+  "aliases": [],
+  "territory_id": "sherobod",
+  "birthplace_wording": "Nodir Normatov (1950-yilning 24-dekabrida Surxondaryo viloyati, Sherobod tumanidagi Poshxurd qishlogʻida tugʻilgan)",
+  "birth_year": 1950,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Şeroboddan chiqqan yozuvchi, «Mehnat shuhrati» ordeni sohibi."
+  },
+  "achievements": [
+   "«Ko'hi tang hikoyalari» (1977), «Zulayxo daraxti» (2016) va boshqa asarlar"
+  ],
+  "works": [
+   "Ko'hi tang hikoyalari",
+   "Zulayxo daraxti"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Nodir_Normatov"
+   }
+  ]
+ },
+ {
+  "id": "gayrat-abdullaxodjaev",
+  "slug": "gayrat-abdullaxodjaev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Gayrat Abdullaxodjaev"
+  },
+  "aliases": [
+   "G'ayrat Abdullaxo'jayev"
+  ],
+  "territory_id": "uzun",
+  "birthplace_wording": "Abdullaxodjaev Gayrat Talipovich was born in 1952 in Uzun district of Surkhandarya region.",
+  "birth_year": 1952,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Uzundan chiqqan huquqshunos olim, yuridik fanlar nomzodi; monografiya va darsliklar muallifi."
+  },
+  "achievements": [
+   "Yuridik fanlar nomzodi (2004)",
+   "2 monografiya, 2 darslik muallifi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://socsci.nursing.tma.uz/about-us/faculty-staff"
+   }
+  ]
+ },
+ {
   "id": "abu-isa-al-tirmidhi",
   "slug": "abu-isa-al-tirmidhi",
   "collection": "historical",
