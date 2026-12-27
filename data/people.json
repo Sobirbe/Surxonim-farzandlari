@@ -7374,6 +7374,71 @@
   ]
  },
  {
+  "id": "sharof-abdumalikov",
+  "slug": "sharof-abdumalikov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Sharof Abdumalikov"
+  },
+  "aliases": [],
+  "territory_id": "muzrabot",
+  "birthplace_wording": "Sharof Abdumalikov 1996-yilda Surxondaryo viloyati Muzrabot tumanida tug'ilgan.",
+  "birth_year": 1996,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Huquqshunos; Adliya vazirligi Intellektual mulkni huquqiy himoya qilish boshqarmasi boshlig'i etib tayinlangan.",
+   "en": "A lawyer from Muzrabot district, first-class jurist; appointed head of the Ministry of Justice department for the legal protection of intellectual property."
+  },
+  "achievements": [
+   "Adliya vazirligi boshqarma boshlig'i",
+   "1-darajali yurist"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Adliya vazirligi Intellektual mulkni huquqiy himoya qilish boshqarmasiga boshliq tayinlandi — Adliya yangiliklari (rasmiy kanal)",
+    "url": "https://t.me/s/adliyangiliklari/31995"
+   },
+   {
+    "title": "Huquqiy baho: «jigar» so'zini ham patentlab bo'lmaydi — Kun.uz",
+    "url": "https://kun.uz/news/2025/10/21/huquqiy-baho-jigar-sozini-ham-tabriklash-xizmatini-ham-patentlab-bolmaydi"
+   }
+  ]
+ },
+ {
+  "id": "sirojiddin-oralov",
+  "slug": "sirojiddin-oralov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Sirojiddin O'ralov"
+  },
+  "aliases": [],
+  "territory_id": "qumqorgon",
+  "birthplace_wording": "U 1996 yilda Qumko'rg'on tumanida tug'ilgan.",
+  "birth_year": 1996,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Tarixchi; Surxondaryo viloyati hokimining örinbosari — investitsiyalar va tashqi savdo boshqarmasi boshlig'i kotibiyati mudiri etib tayinlangan.",
+   "en": "A historian from Qumqörğon district; appointed head of the secretariat of the deputy hokim of Surxondaryo region for investment and foreign trade in 2022."
+  },
+  "achievements": [
+   "Viloyat hokimi örinbosari kotibiyati mudiri (2022)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Andijon va Gurlan tumanlariga yangi hokimlar tayinlandi — Gazeta.uz",
+    "url": "https://www.gazeta.uz/oz/2022/10/25/appoint/"
+   }
+  ]
+ },
+ {
   "id": "roziboy-normaxmatov",
   "slug": "roziboy-normaxmatov",
   "collection": "atlas",
@@ -8515,37 +8580,6 @@
   ]
  },
  {
-  "id": "qahramon-davranov",
-  "slug": "qahramon-davranov",
-  "collection": "atlas",
-  "status": "approved",
-  "name": {
-   "uz": "Qahramon Davranov"
-  },
-  "aliases": [],
-  "territory_id": null,
-  "birthplace_wording": "Tug'ilgan joyi: Surxondaryo viloyati (Fanlar akademiyasi royxati; tuman körsatilmagan).",
-  "birth_year": 1945,
-  "death_year": null,
-  "occupation_id": "fan",
-  "summary": {
-   "uz": "Biolog olim, Özbekiston Fanlar akademiyasi akademigi (2023). (Tuman aniqlanmagan — viloyat darajasida e'lon qilingan.)",
-   "en": "Biologist, academician of the Academy of Sciences of Uzbekistan (2023). (District not established — published at region level.)"
-  },
-  "achievements": [
-   "Özbekiston Respublikasi Fanlar akademiyasi haqiqiy a'zosi (2023-yilda saylangan)",
-   "Biologiya böyicha mutaxassis"
-  ],
-  "works": [],
-  "international": [],
-  "sources": [
-   {
-    "title": "Fanlar akademiyasining haqiqiy a'zolari — academy.uz",
-    "url": "https://www.academy.uz/uz/academics?page=2"
-   }
-  ]
- },
- {
   "id": "shafoat-nomozov",
   "slug": "shafoat-nomozov",
   "collection": "atlas",
@@ -8554,14 +8588,14 @@
    "uz": "Shafoat Nomozov"
   },
   "aliases": [],
-  "territory_id": null,
-  "birthplace_wording": "Tug'ilgan joyi: Surxondaryo viloyati (Fanlar akademiyasi royxati; tuman körsatilmagan).",
+  "territory_id": "shorchi",
+  "birthplace_wording": "Shafoat Nomozov 1942-yil 10-dekabrda Şörçi qişloğida tuğilgan (Fanlar akademiyasi); boshqa manbada Şörçi tumanining Kultepa qişloği körsatiladi — tuman bir xil.",
   "birth_year": 1942,
   "death_year": null,
   "occupation_id": "fan",
   "summary": {
-   "uz": "Muhandis-texnolog olim, Özbekiston Fanlar akademiyasi akademigi (2017). (Tuman aniqlanmagan — viloyat darajasida e'lon qilingan.)",
-   "en": "Engineering-technology scholar, academician of the Academy of Sciences of Uzbekistan (2017). (District not established — published at region level.)"
+   "uz": "Muhandis-texnolog olim, Özbekiston Fanlar akademiyasi akademigi (2017).",
+   "en": "Engineering-technology scholar, academician of the Academy of Sciences of Uzbekistan (2017)."
   },
   "achievements": [
    "Özbekiston Respublikasi Fanlar akademiyasi haqiqiy a'zosi (2017-yilda saylangan)",
@@ -8573,6 +8607,14 @@
    {
     "title": "Fanlar akademiyasining haqiqiy a'zolari — academy.uz",
     "url": "https://www.academy.uz/uz/academics?page=3"
+   },
+   {
+    "title": "Shafoat Namozov 80 yoshda — Fanlar akademiyasi (academy.uz)",
+    "url": "https://academy.uz/uz/news/organik-mineral-ogitlar-olishning-yangi-texnologiyasini-yaratgan-olim-shafoat-namozov-80-yoshda"
+   },
+   {
+    "title": "Shafoat Sattorovich Namozov — arxiv.uz (Kultepa, Şörçi)",
+    "url": "https://arxiv.uz/uz/documents/referatlar/kimyo/shafoat-sattorovich-namozov"
    }
   ]
  },
@@ -9117,6 +9159,330 @@
    {
     "title": "O'tkir Mengliyev haqida — Daryo",
     "url": "https://daryo.uz/2026/12/15/otkir-mengliyev-49-yoshda-sardor-serialidagi-roli-bilan-tanilgan-va-60-kiloga-ozgan-aktyor-haqida-video/"
+   }
+  ]
+ },
+ {
+  "id": "mengniyor-jorayev",
+  "slug": "mengniyor-jorayev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Mengniyor Jo'rayev"
+  },
+  "aliases": [],
+  "territory_id": "jarqorgon",
+  "birthplace_wording": "Mengniyor Sattorovich Joʻrayev (1942.15.1, Jarqoʻrgʻon tumani) — Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995).",
+  "birth_year": 1942,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Jarqoʻrğon tumanida tuğilgan pedagog; 1995-yilda Özbekiston Respublikasi xalq öqituvçisi unvoniga sazovor bölgan, Jarqoʻrğon va Qumqoʻrğon tumanlari maktablarida biologiya hamda kimyo-biologiya fanlaridan dars bergan.",
+   "en": "A teacher born in Jarqörğon district; named People's Teacher of the Republic of Uzbekistan in 1995, he taught biology and chemistry-biology at schools in Jarqörğon and Qumqörğon districts."
+  },
+  "achievements": [
+   "O'zbekiston Respublikasi xalq o'qituvchisi (1995)",
+   "Samarqand Davlat Universiteti bitiruvchisi (1966)",
+   "Jarqo'rg'on tumanidagi 47-maktabda biologiya o'qituvchisi (1966-yildan)",
+   "Qumqo'rg'on tumanidagi 13-maktabda direktor o'rinbosari (1967-yildan), 2000-yildan kimyo-biologiya o'qituvchisi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Mengniyor Joʻrayev — uz.wikipedia (OʻzME, 1-jild, Toshkent, 2000)",
+    "url": "https://uz.wikipedia.org/wiki/Mengniyor_Jo%CA%BBrayev"
+   }
+  ]
+ },
+ {
+  "id": "tohir-rajabov",
+  "slug": "tohir-rajabov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Tohir Rajabov"
+  },
+  "aliases": [],
+  "territory_id": "shorchi",
+  "birthplace_wording": "Tohir Rajabov (1942.17.9, Shoʻrchi tumani) — Oʻzbekiston Respublikasi xalq oʻqituvchisi (1993).",
+  "birth_year": 1942,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Şörçi tumanida tuğilgan pedagog; 1993-yilda Özbekiston Respublikasi xalq öqituvçisi unvonini olgan, Şörçi va Oltinsoy tumanlari maktablarida uzoq yillar dars bergan.",
+   "en": "A teacher born in Şörçi district; named People's Teacher of the Republic of Uzbekistan in 1993, he taught for many years at schools in Şörçi and Oltinsoy districts."
+  },
+  "achievements": [
+   "O'zbekiston Respublikasi xalq o'qituvchisi (1993)",
+   "Qarshi pedagogika instituti bitiruvchisi (1965)",
+   "Sho'rchi tumanidagi 35-maktabda o'qituvchi, direktor o'rinbosari (1965-yildan)",
+   "Oltinsoy tumanidagi 24-maktabda boshlang'ich sinf o'qituvchisi, direktor o'rinbosari (1979–1999)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tohir Rajabov — uz.wikipedia (OʻzME, 1-jild, Toshkent, 2000)",
+    "url": "https://uz.wikipedia.org/wiki/Tohir_Rajabov"
+   }
+  ]
+ },
+ {
+  "id": "nursaid-choriyev",
+  "slug": "nursaid-choriyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Nursaid Choriyev"
+  },
+  "aliases": [],
+  "territory_id": "sherobod",
+  "birthplace_wording": "CHORIYEV NURSAID (1935.21.5, Sherobod tumani) — O'zbekiston Respublikasi xalq o'qituvchisi (1995).",
+  "birth_year": 1935,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Şerobod tumanida tuğilgan pedagog; 1995-yilda Özbekiston Respublikasi xalq öqituvçisi unvoniga sazovor bölgan, 1960–1996-yillarda Şerobod tumanidagi 32-maktabda kimyo-biologiya fanidan dars bergan.",
+   "en": "A teacher born in Şerobod district; named People's Teacher of the Republic of Uzbekistan in 1995, he taught chemistry-biology at school No. 32 in Şerobod district in 1960–1996."
+  },
+  "achievements": [
+   "O'zbekiston Respublikasi xalq o'qituvchisi (1995)",
+   "Toshkent pedagogika instituti bitiruvchisi (1960)",
+   "Sherobod tumanidagi 32-maktabda kimyo-biologiya o'qituvchisi (1960–1996)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "CHORIYEV NURSAID — uzpedia.uz (O'zbekiston Milliy Ensiklopediyasi)",
+    "url": "https://uzpedia.uz/pedia/choriyev_nursaid"
+   }
+  ]
+ },
+ {
+  "id": "iskandar-ziyaev",
+  "slug": "iskandar-ziyaev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Iskandar Ziyaev"
+  },
+  "aliases": [],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Место рождения: Термез, Узбекистан",
+  "birth_year": 1998,
+  "death_year": null,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Iskandar Ziyaev 1998-yilda Termiz şahrida tuğilgan yakkakurashçi. U boks böyiça sport ustasi, kikboksing böyiça Yevroosiyo çempioni, Top Dog ligasining sobiq çempioni va IBA Bare Knuckle çempioni.",
+   "en": "A martial artist born in Termiz city in 1998. He is a master of sport in boxing, Eurasian kickboxing champion, former Top Dog champion and IBA Bare Knuckle champion."
+  },
+  "achievements": [
+   "Top Dog yarim yengil vazn çempioni (sobiq)",
+   "ALF Global 2 ğolibi",
+   "Boks böyiça sport ustasi; kikboksing (K-1) Yevroosiyo çempioni",
+   "IBA Bare Knuckle çempioni (2026-yilgi revanshda Timur Musayevni yenggan)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Реванш с привкусом старого спора: Мусаев и Зияев снова делят титул — Bet24.kz",
+    "url": "https://bet24.kz/media/news/revansh-s-privkusom-starogo-spora-musaev-i-ziyaev-snova-delyat-titul/"
+   },
+   {
+    "title": "Бывший чемпион Top Dog жаждет реванша в лиге Hype FC — Metaratings",
+    "url": "https://mma.metaratings.ru/articles/byvshiy-chempion-top-dog-zhazhdet-revansha-v-lige-khayp-fc-gde-smotret-boy-iskandar-ziyaev-marat-isa/"
+   }
+  ]
+ },
+ {
+  "id": "aleksey-tokranov",
+  "slug": "aleksey-tokranov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Aleksey Tokranov"
+  },
+  "aliases": [],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Токранов А. М. родился 4 декабря 1950 г. в г. Термезе Сурхан-Дарьинской области Узбекской ССР в семье военнослужащего погранвойск.",
+  "birth_year": 1950,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Aleksey Tokranov 1950-yil 4-dekabrda Termiz şahrida tuğilgan gidrobiolog va ixtiolog, biologiya fanlari doktori. Faoliyati asosan Kamchatka bilan boğliq: u Rossiya Fanlar akademiyasi Tinch okeani geografiya instituti Kamchatka filialini boşqargan (2007–2021) va Kamchatka atrofidagi suvlar baliqlari biologiyasiga oid 300 dan ortiq ilmiy iş chop etgan.",
+   "en": "A hydrobiologist and ichthyologist born in Termiz city on 4 December 1950, Doctor of Biological Sciences. His career is mainly linked to Kamchatka: he directed the Kamchatka branch of the Pacific Institute of Geography of the Russian Academy of Sciences (2007–2021) and has published more than 300 scientific works on the fish biology of Kamchatka waters."
+  },
+  "achievements": [
+   "Biologiya fanlari doktori; gidrobiolog, ixtiolog, ekolog",
+   "Rossiya Fanlar akademiyasi Uzoq Şarq bölimi Tinch okeani geografiya instituti Kamchatka filiali direktori (2007–2021), 2021-yildan boş ilmiy xodim",
+   "Kamchatka suvlari tub baliqlari biologiyasi böyicha 300 dan ortiq ilmiy nashr muallifi/hammuallifi",
+   "Rossiya geografiya jamiyati Kamchatka bölümü raisi (2016-yildan); Kamchatka ölkasining faxriy ekologi (2024)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Токранов, Алексей Михайлович — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BA%D1%80%D0%B0%D0%BD%D0%BE%D0%B2,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "title": "Алексей Токранов – о кочевом детстве, путешествиях и обитателях камчатских морей — KamchatkaMedia",
+    "url": "https://kamchatkamedia.ru/news/1533173/"
+   }
+  ]
+ },
+ {
+  "id": "shoazim-shazamanov",
+  "slug": "shoazim-shazamanov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Shoazim Shazamanov"
+  },
+  "aliases": [],
+  "territory_id": "sherobod",
+  "birthplace_wording": "1964-yil 12-dekabrda Surxondaryo viloyati, Sherobod tumani, Zarabog‘ qishlog‘ida tavallud topgan.",
+  "birth_year": 1964,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Shoazim Shazamanov 1964-yil 12-dekabrda Şerobod tumanining Zaraboğ qişloğida tuğilgan siyosatşunos, siyosiy fanlar doktori (DSc). U uzoq yillar Toşkent davlat şarqşunoslik universitetida Xitoy siyosati va Xitoy tilini öqitgan, doktorlik tadqiqoti Xitoydagi ijtimoiy-siyosiy islohotlarga бағışlangan.",
+   "en": "A political scientist born in Zaraboğ village, Şerobod district, on 12 December 1964, Doctor of Political Sciences (DSc). He taught Chinese politics and the Chinese language for many years at Tashkent State University of Oriental Studies; his doctoral research concerns socio-political reforms in China."
+  },
+  "achievements": [
+   "Siyosiy fanlar doktori (DSc); DSc dissertatsiyasi mavzusi: Xitoy Xalq Respublikasidagi zamonaviy ijtimoiy-siyosiy islohotlarning konseptual asoslari (2023-yilda Helsinki universiteti taqrizidan ötgan)",
+   "Toşkent davlat şarqşunoslik universiteti Xitoy filologiyasi va xalqaro munosabatlar kafedrasida faoliyat (1992–2024)",
+   "Diplomat universiteti Ijtimoiy-siyosiy fanlar kafedrasi professori (2026-yildan)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Jamoamiz va Rahbariyat — Diplomat University",
+    "url": "https://diplomat.university/uz/leadership/"
+   },
+   {
+    "title": "Review of Shoazim Shazamanov's thesis for the Doctoral of Science degree — University of Helsinki research portal",
+    "url": "https://researchportal.helsinki.fi/en/activities/review-of-shoazim-shazamanovs-thesis-for-the-doctoral-of-science-/"
+   },
+   {
+    "title": "Interview with Prof. Shaozim Ibragimovich Shazamanov — National Taiwan University China Studies programme (PDF)",
+    "url": "http://china-studies.taipei/comm2/InterviewUzbekistan%20Shaozim%20Ibragimovich%20Shazamanov%20ABV_locked.pdf"
+   }
+  ]
+ },
+ {
+  "id": "rustam-inoyatov",
+  "slug": "rustam-inoyatov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Rustam Inoyatov"
+  },
+  "aliases": [],
+  "territory_id": "sherobod",
+  "birthplace_wording": "Rustam Rasuloviç Inoyatov 1944 yilning 22 iyunida Surxondaryo viloyatining Şerobod tumanida KGB polkovnigi Rasul Inoyatov oilasida tuğilgan.",
+  "birth_year": 1944,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Rustam Inoyatov 1944-yil 22-iyunda Şerobodda tuğilgan davlat arbobi. U 1995–2018-yillarda Özbekiston Respublikasi Milliy xavfsizlik xizmati raisi bölgan, keyin Prezidentning davlat maslahatçisi lavozimida işlagan.",
+   "en": "A state official born in Şerobod on 22 June 1944. He served as chairman of the National Security Service of the Republic of Uzbekistan in 1995–2018 and afterwards worked as a state adviser to the President."
+  },
+  "achievements": [
+   "Özbekiston Respublikasi Milliy xavfsizlik xizmati raisi (1995-yil 27-iyun – 2018-yil 31-yanvar)",
+   "General-polkovnik (1999)",
+   "Prezidentning siyosiy-huquqiy masalalar böyicha davlat maslahatçisi (2018–2021); Oliy Majlis Senati a'zosi (2018-yildan)",
+   "Özbekiston tennis federatsiyasi prezidenti (1999–2020)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Rustam Inoyatov MXX rahbarligidan ketdi — Kun.uz",
+    "url": "https://kun.uz/news/2018/01/31/rustam-inoatov-mhh-rabarligidan-ketdi"
+   },
+   {
+    "title": "Rustam Inoyatov — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Rustam_Inoyatov"
+   },
+   {
+    "title": "Rustam Inoyatov biography (1944) — Shaxs.uz",
+    "url": "https://shaxs.uz/en/persons/rustam-inoyatov"
+   }
+  ]
+ },
+ {
+  "id": "izzat-ahmedov",
+  "slug": "izzat-ahmedov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Izzat Ahmedov"
+  },
+  "aliases": [],
+  "territory_id": "boysun",
+  "birthplace_wording": "Izzat Ahmedov 1959 yil 25 sentyabrda Surxondaryo viloyati Boysun tumanida tug‘ilgan.",
+  "birth_year": 1959,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Izzat Ahmedov 1959-yil 25-sentyabrda Boysun tumanida tuğilgan jurnalist, muallif va tarjimon. U bir qator ommabop töplamlar tuzgan, Agata Kristi asarlarini özbekçaga ögirgan va uzoq yillar matbuot hamda naşriyotda muharrirlik qilgan.",
+   "en": "A journalist, author and translator born in Boysun district on 25 September 1959. He compiled a number of popular collections, translated Agatha Christie's works into Uzbek, and worked for many years as an editor in the press and publishing."
+  },
+  "achievements": [
+   "«Buyuklar muhabbati» (2004), «Ilohiy muhabbat» (2005), «Dunyo malikalari» (2012), «Harobadan chiqqan mashhurlar» (2014) kabi töplamlar muallifi/tuzuvçisi",
+   "Agata Kristi hikoyalarini özbekçaga tarjima qilgan («O‘g‘irlangan million dollar», 2012; «Izquvar Puaro», 2023)",
+   "«Muloqot» jurnali, «Xabar» va «Mohiyat» gazetalarida muharrir/boş muharrir örinbosari; Özbekiston Jurnalistlar uyuşmasi a'zosi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Izzat Ahmedov asarlari, kitoblari — Kitobxon",
+    "url": "https://kitobxon.com/uz/yozuvchi/izzat_ahmedov"
+   },
+   {
+    "title": "«Izquvar Puaro» — Hilol Nashr (tarjimon: Izzat Ahmedov)",
+    "url": "https://hilol.uz/books/izquvar-puaro"
+   }
+  ]
+ },
+ {
+  "id": "zarif-sultoniy",
+  "slug": "zarif-sultoniy",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Zarif Sultoniy"
+  },
+  "aliases": [],
+  "territory_id": "sariosiyo",
+  "birthplace_wording": "Zarif Sultoniy – Zarif G‘afurov «Benazir Muhammad» taxallusi bilan ham ijod qilgan. 1972-yilda Surxondaryo viloyati Sariosiyo tumanida tug‘ilgan.",
+  "birth_year": 1972,
+  "death_year": 2022,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Zarif Sultoniy (1972–2022) Sariosiyo tumanida tuğilgan şoir, «Benazir Muhammad» taxallusi bilan ham ijod qilgan. Vafotidan keyin uning «Ayriliq visoli» kitobi Yozuvchilar uyuşmasining «Tirik satrlar» turkumida çap etilgan.",
+   "en": "A poet (1972–2022) born in Sariosiyo district, who also wrote under the pen name «Benazir Muhammad». After his death his book «Ayriliq visoli» was published in the Writers' Union «Tirik satrlar» series."
+  },
+  "achievements": [
+   "Şoir; «Benazir Muhammad» taxallusi bilan özbek, turk va ozarbayjon tillarida ijod qilgan deb xabar qilingan",
+   "«Ayriliq visoli» şe'riy kitobi Özbekiston Yozuvchilar uyuşmasi «Tirik satrlar» turkumi doirasida vafotidan keyin naşr etilgan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "So‘zga aylangan umrlar — O‘zbekiston Milliy axborot agentligi (O‘zA)",
+    "url": "https://uza.uz/uz/posts/sozga-aylangan-umrlar_917772"
+   },
+   {
+    "title": "2022-yili yo‘qotganlarimiz — Ziyouz",
+    "url": "https://ziyouz.uz/yangiliklar/2022-yili-yoqotganlarimiz/?lng=lat"
    }
   ]
  }

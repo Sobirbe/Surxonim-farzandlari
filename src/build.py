@@ -546,6 +546,18 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
             for s in p.get("sources", []) if s.get("url"))
         return f'<h2 class="centre">{esc(UI["sources"][lang])}</h2><ul class="sources">{items}</ul>' if items else ""
 
+
+    def photo_link(self, lang, p):
+        if p.get("photo"):
+            return ""
+        src = next((x for x in p.get("sources", []) if x.get("url")), None)
+        if not src:
+            return ""
+        label = self.L(lang, "Suratini manbada ko'rish", "Суръатини манбада кўриш",
+                       "Смотреть фото в источнике", "View photo at source")
+        return (f'<p class="centre small"><a href="{esc(src["url"])}" rel="noopener" '
+                f'target="_blank">{label} ↗</a></p>')
+
     def person_page(self, lang, p):
         occ = self.omap.get(p.get("occupation_id"), {})
         terr = self.tmap.get(p.get("territory_id"), {})
@@ -563,7 +575,7 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
 <h1 class="centre">{esc(name_of(p, lang))}</h1>
 <p class="centre lede">{esc(years(p))}</p>
 <div class="profile-grid">
- <aside>{self.photo_img(p, 'avatar big') or ''}{self.photo_credit(p)}
+ <aside>{self.photo_img(p, 'avatar big') or ''}{self.photo_credit(p)}{self.photo_link(lang, p)}
  <dl>
   <dt>{esc(UI['birthplace'][lang])}</dt>
   <dd>{f'<a href="{self.url(lang, "hudud/" + terr["id"] + "/")}">{esc(terr["name"][lang])}</a>' if terr else '—'}
@@ -635,7 +647,7 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
 {f'<p class="centre original" dir="rtl" lang="ar">{esc(p["original_name"])}</p>' if p.get('original_name') else ''}
 <p class="centre lede">{esc(years(p))}{esc(hijri)}{' · ' + esc(p['date_uncertainty']) if p.get('date_uncertainty') else ''}</p>
 <div class="profile-grid">
- <aside>{self.photo_img(p, 'avatar big') or ''}{self.photo_credit(p)}
+ <aside>{self.photo_img(p, 'avatar big') or ''}{self.photo_credit(p)}{self.photo_link(lang, p)}
  <dl>
   <dt>{esc(UI['birthplace'][lang])}</dt>
   <dd>{esc(p.get('association_type') or '')}<span class="small">{esc(p.get('association_note') or '')}</span></dd>

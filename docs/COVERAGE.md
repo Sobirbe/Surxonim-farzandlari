@@ -1,26 +1,26 @@
-# Coverage report (updated 2026-12-27, after wave 10)
+# Coverage report (updated 2026-12-27, after wave 11)
 
-Published atlas biographies: 222 (region-only: 12 — Mirzo Kenjabek, Guljanoy Naimova, Sharafuddin Lutfillaev, Bahodir Xolnazarov, Asad Usmonov, Tilla Mengliyev, Xolmomin Saparov, Karim Umarov, Ulug'bek Turamuratov, Otabek Abdug'aniyev, Qahramon Davranov, Shafoat Nomozov)
+Published atlas biographies: 232 (region-only: 10 — Mirzo Kenjabek, Guljanoy Naimova, Sharafuddin Lutfillaev, Bahodir Xolnazarov, Asad Usmonov, Tilla Mengliyev, Xolmomin Saparov, Karim Umarov, Ulug'bek Turamuratov, Otabek Abdug'aniyev)
 Published historical figures: 24
-Candidates held: 296; withdrawn/rejected: 64
+Candidates held: 309; withdrawn/rejected: 75
 
 | Territory | Published |
 |---|---:|
 | Angor tumani | 8 |
 | Bandixon tumani | 0 |
-| Boysun tumani | 23 |
+| Boysun tumani | 24 |
 | Denov tumani | 35 |
-| Jarqörğon tumani | 16 |
-| Muzrabot tumani | 8 |
+| Jarqörğon tumani | 17 |
+| Muzrabot tumani | 9 |
 | Oltinsoy tumani | 8 |
 | Qiziriq tumani | 2 |
-| Qumqörğon tumani | 8 |
-| Sariosiyo tumani | 14 |
-| Şerobod tumani | 17 |
-| Şörçi tumani | 16 |
+| Qumqörğon tumani | 9 |
+| Sariosiyo tumani | 15 |
+| Şerobod tumani | 20 |
+| Şörçi tumani | 18 |
 | Termiz tumani | 9 |
 | Uzun tumani | 11 |
-| Termiz şahri | 35 |
+| Termiz şahri | 37 |
 
 Counts are published biographies, not a measure of a district's talent.
 Wave 4 (thin districts + women + Bandixon) added 45 published: Tog'ay Murod resolved as
@@ -122,3 +122,22 @@ two of the twelve held davlat records published — Jasurbek Choriyev
 187 -> 189 atlas; the other ten remain candidate.
 
 Wave 10 (Soviet/veterans/industry, academia/media, music/sport) added 33 published (189 → 222; women 40 → 42 with Feruza To'rayeva and Gavhar Jumayeva; 7 region-only). New occupation `media` (Matbuot va televideniye): 13 journalists/TV published under it instead of davlat. 40 insufficient → candidate, 11 rejected → withdrawn. Bandixon and Qiziriq unchanged (0 and 2).
+
+Wave 11 (distinguished sweep: Heroes/People's titles/state prizes/academicians,
+Olympic/Paralympic/world champions, singers/actors, Writers Union, DSc/rectors,
+ambassadors) added 9 published (224 → 232 net after correction below; women
+unchanged 42): People's Teachers Mengniyor Jo'rayev (Jarqörğon), Tohir Rajabov
+(Şörçi), Nursaid Choriyev (Şerobod); martial artist Iskandar Ziyaev and
+hydrobiologist Aleksey Tokranov (Termiz şahri); political-science DSc Shoazim
+Shazamanov and Rustam Inoyatov (Şerobod — NSS chairman 1995–2018, neutral
+factual summary, not labelled ambassador); writers Izzat Ahmedov (Boysun) and
+Zarif Sultoniy (Sariosiyo). 15 insufficient → candidate, 10 rejected →
+withdrawn. Corrections: Qahramon Davranov withdrawn (born Chiroqchi,
+Qashqadaryo, not Surxondaryo; birth year 1945 vs 1946 also conflicts);
+Shafoat Nomozov assigned Şörçi (Academy: Sho'rchi village; another source
+Kultepa village, Şörçi district — district agreed), region-only 12 → 10;
+candidate Muhammadkarim Xurramov assigned Şerobod per existing birthplace
+wording. Muhammadali Abduqunduzov (Yaypan, Fergana), Ahmadali Asqarov
+(Uchtepa, Norin, Namangan) and To'xtamurod Jumayev (Yuqori Qorovul, Olot,
+Bukhara) checked — already withdrawn, no change. Distinguished categories
+assessed saturated online; Bandixon/Qiziriq unchanged (0 and 2).
