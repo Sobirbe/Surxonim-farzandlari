@@ -18,8 +18,8 @@ LANG_LABEL = {"uz": "O'zbekcha", "uz_cyrl": "Ўзбекча", "ru": "Русск�
 
 UI = {
  "site": {"uz": "Surxon vohasi", "uz_cyrl": "Сурхон воҳаси", "ru": "Сурханская долина", "en": "Surkhan Valley"},
- "tagline": {"uz": "Mening tumanimdan kimlar chiqqan?", "uz_cyrl": "Менинг туманимдан кимлар чиққан?",
-             "ru": "Кто вышел из моего района?", "en": "Who came from my district?"},
+ "tagline": {"uz": "Bizning Surxon vohamizdan kimlar chiqqan?", "uz_cyrl": "Бизнинг Сурхон воҳамиздан кимлар чиққан?",
+             "ru": "Кто вышел из нашей Сурханской долины?", "en": "Who came from our Surkhan Valley?"},
  "home": {"uz": "Bosh sahifa", "uz_cyrl": "Бош саҳифа", "ru": "Главная", "en": "Home"},
  "territories": {"uz": "Hududlar", "uz_cyrl": "Ҳудудлар", "ru": "Территории", "en": "Places"},
  "directory": {"uz": "Katalog", "uz_cyrl": "Каталог", "ru": "Каталог", "en": "Directory"},

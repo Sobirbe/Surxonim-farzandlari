@@ -9340,6 +9340,35 @@
   ]
  },
  {
+  "id": "xayrulla-xoltorayev",
+  "slug": "xayrulla-xoltorayev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Xayrulla Xolto'rayev"
+  },
+  "aliases": [],
+  "territory_id": "boysun",
+  "birthplace_wording": "Xayrulla Xolto'rayev 1984-yili 4-iyulda Surxondaryo viloyati Boysun tumani Ko'lqamish mahallasida tug'ilgan.",
+  "birth_year": 1984,
+  "death_year": null,
+  "occupation_id": "media",
+  "summary": {
+   "uz": "Jurnalistika fakulteti talabasi bölgan shoir; she'riy toplami nashr etilgan."
+  },
+  "achievements": [
+   "«Ko'nglim ko'zgusi» she'riy toplami muallifi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "«Yoshlik» jurnali (Telegram)",
+    "url": "https://t.me/s/yoshlikjurnali?before=1563"
+   }
+  ]
+ },
+ {
   "id": "ravshan-bozorov",
   "slug": "ravshan-bozorov",
   "collection": "atlas",
@@ -10317,5 +10346,170 @@
    "uz": "Termiz şahrida tuğilgan fizik olim; Moskva davlat universitetida öqigan, 1971–2020-yillarda IZMIRANda işlab, plazma kinetik nazariyasi va termodinamika böyicha tadqiqotlar olib borgan, 1991-yilda Rossiya Federatsiyasi ilmiy mukofotiga sazovor bölgan.",
    "ru": "Учёный-физик, родившийся в городе Термезе; учился в Московском государственном университете, в 1971–2020 годах работал в ИЗМИРАН, занимался исследованиями в области кинетической теории плазмы и термодинамики, в 1991 году удостоен научной премии Российской Федерации."
   }
+ },
+ {
+  "id": "nasiba-abdullayeva",
+  "slug": "nasiba-abdullayeva",
+  "name": {
+   "uz": "Nasiba Abdullayeva"
+  },
+  "birth_year": 1969,
+  "death_year": null,
+  "territory_id": "boysun",
+  "occupation_id": "falsafa",
+  "birthplace_wording": "Nasiba Abdullayeva 1969-yili Surxondaryo viloyatining Boysun tumanida tug‘ilgan.",
+  "summary": {
+   "uz": "Boysun tumanida tuğilgan falsafa olimasi va yozuvchi; falsafa fanlari nomzodi, Özbekiston Milliy Universitetida işlagan, 50 dan ortiq ilmiy maqola, hikoya va hajviya muallifi."
+  },
+  "achievements": [
+   "Falsafa fanlari nomzodi; Özbekiston Milliy Universiteti falsafa fakultetida işlagan",
+   "50 dan ortiq ilmiy maqola, hikoya va hajviyalari matbuotda elon qilingan"
+  ],
+  "sources": [
+   {
+    "title": "Nasiba Abdullayeva (1969) — Ziyouz",
+    "url": "https://ziyouz.com/portal-haqida/xarita/uzbek-nasri/nasiba-abdullayeva-1969"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "jorabek-ramazonov",
+  "slug": "jorabek-ramazonov",
+  "name": {
+   "uz": "Jörabek Ramazonov"
+  },
+  "birth_year": 1983,
+  "death_year": 2014,
+  "territory_id": "boysun",
+  "occupation_id": "adabiyot",
+  "birthplace_wording": "Jörabek Ramazonov 1983 yil Surxondaryo viloyatining Boysun şahrida tuğilgan.",
+  "summary": {
+   "uz": "Boysun şahrida tuğilgan şoir; üçta şe'riy töplami çiqqan, «Boysun» gazetasida adabiy bölim muharriri bölib işlagan, 2014 yilda vafot etgan."
+  },
+  "achievements": [
+   "«Tavallo» (2003), «Bugun» (2008), «Yur, qoçib ketamiz» (2011) şe'riy töplamlari naşr etilgan",
+   "Özbekiston yoş ijodkorlarining an'anaviy «Zomin» seminari iştirokçisi",
+   "«Boysun» gazetasi adabiy bölim muharriri bölib işlagan"
+  ],
+  "sources": [
+   {
+    "title": "Jörabek Ramazonov (1983-2014) — ziyouz.uz",
+    "url": "https://ziyouz.uz/ozbek-sheriyati/ozbek-zamonaviy-sheriyati/jurabek-ramazonov/?lng=lat"
+   },
+   {
+    "title": "Jörabek Ramazonov. Tavallo (şe'rlar), «Nasaf» naşriyoti, 2003 — Ziyouz kutubxonasi",
+    "url": "https://n.ziyouz.com/kutubxona/category/7-o-zbek-zamonaviy-she-riyati?download=2090:jo-rabek-ramazonov-tavallo"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "jorabek-jahon",
+  "slug": "jorabek-jahon",
+  "name": {
+   "uz": "Jörabek Jahon"
+  },
+  "birth_year": 1987,
+  "death_year": null,
+  "territory_id": "jarqorgon",
+  "occupation_id": "adabiyot",
+  "birthplace_wording": "Jörabek Jahon 1987 yili Surxondaryo viloyati, Jarqörğon tumanida tuğilgan.",
+  "summary": {
+   "uz": "Jarqörğon tumanida tuğilgan şoir; «Tuyğular şaharchasi» (2014) töplami Yozuvçilar uyuşmasi tavsiyasi bilan çiqqan."
+  },
+  "achievements": [
+   "«Tuyğular şaharchasi» şe'riy töplami (Toshkent, «ADIB», 2014) — Özbekiston Yozuvçilar uyuşmasi tavsiyasi bilan, «Ijod» fondi homiyligida naşr etilgan; mas'ul muharrir Sirojiddin Sayyid",
+   "Özbekiston Milliy Universiteti jurnalistika fakulteti bitiruvçisi"
+  ],
+  "sources": [
+   {
+    "title": "Jörabek Jahon (1987) — ziyouz.uz",
+    "url": "https://ziyouz.uz/ozbek-sheriyati/ozbek-zamonaviy-sheriyati/jurabek-jahon/?lng=lat"
+   },
+   {
+    "title": "Jörabek Jahon. Tuyğular şaharchasi (şe'rlar), «ADIB», 2014 — Ziyouz kutubxonasi",
+    "url": "https://n.ziyouz.com/kutubxona/category/7-o-zbek-zamonaviy-she-riyati?download=5131:jo-rabek-jahon-tuyg-ular-shaharchasi"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "zokir-xudoyshukur",
+  "slug": "zokir-xudoyshukur",
+  "name": {
+   "uz": "Zokir Xudoyşukur"
+  },
+  "birth_year": 1971,
+  "death_year": null,
+  "territory_id": "boysun",
+  "occupation_id": "adabiyot",
+  "birthplace_wording": "Zokir Xudoyşukur 1971 yilda Surxondaryo viloyati, Boysun tumani, Kofrun qişloğida tuğilgan.",
+  "summary": {
+   "uz": "Boysun tumanining Kofrun qişloğida tuğilgan şoir va jurnalist; beşta töplami naşr etilgan, radio va gazetalarda muharrir bölib işlagan."
+  },
+  "achievements": [
+   "Beşta nazmiy va nasriy töplam muallifi: «Dil asrori» (1997), «Suyukli ma'vo» (2002), «Vafodor» (2005), «Sönggi ov» (2011), «Tuzoq» (2019)",
+   "«Yoşlar» radiokanalida boş muharrir, Özbekiston radiosi «Maş'al» va «Yoşlik» muharririyatlarida muharrir/şarhlovçi bölib işlagan; «Xalq sözi» gazetasida işlaydi"
+  ],
+  "sources": [
+   {
+    "title": "Zokir Xudoyşukur (1971) — ziyouz.uz",
+    "url": "https://ziyouz.uz/ozbek-sheriyati/ozbek-zamonaviy-sheriyati/zokir-xudoyshukur-1971/?lng=lat"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "yahyoxon-fayoz",
+  "slug": "yahyoxon-fayoz",
+  "name": {
+   "uz": "Yahyoxon Fayoz"
+  },
+  "birth_year": 1988,
+  "death_year": null,
+  "territory_id": "boysun",
+  "occupation_id": "adabiyot",
+  "birthplace_wording": "Yahyoxon Fayoz 1988 yil Boysun tumanida tuğilgan.",
+  "summary": {
+   "uz": "Boysun tumanida tuğilgan şoir; «Baxtimizning zar tumorlari» şe'riy kitobi muallifi."
+  },
+  "achievements": [
+   "«Baxtimizning zar tumorlari» şe'riy kitobi naşr etilgan",
+   "Özbekiston davlat san'at va madaniyat instituti bitiruvçisi"
+  ],
+  "sources": [
+   {
+    "title": "Yahyoxon Fayoz (1988) — ziyouz.uz",
+    "url": "https://ziyouz.uz/ozbek-sheriyati/ozbek-zamonaviy-sheriyati/yahyoxon-fayoz-1988/?lng=lat"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "safar-kokilov",
+  "slug": "safar-kokilov",
+  "name": {
+   "uz": "Safar Kokilov"
+  },
+  "birth_year": 1952,
+  "death_year": null,
+  "territory_id": "uzun",
+  "occupation_id": "tibbiyot",
+  "birthplace_wording": "Safar Kokilov 1952-yil 15-noyabr kuni Surxondaryo viloyati Uzun tumanidagi Kichik Jonchekka qishlog‘ida tug‘ilgan.",
+  "summary": {
+   "uz": "Uzun tumanining Kichik Jonchekka qişloğida tuğilgan bolalar şifokori va yozuvchi; tibbiy qöllanmalar hamda hikoya-qissalar töplamlari, ikki jildlik «Saylanma» muallifi."
+  },
+  "achievements": [
+   "Oliy toifali bolalar şifokori; Uzun tumani tibbiyot birlaşmasi şoşilinch tibbiy yordam markazida işlagan",
+   "Tibbiy qöllanmalar («Yoş bolalarga tibbiy yordam körsatiş», 1997; «Soğlom tuğilgan çaqaloq çilla davri», 2000) hamda hajviy hikoya va qissalar töplamlari, ikki jildlik «Saylanma» (2008, 2010) muallifi"
+  ],
+  "sources": [
+   {
+    "title": "Safar Kokilov (1952) — Ziyouz",
+    "url": "https://n.ziyouz.com/portal-haqida/xarita/uzbek-nasri/safar-kokilov-1952"
+   }
+  ],
+  "status": "approved"
  }
 ]
