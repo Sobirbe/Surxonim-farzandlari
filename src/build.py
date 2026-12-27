@@ -339,9 +339,17 @@ class Site:
     # ---------- Pantheon-style black-and-white map ----------
     def bw_map(self, lang, highlight=None, mahallas=True, link=True, labels=True):
         counts = self.counts_by_territory()
-        parts = [f'<svg class="bwmap" viewBox="{self.geometry["viewBox"]}" role="img" '
+        vb = self.geometry["viewBox"]
+        if highlight:
+            ms = [m for m in self.mahallas if m["district_id"] == highlight]
+            if ms:
+                x0=min(m["bbox"][0] for m in ms); y0=min(m["bbox"][1] for m in ms)
+                x1=max(m["bbox"][2] for m in ms); y1=max(m["bbox"][3] for m in ms)
+                vb = f"{x0-15:.0f} {y0-15:.0f} {x1-x0+30:.0f} {y1-y0+30:.0f}"
+        parts = [f'<svg class="bwmap" viewBox="{vb}" role="img" '
                  f'aria-label="Surxondaryo xaritasi">']
         for t in self.territories:
+            if highlight and t["id"] != highlight: continue
             d = self.geometry["paths"].get(t["id"], "")
             if not d: continue
             n = counts.get(t["id"], 0)
