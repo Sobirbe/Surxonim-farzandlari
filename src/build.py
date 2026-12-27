@@ -633,10 +633,10 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
             hijri = f" · {p.get('birth_hijri') or '?'}–{p.get('death_hijri') or '?'} hijriy"
         initials = "".join(w[0] for w in name_of(p, "uz").split()[:2]).upper()
         body = f"""
-<p class="centre eyebrow">{esc(p.get('discipline') or occ.get('name', {}).get(lang, ''))}</p>
+<p class="centre eyebrow">{esc(p.get('discipline_uz') if lang in ('uz','uz_cyrl') and p.get('discipline_uz') else (p.get('discipline') if lang=='en' else occ.get('name', {}).get(lang, '')))}</p>
 <h1 class="centre">{esc(name_of(p, lang))}</h1>
 {f'<p class="centre original" dir="rtl" lang="ar">{esc(p["original_name"])}</p>' if p.get('original_name') else ''}
-<p class="centre lede">{esc(years(p))}{esc(hijri)}{' · ' + esc(p['date_uncertainty']) if p.get('date_uncertainty') else ''}</p>
+<p class="centre lede">{esc(years(p))}{esc(hijri)}{' · ' + esc(p.get('date_uncertainty_uz') if lang in ('uz','uz_cyrl') else p.get('date_uncertainty')) if (p.get('date_uncertainty_uz') if lang in ('uz','uz_cyrl') else p.get('date_uncertainty')) else ''}</p>
 <div class="profile-grid">
  <aside>{self.photo_img(p, 'avatar big') or ''}{self.photo_credit(p)}{self.photo_link(lang, p)}
  <dl>
