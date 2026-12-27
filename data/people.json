@@ -11969,5 +11969,332 @@
   "status": "approved",
   "collection": "historical",
   "association_type": "Tug'ilgan joyi ehtimoliy"
+ },
+ {
+  "id": "tora-bobolov",
+  "slug": "tora-bobolov",
+  "name": {
+   "uz": "To'ra Bobolov"
+  },
+  "birth_year": 1970,
+  "death_year": null,
+  "territory_id": null,
+  "occupation_id": "davlat",
+  "birthplace_wording": "1970-yilda Surxondaryo viloyatida tug'ilgan (tuman aniqlanmadi; Angor tumanidagi 18-maktabda o'qigani tug'ilgan joy emas).",
+  "summary": {
+   "uz": "To'ra Abdiyevich Bobolov — iqtisodchi va davlat arbobi. Uzoq yillar Surxondaryo viloyatida tadbirkorlik va iqtisodiyot sohasida rahbarlik qilgan, 2019–2022-yillarda viloyat hokimi bo'lgan. Shu davrda Oliy Majlis Senati a'zosi etib saylangan. 2023-yildan Toshkent viloyati Oqqo'rg'on tumani hokimi."
+  },
+  "achievements": [
+   "Surxondaryo viloyati hokimi (2019–2022)",
+   "Oliy Majlis Senati a'zosi, IV chaqiriq (2020–2023)",
+   "Surxondaryo viloyati hokimining iqtisodiy masalalar bo'yicha birinchi o'rinbosari (2017–2019)",
+   "O'zbekiston Savdo-sanoat palatasi Surxondaryo viloyat boshqarmasi boshlig'i (2004–2016)"
+  ],
+  "sources": [
+   {
+    "url": "https://shaxs.uz/en/persons/tura-bobolov"
+   },
+   {
+    "url": "https://uz.wikipedia.org/wiki/To%CA%BBra_Bobolov"
+   },
+   {
+    "url": "https://daryo.uz/2020/01/17/12-ta-viloyatdan-saylangan-senatorlar-royxati-elon-qilindi/"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "dilbar-suvonova",
+  "slug": "dilbar-suvonova",
+  "name": {
+   "uz": "Dilbar Suvonova"
+  },
+  "birth_year": 1970,
+  "death_year": null,
+  "territory_id": "boysun",
+  "occupation_id": "davlat",
+  "birthplace_wording": "Boysun tumanida tug'ilgan (Prezident Xalq qabulxonasi rasmiy e'lonida ko'rsatilgan).",
+  "summary": {
+   "uz": "Dilbar Nabiyevna Suvonova — pedagog va davlat arbobi, Boysun tumanida tug'ilgan. 1992-yilda Termiz davlat pedagogika institutini tugatgan, ta'lim tizimida va Termiz davlat universitetida ishlagan. 2024-yilda Surxondaryo viloyatidan Oliy Majlis Senati a'zosi etib saylangan, Prezidentning viloyatdagi Xalq qabulxonasi rahbariyatida ishlaydi."
+  },
+  "achievements": [
+   "Oliy Majlis Senati a'zosi, V chaqiriq (2024-yildan)",
+   "Senat Fan, ta'lim va sog'liqni saqlash masalalari qo'mitasi a'zosi",
+   "Prezidentning Surxondaryo viloyatidagi Xalq qabulxonasi mudiri, keyinchalik mudir o'rinbosari",
+   "Termiz davlat universiteti o'qituvchisi"
+  ],
+  "sources": [
+   {
+    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02DZFxDo8uCQgveQV4x2Ro3FqLub3cVGdQmzsDrAe1Jk681HmiEPWECvVMBKJ9d8igl&id=61589442849611"
+   },
+   {
+    "url": "https://www.gazeta.uz/oz/2024/11/17/senator/"
+   },
+   {
+    "url": "https://kun.uz/news/2026/08/06/14-ta-hududda-xalq-qabulxonalari-mudirlariga-yangi-orinbosarlar-tayinlandi"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "davron-tangirov",
+  "slug": "davron-tangirov",
+  "name": {
+   "uz": "Davron Tangirov"
+  },
+  "birth_year": 1974,
+  "death_year": null,
+  "territory_id": "boysun",
+  "occupation_id": "davlat",
+  "birthplace_wording": "1974-yilda Boysun tumanida tug'ilgan (viloyat hokimligi tayinlov e'lonida ko'rsatilgan).",
+  "summary": {
+   "uz": "Davron Xurramovich Tangirov — Boysun tumanida tug'ilgan, 1997-yilda Termiz davlat universitetining kimyo fakultetini tugatgan. Surxondaryo viloyati tabiatni muhofaza qilish qo'mitasiga raislik qilgan, Oliy Majlis Qonunchilik palatasi deputati bo'lgan. Keyinchalik o'simliklar karantini va himoyasi sohasida rahbarlik qilgan."
+  },
+  "achievements": [
+   "Oliy Majlis Qonunchilik palatasi deputati, III chaqiriq (2015–2020), Ekologiya qo'mitasi a'zosi",
+   "Surxondaryo viloyati tabiatni muhofaza qilish qo'mitasi raisi",
+   "Viloyat o'simliklar karantini va himoyasi boshqarmasi boshlig'i",
+   "Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat inspeksiyasi Surxondaryo viloyati boshqarmasi boshlig'i (2026-yildan)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.facebook.com/surxondaryomatbuot.uz/posts/pfbid02M3x7mQMUUJaLEJ5gKj58y9yxwUohQbDEvpkeinR9d1PENk8LWTjWwVMGZneaFeNPl"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DeFS1PxoWwY/"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "sirojiddin-mirzayev",
+  "slug": "sirojiddin-mirzayev",
+  "name": {
+   "uz": "Sirojiddin Zayniyevich Mirzayev"
+  },
+  "birth_year": 1968,
+  "death_year": null,
+  "territory_id": "termiz-tumani",
+  "occupation_id": "fan",
+  "birthplace_wording": "1968-yil 25-oktyabrda Surxandaryo viloyati Termiz tumanida tavallud topgan (O'zbekiston Fanlar akademiyasi sahifasi).",
+  "summary": {
+   "uz": "Fizika-matematika fanlari doktori, professor; 2017-yildan O'zbekiston Respublikasi Fanlar akademiyasining fizika-matematika va texnika fanlari bo'yicha vitse-prezidenti. Suyuqliklar molekulyar akustikasi, ko'p komponentli eritmalarda kritik hodisalar va nanosuyuqliklar issiqlik-fizik xossalari bo'yicha tadqiqot olib boradi."
+  },
+  "achievements": [
+   "O'zbekiston Fanlar akademiyasi vitse-prezidenti (2017-yildan)",
+   "280 dan ortiq ilmiy ish, 3 monografiya va 8 patent muallifi",
+   "Rahbarligida 4 fan doktori va 4 falsafa doktori tayyorlangan",
+   "Xalqaro akademiyalar assotsiatsiyasi (MAAN) akademigi",
+   "Gyottingen universiteti Uchinchi fizika instituti taklif etilgan tadqiqotchisi"
+  ],
+  "sources": [
+   {
+    "title": "O'zbekiston Respublikasi Fanlar akademiyasi — Mirzayev Sirojiddin Zayniyevich",
+    "url": "https://www.academy.uz/uz/page/mirzayev-sirojiddin-zayniyevich"
+   },
+   {
+    "title": "Termiz davlat universiteti — Sirojiddin Zayniyevich Mirzayev",
+    "url": "https://tersu.uz/alumni/view/66"
+   },
+   {
+    "title": "IPLT — Mirzaev Sirojiddin Zaynievich",
+    "url": "https://iplt.uz/en/lab7/mirzaev-sirojiddin-zaynievich/"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "orif-butayev",
+  "slug": "orif-butayev",
+  "name": {
+   "uz": "Orif Butayev"
+  },
+  "birth_year": 1983,
+  "death_year": null,
+  "territory_id": null,
+  "occupation_id": "davlat",
+  "birthplace_wording": "Orif Aliboyevich Butayev 1983-yilda Surxondaryo viloyatida tug‘ilgan (tuman ko‘rsatilmagan).",
+  "summary": {
+   "uz": "Surxondaryo viloyatida tug‘ilgan davlat va bank arbobi. Markaziy bankda ishlagan, Mikrokreditbank boshqaruvi raisi bo‘lgan, 2026-yilda qishloq xo‘jaligi vaziri o‘rinbosari — Chorvachilik va yaylov xo‘jaligini rivojlantirish agentligi direktori etib tayinlangan."
+  },
+  "achievements": [
+   "2006–2019-yillarda Markaziy bankda ishlagan",
+   "2019–2020-yillarda O‘zsanoatqurilishbank boshqaruvi raisining birinchi o‘rinbosari",
+   "2020–2026-yillarda Mikrokreditbank boshqaruvi raisi",
+   "2025-yil avgustda «Sodiq xizmatlari uchun» medali bilan mukofotlangan",
+   "2026-yil 12-maydan qishloq xo‘jaligi vaziri o‘rinbosari — Chorvachilik va yaylov xo‘jaligini rivojlantirish agentligi direktori"
+  ],
+  "sources": [
+   {
+    "title": "Mikrokreditbank raisi Orif Butayev qishloq xo‘jaligi vaziri o‘rinbosari bo‘ldi — Spot",
+    "url": "https://www.spot.uz/oz/2026/05/12/orif-butaev/"
+   },
+   {
+    "title": "Mikrokreditbank raisi Orif Butayev qishloq xo‘jaligi vazirining o‘rinbosari etib tayinlandi — Tanga.uz",
+    "url": "https://tanga.uz/news/1340"
+   },
+   {
+    "title": "Uzbekistan Appoints Head of Livestock Development Agency — UzDaily",
+    "url": "https://www.uzdaily.uz/en/uzbekistan-appoints-head-of-livestock-development-agency/"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "otkir-qodirov",
+  "slug": "otkir-qodirov",
+  "name": {
+   "uz": "O‘tkir Qodirov"
+  },
+  "birth_year": 1984,
+  "death_year": null,
+  "territory_id": null,
+  "occupation_id": "davlat",
+  "birthplace_wording": "O‘tkir Qodirov 1984-yilda Surxondaryo viloyatida tug‘ilgan (tuman ko‘rsatilmagan). Toshkentda tug‘ilgan sozanda O‘tkir Qodirov (1964) bilan adashtirmaslik kerak.",
+  "summary": {
+   "uz": "Surxondaryo viloyatida tug‘ilgan davlat arbobi. Tashqi ishlar vazirligi va boshqa davlat idoralarida mas’ul lavozimlarda ishlagan, 2021–2022-yillarda Davlat bojxona qo‘mitasi raisining o‘rinbosari bo‘lgan."
+  },
+  "achievements": [
+   "Tashqi ishlar vazirligi, Prezident Administratsiyasi, Strategik va mintaqalararo tadqiqotlar instituti va Tashqi savdo vazirligida mas’ul lavozimlarda ishlagan",
+   "Qishloq xo‘jaligi vazirligi Strategik rivojlantirish va xalqaro hamkorlikni muvofiqlashtirish bosh boshqarmasi boshlig‘i",
+   "2021-yil aprel — 2022-yil aprel: Davlat bojxona qo‘mitasi raisining o‘rinbosari"
+  ],
+  "sources": [
+   {
+    "title": "O‘tkir Qodirov Bojxona qo‘mitasi raisi o‘rinbosari lavozimidan olindi — Daryo",
+    "url": "https://daryo.uz/2022/04/19/otkir-qodirov-bojxona-qomitasi-raisi-orinbosari-lavozimidan-olindi/"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "bahodir-turobov",
+  "slug": "bahodir-turobov",
+  "name": {
+   "uz": "Bahodir Turobov"
+  },
+  "birth_year": 1972,
+  "death_year": null,
+  "territory_id": null,
+  "occupation_id": "davlat",
+  "birthplace_wording": "Bahodir Turobov 1972-yil Surxondaryo viloyatida tug‘ilgan (tuman ko‘rsatilmagan).",
+  "summary": {
+   "uz": "Surxondaryo viloyatida tug‘ilgan davlat arbobi. Moliya vazirligi va Davlat soliq qo‘mitasida rahbar lavozimlarda ishlagan, 2020-yildan Hisob palatasi raisining birinchi o‘rinbosari."
+  },
+  "achievements": [
+   "2011–2015-yillarda Moliya vazirligi boshqarma va Bosh boshqarma boshlig‘i",
+   "2017–2018-yillarda Hisob palatasi bosh inspektori, sho‘ba mudiri",
+   "2018-yil dekabr — 2019-yil: Davlat soliq qo‘mitasi raisining o‘rinbosari",
+   "2019-yil sentabrdan Hisob palatasi raisining o‘rinbosari",
+   "2020-yil 15-sentabr farmoni bilan Hisob palatasi raisining birinchi o‘rinbosari etib tayinlangan"
+  ],
+  "sources": [
+   {
+    "title": "Bahodir Turobov Hisob palatasi raisining o‘rinbosari etib tayinlandi — Daryo",
+    "url": "https://daryo.uz/2019/09/20/bahodir-turobov-hisob-palatasi-raisining-orinbosari-etib-tayinlandi/"
+   },
+   {
+    "title": "Hisob palatasi raisining birinchi o‘rinbosari tayinlandi — Kun.uz",
+    "url": "https://kun.uz/news/2020/09/17/hisob-palatasi-raisining-birinchi-orinbosari-tayinlandi-raislik-lavozimi-15-yildan-buyon-bosh-qolmoqda"
+   },
+   {
+    "title": "Soliq qo‘mitasi raisi o‘rinbosari Hisob palatasiga ishga o‘tkazildi — Kun.uz",
+    "url": "https://kun.uz/news/2019/09/20/soliq-qomitasi-raisi-orinbosari-hisob-palatasiga-ishga-otkazildi"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "baxrom-sharipov",
+  "slug": "baxrom-sharipov",
+  "name": {
+   "uz": "Baxrom Sharipov"
+  },
+  "birth_year": 1974,
+  "death_year": null,
+  "territory_id": "sherobod",
+  "occupation_id": "davlat",
+  "birthplace_wording": "U 1974 yilda Surxondaryo viloyati, Sherobod tumanida tug‘ilgan.",
+  "summary": {
+   "uz": "Sherobod tumanida tug‘ilgan davlat arbobi. «O‘zbekipaksanoat» uyushmasi boshqaruvi raisi bo‘lgan, 2022–2023-yillarda Ipakchilik va jun sanoatini rivojlantirish qo‘mitasiga rahbarlik qilgan."
+  },
+  "achievements": [
+   "Termiz shahar va Surxondaryo viloyati «Kamolot» jamg‘armasida turli lavozimlarda, viloyat hokimi yordamchisi bo‘lib ishlagan",
+   "Surxondaryo viloyati «Avtotexizmat» AJ raisi va xususiy kompaniyalar bosh direktori",
+   "«O‘zbekipaksanoat» uyushmasi boshqaruvi raisi",
+   "2022-yil 19-oktabr — 2023-yil 17-avgust: Ipakchilik va jun sanoatini rivojlantirish qo‘mitasi raisi"
+  ],
+  "sources": [
+   {
+    "title": "Ipakchilik va jun sanoati qo‘mitasiga rahbarlar tayinlandi — Gazeta.uz",
+    "url": "https://www.gazeta.uz/oz/2022/10/19/appointment/"
+   },
+   {
+    "title": "Baxrom Sharipov Ipakchilik va jun sanoatini rivojlantirish qo‘mitasi raisligidan ketdi — Gazeta.uz",
+    "url": "https://www.gazeta.uz/uz/2023/08/17/baxrom-sharipov/"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "boxadir-shukurov",
+  "slug": "boxadir-shukurov",
+  "name": {
+   "uz": "Boxadir Shukurov"
+  },
+  "birth_year": 1973,
+  "death_year": null,
+  "territory_id": "boysun",
+  "occupation_id": "davlat",
+  "birthplace_wording": "Boxadir Shukurov 1973 yil 1 yanvarda Boysun tumanida tug‘ilgan.",
+  "summary": {
+   "uz": "Boysun tumanida tug‘ilgan davlat arbobi, fizik va huquqshunos. Ekologiya davlat qo‘mitasi, Vazirlar Mahkamasi va Senatda ishlagan, 2023-yildan Boysun tumani hokimi."
+  },
+  "achievements": [
+   "1994–2022-yillarda Ekologiya davlat qo‘mitasi, Vazirlar Mahkamasi va Oliy Majlis Senatida turli lavozimlarda ishlagan",
+   "2022-yildan Vazirlar Mahkamasi Ekologik nazorat bo‘limi mudiri",
+   "2023-yil yanvardan Boysun tumani hokimi"
+  ],
+  "sources": [
+   {
+    "title": "Boysun tumaniga yangi hokim tayinlandi — O‘zA",
+    "url": "https://uza.uz/oz/posts/boysun-tumaniga-yangi-hokim-tayinlandi_448355"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "odiljon-ataullayev",
+  "slug": "odiljon-ataullayev",
+  "name": {
+   "uz": "Odiljon Ataullayev"
+  },
+  "birth_year": 1980,
+  "death_year": null,
+  "territory_id": "denov",
+  "occupation_id": "davlat",
+  "birthplace_wording": "Odiljon Ataullayev 1980-yilda Surxondaryo viloyati Denov tumanida tug‘ilgan.",
+  "summary": {
+   "uz": "Denov tumanida tug‘ilgan davlat arbobi. Nurafshon shahrida kambag‘allikni qisqartirish va bandlik bo‘limiga rahbarlik qilgan, 2023–2026-yillarda Toshkent viloyati Yangiyo‘l tumani hokimi bo‘lgan."
+  },
+  "achievements": [
+   "Nurafshon shahri kambag‘allikni qisqartirish va bandlikka ko‘maklashish bo‘limi rahbari",
+   "2023-yil avgust — 2026-yil: Toshkent viloyati Yangiyo‘l tumani hokimi"
+  ],
+  "sources": [
+   {
+    "title": "Yangiyo‘l tumaniga hokim tayinlandi — Gazeta.uz",
+    "url": "https://www.gazeta.uz/oz/2023/08/17/yangiyul-district/"
+   },
+   {
+    "title": "Qibray va Yangiyo‘l tumanlariga yangi hokim tayinlandi — Daryo",
+    "url": "https://daryo.uz/2023/08/18/qibray-va-yangiyol-tumanlariga-yangi-hokim-tayinlandi/"
+   },
+   {
+    "title": "Yangiyo‘l tumaniga hokim tayinlandi — Kun.uz",
+    "url": "https://kun.uz/news/2023/08/17/yangiyol-tumaniga-hokim-tayinlandi"
+   }
+  ],
+  "status": "approved"
  }
 ]
