@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 BASE = os.environ.get("BASE_PATH", "").rstrip("/")  # e.g. /Surxonim-farzandlari on GitHub Pages
 DATA, DIST, ASSETS = ROOT / "data", ROOT / "dist", ROOT / "assets"
 
-LANGS = ["uz", "uz_cyrl", "ru"]  # English removed at owner request 2026-12-27
+LANGS = ["uz", "uz_cyrl", "ru", "en"]  # English restored 2026-12-27 for tourists
 LANG_PREFIX = {"uz": "", "uz_cyrl": "uz-cyrl/", "ru": "ru/", "en": "en/"}
 LANG_LABEL = {"uz": "O'zbekcha", "uz_cyrl": "Ўзбекча", "ru": "Русский", "en": "English"}
 
@@ -138,9 +138,11 @@ class Site:
         try:
             self.stories = load("stories.json")
             self.monuments = load("monuments.json")
+            self.monuments_intro = load("monuments_intro.json")
         except Exception:
             self.stories = []
             self.monuments = []
+            self.monuments_intro = {}
         errors = validate(self.territories, self.occupations, all_people)
         if errors:
             raise SystemExit("VALIDATION FAILED:\n- " + "\n- ".join(errors))
@@ -167,10 +169,10 @@ class Site:
     def nav(self, lang, current=""):
         items = [("xarita/", {"uz": "Xarita", "uz_cyrl": "Харита", "ru": "Карта", "en": "Map"}[lang]),
                  ("katalog/", UI["directory"][lang]),                  ("tarixiy-siymolar/", UI["historical"][lang]),
-                 ("yodgorliklar/", {"uz": "Tarixiy yodgorliklar", "uz_cyrl": "Тарихий ёдгорликлар", "ru": "Памятники"}[lang]),
-                 ("hikoyalar/", {"uz": "Surxon hikoyalari", "uz_cyrl": "Сурхон ҳикоялари", "ru": "Истории Сурхана"}[lang]),
-                 ("sayyohlik/", {"uz": "Sayyohlik", "uz_cyrl": "Сайёҳлик", "ru": "Туризм"}[lang]),
-                 ("hissa/", {"uz": "Hissa qo'shish", "uz_cyrl": "Ҳисса қўшиш", "ru": "Предложить"}[lang])]
+                 ("yodgorliklar/", {"uz": "Tarixiy yodgorliklar", "uz_cyrl": "Тарихий ёдгорликлар", "ru": "Памятники", "en": "Monuments"}[lang]),
+                 ("hikoyalar/", {"uz": "Surxon hikoyalari", "uz_cyrl": "Сурхон ҳикоялари", "ru": "Истории Сурхана", "en": "Surxon Stories"}[lang]),
+                 ("sayyohlik/", {"uz": "Sayyohlik", "uz_cyrl": "Сайёҳлик", "ru": "Туризм", "en": "Sightseeing"}[lang]),
+                 ("hissa/", {"uz": "Hissa qo'shish", "uz_cyrl": "Ҳисса қўшиш", "ru": "Предложить", "en": "Contribute"}[lang])]
         links = "".join(
             f'<a href="{self.url(lang, p)}"{" aria-current=page" if p == current else ""}>{esc(t)}</a>'
             for p, t in items)
@@ -677,6 +679,22 @@ shunday deb belgilanadi.</p>
             return f'<div class="{cls} photo-placeholder" aria-hidden="true">{esc(m["name_uz"][:1])}</div>'
         return f'<img class="{cls} photo" src="{esc(ph["url"])}" alt="{esc(m["name_uz"])}" loading="lazy">'
 
+
+    def md_lite(self, text):
+        import re as _re
+        out = ""
+        for block in text.split("\n\n"):
+            block = block.strip()
+            if not block:
+                continue
+            block = esc(block.replace("\n", " "))
+            block = _re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", block)
+            if block.startswith("### "):
+                out += f'<h2 class="centre">{block[4:]}</h2>'
+            else:
+                out += f"<p>{block}</p>"
+        return out
+
     def monuments_index(self, lang):
         cards = ""
         for m in self.monuments:
@@ -689,8 +707,7 @@ shunday deb belgilanadi.</p>
         body = f"""
 <h1 class="centre">Tarixiy yodgorliklar</h1>
 <p class="centre lede">Surxon vohasining moddiy merosi — buddaviy Termizdan Sulton Saodatgacha</p>
-<p>Har bir yodgorlikning davri va tavsifi manbalarga tayanadi; bahsli sanalash
-shunday deb ko'rsatiladi, rivoyatlar tarixiy faktdan ajratiladi.</p>
+{self.md_lite(self.monuments_intro.get(lang) or self.monuments_intro.get("uz",""))}
 <div class="story-grid">{cards}</div>"""
         self.page(lang, "yodgorliklar/", "Tarixiy yodgorliklar", body, current="yodgorliklar/")
 
@@ -710,7 +727,8 @@ shunday deb ko'rsatiladi, rivoyatlar tarixiy faktdan ajratiladi.</p>
 <p class="centre lede">{esc(m.get("era",""))} · {esc(m.get("centuries",""))}</p>
 <div class="centre">{self.monument_img(m, "story-hero")}
 <p class="small centre"><strong>Manzil:</strong> {esc(terr["name"][lang]) if terr else ""}, Surxondaryo viloyati{coords}</p>{credit}</div>
-<p class="intro">{esc(m.get("description_uz",""))}</p>
+<p class="intro">{esc(m.get("description_en","") if lang=="en" and m.get("description_en") else m.get("description_uz",""))}</p>
+{f'<p class="fact"><strong>{"Interesting fact" if lang=="en" else "Qiziqarli fakt"}:</strong> {esc(m.get("fact_en") if lang=="en" else m.get("fact_uz"))}</p>' if m.get("fact_uz") else ""}
 {f'<h2 class="centre">Rivoyat</h2><p>{esc(m["tradition_uz"])}</p>' if m.get("tradition_uz") else ""}
 {f'<h2 class="centre">Manbalar</h2><ul>{srcs}</ul>' if srcs else ""}"""
         self.page(lang, f"yodgorliklar/{m['slug']}/", m["name_uz"], body, current="yodgorliklar/")
