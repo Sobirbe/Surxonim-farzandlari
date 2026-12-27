@@ -418,7 +418,10 @@ class Site:
 </div>
 <script>window.DISTRICT_DATA={_json.dumps(panel_data, ensure_ascii=False)};window.VIEW_ALL="{L[4]}";</script>
 <p class="small centre">Tuman chegaralari: OpenStreetMap (ODbL) + HDX COD-AB (CC BY-IGO);
-mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi, hudud salohiyatini emas.</p>"""
+mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi, hudud salohiyatini emas.</p>
+<section><h2 class="centre">{self.L(lang, "Surxondaryo viloyati xaritasi (2006)", "Сурхондарё вилояти харитаси (2006)", "Карта Сурхандарьинской области (2006)", "Map of Surkhandarya Region (2006)")}</h2>
+<a href="{BASE}/assets/surxondaryo-xarita-2006.jpg"><img class="ref-map" src="{BASE}/assets/surxondaryo-xarita-2006.jpg" alt="Surxondaryo viloyati, masshtab 1:450 000" loading="lazy"></a>
+<p class="small centre">{self.L(lang, "Ma'muriy-hududiy bo'linish 2006-yil 6-noyabr holatiga ko'ra; masshtab 1:450 000.", "Маъмурий-ҳудудий бўлиниш 2006-йил 6-ноябрь ҳолатига кўра; масштаб 1:450 000.", "Административно-территориальное деление по состоянию на 6 ноября 2006 года; масштаб 1:450 000.", "Administrative division as of 6 November 2006; scale 1:450,000.")}</p></section>"""
         self.page(lang, "xarita/", L[0], body)
 
     def info_cards(self, lang, tid):
