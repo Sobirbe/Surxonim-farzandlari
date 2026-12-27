@@ -438,9 +438,8 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
         t = self.tmap[m["district_id"]]
         # locator: own district outline (cropped), this mahalla filled black
         sibs = [x for x in self.mahallas if x["district_id"] == t["id"]]
-        x0 = min(x["bbox"][0] for x in sibs); y0 = min(x["bbox"][1] for x in sibs)
-        x1 = max(x["bbox"][2] for x in sibs); y1 = max(x["bbox"][3] for x in sibs)
-        pad = 12
+        x0, y0, x1, y1 = m["bbox"]
+        pad = max(6, (x1-x0)*0.25)
         vb = f"{x0-pad:.0f} {y0-pad:.0f} {x1-x0+2*pad:.0f} {y1-y0+2*pad:.0f}"
         parts = [f'<svg class="bwmap locator" viewBox="{vb}" role="img" aria-label="{esc(m["name"])}">']
         for x in sibs:
@@ -455,6 +454,7 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
 <p class="centre lede">{esc(t['name'][lang])}, Surxondaryo</p>
 {''.join(parts)}
 <p class="centre">Mahalla chegarasi: pdlpad/SOATO (CC BY 4.0), rasmiy kadastr emas.</p>
+<iframe class="gmap" loading="lazy" title="Google Maps" src="https://www.google.com/maps?q={esc(m['name'])}+mahallasi,+{esc(t['short_uz'])}+tumani,+Surxondaryo&output=embed"></iframe>
 <p class="centre"><a href="https://ochiq-mahalla.fly.dev/mahalla/{esc(m['id'])}?lang={lang_code}">Ochiq Mahallada batafsil →</a></p>
 """
         self.page(lang, f"mahalla/{m['id']}/", f"{m['name']} mahallasi", body, current="xarita/")
