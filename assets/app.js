@@ -103,6 +103,7 @@
  function show(id){
   var d=window.DISTRICT_DATA[id]; if(!d) return;
   document.querySelectorAll(".dist-btn").forEach(function(b){b.classList.toggle("sel",b.dataset.district===id);});
+  document.querySelectorAll(".bw-district").forEach(function(p){p.classList.toggle("sel",p.dataset.district===id);});
   var occ=d.occ.map(function(o){return "<li>"+o[0]+" <span class='count'>"+o[1]+"</span></li>";}).join("");
   var ppl=d.people.map(function(p){return "<li><a href='"+p.url+"'>"+p.name+"</a> <span class='small'>"+p.meta+"</span></li>";}).join("");
   panel.innerHTML="<h2>"+d.name+"</h2><p class='lede'>"+d.count+"</p><ul class='terr-list'>"+occ+"</ul><ul class='terr-list'>"+ppl+"</ul><p><a href='"+d.url+"'>"+window.VIEW_ALL+" →</a></p>";

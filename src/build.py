@@ -305,8 +305,17 @@ class Site:
                            sorted(self.atlas, key=lambda p: name_of(p, lang))[:8])
         hist = "".join(self.person_row(lang, p) for p in
                        sorted(self.historical, key=lambda p: p.get("birth_year") or ((p.get("death_year") or 9999) - 60))[:6])
+        hero_m = next((m for m in self.monuments if m["slug"] == "darband-darasi-temir-darvoza"), None)
+        hero = ""
+        if hero_m and hero_m.get("photo"):
+            ph = hero_m["photo"]
+            hero = (f'<div class="hero"><img src="{esc(ph["url"].replace("width=800", "width=1600"))}" '
+                    f'alt="{esc(hero_m["name_uz"])}">'
+                    f'<div class="hero-overlay"><h1>{esc(UI["tagline"][lang])}</h1>'
+                    f'<p>{self.L(lang, "Ular ham shu yerdan boshlagan.", "Улар ҳам шу ердан бошлаган.", "Они тоже начинали отсюда.", "They started here too.")}</p></div>'
+                    f'<p class="hero-credit">{esc(hero_m["name_uz"])} · {esc(ph.get("author",""))}, {esc(ph.get("license",""))}</p></div>')
         body = f"""
-<h1 class="centre">{esc(UI['tagline'][lang])}</h1>
+{hero}
 <p class="centre lede">Surxon vohasida tug'ilib, ilm-fan, adabiyot, san'at, sport va boshqa sohalarda iz qoldirgan insonlarni kashf eting. Ular ham shu yerdan boshlagan.</p>
 <p class="centre lede">{esc(UI['published'][lang])}: <strong>{len(self.atlas)}</strong></p>
 <form class="home-search" action="{self.url(lang, 'katalog/')}" method="get">
