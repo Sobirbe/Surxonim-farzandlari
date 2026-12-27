@@ -634,11 +634,13 @@ Har bir taklif e'lon qilinishi kafolatlanmaydi; tekshiruvdan o'tganlari qo'shila
 <label>Manbalar (havolalar) *<textarea name="sources" rows="3" required></textarea></label>
 <label>Ismingiz (ixtiyoriy)<input name="suggester"></label>
 <button type="submit">GitHub orqali yuborish</button>
+<button type="button" id="contrib-email">Email orqali yuborish</button>
 <button type="button" id="contrib-download">Matn faylini yuklab olish</button>
 </form>
 <p class="small centre">«GitHub orqali yuborish» tayyor matn bilan loyiha sahifasini ochadi —
-u yerda «Submit new issue» tugmasini bosasiz. GitHub hisobingiz bo'lmasa, matn faylini
-yuklab olib, uni yetkazishingiz mumkin.</p>"""
+u yerda «Submit new issue» tugmasini bosasiz. Yoki taklifni
+<a href="mailto:sobirbek@gmail.com">sobirbek@gmail.com</a> manziliga email orqali yuboring,
+yoki matn faylini yuklab olib yetkazing.</p>"""
         self.page(lang, "hissa/", "Hissa qo'shish", body)
 
     def nominate(self, lang):

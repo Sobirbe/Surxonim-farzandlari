@@ -83,3 +83,14 @@
   var a=document.createElement("a");a.href=URL.createObjectURL(blob);
   a.download="taklif.txt";a.click();URL.revokeObjectURL(a.href);});
 })();
+// Contribution by email
+(function(){var b=document.getElementById("contrib-email"),form=document.getElementById("contrib-form");
+ if(!b||!form) return;
+ b.addEventListener("click",function(){var d=new FormData(form),g=function(k){return String(d.get(k)||"").trim();};
+  var body=["Shaxs: "+g("name")+(g("birth_year")?" ("+g("birth_year")+")":""),
+   "Tug'ilgan joyi: "+g("territory")+(g("settlement")?", "+g("settlement"):""),
+   "Soha: "+g("field"),"","Tarjimayi holi:\n"+g("biography"),"",
+   "Asosiy yutuqlari:\n"+g("achievements"),"","Manbalar:\n"+g("sources"),
+   g("suggester")?"\nTaklif qiluvchi: "+g("suggester"):""].join("\n");
+  location.href="mailto:sobirbek@gmail.com?subject="+encodeURIComponent("Taklif: "+g("name"))+
+   "&body="+encodeURIComponent(body);});})();
