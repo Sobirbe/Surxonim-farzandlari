@@ -1985,31 +1985,33 @@
   ]
  },
  {
-  "id": "sharif-ergashev",
-  "slug": "sharif-ergashev",
+  "id": "yusup-ziyayev",
+  "slug": "yusup-ziyayev",
   "collection": "atlas",
   "status": "approved",
   "name": {
-   "uz": "Sharif Ergashev"
+   "uz": "Yusup Ziyayev"
   },
   "aliases": [],
   "territory_id": "denov",
-  "birthplace_wording": "Родился 19 декабря 1915 года (1 января 1916) в кишлаке Денау Бухарского эмирата (ныне город в Сурхандарьинской области).",
-  "birth_year": 1916,
-  "death_year": 1978,
-  "occupation_id": "davlat",
+  "birthplace_wording": "Yusup Ziyayev 1956-yil 2-avgustda Surxondaryo viloyatining Denov tumanida tugʻilgan",
+  "birth_year": 1956,
+  "death_year": null,
+  "occupation_id": "mehnat",
   "summary": {
-   "uz": "Denovda tug'ilgan askar, Sovet Ittifoqi Qahramoni (1943); Dneprdan birinchi bo'lib o'tganlardan."
+   "uz": "Denovdan chiqqan temiryo'l qurilish mashinasi mashinisti, O'zbekiston Qahramoni (2010). Toshguzar–Boysun–Qumqörğon temiryo'li davrida 166-yo'l mashina stansiyasida ishlagan."
   },
   "achievements": [
-   "Sovet Ittifoqi Qahramoni (1943)"
+   "O'zbekiston Qahramoni (2010)",
+   "«Fidokorona xizmatlari uchun» ordeni (2007)",
+   "O'zbekiston temir yo'llari 166-yo'l mashina stansiyasi mashinisti"
   ],
   "works": [],
   "international": [],
   "sources": [
    {
     "title": "Tug'ilgan joy manbasi",
-    "url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%80%D0%B3%D0%B0%D1%88%D0%B5%D0%B2,_%D0%A8%D0%B0%D1%80%D0%B8%D1%84"
+    "url": "https://uz.wikipedia.org/wiki/Yusup_Ziyayev"
    }
   ]
  },
@@ -3615,6 +3617,268 @@
   ]
  },
  {
+  "id": "farrux-fattoyev",
+  "slug": "farrux-fattoyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Farrux Fattoyev"
+  },
+  "aliases": [
+   "Farrukh J. Fattoyev"
+  ],
+  "territory_id": "sariosiyo",
+  "birthplace_wording": "Мен Сурхондарё вилояти, Сариосиё тумани, Янгиҳаёт қишлоғида (ҳозир Янгиҳаёт шаҳарчаси) туғилиб ўсганман.",
+  "birth_year": 1982,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Sariosiyodagi Yangihayot qishlog'idan (hozirgi Yangihayot shaharchasi) chiqqan nazariy yadro astrofizigi, professor. Neytron yulduzlar xossalari va holat tenglamasini tadqiq qiladi."
+  },
+  "achievements": [
+   "PhD, Florida davlat universiteti (2011) — neytron yulduzlar xossalari bo'yicha",
+   "Manhattan universiteti fizika professori (2018-yildan)",
+   "Physical Review Letters'da neytron qobig'i/simmetriya energiyasi va MXB 1659-29 da tez neytrino sovishi bo'yicha maqolalar (muharrir tavsiyasi / APS Physics Viewpoint)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://fikr.uz/blog/talim_fan_taraqqiyoti/farruh-fattoev-koinotimizning-bor-j_i-5-foizini-tushunamiz.html"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://manhattan.edu/directory/farrukh.fattoyev"
+   }
+  ]
+ },
+ {
+  "id": "abdusamad-boboxojayev",
+  "slug": "abdusamad-boboxojayev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Abdusamad Boboxo'jayev"
+  },
+  "aliases": [],
+  "territory_id": "sherobod",
+  "birthplace_wording": "Abdusamad Xonto'rayevich Boboxo'jayev 1904-yil 12-dekabrda Buxoro amirligining Sherobod bekligida (hozirgi Surxondaryo viloyati, Sherobod tumani) tavallud topgan",
+  "birth_year": 1904,
+  "death_year": 1975,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Şerobod bekligida (hozirgi Şerobod tumani) tug'ilgan sharqshunos tarixchi, tarix fanlari doktori, professor. Afg'oniston va sovet-afg'on munosabatlari tarixini tadqiq qilgan."
+  },
+  "achievements": [
+   "Tarix fanlari doktori (1959) — Britaniyaning Markaziy Osiyo va Yaqin Sharqdagi sovetga qarshi siyosati muvaffaqiyatsizligi bo'yicha",
+   "Professor (1962); Fanlar akademiyasi Iqtisodiyot instituti (1948–1952) va Tarix va arxeologiya instituti (1959–1964) direktori",
+   "80 ga yaqin ilmiy ish, jumladan 1955, 1962 va 1966-yillardagi monografiyalar; asarlari Nyu-York, London, Dehli va Kobulda ham chiqqan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Abdusamad_Boboxo%CA%BBjayev"
+   }
+  ]
+ },
+ {
+  "id": "abdurahmon-mamadaliyev",
+  "slug": "abdurahmon-mamadaliyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Abdurahmon Mamadaliyev"
+  },
+  "aliases": [],
+  "territory_id": "denov",
+  "birthplace_wording": "Mamadaliyev Abdurahmon Mamatqulovich 1942-yil 23-may kuni Surxondaryo viloyati Denov tumani Jiydabuloq qishlog'ida tavallud topgan.",
+  "birth_year": 1942,
+  "death_year": null,
+  "occupation_id": "tibbiyot",
+  "summary": {
+   "uz": "Denovdagi Jiydabuloq qishlog'idan chiqqan neyroxirurg, professor. Og'ir bosh miya jarohatlarini prognozlash va davolashni tadqiq qilgan."
+  },
+  "achievements": [
+   "Nomzodlik dissertatsiyasi (1970) — yirik periferik nerv jarohatlarini avtoplastika qilish bo'yicha",
+   "Doktorlik dissertatsiyasi (1989, Burdenko nomidagi Neyroxirurgiya instituti) — og'ir bosh miya jarohatini prognozlash va davolash bo'yicha",
+   "50 ga yaqin ilmiy ish; Samarqand tibbiyot institutida neyroxirurgiya kafedrasi xodimi/rahbari"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Abdurahmon_Mamadaliyev"
+   }
+  ]
+ },
+ {
+  "id": "eshboy-turdiqulov",
+  "slug": "eshboy-turdiqulov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Eshboy Turdiqulov"
+  },
+  "aliases": [],
+  "territory_id": "boysun",
+  "birthplace_wording": "Turdiqulov Eshboy Otaqulovich 1936-yil 25-avgust kuni Surxondaryo viloyati Boysun tumani Machay qishlog'ida tavallud topgan.",
+  "birth_year": 1936,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Boysundagi Machay qishlog'idan chiqqan pedagogika va fizika ta'limi olimi, professor. Tabiatshunoslik o'qitishda ekologik ta'limni tadqiq qilgan."
+  },
+  "achievements": [
+   "Nomzodlik dissertatsiyasi (1972) — meteorologik hodisalarni o'qitish bo'yicha",
+   "Doktorlik dissertatsiyasi (1982, Moskva) — tabiatshunoslik o'qitishda ekologik ta'lim bo'yicha",
+   "100 ga yaqin maqola, 10 uslubiy qo'llanma/monografiya; 12 nomzodlik dissertatsiyasiga rahbarlik qilgan",
+   "Xalq ta'limida xizmat ko'rsatgan xodim (1987)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Eshboy_Turdiqulov"
+   }
+  ]
+ },
+ {
+  "id": "abduqodir-toshqulov",
+  "slug": "abduqodir-toshqulov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Abduqodir Toshqulov"
+  },
+  "aliases": [],
+  "territory_id": "boysun",
+  "birthplace_wording": "Абдукодир Тошкулов родился 29 августа 1976 года в Байсунском районе Сурхандарьинской области.",
+  "birth_year": 1976,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Boysundan chiqqan iqtisodchi, iqtisodiyot fanlari doktori, professor. Tug'ilgan qishlog'i manbada ko'rsatilmagan."
+  },
+  "achievements": [
+   "Iqtisodiyot fanlari doktori, professor",
+   "Tarjimayi holiga ko'ra 100 dan ortiq ilmiy ish, jumladan 3 monografiya va 4 darslik muallifi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D1%88%D0%BA%D1%83%D0%BB%D0%BE%D0%B2,_%D0%90%D0%B1%D0%B4%D1%83%D0%BA%D0%BE%D0%B4%D0%B8%D1%80_%D0%A5%D0%B0%D0%BC%D0%B8%D0%B4%D0%BE%D0%B2%D0%B8%D1%87"
+   }
+  ]
+ },
+ {
+  "id": "omon-jamolov",
+  "slug": "omon-jamolov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Omon Jamolov"
+  },
+  "aliases": [],
+  "territory_id": "jarqorgon",
+  "birthplace_wording": "Omon Jamolov 1938-yil O'zbekiston SSR tarkibidagi Surxondaryo viloyatining Jarqo'rg'on rayonidagi Ulyanov nomli sovxoz markazida tug'ulgan.",
+  "birth_year": 1938,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Jarqörğondan chiqqan g'o'za fitopatologiyasi olimi. Surxondaryo sharoitida ingichka tolali g'o'zaning makrosporioz va alternarioziga qarshi kurashni tadqiq qilgan."
+  },
+  "achievements": [
+   "Nomzodlik dissertatsiyasi (1973) — ingichka tolali g'o'zada makrosporioz va alternariozga qarshi agrotexnik/kimyoviy kurash bo'yicha",
+   "30 dan ortiq maqola («Xlopkovodstvo», «Zashita rasteniy», «Mikologiya i fitopatologiya» va boshqalar)",
+   "Sineb preparati sinovlariga rahbarlik qilgan; Surxondaryo g'o'zachilik stansiyasi o'simliklarni himoya qilish bo'limi boshlig'i (1987-yildan)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Omon_Jamolov"
+   }
+  ]
+ },
+ {
+  "id": "olmas-rasulov",
+  "slug": "olmas-rasulov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "O'lmas Rasulov"
+  },
+  "aliases": [
+   "O‘lmas Rasulov"
+  ],
+  "territory_id": "denov",
+  "birthplace_wording": "Surxondaryo viloyati Denov tumani, Tol qishlog‘ida tug‘ilgan",
+  "birth_year": 1951,
+  "death_year": 2021,
+  "occupation_id": "sanat",
+  "summary": {
+   "uz": "Denovdagi Tol qishlog'idan chiqqan g'ijjakchi, xonanda, bastakor va maqomshunos, O'zbekiston xalq artisti (2005)."
+  },
+  "achievements": [
+   "I Respublika maqom ijrochilari tanlovi g'olibi (1983)",
+   "O'zbekistonda xizmat ko'rsatgan artist (1993), O'zbekiston xalq artisti (2005)",
+   "Buxoro davlat universiteti maqom kafedrasi mudiri (1994–2002); O'zbekiston davlat san'at va madaniyat instituti professori (2004–2021)",
+   "«Oypalak», «Tavois», «Samo» cholg'u asarlari va qo'shiq turkumlari muallifi; ijrosi 1984-yilgi «O'lmas Rasulov chaladi» gramplastinkasida chiqqan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "http://uz.wikipedia.org/wiki/O%CA%BBlmas_Rasulov"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://conferencea.org/index.php/conferences/article/download/2902/2789/2903"
+   }
+  ]
+ },
+ {
+  "id": "ravshan-namozov",
+  "slug": "ravshan-namozov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Ravshan Namozov"
+  },
+  "aliases": [],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Ravshan Namozov 1961-yil 10-iyul kuni Termiz shahrida sanʼatkor Abdurahmon Namozov oilasida dunyoga kelgan",
+  "birth_year": 1961,
+  "death_year": 2022,
+  "occupation_id": "sanat",
+  "summary": {
+   "uz": "Termiz şahridan chiqqan xonanda va bastakor, O'zbekistonda xizmat ko'rsatgan artist (1993). Zamonaviy uslubdagi Surxon qo'shiqlari bilan tanilgan."
+  },
+  "achievements": [
+   "«Osiyo ovozi» I xalqaro festivali Gran-prisi (Olmaota, 1990)",
+   "O'zbekistonda xizmat ko'rsatgan artist (1993)",
+   "«Qars» guruhi (1989) asoschilaridan; 1991-yildan yakkaxon ijrochi",
+   "«Xayol», «Yor-yor yoron-ey», «Biyo-biyo», «Chipradalli», «Kovushim» kabi qo'shiqlar ijrochisi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Ravshan_Namozov"
+   }
+  ]
+ },
+ {
   "id": "abu-isa-al-tirmidhi",
   "slug": "abu-isa-al-tirmidhi",
   "collection": "historical",
@@ -4414,6 +4678,544 @@
    {
     "title": "Complex analysis of historical persons and sites in Surkhandarya — journal article (2021)",
     "url": "http://revistageintec.net/old/wp-content/uploads/2022/02/2060.pdf"
+   }
+  ]
+ },
+ {
+  "id": "abu-bakr-muhammad-muhtajid",
+  "slug": "abu-bakr-muhammad-muhtajid",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Abu Bakr Muhammad ibn Muzaffar Muhtojiy",
+   "en": "Abu Bakr Muhammad ibn Muzaffar ibn Muhtaj"
+  },
+  "aliases": [
+   "Abu Bakr Muhammad b. Muzaffar"
+  ],
+  "original_name": "أبو بكر محمد بن مظفر بن محتاج",
+  "territory_id": null,
+  "birthplace_wording": "First fully attested Muhtajid ruler of Chaghaniyan (Surxon valley); Samanid governor of Ferghana, Balkh/Tokharistan and Khurasan. Birthplace not documented — do not claim native birth.",
+  "birth_year": null,
+  "death_year": 941,
+  "birth_hijri": null,
+  "death_hijri": 330,
+  "date_uncertainty": "Died c.329-330/941, two years after illness/replacement in 327/939 (Iranica). Birth year unknown.",
+  "occupation_id": "davlat",
+  "discipline": "Ruler of Chaghaniyan",
+  "summary": {
+   "uz": "Chag'oniyonning (Surxon vodiysi) to'liq tasdiqlangan birinchi Muhtojiy hukmdori; somoniylar davrida Farg'ona, Balx/Toxoriston va Xuroson hokimi bo'lgan. Tug'ilgan joyi hujjatlashtirilmagan.",
+   "en": "Established Muhtajid power; loyal to Nasr ibn Ahmad in 929-30 crisis; governed Khurasan from 933."
+  },
+  "achievements": [
+   "Established Muhtajid power; loyal to Nasr ibn Ahmad in 929-30 crisis; governed Khurasan from 933."
+  ],
+  "works": [],
+  "teachers": [],
+  "students": [
+   "Abu Ali Ahmad Chaghani (son/successor)"
+  ],
+  "legacy": "Founder figure of documented Muhtajid rule in Chaghaniyan.",
+  "memorial": null,
+  "tradition": null,
+  "association_type": "Yashagan / faoliyat yuritgan",
+  "association_note": "First fully attested Muhtajid ruler of Chaghaniyan (Surxon valley); Samanid governor of Ferghana, Balkh/Tokharistan and Khurasan. Birthplace not documented — do not claim native birth.",
+  "sources": [
+   {
+    "title": "Al-e Mohtaj — Encyclopaedia Iranica",
+    "url": "https://www.iranicaonline.org/articles/al-e-mohtaj-a-local-dynasty/"
+   },
+   {
+    "title": "Muhtajids — Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Muhtajids"
+   }
+  ]
+ },
+ {
+  "id": "abu-ali-chaghani",
+  "slug": "abu-ali-chaghani",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Abu Ali Ahmad Chag'oniy",
+   "en": "Abu Ali Ahmad Chaghani"
+  },
+  "aliases": [
+   "Abu 'Ali Ahmad b. Muhammad"
+  ],
+  "original_name": "أبو علي أحمد چغاني",
+  "territory_id": null,
+  "birthplace_wording": "Muhtajid ruler of Chaghaniyan 939-955, hereditary seat in the Surxon valley; died of plague at Ray 955, body brought back to Chaghaniyan for burial. Birthplace not documented.",
+  "birth_year": null,
+  "death_year": 955,
+  "birth_hijri": null,
+  "death_hijri": 344,
+  "date_uncertainty": "Death 344/955 at Ray. Birth year unknown.",
+  "occupation_id": "davlat",
+  "discipline": "Ruler, patron of learning",
+  "summary": {
+   "uz": "Muhtojiylarning eng mashhur hukmdori, Chag'oniyon hokimi (939–955), ilm homiysi. Rayda vafot etgan, jasadi Chag'oniyonga keltirib dafn etilgan; tug'ilgan joyi hujjatlashtirilmagan.",
+   "en": "Most prominent Muhtajid; Samanid governor of Khurasan, campaigned to Ray/Hamadan, kingmaker episode 947; patron of Sha'ya ibn Farighun's Compendium of the Sciences."
+  },
+  "achievements": [
+   "Most prominent Muhtajid; Samanid governor of Khurasan, campaigned to Ray/Hamadan, kingmaker episode 947; patron of Sha'ya ibn Farighun's Compendium of the Sciences."
+  ],
+  "works": [],
+  "teachers": [],
+  "students": [],
+  "legacy": "Chaghaniyan court as a centre of learning under his patronage.",
+  "memorial": "Buried in Chaghaniyan (exact tomb not identified).",
+  "tradition": null,
+  "association_type": "Dafn etilgan / maqbarasi",
+  "association_note": "Muhtajid ruler of Chaghaniyan 939-955, hereditary seat in the Surxon valley; died of plague at Ray 955, body brought back to Chaghaniyan for burial. Birthplace not documented.",
+  "sources": [
+   {
+    "title": "Al-e Mohtaj — Encyclopaedia Iranica",
+    "url": "https://www.iranicaonline.org/articles/al-e-mohtaj-a-local-dynasty/"
+   },
+   {
+    "title": "Abu Ali Chaghani — Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abu_Ali_Chaghani"
+   }
+  ]
+ },
+ {
+  "id": "tahir-chagani",
+  "slug": "tahir-chagani",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Tohir ibn Fazl Chag'oniy",
+   "en": "Tahir ibn Fadl Chaghani"
+  },
+  "aliases": [
+   "Taher Chagani",
+   "Abu Yahya Tahir"
+  ],
+  "original_name": "طاهر بن فضل چغانی",
+  "territory_id": null,
+  "birthplace_wording": "Muhtajid prince, appointed governor/ruler of Chaghaniyan (capital believed at Denov or Sariosiyo); killed marching on Balkh 991. Birthplace not documented.",
+  "birth_year": null,
+  "death_year": 991,
+  "birth_hijri": null,
+  "death_hijri": 381,
+  "date_uncertainty": "Died 381/991; claim of 377/987 is incorrect per Iranica. Kunya given variously Abu Yahya / Abu'l-Hasan.",
+  "occupation_id": "adabiyot",
+  "discipline": "Prince, poet, patron",
+  "summary": {
+   "uz": "Muhtojiy shahzoda, Chag'oniyon hokimi, shoir va homiy; she'rlaridan taxminan 36 bayt lug'at va tazkiralarda saqlangan. Tug'ilgan joyi hujjatlashtirilmagan.",
+   "en": "Poet-prince; c.36 verses preserved in dictionaries/tadhkiras; patron of Badi Balkhi."
+  },
+  "achievements": [
+   "Poet-prince; c.36 verses preserved in dictionaries/tadhkiras; patron of Badi Balkhi."
+  ],
+  "works": [
+   "Verses preserved in Lughat-e furs, Awfi's Lubab al-albab, Chahar maqala (fragments)"
+  ],
+  "teachers": [],
+  "students": [],
+  "legacy": "Evidence of a Persian literary court in 10th-c. Chaghaniyan.",
+  "memorial": null,
+  "tradition": null,
+  "association_type": "Yashagan / faoliyat yuritgan",
+  "association_note": "Muhtajid prince, appointed governor/ruler of Chaghaniyan (capital believed at Denov or Sariosiyo); killed marching on Balkh 991. Birthplace not documented.",
+  "sources": [
+   {
+    "title": "Chagani, Taher — Encyclopaedia Iranica",
+    "url": "https://www.iranicaonline.org/articles/cagani-taher-b/?generate_pdf=1"
+   }
+  ]
+ },
+ {
+  "id": "abul-muzaffar-ahmad-chaghani",
+  "slug": "abul-muzaffar-ahmad-chaghani",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Abu'l-Muzaffar Ahmad ibn Muhammad (Faxr ad-Davla)",
+   "en": "Abu'l-Muzaffar Fakhr al-Dawla Ahmad ibn Muhammad"
+  },
+  "aliases": [
+   "Fakhr al-Dawla Ahmad"
+  ],
+  "original_name": "أبو المظفر فخر الدولة أحمد بن محمد",
+  "territory_id": null,
+  "birthplace_wording": "Muhtajid ruler of Chaghaniyan as Ghaznavid then Qarakhanid vassal, attested on Saghaniyan coins 395-406 AH; patron who received Farrukhi in 1016. Birthplace not documented.",
+  "birth_year": null,
+  "death_year": null,
+  "birth_hijri": null,
+  "death_hijri": null,
+  "date_uncertainty": "Flourished c.1005-1016 (coins 395-406/1005-1016; Farrukhi at his court autumn 406/1016). Death year not securely documented — leave null.",
+  "occupation_id": "davlat",
+  "discipline": "Ruler, patron of poets",
+  "summary": {
+   "uz": "Chag'oniyon hukmdori, shoirlar homiysi; 1016-yilda Farruxiy Sistoniyni saroyida qabul qilgan. Tangalari 395–406 hijriy yillarga oid; vafot yili aniq hujjatlashtirilmagan.",
+   "en": "Patron of Farrukhi Sistani; his dagh-gah (branding ground) ode launched Farrukhi's fame; coinage documents Chaghaniyan's vassal status shifts."
+  },
+  "achievements": [
+   "Patron of Farrukhi Sistani; his dagh-gah (branding ground) ode launched Farrukhi's fame; coinage documents Chaghaniyan's vassal status shifts."
+  ],
+  "works": [],
+  "teachers": [],
+  "students": [],
+  "legacy": "Link between Chaghaniyan court and Ghaznavid-era Persian poetry.",
+  "memorial": null,
+  "tradition": null,
+  "association_type": "Yashagan / faoliyat yuritgan",
+  "association_note": "Muhtajid ruler of Chaghaniyan as Ghaznavid then Qarakhanid vassal, attested on Saghaniyan coins 395-406 AH; patron who received Farrukhi in 1016. Birthplace not documented.",
+  "sources": [
+   {
+    "title": "Muhtajids — Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Muhtajids"
+   },
+   {
+    "title": "Saghaniyan coinage — Oriental Numismatic Society",
+    "url": "https://esnible.github.io/jons/ONS_169.html"
+   }
+  ]
+ },
+ {
+  "id": "shaya-ibn-farighun",
+  "slug": "shaya-ibn-farighun",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Sha'yo ibn Farig'un",
+   "en": "Sha'ya ibn Farighun"
+  },
+  "aliases": [
+   "Ibn Farighun",
+   "Mutaghabbi ibn Furay'un (Sezgin reading)"
+  ],
+  "original_name": "شعيا بن فريغون",
+  "territory_id": null,
+  "birthplace_wording": "Active in the Emirate of Chaghaniyan in the 10th c.; dedicated Jawami' al-'ulum to Abu Ali Ahmad (d.955). Origin uncertain (Farighunid connection suggested); birthplace not documented.",
+  "birth_year": null,
+  "death_year": null,
+  "birth_hijri": null,
+  "death_hijri": null,
+  "date_uncertainty": "Flourished mid-10th c.; pupil (direct or indirect) of Abu Zayd al-Balkhi (d.934). Name reading disputed. Possible authorship of Hudud al-'alam is hypothesis, not fact.",
+  "occupation_id": "fan",
+  "discipline": "Encyclopaedist, classification of sciences",
+  "summary": {
+   "uz": "X asrda Chag'oniyon amirligida faoliyat yuritgan qomuschi; «Javomi' ul-ulum» — ilmlar tasnifiga bag'ishlangan diagrammali qo'llanma muallifi. Kelib chiqishi aniq emas, tug'ilgan joyi hujjatlashtirilmagan.",
+   "en": "Jawami' al-'ulum — pioneering diagrammed compendium/handbook for the katib covering grammar, administration, statecraft, theology, science, occult."
+  },
+  "achievements": [
+   "Jawami' al-'ulum — pioneering diagrammed compendium/handbook for the katib covering grammar, administration, statecraft, theology, science, occult."
+  ],
+  "works": [
+   "Jawami' al-'ulum (extant in 3 manuscripts; Escorial 1003, Topkapi 1006)"
+  ],
+  "teachers": [
+   "Abu Zayd al-Balkhi (direct or indirect)"
+  ],
+  "students": [],
+  "legacy": "Earliest encyclopedia of its diagrammed type if mid-10th-c. dating holds.",
+  "memorial": null,
+  "tradition": null,
+  "association_type": "Yashagan / faoliyat yuritgan",
+  "association_note": "Active in the Emirate of Chaghaniyan in the 10th c.; dedicated Jawami' al-'ulum to Abu Ali Ahmad (d.955). Origin uncertain (Farighunid connection suggested); birthplace not documented.",
+  "sources": [
+   {
+    "title": "Ibn Farighun — Springer (Biographical Encyclopedia of Islamic Philosophy)",
+    "url": "https://link.springer.com/rwe/10.1007/978-94-024-1665-7_222?"
+   }
+  ]
+ },
+ {
+  "id": "badi-balkhi",
+  "slug": "badi-balkhi",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Badi' Balxiy",
+   "en": "Badi Balkhi"
+  },
+  "aliases": [
+   "Abu Muhammad Badi ibn Muhammad ibn Mahmud Balkhi"
+  ],
+  "original_name": "بديع بلخي",
+  "territory_id": null,
+  "birthplace_wording": "10th-c. poet, panegyrist in service of Tahir Chaghani, ruler of Chaghaniyan. Nisba indicates Balkh origin — not a Surxon native.",
+  "birth_year": null,
+  "death_year": null,
+  "birth_hijri": null,
+  "death_hijri": null,
+  "date_uncertainty": "Flourished late 10th c. (patron d.381/991). Not to be confused with 11th-c. Badaye'i Balkhi.",
+  "occupation_id": "adabiyot",
+  "discipline": "Poet",
+  "summary": {
+   "uz": "X asr shoiri, Chag'oniyon hukmdori Tohir ibn Fazl saroyida madhiyachi bo'lgan. Nisbasi Balxdan ekanini bildiradi — Surxonlik emas.",
+   "en": "Verses preserved in Awfi's Lubab al-albab; praised Tahir as gallant and generous."
+  },
+  "achievements": [
+   "Verses preserved in Awfi's Lubab al-albab; praised Tahir as gallant and generous."
+  ],
+  "works": [
+   "Verses in Lubab al-albab (fragments)"
+  ],
+  "teachers": [],
+  "students": [],
+  "legacy": "Court poetry of Chaghaniyan.",
+  "memorial": null,
+  "tradition": null,
+  "association_type": "Yashagan / faoliyat yuritgan",
+  "association_note": "10th-c. poet, panegyrist in service of Tahir Chaghani, ruler of Chaghaniyan. Nisba indicates Balkh origin — not a Surxon native.",
+  "sources": [
+   {
+    "title": "Badi Balkhi — Encyclopaedia Iranica",
+    "url": "https://www.iranicaonline.org/articles/badi-balki-abu-mohammad-badi-b/"
+   }
+  ]
+ },
+ {
+  "id": "shahid-balkhi",
+  "slug": "shahid-balkhi",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Shahid Balxiy",
+   "en": "Shahid Balkhi"
+  },
+  "aliases": [
+   "Abu'l-Hasan Shahid ibn Husayn Jahudanaki"
+  ],
+  "original_name": "شهيد بلخي",
+  "territory_id": null,
+  "birthplace_wording": "Born Jakhudanak near Balkh; active in Chaghaniyan and Samanid courts, travelled to Abu Ali Muhtaj's court. Residence/activity only.",
+  "birth_year": null,
+  "death_year": 927,
+  "birth_hijri": null,
+  "death_hijri": 325,
+  "date_uncertainty": "Death given 927 or 325/937 in different sources — preserve both, year field uses 927 with this note.",
+  "occupation_id": "adabiyot",
+  "discipline": "Poet, theologian, philosopher",
+  "summary": {
+   "uz": "Yangi fors she'riyati peshqadamlaridan, ilohiyotchi va faylasuf. Balx yaqinidagi Jaxudanakda tug'ilgan; Chag'oniyon va somoniylar saroylarida faoliyat yuritgan.",
+   "en": "Pioneer of New Persian poetry; opponent of al-Razi; elegised by Rudaki."
+  },
+  "achievements": [
+   "Pioneer of New Persian poetry; opponent of al-Razi; elegised by Rudaki."
+  ],
+  "works": [
+   "Persian and Arabic verse fragments"
+  ],
+  "teachers": [],
+  "students": [
+   "Rudaki (friend/elegist, not formal student)"
+  ],
+  "legacy": "Early New Persian literature at the Chaghaniyan court.",
+  "memorial": null,
+  "tradition": null,
+  "association_type": "Yashagan / faoliyat yuritgan",
+  "association_note": "Born Jakhudanak near Balkh; active in Chaghaniyan and Samanid courts, travelled to Abu Ali Muhtaj's court. Residence/activity only.",
+  "sources": [
+   {
+    "title": "Shahid Balkhi — Wikipedia",
+    "url": "http://en.wikipedia.org/wiki/Shahid_Balkhi"
+   }
+  ]
+ },
+ {
+  "id": "musa-ibn-abdallah-ibn-khazim",
+  "slug": "musa-ibn-abdallah-ibn-khazim",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Muso ibn Abdulloh ibn Xozim",
+   "en": "Musa ibn Abdallah ibn Khazim al-Sulami"
+  },
+  "aliases": [],
+  "original_name": "موسى بن عبد الله بن خازم السلمي",
+  "territory_id": null,
+  "birthplace_wording": "Seized Termez fortress 689/690 from the Tirmidh-shah and ruled quasi-independently c.15 years until killed 704. Arab commander from Khurasan milieu — not a native.",
+  "birth_year": null,
+  "death_year": 704,
+  "birth_hijri": null,
+  "death_hijri": 85,
+  "date_uncertainty": "Rule 70-85 AH / 689-704. Birth year unknown.",
+  "occupation_id": "davlat",
+  "discipline": "Ruler of Termez",
+  "summary": {
+   "uz": "689/690-yilda Termiz qal'asini egallab, uni taxminan 15 yil deyarli mustaqil boshqargan arab sarkardasi. Mahalliy emas, Xuroson muhitidan chiqqan.",
+   "en": "Held Termez against Umayyad and Turkic forces; episode precedes Qutayba's campaigns."
+  },
+  "achievements": [
+   "Held Termez against Umayyad and Turkic forces; episode precedes Qutayba's campaigns."
+  ],
+  "works": [],
+  "teachers": [],
+  "students": [],
+  "legacy": "Early Islamic Termez political history.",
+  "memorial": null,
+  "tradition": null,
+  "association_type": "Yashagan / faoliyat yuritgan",
+  "association_note": "Seized Termez fortress 689/690 from the Tirmidh-shah and ruled quasi-independently c.15 years until killed 704. Arab commander from Khurasan milieu — not a native.",
+  "sources": [
+   {
+    "title": "Muslim conquest of Transoxiana — Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Muslim_conquest_of_Transoxiana"
+   },
+   {
+    "title": "Musa ibn Abdallah and Termez 689-704",
+    "url": "https://en.totashkent.com/musa-ibn-abdallah-termez-704/"
+   }
+  ]
+ },
+ {
+  "id": "xuanzang",
+  "slug": "xuanzang",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Syuan-Szan (Xuanzang)",
+   "en": "Xuanzang"
+  },
+  "aliases": [
+   "Hsuan-tsang",
+   "Chen Hui"
+  ],
+  "original_name": "玄奘",
+  "territory_id": null,
+  "birthplace_wording": "Chinese Buddhist pilgrim who passed through the Iron Gates (Darband, Boysun) and reached Termez c.630, recording 10+ monasteries and 1000+ monks. Visitor, not resident/native.",
+  "birth_year": 602,
+  "death_year": 664,
+  "birth_hijri": null,
+  "death_hijri": null,
+  "date_uncertainty": "Born 596 or 602; Termez visit c.629-630.",
+  "occupation_id": "diniy-ilm",
+  "discipline": "Buddhist monk, translator, traveller",
+  "summary": {
+   "uz": "Xitoylik buddaviy ziyoratchi; taxminan 630-yilda Darband (Temir darvoza) orqali Termizga kelib, bu yerda 10 dan ortiq monastir va 1000 dan ortiq rohib borligini yozgan. Mehmon, mahalliy emas.",
+   "en": "Da Tang Xiyu Ji — key source for 7th-c. Buddhist Termez."
+  },
+  "achievements": [
+   "Da Tang Xiyu Ji — key source for 7th-c. Buddhist Termez."
+  ],
+  "works": [
+   "Da Tang Xiyu Ji (Great Tang Records on the Western Regions)"
+  ],
+  "teachers": [],
+  "students": [],
+  "legacy": "Primary witness to Buddhist Termez before Islamisation.",
+  "memorial": null,
+  "tradition": null,
+  "association_type": "Tarixiy bog'liqlik",
+  "association_note": "Chinese Buddhist pilgrim who passed through the Iron Gates (Darband, Boysun) and reached Termez c.630, recording 10+ monasteries and 1000+ monks. Visitor, not resident/native.",
+  "sources": [
+   {
+    "title": "Xuanzang — Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Xuanzang?oldid=752857643"
+   },
+   {
+    "title": "On the History of Buddhist Structures in Tarmita-Termez (PDF)",
+    "url": "https://www.totetu.org/assets/media/paper/j030_42.pdf"
+   }
+  ]
+ },
+ {
+  "id": "ibn-battuta",
+  "slug": "ibn-battuta",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Ibn Battuta",
+   "en": "Ibn Battuta (Muhammad ibn Abdallah ibn Battuta)"
+  },
+  "aliases": [],
+  "original_name": "ابن بطوطة",
+  "territory_id": null,
+  "birthplace_wording": "Moroccan traveller who reached Tirmidh from Samarkand in the 1330s and described the rebuilt town, bazaars, canals, grapes/quinces and milk hair-washing. Visitor only.",
+  "birth_year": 1304,
+  "death_year": 1369,
+  "birth_hijri": 703,
+  "death_hijri": 770,
+  "date_uncertainty": "Central Asia journey 1333-35; death 1368/69 or 1377 in some accounts.",
+  "occupation_id": "fan",
+  "discipline": "Traveller, geographer",
+  "summary": {
+   "uz": "Marokashlik sayyoh; 1330-yillarda Samarqanddan Termizga kelib, qayta qurilgan shahar, bozorlar, kanallar, uzum va behilarini tasvirlagan. Mehmon sifatida bo'lgan.",
+   "en": "Rihla description of post-Mongol Termez reconstruction."
+  },
+  "achievements": [
+   "Rihla description of post-Mongol Termez reconstruction."
+  ],
+  "works": [
+   "al-Rihla"
+  ],
+  "teachers": [],
+  "students": [],
+  "legacy": "Eyewitness to 14th-c. Termez.",
+  "memorial": null,
+  "tradition": null,
+  "association_type": "Tarixiy bog'liqlik",
+  "association_note": "Moroccan traveller who reached Tirmidh from Samarkand in the 1330s and described the rebuilt town, bazaars, canals, grapes/quinces and milk hair-washing. Visitor only.",
+  "sources": [
+   {
+    "title": "Termez — Wikipedia (Ibn Battuta quotation)",
+    "url": "https://en.wikipedia.org/wiki/Termiz"
+   },
+   {
+    "title": "In the footsteps of Ibn Battuta — Uzbekistan Travel",
+    "url": "https://uzbekistan.travel/en/o/in-the-footsteps-of-ibn-battuta/"
+   }
+  ]
+ },
+ {
+  "id": "sufi-olloyor",
+  "slug": "sufi-olloyor",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "So'fi Olloyor",
+   "en": "Sufi Allayar (Sufi Olloyor)"
+  },
+  "aliases": [
+   "Sufi Allayar",
+   "Ollohyor"
+  ],
+  "original_name": "صوفي الله يار",
+  "territory_id": "oltinsoy",
+  "birthplace_wording": "Born Minglar, Kattaqo'rg'on (Samarkand region); spent final years c.1710-1721/24 at Katta Vaxshivor, built mosque 1713, died and buried there (modern Oltinsoy). Residence/burial, not birthplace.",
+  "birth_year": 1644,
+  "death_year": 1721,
+  "birth_hijri": null,
+  "death_hijri": null,
+  "date_uncertainty": "Birth 1634 or 1644 (some 1630-1650); death 1721 or 1724 — preserve conflict, fields use 1644/1721.",
+  "occupation_id": "diniy-ilm",
+  "discipline": "Sufi poet, tariqa figure",
+  "summary": {
+   "uz": "O'zbek tasavvuf shoiri, «Sabot ul-ojizin» muallifi. Kattaqo'rg'ondagi Minglarda tug'ilgan; umrining so'nggi yillarini Katta Vaxshivorda (hozirgi Oltinsoy) o'tkazib, o'sha yerda dafn etilgan.",
+   "en": "Major Uzbek Sufi poet; Sabot ul-ojizin widely read in madrasas."
+  },
+  "achievements": [
+   "Major Uzbek Sufi poet; Sabot ul-ojizin widely read in madrasas."
+  ],
+  "works": [
+   "Maslak ul-muttaqin",
+   "Murod ul-orifin",
+   "Maxzan ul-muti'in",
+   "Sabot ul-ojizin",
+   "Favz un-najot"
+  ],
+  "teachers": [
+   "Shaykh Navroz (per Uzbek sources)"
+  ],
+  "students": [],
+  "legacy": "Shrine and descendants at Katta Vaxshivor; mosque inscription dated 1713 (Rempel).",
+  "memorial": "Sufi Olloyor complex, Katta Vaxshivor, Oltinsoy district.",
+  "tradition": null,
+  "association_type": "Dafn etilgan / maqbarasi",
+  "association_note": "Born Minglar, Kattaqo'rg'on (Samarkand region); spent final years c.1710-1721/24 at Katta Vaxshivor, built mosque 1713, died and buried there (modern Oltinsoy). Residence/burial, not birthplace.",
+  "sources": [
+   {
+    "title": "Sufi Allayar Complex — TRIDM",
+    "url": "https://tridm.uz/en/guides/unified-texts/?r=surxondaryo&o=16"
+   },
+   {
+    "title": "So'fi Olloyor — Uzbek Wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Soʻfi_Olloyor"
    }
   ]
  }

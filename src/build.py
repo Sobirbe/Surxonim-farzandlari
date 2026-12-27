@@ -166,10 +166,10 @@ class Site:
 
     def nav(self, lang, current=""):
         items = [("xarita/", {"uz": "Xarita", "uz_cyrl": "Харита", "ru": "Карта", "en": "Map"}[lang]),
-                 ("katalog/", UI["directory"][lang]), ("sohalar/", UI["occupations"][lang]),
-                 ("tarixiy-siymolar/", UI["historical"][lang]),
+                 ("katalog/", UI["directory"][lang]),                  ("tarixiy-siymolar/", UI["historical"][lang]),
                  ("yodgorliklar/", {"uz": "Tarixiy yodgorliklar", "uz_cyrl": "Тарихий ёдгорликлар", "ru": "Памятники"}[lang]),
                  ("hikoyalar/", {"uz": "Surxon hikoyalari", "uz_cyrl": "Сурхон ҳикоялари", "ru": "Истории Сурхана"}[lang]),
+                 ("sayyohlik/", {"uz": "Sayyohlik", "uz_cyrl": "Сайёҳлик", "ru": "Туризм"}[lang]),
                  ("hissa/", {"uz": "Hissa qo'shish", "uz_cyrl": "Ҳисса қўшиш", "ru": "Предложить"}[lang])]
         links = "".join(
             f'<a href="{self.url(lang, p)}"{" aria-current=page" if p == current else ""}>{esc(t)}</a>'
@@ -273,7 +273,7 @@ class Site:
             for p in self.atlas: self.person_page(lang, p)
             self.historical_index(lang)
             for p in self.historical: self.historical_page(lang, p)
-            self.literature(lang); self.world(lang); self.methodology(lang); self.nominate(lang); self.contribute(lang); self.stories_index(lang); self.monuments_index(lang)
+            self.literature(lang); self.world(lang); self.methodology(lang); self.nominate(lang); self.contribute(lang); self.stories_index(lang); self.monuments_index(lang); self.tourism(lang)
         # public JSON (allowlist only)
         public = [{k: p.get(k) for k in PUBLIC_PERSON_FIELDS} for p in self.people]
         (DIST / "data.json").write_text(json.dumps(
@@ -674,7 +674,7 @@ shunday deb belgilanadi.</p>
     def monument_img(self, m, cls="story-img"):
         ph = m.get("photo")
         if not ph or not ph.get("url"):
-            return ""
+            return f'<div class="{cls} photo-placeholder" aria-hidden="true">{esc(m["name_uz"][:1])}</div>'
         return f'<img class="{cls} photo" src="{esc(ph["url"])}" alt="{esc(m["name_uz"])}" loading="lazy">'
 
     def monuments_index(self, lang):
@@ -701,19 +701,60 @@ shunday deb ko'rsatiladi, rivoyatlar tarixiy faktdan ajratiladi.</p>
                   f'<a href="{esc(ph.get("license_url",""))}">{esc(ph.get("license",""))}</a>, '
                   f'<a href="{esc(ph.get("source_url",""))}">Wikimedia Commons</a></p>') if ph else ""
         srcs = "".join(f'<li><a href="{esc(x.get("url",""))}">{esc(x.get("title",""))}</a></li>' for x in m.get("sources", []))
-        coords = (f'<p class="centre small">{m["lat"]:.5f}, {m["lon"]:.5f} · '
-                  f'<a href="https://www.openstreetmap.org/?mlat={m["lat"]}&mlon={m["lon"]}#map=13/{m["lat"]}/{m["lon"]}">Xaritada ochish</a></p>'
+        coords = (f' · {m["lat"]:.5f}, {m["lon"]:.5f} · '
+                  f'<a href="https://www.openstreetmap.org/?mlat={m["lat"]}&mlon={m["lon"]}#map=13/{m["lat"]}/{m["lon"]}">Xaritada ochish</a>'
                   ) if m.get("lat") and m.get("lon") else ""
         body = f"""
 <p class="centre eyebrow">{esc(terr["name"][lang]) if terr else ""} · {esc(m.get("type",""))}</p>
 <h1 class="centre">{esc(m["name_uz"])}</h1>
 <p class="centre lede">{esc(m.get("era",""))} · {esc(m.get("centuries",""))}</p>
-<div class="centre">{self.monument_img(m, "story-hero")}{credit}</div>
+<div class="centre">{self.monument_img(m, "story-hero")}
+<p class="small centre"><strong>Manzil:</strong> {esc(terr["name"][lang]) if terr else ""}, Surxondaryo viloyati{coords}</p>{credit}</div>
 <p class="intro">{esc(m.get("description_uz",""))}</p>
 {f'<h2 class="centre">Rivoyat</h2><p>{esc(m["tradition_uz"])}</p>' if m.get("tradition_uz") else ""}
-{coords}
 {f'<h2 class="centre">Manbalar</h2><ul>{srcs}</ul>' if srcs else ""}"""
         self.page(lang, f"yodgorliklar/{m['slug']}/", m["name_uz"], body, current="yodgorliklar/")
+
+
+    def tourism(self, lang):
+        def mon(slug, label):
+            return f'<a href="{self.url(lang, "yodgorliklar/" + slug + "/")}">{label}</a>'
+        body = f"""
+<h1 class="centre">Sayyohlik</h1>
+<p class="centre lede">Surxon vohasiga sayohat: buddaviy Termiz, tog' Boysun, qoyatosh rasmlari</p>
+<p>Surxondaryo — Özbekistonning janubiy darvozasi. Bu yerda bir kunda Kushon davri
+buddaviy ibodatxonalarini ham, ö'rta asr maqbaralarini ham, tog' qishloqlarini ham
+körish mumkin. Quyidagi marshrutlar {self.url(lang, "yodgorliklar/") and ""}<a href="{self.url(lang, 'yodgorliklar/')}">Tarixiy yodgorliklar</a>
+sahifasidagi obidalarga asoslangan.</p>
+<h2 class="centre">1 kun: Termiz</h2>
+<p>{mon("termiz-arxeologiya-muzeyi", "Termiz arxeologiya muzeyi")}dan boshlang, keyin
+{mon("fayoztepa", "Fayoztepa")}, {mon("qoratepa", "Qoratepa")} va
+{mon("zurmala-stupasi", "Zurmala stupasi")} — buddaviy Termiz izlari. Tushdan keyin
+{mon("hakim-at-termiziy-majmuasi", "Hakim at-Termiziy majmuasi")},
+{mon("sulton-saodat-majmuasi", "Sulton Saodat")} va {mon("qirq-qiz-qalasi", "Qirq qiz qal'asi")}.
+Qoratepa chegara hududida joylashgan — borishdan oldin ruxsat tartibini aniqlang.</p>
+<h2 class="centre">2 kun: Şerobod va Zarautsoy</h2>
+<p>{mon("abu-iso-at-termiziy-maqbarasi", "Abu Iso at-Termiziy maqbarasi")} ziyorati va
+{mon("zarautsoy-qoyatosh-rasmlari", "Zarautsoy qoyatosh rasmlari")} — ming yillar oldingi
+ov sahnalari toshga öyilgan.</p>
+<h2 class="centre">2–3 kun: Boysun</h2>
+<p>Boysun madaniy muhiti UNESCO nomoddiy meros röyxatida. {mon("darband-darasi-temir-darvoza", "Darband darasi")},
+{mon("sayrob-chinori", "Sayrob chinorlari")}, {mon("teshiktosh-gori", "Teşiktosh ğori")} va
+{mon("omonxona-bulogi", "Omonxona buloği")} — tog', buloq va
+qadimiy qishloqlar.</p>
+<h2 class="centre">3–4 kun: Denov — Sariosiyo</h2>
+<p>{mon("xolchayon", "Xolchayon")}, {mon("dalvarzintepa", "Dalvarzintepa")} va Sangardak
+şarşarasi tomonga yöl. Yöl uzoq, lekin vohaning eng yashil qismi shu tomonda.</p>
+<h2 class="centre">Amaliy ma'lumot</h2>
+<ul>
+<li>Toşkent–Termiz: samolyot taxminan 1 soat 10–20 daqiqa; tungi poyezd taxminan 14 soat; avtomobil yöli 650 km atrofida.</li>
+<li>Eng qulay mavsum: bahor va kuz. Yozda harorat 40°C dan oshadi — suv va bosh kiyim oling.</li>
+<li>Ziyoratgohlarda kiyimga e'tibor bering; suratga olishdan oldin ruxsat sörang.</li>
+<li>Har bir yodgorlik sahifasida manzil va xarita havolasi bor.</li>
+</ul>
+<p class="small centre">Ma'lumotlar manbalarga tayanadi; narx va ish vaqtlari özgarishi mumkin,
+sayohatdan oldin aniqlashtiring.</p>"""
+        self.page(lang, "sayyohlik/", "Sayyohlik", body, current="sayyohlik/")
 
     def contribute(self, lang):
         terr_opts = "".join(f'<option>{esc(t["name"][lang])}</option>' for t in self.territories)

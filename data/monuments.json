@@ -331,7 +331,15 @@
   "tradition_uz": "Mahalliy rivoyatda bu yerda bir vaqtlar gullab-yaşnagan şahar bölganı, qon tökilgani sababli odamlar bu yerga qayta joylaşişga jur'at etmagani va şahar tepaga aylangani aytiladi (TRIDM yozib olgan rivoyat).",
   "lat": 38.10111,
   "lon": 67.86056,
-  "photo": null,
+  "photo": {
+   "slug": "dalvarzintepa",
+   "commons_title": "File:Dalverzine Tepe - Denau - Surkhandarya.JPG",
+   "author": "Betta",
+   "license": "Public domain / CC0 (verify exact badge on file page before publishing)",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dalverzine_Tepe_-_Denau_-_Surkhandarya.JPG",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dalverzine%20Tepe%20-%20Denau%20-%20Surkhandarya.JPG?width=800"
+  },
   "sources": [
    {
     "title": "Dal'verzin Tepe — Encyclopaedia Iranica",
@@ -435,7 +443,15 @@
   "tradition_uz": "Ziyoratçilar bu yerga duo qiliş, farzand, salomatlik va işlarida muvaffaqiyat tilab keladi; çorşanba kuni alohida kun sifatida qayd etilgan (TRIDM dala ma'lumoti).",
   "lat": 37.67598,
   "lon": 67.07981,
-  "photo": null,
+  "photo": {
+   "slug": "abu-iso-at-termiziy-maqbarasi",
+   "commons_title": "File:Iso At-Termiziy ziyoratgohi - 26.jpg",
+   "author": "Jonibek Qo'zimurodov",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Iso_At-Termiziy_ziyoratgohi_-_26.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iso%20At-Termiziy%20ziyoratgohi%20-%2026.jpg?width=800"
+  },
   "sources": [
    {
     "title": "Mausoleum of Abu Isa at-Termizi, Sherobod/Yakhtiyol — TRIDM",
@@ -726,7 +742,15 @@
   "tradition_uz": null,
   "lat": 37.4766,
   "lon": 67.3962,
-  "photo": null,
+  "photo": {
+   "slug": "jarqorgon-minorasi",
+   "commons_title": "File:Jarqoʻrgʻon minorasi - 9.jpg",
+   "author": "Panpanchik",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jarqo%CA%BBrg%CA%BBon_minorasi_-_9.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jarqo%CA%BBrg%CA%BBon%20minorasi%20-%209.jpg?width=800"
+  },
   "sources": [
    {
     "title": "Jarkurgan Minaret — Islamic Civilization Center in Uzbekistan",
