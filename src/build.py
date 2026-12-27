@@ -340,11 +340,6 @@ class Site:
         counts = self.counts_by_territory()
         parts = [f'<svg class="bwmap" viewBox="{self.geometry["viewBox"]}" role="img" '
                  f'aria-label="Surxondaryo xaritasi">']
-        if mahallas:
-            parts.append('<g class="mahalla-layer">')
-            for m in self.mahallas:
-                parts.append(f'<path class="mahalla" d="{m["path"]}"><title>{esc(m["name"])} mahallasi</title></path>')
-            parts.append('</g>')
         for t in self.territories:
             d = self.geometry["paths"].get(t["id"], "")
             if not d: continue
@@ -358,6 +353,12 @@ class Site:
                 parts.append(f'<a href="{self.url(lang, "hudud/" + t["id"] + "/")}" aria-label="{esc(title)}">{path}</a>')
             else:
                 parts.append(path)
+        if mahallas:
+            parts.append('<g class="mahalla-layer">')
+            for m in self.mahallas:
+                parts.append(f'<a href="{self.url(lang, "mahalla/" + m["id"] + "/")}" aria-label="{esc(m["name"])} mahallasi">'
+                             f'<path class="mahalla" d="{m["path"]}"><title>{esc(m["name"])} mahallasi</title></path></a>')
+            parts.append('</g>')
         if labels:
             for t in self.territories:
                 ms = [m for m in self.mahallas if m["district_id"] == t["id"]]
@@ -453,7 +454,7 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
         vb = f"{x0-pad:.0f} {y0-pad:.0f} {x1-x0+2*pad:.0f} {y1-y0+2*pad:.0f}"
         parts = [f'<svg class="bwmap locator" viewBox="{vb}" role="img" aria-label="{esc(m["name"])}">']
         for x in sibs:
-            parts.append(f'<path class="mahalla" d="{x["path"]}"></path>')
+            parts.append(f'<a href="{self.url(lang, "mahalla/" + x["id"] + "/")}"><path class="mahalla" d="{x["path"]}"><title>{esc(x["name"])} mahallasi</title></path></a>')
         d = self.geometry["paths"].get(t["id"], "")
         if d: parts.append(f'<path class="bw-district" d="{d}"></path>')
         parts.append(f'<path class="mahalla hl" d="{m["path"]}"></path></svg>')
@@ -461,12 +462,11 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
         body = f"""
 <p class="crumb"><a href="{self.url(lang, 'hudud/' + t['id'] + '/')}">{esc(t['name'][lang])}</a> / {esc(m['name'])}</p>
 <h1 class="centre">{esc(m['name'])} mahallasi</h1>
-<p class="centre lede">{esc(t['name'][lang])} · {m['area_km2']} km²</p>
+<p class="centre lede">{esc(t['name'][lang])}, Surxondaryo</p>
 {''.join(parts)}
 <p class="centre">Mahalla chegarasi: pdlpad/SOATO (CC BY 4.0), rasmiy kadastr emas.</p>
 <p class="centre"><a href="https://ochiq-mahalla.fly.dev/mahalla/{esc(m['id'])}?lang={lang_code}">Ochiq Mahallada batafsil →</a></p>
-{self.info_cards(lang, t['id'])}
-<p class="small centre">Yuqoridagi ko'rsatkichlar tuman darajasida — mahalla qiymati sifatida o'qilmasin.</p>"""
+"""
         self.page(lang, f"mahalla/{m['id']}/", f"{m['name']} mahallasi", body, current="xarita/")
 
     def territories_index(self, lang):
