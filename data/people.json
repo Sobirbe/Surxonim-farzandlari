@@ -1,0 +1,1571 @@
+[
+ {
+  "id": "usmon-azim",
+  "slug": "usmon-azim",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Usmon Azim"
+  },
+  "aliases": [
+   "Azimov Usmonqul",
+   "Усмон Азим"
+  ],
+  "territory_id": "boysun",
+  "birthplace_wording": "Usmon Azim 1950-yil 13-avgustda Surxondaryo viloyatining Boysun tumanida tug‘ilgan. (Daryo/Kun; Wikipedia adds Gaza qishlog‘i)",
+  "birth_year": 1950,
+  "death_year": 2026,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Boysundan chiqqan O'zbekiston xalq shoiri (2000), dramaturg va ssenariy muallifi. «Alpomish» ikki qismli filmi ssenariysi muallifi."
+  },
+  "achievements": [
+   "O'zbekiston xalq shoiri (2000)",
+   "«Do'stlik» ordeni (1998), «El-yurt hurmati», «Fidokorona xizmatlari uchun» (2026)",
+   "Gruziyaning Mayakovskiy nomidagi Davlat mukofoti (1982)",
+   "«Alpomish» (2000) filmi ssenariysi"
+  ],
+  "works": [
+   "Insonni tushunish"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://daryo.uz/2026/12/01/taniqli-shoir-va-dramaturg-usmon-azim-vafot-etdi/"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://kun.uz/kr/news/2026/12/01/ozbekiston-xalq-shoiri-usmon-azim-vafot-etdi-63044"
+   }
+  ]
+ },
+ {
+  "id": "gulom-egamshukur",
+  "slug": "gulom-egamshukur",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "G'ulom Egamshukur"
+  },
+  "aliases": [
+   "G'ulom Abdiyev",
+   "Ғулом Эгамшукур"
+  ],
+  "territory_id": "denov",
+  "birthplace_wording": "G’ulom Egamshukur 1959 yil 15 yanvarda Surxondaryo viloyatining Denov tumanida tug‘ilgan.",
+  "birth_year": 1959,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Denovdan chiqqan shoir va yozuvchi. She'riy to'plamlari va tarjimalari bilan tanilgan; Egamshukur — taxallusi."
+  },
+  "achievements": [
+   "«Quyoshning hidi» (1997), «Ruh anatomiyasi», «Mangu armon», «Ko'rinmas maydon» (2007) to'plamlari",
+   "«Quyoshga suyangan odam» hujjatli qissasi",
+   "Rojdestvenskiy va U. Sulaymon asarlari tarjimoni"
+  ],
+  "works": [
+   "Quyoshning hidi",
+   "Ko'rinmas maydon"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://n.ziyouz.com/portal-haqida/xarita/uzbek-sheriyati/zamonaviy-o-zbek-she-riyati/g-ulom-egamshukur-1958"
+   }
+  ]
+ },
+ {
+  "id": "eldor-shomurodov",
+  "slug": "eldor-shomurodov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Eldor Shomurodov"
+  },
+  "aliases": [
+   "Eldor Azamat o'g'li Shomurodov",
+   "Элдор Шомуродов"
+  ],
+  "territory_id": "jarqorgon",
+  "birthplace_wording": "Born 29 June 1995 in Jarqoʻrgʻon, Surxondaryo (Olympedia); 'Shomurodov was born in Jarqoʻrgʻon, Uzbekistan on 29 June 1995.'",
+  "birth_year": 1995,
+  "death_year": null,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Jarqörğondan chiqqan futbolchi, O'zbekiston milliy terma jamoasi sardori va tarixidagi eng ko'p gol urgan o'yinchisi."
+  },
+  "achievements": [
+   "O'zbekiston milliy terma jamoasi sardori",
+   "Terma jamoa tarixidagi eng ko'p gol muallifi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://www.olympedia.org/athletes/152467"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://app.uzbekistan.travel/en/o/1-eldor-shomurodov-surkhandarya-region/"
+   }
+  ]
+ },
+ {
+  "id": "saidakbar-asqarov",
+  "slug": "saidakbar-asqarov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Saidakbar Asqarov"
+  },
+  "aliases": [
+   "Saidakbar Askarov"
+  ],
+  "territory_id": "muzrabot",
+  "birthplace_wording": "Surxondaryo viloyati Muzrabot tumanida tug‘ilganman. (first-person, Xabar.uz interview)",
+  "birth_year": null,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Muzrabotdan chiqqan tadqiqotchi. Manchester universitetida Chevening stipendiyasi bilan, Yaponiyada magistratura o'qigan; Sirakuza universiteti Maxwell maktabida doktorantura tadqiqotchisi (2023–2026, Orolbo'yi migratsiyasi mavzusida)."
+  },
+  "achievements": [
+   "Chevening stipendiyasi, Manchester universiteti magistraturasi",
+   "Yaponiya Milliy siyosat tadqiqotlari instituti magistraturasi (2014)",
+   "Sirakuza universiteti Maxwell maktabi doktoranturasi; dissertatsiya himoyasi 2026-yil 6-mayga belgilangan"
+  ],
+  "works": [],
+  "international": [
+   {
+    "country": "AQSh",
+    "kind": "Doktorantura",
+    "period": "2023–2026",
+    "note": "Sirakuza universiteti Maxwell maktabi; himoya 2026-yil 6-may"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "http://m.xabar.uz/uz/talim/aqshdagi-vatandosh-orol-boyi-migraci"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://www.maxwell.syr.edu/academics/social-science-phd-program/people/doctoral-students/saidakbar-askarov"
+   }
+  ]
+ },
+ {
+  "id": "bahodir-jalolov",
+  "slug": "bahodir-jalolov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Bahodir Jalolov"
+  },
+  "aliases": [
+   "Bakhodir Jalolov",
+   "Баходир Жалолов"
+  ],
+  "territory_id": "sariosiyo",
+  "birthplace_wording": "Bakhodir Isomiddin ugli Jalolov was born on 8 July 1994 in the Sariosiyo district of the Surkhandarya region.",
+  "birth_year": 1994,
+  "death_year": null,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Sariosiyodan chiqqan bokschi, ikki karra Olimpiya chempioni (Tokio 2020, Parij 2024)."
+  },
+  "achievements": [
+   "Olimpiya oltin medali: Tokio 2020 va Parij 2024 (o'ta og'ir vazn)",
+   "Jahon chempioni (havaskorlar): 2019, 2023",
+   "Osiyo chempioni: 2017, 2019, 2021"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://shaxs.uz/en/persons/bahodir-jalolov"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://www.maxboxing.com/fighters/bakhodir-jalolov-record-fights-and-profile"
+   }
+  ]
+ },
+ {
+  "id": "jovli-xushboq",
+  "slug": "jovli-xushboq",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Jovli Xushboq"
+  },
+  "aliases": [
+   "Jovli Xushboqov",
+   "Жовли Хушбоқ"
+  ],
+  "territory_id": "sherobod",
+  "birthplace_wording": "Жовли Хушбоқ 1949 йилда Сурхондарё вилоятининг Шеробод туманида туғилган.",
+  "birth_year": 1949,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Şeroboddan chiqqan yozuvchi va adabiyotshunos, tarixiy romanlar muallifi."
+  },
+  "achievements": [
+   "«To'xtamishxon» va «Muhammad Shayboniyxon» tarixiy romanlari",
+   "«Yurakdan chiqqan so'z» esse va tanqidiy maqolalar to'plami",
+   "Yozuvchilar uyushmasi a'zosi"
+  ],
+  "works": [
+   "To'xtamishxon",
+   "Muhammad Shayboniyxon",
+   "Sevgi sehri"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uza.uz/uz/posts/zhovli-khushbo-ning-izhodi-kitobkhonni-fikrlar-ummoniga-chor-12-11-2019"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://uza.uz/oz/posts/taniqli-yozuvchi-jovli-xushboqdan-yangi-asarlar_859688"
+   }
+  ]
+ },
+ {
+  "id": "mirzo-kenjabek",
+  "slug": "mirzo-kenjabek",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Mirzo Kenjabek"
+  },
+  "aliases": [
+   "Kenzhabek",
+   "Kenchaboyev Mirza",
+   "Мирзо Кенжабек"
+  ],
+  "territory_id": null,
+  "birthplace_wording": "Mirzo Kenjabek 1956 yilning 20 fevralida Surxondaryo viloyatining Sariosiyo tumanidagi Mehnat qishlog‘ida tug‘ilgan. (Arboblar.uz) / 'Sariosiyo (hozirgi Uzun) tumanida tug‘ilgan' (Ziyouz.uz)",
+  "birth_year": 1956,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Shoir va tarjimon. Pushkinning «Yevgeniy Onegin»i, Attor, Hofiz, Sa'diy asarlari hamda Abu Iso at-Termiziyning «Sunani Termiziy»sini o'zbekchaga o'girgan. Tug'ilgan Mehnat qishlog'ining hozirgi tuman (Sariosiyo yoki Uzun) mansubligi aniqlashtirilmoqda, shuning uchun u tumanlar soniga kiritilmaydi."
+  },
+  "achievements": [
+   "1982-yildan she'riy to'plamlar muallifi",
+   "«Sunani Termiziy» o'zbekcha tarjimasi (2010)",
+   "«Termiz tazkirasi» (2001)",
+   "Yozuvchilar uyushmasi a'zosi (1982-yildan)"
+  ],
+  "works": [
+   "Maktublarim",
+   "Termiz tazkirasi"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://arboblar.uz/uz/people/mirzo-kenzhabek"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://ziyouz.uz/ozbek-ziyolilari/mirzo-kenjabek-1956/?lng=lat"
+   }
+  ]
+ },
+ {
+  "id": "norali-norboyev",
+  "slug": "norali-norboyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Norali Norboyev"
+  },
+  "aliases": [
+   "Норали Норбоев"
+  ],
+  "territory_id": "angor",
+  "birthplace_wording": "Norali Norboyev 1935-yil 7-martda Surxondaryo viloyati Angor tumanida dehqon oilasida tug‘ilgan.",
+  "birth_year": 1935,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Angordan chiqqan radiatsiya biofizigi, biologiya fanlari doktori, professor; biofizik radioekologiya yo'nalishi asoschisi."
+  },
+  "achievements": [
+   "Biologiya fanlari doktori (1981, Moskva davlat universiteti)",
+   "Professor (1983)",
+   "Biofizik radioekologiya yo'nalishi asoschisi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Norali_Norboyev"
+   }
+  ]
+ },
+ {
+  "id": "sarvinoz-shaydullayeva",
+  "slug": "sarvinoz-shaydullayeva",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Sarvinoz Shaydullayeva"
+  },
+  "aliases": [],
+  "territory_id": "angor",
+  "birthplace_wording": "Sarvinoz Shaydullayeva was born in Angor district of Surkhandaryo region.",
+  "birth_year": 1994,
+  "death_year": null,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Angordan chiqqan aykidochi, O'zbekiston terma jamoasi a'zosi, Zulfiya nomidagi Davlat mukofoti laureati (2013)."
+  },
+  "achievements": [
+   "Zulfiya nomidagi Davlat mukofoti (2013)",
+   "Aykido bo'yicha terma jamoa a'zosi, 1-dan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://zulfiyaxonim.uz/category/laureats/?lang=en"
+   }
+  ]
+ },
+ {
+  "id": "qochqor-norqobil",
+  "slug": "qochqor-norqobil",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Qo'chqor Norqobil"
+  },
+  "aliases": [
+   "Quchqor Norqobil",
+   "Қўчқор Норқобил"
+  ],
+  "territory_id": "oltinsoy",
+  "birthplace_wording": "Quchqor Norqobil was born on March 5, 1968, in the village of Muminkul, Oltinsoy district, Surkhandarya region.",
+  "birth_year": 1968,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Oltinsoyning Mo'minqul qishlog'idan chiqqan shoir, yozuvchi va dramaturg, O'zbekistonda xizmat ko'rsatgan jurnalist."
+  },
+  "achievements": [
+   "O'zbekistonda xizmat ko'rsatgan jurnalist (2001)",
+   "Usmon Nosir mukofoti (1994)",
+   "Xalqaro adabiy mukofotlar laureati"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uza.uz/en/posts/uzbek-writers-stories-published-in-belarus-and-russia_553414"
+   }
+  ]
+ },
+ {
+  "id": "gulandom-togayeva",
+  "slug": "gulandom-togayeva",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Gulandom Tog'ayeva"
+  },
+  "aliases": [
+   "Гуландом Тоғаева"
+  ],
+  "territory_id": "oltinsoy",
+  "birthplace_wording": "Gulandom Tog'ayeva 1972 yilning 1 yanvarida Surxondaryo viloyati, Denov (hozirgi Oltinsoy) tumanidagi Katta Vaxshivor qishlog‘ida tavallud topgan.",
+  "birth_year": 1972,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Katta Vaxshivordan (hozirgi Oltinsoy) chiqqan shoira, filologiya fanlari nomzodi, «Shuhrat» medali sohibasi."
+  },
+  "achievements": [
+   "Filologiya fanlari nomzodi (2007)",
+   "«Shuhrat» medali (1999)",
+   "To'rt she'riy kitob muallifi"
+  ],
+  "works": [
+   "Chaqmoq xo'rsiniqlari",
+   "Muhabbat asri",
+   "Men izlagan kema"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ziyouz.com/portal-haqida/xarita/uzbek-sheriyati/zamonaviy-o-zbek-she-riyati/gulandom-tog-ayeva-1972"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://cspu.uz/en/togayeva-gulandom-jummaevna?from=department"
+   }
+  ]
+ },
+ {
+  "id": "mahfuza-imomova",
+  "slug": "mahfuza-imomova",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Mahfuza Imomova"
+  },
+  "aliases": [],
+  "territory_id": "oltinsoy",
+  "birthplace_wording": "Mahfuza Imomova 1989 yilda Surxondaryo viloyatining Oltinsoy tumanida tuğilgan.",
+  "birth_year": 1989,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Oltinsoydan chiqqan shoira; Hindistonning Bangalor universitetida tahsil olgan."
+  },
+  "achievements": [
+   "«Yorug' yo'l» she'riy to'plami (2014, «Birinchi kitobim» turkumi)"
+  ],
+  "works": [
+   "Yorug' yo'l"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ziyouz.uz/ozbek-sheriyati/ozbek-zamonaviy-sheriyati/page/51/?lng=lat"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://n.ziyouz.com/books/uzbek_zamonaviy_sheriyati/Mahfuza Imomova. Yorug' yo'l.pdf"
+   }
+  ]
+ },
+ {
+  "id": "eshqobil-shukur",
+  "slug": "eshqobil-shukur",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Eshqobil Shukur"
+  },
+  "aliases": [
+   "Eshqobil Shukurov",
+   "Эшқобил Шукур"
+  ],
+  "territory_id": "qumqorgon",
+  "birthplace_wording": "Eshqobil Shukur 1961 yil Surxondaryo viloyatining Qumqo‘rg‘on tumanidagi Boymoqli qishlog‘ida tug‘ilgan. (Ziyouz) / Eshqobil Shukurov 1962-yil 20-iyulda Surxondaryo viloyati Qumqoʻrgʻon tumani Boymoqli qishlogʻida tugʻilgan. (Wikipedia)",
+  "birth_year": null,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Qumqörğonning Boymoqli qishlog'idan chiqqan shoir, O'zbekistonda xizmat ko'rsatgan madaniyat xodimi. Tug'ilgan yili manbalarda 1961/1962 deb turlicha beriladi."
+  },
+  "achievements": [
+   "O'zbekistonda xizmat ko'rsatgan madaniyat xodimi (2012)",
+   "Usmon Nosir mukofoti (1989)",
+   "Ozarbayjonning Baxtiyor Vahobzoda nomidagi Davlat mukofoti (2022)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://n.ziyouz.com/portal-haqida/xarita/uzbek-sheriyati/zamonaviy-o-zbek-she-riyati/eshqobil-shukur-1961"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Eshqobil_Shukur"
+   }
+  ]
+ },
+ {
+  "id": "boboravshan-goziddinov",
+  "slug": "boboravshan-goziddinov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Boboravshan Goziddinov"
+  },
+  "aliases": [
+   "Bobo Ravshan"
+  ],
+  "territory_id": "qumqorgon",
+  "birthplace_wording": "Boboravshan Goziddinov, also known in literature as Bobo Ravshan, was born on 23 December 1985 in the Qumqo'rg'on district of the Surkhandarya region.",
+  "birth_year": 1985,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Qumqörğondan chiqqan yozuvchi (Bobo Ravshan taxallusi bilan ijod qiladi)."
+  },
+  "achievements": [
+   "«Tong va shom orasida» qissa va hikoyalar to'plami (2019)"
+  ],
+  "works": [
+   "Tong va shom orasida"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://shaxs.uz/en/persons/boboravshan-goziddinov"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://ziyouz.uz/ozbek-nasri/boboravshan-goziddinov-1988/boboravshan-goziddinov-tong-va-shom-orasida-qissa/?lng=lat"
+   }
+  ]
+ },
+ {
+  "id": "shavkat-rakhmonov",
+  "slug": "shavkat-rakhmonov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Shavkat Rakhmonov"
+  },
+  "aliases": [
+   "Shavkat Rahmonov",
+   "Шавкат Рахмонов"
+  ],
+  "territory_id": "shorchi",
+  "birthplace_wording": "Rakhmonov was born on October 23, 1994, in the city of Shoʻrchi, Uzbekistan, into a Kazakh family.",
+  "birth_year": 1994,
+  "death_year": null,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Şörçida tug'ilgan aralash yakkakurash ustasi (UFC), qozoq oilasidan; Qozog'iston sharafini himoya qiladi. Sobiq M-1 Global chempioni."
+  },
+  "achievements": [
+   "M-1 Global chempioni (yarim o'rta vazn)",
+   "Havaskorlar orasida jahon va Osiyo chempioni (WMMAA)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://en.wikipedia.org/wiki/Shavkat_Rakhmonov"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://www.ufc.com/athlete/shavkat-rakhmonov"
+   }
+  ]
+ },
+ {
+  "id": "abdumomin-roziyev",
+  "slug": "abdumomin-roziyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Abdumo'min Ro'ziyev"
+  },
+  "aliases": [
+   "Абдумўмин Рўзиев"
+  ],
+  "territory_id": "shorchi",
+  "birthplace_wording": "Abdumoʻmin Normurodovich Roʻziyev 1936-yil 18-iyunda Surxondaryo viloyati, Shoʻrchi tumani, Sayrak qishlogʻida tavallud topgan.",
+  "birth_year": 1936,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Şörçining Sayrak qishlog'idan chiqqan iqtisodiy geograf, geografiya fanlari doktori, professor; Termiz davlat universiteti geografiya kafedrasi asoschisi."
+  },
+  "achievements": [
+   "Geografiya fanlari doktori (1987)",
+   "Termiz davlat universiteti geografiya kafedrasi asoschisi",
+   "O'zbek va Katta Sovet ensiklopediyalarida 59 maqola"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Abdumo%E2%80%98min_Ro%E2%80%98ziyev"
+   }
+  ]
+ },
+ {
+  "id": "xolmat-zokirov",
+  "slug": "xolmat-zokirov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Xolmat Zokirov"
+  },
+  "aliases": [
+   "Холмат Зокиров"
+  ],
+  "territory_id": "shorchi",
+  "birthplace_wording": "Xolmat Zokirov 1954-yil 23-avgust Shoʻrchi tumanida tug‘ilgan.",
+  "birth_year": 1954,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Şörçidan chiqqan qishloq xo'jaligi olimi, professor; Surxon-Şerobod vodiysida ingichka tolali g'o'za o'g'itlash me'yorlarini tadqiq qilgan."
+  },
+  "achievements": [
+   "Qishloq xo'jaligi fanlari nomzodi (1984)",
+   "Termiz davlat universiteti professori"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Xolmat_Zokirov"
+   }
+  ]
+ },
+ {
+  "id": "abduraxmon-rahmatov",
+  "slug": "abduraxmon-rahmatov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Abduraxmon Rahmatov"
+  },
+  "aliases": [
+   "Abdurahmon Rahmatov",
+   "Абдураҳмон Раҳматов"
+  ],
+  "territory_id": "termiz-tumani",
+  "birthplace_wording": "Abdurahmon Chorshanbiyevich Rahmatov was born on 11 July 1932 in the Termez district. / Abduraxmon Chorshanbiyevich Rahmatov (1932-yil, 11-iyul, Termiz tumani — 1999-yil, 10-avgust, Termiz)",
+  "birth_year": 1932,
+  "death_year": 1999,
+  "occupation_id": "sanat",
+  "summary": {
+   "uz": "Termiz tumanida tug'ilgan teatr aktyori, O'zbekiston SSR xalq artisti (1985); umrining asosiy qismini Surxondaryo musiqali drama teatrida o'tkazgan."
+  },
+  "achievements": [
+   "O'zbekiston SSR xalq artisti (1985)",
+   "Surxondaryo musiqali drama teatri aktyori (1960–1999)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://shaxs.uz/en/persons/abduraxmon-rahmatov"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Abduraxmon_Rahmatov"
+   }
+  ]
+ },
+ {
+  "id": "musulmon-namoz",
+  "slug": "musulmon-namoz",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Musulmon Namoz"
+  },
+  "aliases": [
+   "Мусулмон Намоз"
+  ],
+  "territory_id": "uzun",
+  "birthplace_wording": "Musulmon Namoz — 1962-yili Surxondaryo viloyati Uzun tumanidagi Fayzova qishlogʻida tavallud topgan.",
+  "birth_year": 1962,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Uzunning Fayzova qishlog'idan chiqqan yozuvchi va adabiyotshunos."
+  },
+  "achievements": [
+   "«Yulduzlar shamoli» (2010)",
+   "«Bahouddin Naqshband» (2018)"
+  ],
+  "works": [
+   "Yulduzlar shamoli",
+   "Bahouddin Naqshband"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Musulmon_Namoz"
+   }
+  ]
+ },
+ {
+  "id": "olimjon-jumayev",
+  "slug": "olimjon-jumayev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Olimjon Jumayev"
+  },
+  "aliases": [
+   "Олимжон Жумаев"
+  ],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Olimjon Jumayev 1975-yil 11-martda Surxondaryo viloyatining Termiz shahrida tug‘ilgan.",
+  "birth_year": 1975,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Termiz şahridan chiqqan iqtisodchi, iqtisodiyot fanlari doktori (DSc), professor."
+  },
+  "achievements": [
+   "Iqtisodiyot fanlari doktori (2024)",
+   "«Raqobat siyosati va strategiyalari» darsligi"
+  ],
+  "works": [
+   "Raqobat siyosati va strategiyalari"
+  ],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Olimjon_Jumayev"
+   }
+  ]
+ },
+ {
+  "id": "valery-khalilov",
+  "slug": "valery-khalilov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Valery Khalilov"
+  },
+  "aliases": [
+   "Valeriy Xalilov",
+   "Валерий Халилов"
+  ],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "ХАЛИЛОВ Валерий Михайлович (30.1.1952, Термез, Узб. ССР – 25.12.2016, акватория Чёрного м., близ Сочи) — Great Russian Encyclopedia. Other biographies: born in the city of Termez into a military conductor's family.",
+  "birth_year": 1952,
+  "death_year": 2016,
+  "occupation_id": "sanat",
+  "summary": {
+   "uz": "Termiz şahridan chiqqan dirijyor va bastakor; Rossiya Qurolli Kuchlari bosh harbiy dirijyori (2002–2016), Aleksandrov ansambli badiiy rahbari."
+  },
+  "achievements": [
+   "Rossiya Qurolli Kuchlari bosh harbiy dirijyori (2002–2016)",
+   "Aleksandrov ansambli badiiy rahbari (2016)",
+   "«Spasskaya bashnya» festivali asoschisi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://old.bigenc.ru/pdf/4728406"
+   }
+  ]
+ },
+ {
+  "id": "shamsiya-qodirova",
+  "slug": "shamsiya-qodirova",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Shamsiya Qodirova"
+  },
+  "aliases": [
+   "Шамсия Қодирова"
+  ],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Shamsiya Muhammedovna Qodirova sharqshunos olima, filologiya fanlari nomzodi, dotsent. 1929-yil 31-dekabrda Surxondaryo viloyatining Termiz shahrida tug'ilgan.",
+  "birth_year": 1929,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Termiz şahridan chiqqan sharqshunos olima, filologiya fanlari nomzodi; Hindiston, Angliya, Afg'oniston va Efiopiyada dars bergan."
+  },
+  "achievements": [
+   "Filologiya fanlari nomzodi (1970)",
+   "Grammatik atamalar lug'ati (Dehli, 1975)"
+  ],
+  "works": [],
+  "international": [
+   {
+    "country": "Hindiston, Angliya, Afg'oniston, Efiopiya",
+    "kind": "O'qituvchilik",
+    "period": "",
+    "note": "Manbalarda sanalar aniq berilmagan"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Qodirova_Shamsiya"
+   }
+  ]
+ },
+ {
+  "id": "abu-isa-al-tirmidhi",
+  "slug": "abu-isa-al-tirmidhi",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Imom Abu Iso Muhammad ibn Iso at-Termiziy",
+   "en": "Imam Abu Isa Muhammad ibn Isa al-Tirmidhi"
+  },
+  "aliases": [
+   "Abu Isa at-Tirmidhi",
+   "Imam al-Tirmidhi",
+   "Imom Termiziy",
+   "Абу Иса ат-Тирмизи",
+   "Termiziy Abu Iso"
+  ],
+  "original_name": "أبو عيسى محمد بن عيسى بن سورة بن موسى بن الضحاك السلمي البوغي الترمذي",
+  "territory_id": null,
+  "birthplace_wording": "Stronger opinion in biographical sources: born in Bugh, a village six farsakhs from Tirmidh (identified locally with the Sherobod area), hence nisbas al-Bughi and al-Tirmidhi; grandfather had moved from Marw (Merv) to Tirmidh. Died and buried at Bugh. Exact modern location of Bugh is a local identification, not independently proven; do not pin precise coordinates.",
+  "birth_year": 824,
+  "death_year": 892,
+  "birth_hijri": 209,
+  "death_hijri": 279,
+  "date_uncertainty": "Birth reported 209 AH (824/825), some sources c.210 AH (825/826) or Dhu al-Hijja 209; a minority report (Siddiqi) places birth in Mecca 206 AH. Death 13 Rajab 279 AH (8/9 October 892) is consistently reported.",
+  "occupation_id": "diniy-ilm",
+  "discipline": "Hadith scholarship (muhaddith), fiqh",
+  "summary": {
+   "uz": "Hadis ilmining eng yirik namoyandalaridan biri. «Al-Jomi'» («Sunani Termiziy») — sunniy hadis to'plamlarining olti ishonchli kitobidan biri; hadislarni darajalash tizimini tartibga solgan.",
+   "en": "Compiler of al-Jami' (Sunan/Jami' al-Tirmidhi), one of the six canonical Sunni hadith collections (Kutub al-Sitta); systematised hadith grading in his collection (sahih, hasan, da'if, hasan sahih, hasan gharib) and recorded comparative fiqh positions and transmitter criticism alongside reports."
+  },
+  "achievements": [
+   "Compiler of al-Jami' (Sunan/Jami' al-Tirmidhi), one of the six canonical Sunni hadith collections (Kutub al-Sitta); systematised hadith grading in his collection (sahih, hasan, da'if, hasan sahih, hasan gharib) and recorded comparative fiqh positions and transmitter criticism alongside reports."
+  ],
+  "works": [
+   "al-Jami' al-Mukhtasar min al-Sunan (Jami'/Sunan al-Tirmidhi) — extant, many editions and manuscripts",
+   "al-Shama'il al-Muhammadiyya — extant",
+   "Kitab al-'Ilal al-Saghir (appended to the Jami') — extant",
+   "Kitab al-'Ilal al-Kabir — partially transmitted",
+   "Kitab al-Tarikh, Kitab al-Asma' wa'l-Kuna, Kitab al-Zuhd, Kitab al-Tafsir — lost, known by title"
+  ],
+  "teachers": [
+   "Muhammad ibn Isma'il al-Bukhari",
+   "Muslim ibn al-Hajjaj",
+   "Abu Dawud al-Sijistani",
+   "Qutayba ibn Sa'id",
+   "Ishaq ibn Rahwayh",
+   "Ali ibn Hujr",
+   "Mahmud ibn Ghaylan",
+   "Ahmad ibn Mani'"
+  ],
+  "students": [
+   "Abu'l-'Abbas Muhammad ibn Ahmad ibn Mahbub al-Mahbubi (transmitter of the Jami')",
+   "Abu Bakr Ahmad ibn Isma'il al-Samarqandi",
+   "Abu Hamid Ahmad ibn Abdallah al-Marwazi",
+   "Muhammad ibn al-Mundhir al-Harawi",
+   "Abu Ja'far Muhammad ibn Ahmad al-Nasafi"
+  ],
+  "legacy": "His Jami' remains a core text of Sunni hadith study worldwide; Uzbek translation by Mirzo Kenjabek published Tashkent (Sharq, 2010). Imam al-Tirmidhi International Scientific Research Centre opened in Termez in 2019; 1200th anniversary of his birth marked in Uzbekistan in 2024. Digitised/authorized texts: Jami' al-Tirmidhi and Shama'il widely available via sunnah.com and al-Maktaba al-Shamila (shamela.ws); manuscript copies held in Istanbul (Suleymaniye), Tashkent and other libraries — specific digitised shelfmarks still to be verified before linking.",
+  "memorial": "Abu Iso Termiziy Mausoleum (11th-12th c.), Sherobod district, Surxondaryo, built over his grave; restored 1990, 1996, 2000-2001, mosque and ayvans added 2016-2017.",
+  "tradition": null,
+  "association_type": "Tug'ilgan joyi ehtimoliy",
+  "association_note": "Stronger opinion in biographical sources: born in Bugh, a village six farsakhs from Tirmidh (identified locally with the Sherobod area), hence nisbas al-Bughi and al-Tirmidhi; grandfather had moved from Marw (Merv) to Tirmidh. Died and buried at Bugh. Exact modern location of Bugh is a local identification, not independently proven; do not pin precise coordinates.",
+  "sources": [
+   {
+    "title": "al-Tirmidhi — Encyclopaedia Britannica",
+    "url": "http://www.britannica.com/biography/al-Tirmidhi"
+   },
+   {
+    "title": "Muhammad ibn Isa at-Tirmidhi — Wikipedia (with primary-source references)",
+    "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_Isa_at-Tirmidhi"
+   },
+   {
+    "title": "Imom Termiziy hayoti va faoliyati (824-892) — Uzlib",
+    "url": "https://uzlib.org/biografiya/imom-termiziy"
+   },
+   {
+    "title": "أبو عيسى محمد الترمذي — Arabic Wikipedia",
+    "url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B9%D9%8A%D8%B3%D9%89_%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D8%B0%D9%8A"
+   },
+   {
+    "title": "Abu Iso Termiziy maqbarasi — Meros.uz (heritage register)",
+    "url": "https://meros.uz/object/abu-iso-termiziy-maqbarasi"
+   },
+   {
+    "title": "Imom Abu Iso at-Termiziy ziyoratgohi — UzA",
+    "url": "https://www.uza.uz/oz/posts/imom-abu-iso-at-termiziy-ziyoratgohidan-fotoreportaj_398684"
+   }
+  ]
+ },
+ {
+  "id": "al-hakim-al-tirmidhi",
+  "slug": "al-hakim-al-tirmidhi",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Hakim at-Termiziy (Abu Abdulloh Muhammad ibn Ali)",
+   "en": "Al-Hakim al-Tirmidhi (Abu Abdallah Muhammad ibn Ali)"
+  },
+  "aliases": [
+   "Hakim at-Termizi",
+   "al-Hakim at-Tirmidhi",
+   "Termiz-ota",
+   "Хаким ат-Термизи",
+   "Hakim Termiziy"
+  ],
+  "original_name": "أبو عبد الله محمد بن علي بن الحسن بن بشر الحكيم الترمذي",
+  "territory_id": null,
+  "birthplace_wording": "Born in Tirmidh (modern Termez area) into a hadith-scholar family; spent last years teaching/writing there and was buried there. His own autobiography Bad' sha'n Abi Abdallah is the main life source. Nisba here is corroborated by biographical tradition of birth, residence and burial, but exact birthplace within historical Tirmidh is not documented.",
+  "birth_year": null,
+  "death_year": null,
+  "birth_hijri": null,
+  "death_hijri": null,
+  "date_uncertainty": "Modern scholarship (Radtke): born c.205-215 AH / 820-830 CE, died c.295-300 AH / 907-913 CE, probably in Tirmidh. Older/local tradition gives 750-760 to 869 (255 AH) or death 320 AH/932 with a lifespan over 100 years; the 255 AH death is impossible since he records an event of Dhu al-Qa'da 269 AH/883 CE. Present ranges, never a single year.",
+  "occupation_id": "diniy-ilm",
+  "discipline": "Sufism, theology (kalam), hadith, fiqh",
+  "summary": {
+   "uz": "Tasavvufning ilk yirik nazariyotchilaridan. «Xatm ul-avliyo» asarida valiylik ta'limotini bayon qilgan; uning g'oyalari Ibn Arabiy va G'azzoliyga ta'sir ko'rsatgan.",
+   "en": "First Sufi author to present a broad synthesis of mystical experience, anthropology, cosmology and theology; formulated the doctrine of walaya (sainthood) and the 'seal of the saints' (khatm al-awliya), with a hierarchy of saints and 157 questions later answered by Ibn Arabi. Founder-figure of the Hakimiyya school."
+  },
+  "achievements": [
+   "First Sufi author to present a broad synthesis of mystical experience, anthropology, cosmology and theology; formulated the doctrine of walaya (sainthood) and the 'seal of the saints' (khatm al-awliya), with a hierarchy of saints and 157 questions later answered by Ibn Arabi. Founder-figure of the Hakimiyya school."
+  ],
+  "works": [
+   "Sirat al-awliya' (known as Khatm al-awliya') — extant",
+   "Nawadir al-usul fi ma'rifat akhbar al-Rasul — extant, 291 sections; manuscript copies incl. Tashkent",
+   "Bad' sha'n Abi Abdallah (autobiography) — unique damaged manuscript, Ankara University Ismail Saib I 1571, fols. 209b-218a",
+   "'Ilal al-shari'a / Ithbat al-'ilal — extant",
+   "al-Manhiyyat, Adab al-nafs, Riyadat al-nafs, al-Akyas wa'l-mughtarrin, al-Furuq wa-man' al-taraduf, al-Salat wa-maqasiduha, al-Hajj wa-asraruh, al-Amthal min al-Kitab wa'l-Sunna, 'Ilm al-awliya' — extant in editions/manuscripts",
+   "Some 80 works attributed (local tradition says 400, of which 57 survive — disputed figures); manuscripts in Paris, Cairo, Damascus, Alexandria, Istanbul, London and Tashkent collections"
+  ],
+  "teachers": [
+   "His father Ali ibn al-Hasan (hadith)",
+   "Ahmad ibn Khadrawayh of Balkh",
+   "Abu Turab al-Nakhshabi",
+   "Yahya ibn Mu'adh al-Razi"
+  ],
+  "students": [
+   "Abu Bakr al-Warraq (association disputed in early sources)",
+   "Abu Ali al-Juzjani",
+   "Abu Muhammad Yahya ibn Mansur al-Qadi",
+   "Abu Ali al-Hasan ibn Ali al-Jurjani"
+  ],
+  "legacy": "Doctrine of sainthood foundational for later Sufism; Ibn Arabi engaged his 157 questions in al-Jawab al-mustaqim and al-Futuhat al-Makkiyya; al-Ghazali drew on al-Akyas wa'l-mughtarrin. Modern academic anchor: Bernd Radtke & John O'Kane, The Concept of Sainthood in Early Islamic Mysticism (1996), annotated translation of Khatm al-awliya' and the autobiography; Radtke, 'Some Recent Research on al-Hakim al-Tirmidhi', Der Islam 83/1 (2006) 39-89; Genevieve Gobillot, 'al-Hakim al-Tirmidhi', Encyclopaedia of Islam Three (Brill, paywalled). Arabic texts digitised via al-Maktaba al-Shamila / turath.io.",
+  "memorial": "Al-Hakim at-Termiziy architectural complex (9th-15th c.) at Old Termez on the Amu Darya bank: mausoleum, mosque, khanqah; still a pilgrimage site, known locally as Termiz-ota.",
+  "tradition": null,
+  "association_type": "Tug'ilgan joyi ehtimoliy",
+  "association_note": "Born in Tirmidh (modern Termez area) into a hadith-scholar family; spent last years teaching/writing there and was buried there. His own autobiography Bad' sha'n Abi Abdallah is the main life source. Nisba here is corroborated by biographical tradition of birth, residence and burial, but exact birthplace within historical Tirmidh is not documented.",
+  "sources": [
+   {
+    "title": "Al-Hakim al-Tirmidhi — Wikipedia (Radtke-based chronology)",
+    "url": "https://en.wikipedia.org/wiki/Al-Hakim_al-Tirmidhi"
+   },
+   {
+    "title": "Al-Hakim al-Tirmidhi biography (c.820-910) — Shaxs.uz",
+    "url": "https://shaxs.uz/en/persons/hakim-at-termiziy"
+   },
+   {
+    "title": "Hakim at-Termiziy maqbarasi — Uzbekistan Travel (official tourism)",
+    "url": "https://uzbekistan.travel/uz/o/hakim-at-termiziy-maqbarasi/"
+   },
+   {
+    "title": "Al-Hakim at-Termiziy ziyoratgohi — UzA",
+    "url": "https://uza.uz/oz/posts/al-hakim-at-termiziy-ziyoratgohi_309659"
+   },
+   {
+    "title": "الحكيم الترمذي — Arabic Wikipedia",
+    "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D9%83%D9%8A%D9%85_%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D8%B0%D9%8A"
+   },
+   {
+    "title": "Mausoleum of Hakim at-Termizi — TRIDM guide",
+    "url": "https://tridm.uz/en/guides/unified-texts/?r=surxondaryo&o=01"
+   }
+  ]
+ },
+ {
+  "id": "abu-bakr-al-warraq",
+  "slug": "abu-bakr-al-warraq",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Abu Bakr Varroq at-Termiziy",
+   "en": "Abu Bakr al-Warraq al-Tirmidhi"
+  },
+  "aliases": [
+   "Abu Bakr Varroq Termiziy",
+   "Muhammad ibn Umar al-Hakim al-Tirmidhi al-Balkhi"
+  ],
+  "original_name": "أبو بكر محمد بن عمر الحكيم الوراق الترمذي",
+  "territory_id": null,
+  "birthplace_wording": "Encyclopaedia Iranica: born in Termez, lived and worked in Balkh. Maternal uncle of Imam Abu Isa al-Tirmidhi per biographical tradition.",
+  "birth_year": null,
+  "death_year": 893,
+  "birth_hijri": null,
+  "death_hijri": 280,
+  "date_uncertainty": "Encyclopaedia Iranica: d.280/893. Some later/local sources give 240/854 or 294/907; birth year unknown.",
+  "occupation_id": "diniy-ilm",
+  "discipline": "Sufism, spiritual education",
+  "summary": {
+   "uz": "Termizda tug'ilgan tasavvuf ustozi va murabbiy; shogird tarbiyasi haqidagi ta'limoti keyingi tasavvuf maktablariga asos bo'lgan.",
+   "en": "Outstanding educator and spiritual guide; his teaching on discipline of novices (riyada, adab, mu'amala, zuhd) anticipated later Sufi discipleship discipline. Teacher of Abu'l-Qasim Ishaq ibn Muhammad al-Hakim al-Samarqandi."
+  },
+  "achievements": [
+   "Outstanding educator and spiritual guide; his teaching on discipline of novices (riyada, adab, mu'amala, zuhd) anticipated later Sufi discipleship discipline. Teacher of Abu'l-Qasim Ishaq ibn Muhammad al-Hakim al-Samarqandi."
+  ],
+  "works": [
+   "Kitab al-'alim wa'l-muta'allim — only work to reach us (ed. Kawthari, Cairo 1949)",
+   "Works on riyada, mu'amala, adab and zuhd — not extant"
+  ],
+  "teachers": [
+   "Ahmad ibn Khadrawayh of Balkh",
+   "Muhammad ibn Sa'd ibn Ibrahim al-Zahid",
+   "Muhammad ibn Umar Khushnam al-Balkhi"
+  ],
+  "students": [
+   "Abu'l-Qasim Ishaq ibn Muhammad al-Hakim al-Samarqandi"
+  ],
+  "legacy": "Link between Termez and Balkh Sufi circles; later sources (Hujwiri) make him a disciple of al-Hakim al-Tirmidhi, but oldest sources do not — keep relationship flagged as disputed.",
+  "memorial": null,
+  "tradition": null,
+  "association_type": "Tug'ilgan joyi tasdiqlangan",
+  "association_note": "Encyclopaedia Iranica: born in Termez, lived and worked in Balkh. Maternal uncle of Imam Abu Isa al-Tirmidhi per biographical tradition.",
+  "sources": [
+   {
+    "title": "Abu Bakr al-Warraq — Encyclopaedia Iranica",
+    "url": "https://www.iranicaonline.org/articles/abu-bakr-al-warraq-mohammad-b/"
+   },
+   {
+    "title": "Abu Bakr al-Warraq — Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abu_Bakr_al-Warraq"
+   }
+  ]
+ },
+ {
+  "id": "munjik-tirmidhi",
+  "slug": "munjik-tirmidhi",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Munjik Termiziy (Abulhasan Ali ibn Muhammad)",
+   "en": "Munjik Tirmidhi (Abu'l-Hasan Ali ibn Muhammad)"
+  },
+  "aliases": [
+   "Munjik Termizi",
+   "Abu'l-Hasan Munjik al-Tirmidhi"
+  ],
+  "original_name": "منجیک ترمذی",
+  "territory_id": null,
+  "birthplace_wording": "Native of Tirmidh; served as panegyrist of the Muhtajid dynasty of Chaghaniyan (Surxon valley north of Termez), later Balkh. Birthplace rests on nisba plus tazkira tradition.",
+  "birth_year": null,
+  "death_year": null,
+  "birth_hijri": null,
+  "death_hijri": null,
+  "date_uncertainty": "Flourished second half of 10th century (4th c. AH). Hypotheses: born c.940, died 988/991 or 1001 — none from a contemporary source; show as fl. 10th century only.",
+  "occupation_id": "adabiyot",
+  "discipline": "Persian poetry (panegyric and satire), music",
+  "summary": {
+   "uz": "X asrning eng mohir forsiyzabon shoirlaridan, hajviy she'rlari bilan mashhur; Chag'oniyon saroyida ijod qilgan.",
+   "en": "Among the most skilled Persian poets of the 10th century, famed for satirical verse; contemporary of Daqiqi and Farrukhi at the Chaghaniyan court."
+  },
+  "achievements": [
+   "Among the most skilled Persian poets of the 10th century, famed for satirical verse; contemporary of Daqiqi and Farrukhi at the Chaghaniyan court."
+  ],
+  "works": [
+   "Divan — lost; c.410-517 verses recovered from anthologies and biographical dictionaries (modern edition: Ehsan Shavarebi, Brill 2019)"
+  ],
+  "teachers": [],
+  "students": [],
+  "legacy": "Nasir Khusraw's Safar-nama attests his divan was extant in the 11th century; recovered verses are a source for Chaghaniyan court culture.",
+  "memorial": null,
+  "tradition": null,
+  "association_type": "Tug'ilgan joyi ehtimoliy",
+  "association_note": "Native of Tirmidh; served as panegyrist of the Muhtajid dynasty of Chaghaniyan (Surxon valley north of Termez), later Balkh. Birthplace rests on nisba plus tazkira tradition.",
+  "sources": [
+   {
+    "title": "Munjik Tirmidhi — Wikipedia (citing Shavarebi 2021)",
+    "url": "https://en.wikipedia.org/wiki/Munjik_Tirmidhi"
+   },
+   {
+    "title": "Diwan-i Munjik Tirmidhi — Durham University catalogue (Brill edition)",
+    "url": "https://discover.durham.ac.uk/discovery/fulldisplay?vid=44DUR_INST:VU1&tab=LibraryCatalog&docid=alma991010341294807366&lang=en&context=L&adaptor=Local%20Search%20Engine&query=isbn,contains,0252017552&offset=0"
+   },
+   {
+    "title": "The significance of Munjik Termizi heritage — Oriental Renaissance journal",
+    "url": "https://oriens.uz/media/journalarticles/1_Sarvar_Saidov_5-8.pdf"
+   }
+  ]
+ },
+ {
+  "id": "daqiqi",
+  "slug": "daqiqi",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Abu Mansur Daqiqiy",
+   "en": "Abu Mansur Daqiqi"
+  },
+  "aliases": [
+   "Daqiqi Balkhi",
+   "Abu Mansur Muhammad ibn Ahmad Daqiqi"
+  ],
+  "original_name": "ابومنصور دقیقی",
+  "territory_id": null,
+  "birthplace_wording": "Began his poetic career at the Muhtajid court of Chaghaniyan in the Surxon valley, praising Amir Fakhr al-Dawla Ahmad ibn Muhammad, before invitation to the Samanid court. Included as historically associated, never as a native.",
+  "birth_year": null,
+  "death_year": 976,
+  "birth_hijri": null,
+  "death_hijri": 366,
+  "date_uncertainty": "Born after 320 AH/932 (early 930s inferred); killed c.366/976-977. Birthplace disputed: Tus (Iranica, following Awfi), Balkh, Bukhara, Samarkand and Marv all claimed — NOT established as Surxon-born.",
+  "occupation_id": "adabiyot",
+  "discipline": "Persian epic and lyric poetry",
+  "summary": {
+   "uz": "Forsiyzabon shoir; she'riy «Shohnoma»ni boshlagan, uning ming bayti Firdavsiy tomonidan asarga kiritilgan. Chag'oniyon saroyida faoliyat yuritgan.",
+   "en": "Began the versified Shahnama; his c.1,000 verses on Goshtasp were incorporated verbatim by Ferdowsi with attribution."
+  },
+  "achievements": [
+   "Began the versified Shahnama; his c.1,000 verses on Goshtasp were incorporated verbatim by Ferdowsi with attribution."
+  ],
+  "works": [
+   "Gushtasp-nama (section of the Shahnama) — preserved within Ferdowsi's Shahnama",
+   "Lyric divan fragments"
+  ],
+  "teachers": [],
+  "students": [],
+  "legacy": "Direct precursor of Ferdowsi; his Chaghaniyan years show the Surxon valley court as a launchpad of Persian epic.",
+  "memorial": null,
+  "tradition": null,
+  "association_type": "Yashagan / faoliyat yuritgan",
+  "association_note": "Began his poetic career at the Muhtajid court of Chaghaniyan in the Surxon valley, praising Amir Fakhr al-Dawla Ahmad ibn Muhammad, before invitation to the Samanid court. Included as historically associated, never as a native.",
+  "sources": [
+   {
+    "title": "Abu-Mansur Daqiqi — Wikipedia (citing Encyclopaedia Iranica, Khaleghi-Motlagh 1993)",
+    "url": "https://en.wikipedia.org/wiki/Abu-Mansur_Daqiqi"
+   }
+  ]
+ },
+ {
+  "id": "farrukhi-sistani",
+  "slug": "farrukhi-sistani",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Farruxiy Sistoniy (Abulhasan Ali ibn Julugʻ)",
+   "en": "Farrukhi Sistani (Abu'l-Hasan Ali ibn Julugh)"
+  },
+  "aliases": [
+   "Farrokhi Sistani",
+   "Farruhi"
+  ],
+  "original_name": "ابوالحسن علی بن جولوغ فرخی سیستانی",
+  "territory_id": null,
+  "birthplace_wording": "Born in Sistan; found his first major patron in Abu'l-Muzaffar Fakhr al-Dawla Ahmad ibn Muhammad, Muhtajid ruler of Chaghaniyan (Surxon valley), in 1016, before moving to Ghazna c.1017. Associated, not a native.",
+  "birth_year": null,
+  "death_year": null,
+  "birth_hijri": null,
+  "death_hijri": null,
+  "date_uncertainty": "Born c.1000 in Sistan; died during reign of Mas'ud I (1030-1041), often given 429/1037-38 from a late source. Chaghaniyan service c.406/1016.",
+  "occupation_id": "adabiyot",
+  "discipline": "Persian court poetry",
+  "summary": {
+   "uz": "Fors adabiyoti tarixidagi eng muvaffaqiyatli saroy shoirlaridan. Chag'oniyonda yozilgan ikki qasidasi unga shuhrat keltirgan.",
+   "en": "One of the most successful court poets in Persian literary history; panegyrist of Mahmud and Mas'ud I of Ghazna. His two Chaghaniyan qasidas (caravan poem; branding of the colts) won him lasting fame (Nizami Arudi, Chahar maqala)."
+  },
+  "achievements": [
+   "One of the most successful court poets in Persian literary history; panegyrist of Mahmud and Mas'ud I of Ghazna. His two Chaghaniyan qasidas (caravan poem; branding of the colts) won him lasting fame (Nizami Arudi, Chahar maqala)."
+  ],
+  "works": [
+   "Divan — c.9,000 surviving lines, 214 qasidas in present form"
+  ],
+  "teachers": [],
+  "students": [],
+  "legacy": "Model of the classical qasida; Adib Sabir of Termez was later likened to him.",
+  "memorial": null,
+  "tradition": null,
+  "association_type": "Yashagan / faoliyat yuritgan",
+  "association_note": "Born in Sistan; found his first major patron in Abu'l-Muzaffar Fakhr al-Dawla Ahmad ibn Muhammad, Muhtajid ruler of Chaghaniyan (Surxon valley), in 1016, before moving to Ghazna c.1017. Associated, not a native.",
+  "sources": [
+   {
+    "title": "Farrokhi Sistani — Encyclopaedia Iranica (de Bruijn)",
+    "url": "https://www.iranicaonline.org/articles/farroki-sistani/?generate_pdf=1"
+   }
+  ]
+ },
+ {
+  "id": "adib-sabir-tirmidhi",
+  "slug": "adib-sabir-tirmidhi",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Adib Sobir Termiziy (Shihobiddin Sobir ibn Ismoil)",
+   "en": "Adib Sabir Tirmidhi (Shihab al-Din Sabir ibn Isma'il)"
+  },
+  "aliases": [
+   "Adib Sabir",
+   "Adib-i Sabir-i Tirmidhi",
+   "Adib Sobir"
+  ],
+  "original_name": "شهاب‌الدین شرف‌الادبا صابر ترمذی",
+  "territory_id": null,
+  "birthplace_wording": "Iranica: began his career in his home town (Termez, per his nisba Termedhi) before long periods in Marv, Balkh and Khwarazm. Some sources say Bukhara or Tirmidh origin — keep as probable native, note conflict.",
+  "birth_year": null,
+  "death_year": null,
+  "birth_hijri": null,
+  "death_hijri": null,
+  "date_uncertainty": "First half of 6th/12th century. Local literature gives 1078-1147 (471-542 AH); Encyclopaedia Iranica: drowned in the Oxus after 538/1143-44 and before 542/1147-48; tazkira date 546/1151-52 is incorrect. Birth year not securely documented.",
+  "occupation_id": "adabiyot",
+  "discipline": "Persian poetry, court service and diplomacy",
+  "summary": {
+   "uz": "Shoir va diplomat; Sulton Sanjar va Xorazmshoh Otsiz saroylarida xizmat qilgan.",
+   "en": "Panegyrist of Seljuk Sultan Sanjar and of Khwarazmshah Atsiz; entrusted with official missions. His warning to Sanjar about Atsiz's assassins (letter hidden in an old woman's sock) led to his execution by drowning. Poetry noted for clarity, simplicity and delicate ghazals, standing comparable to Farrukhi's in his day."
+  },
+  "achievements": [
+   "Panegyrist of Seljuk Sultan Sanjar and of Khwarazmshah Atsiz; entrusted with official missions. His warning to Sanjar about Atsiz's assassins (letter hidden in an old woman's sock) led to his execution by drowning. Poetry noted for clarity, simplicity and delicate ghazals, standing comparable to Farrukhi's in his day."
+  ],
+  "works": [
+   "Divan — c.3,200 couplets (qasidas, ghazals, quatrains, tarkib-bands); printed Tehran 1955 (Qawim) and 1964 (Nasih); manuscript IO Islamic 132, British Library (copied 713-714 AH/1314-15)"
+  ],
+  "teachers": [],
+  "students": [],
+  "legacy": "Leading figure of the Termez literary school; praised the Termez observatory of Majd al-Din Ali ibn Ja'far in verse — a contemporary witness to it.",
+  "memorial": null,
+  "tradition": null,
+  "association_type": "Tug'ilgan joyi ehtimoliy",
+  "association_note": "Iranica: began his career in his home town (Termez, per his nisba Termedhi) before long periods in Marv, Balkh and Khwarazm. Some sources say Bukhara or Tirmidh origin — keep as probable native, note conflict.",
+  "sources": [
+   {
+    "title": "Adib Saber — Encyclopaedia Iranica (Safa)",
+    "url": "https://www.iranicaonline.org/articles/adib-saber-saraf-al-odaba-sehab-al-din-b/"
+   },
+   {
+    "title": "Diwan-i Adib Sabir manuscript — British Library catalogue",
+    "url": "https://searcharchives.bl.uk/catalog/040-002559802"
+   },
+   {
+    "title": "Astronomy in Termez in the Islamic period — Oriental Renaissance",
+    "url": "https://oriens.uz/media/journalarticles/106_Jorabek_Chutmatov_697-707.pdf"
+   }
+  ]
+ },
+ {
+  "id": "majd-al-din-ali-ibn-jafar",
+  "slug": "majd-al-din-ali-ibn-jafar",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Majdiddin Abulqosim Ali ibn Ja'far al-Musaviy",
+   "en": "Majd al-Din Abu'l-Qasim Ali ibn Ja'far al-Musavi"
+  },
+  "aliases": [
+   "Majididdin Ali ibn Ja'far",
+   "Majd al-Din Ali ibn Jafar Musavi"
+  ],
+  "original_name": null,
+  "territory_id": null,
+  "birthplace_wording": "Governor/naqib of Termez from the hereditary Sayyid house settled there since the 9th century; birthplace in Termez is plausible from family seat but not separately documented — classify as residence/professional activity, not confirmed native.",
+  "birth_year": null,
+  "death_year": 1150,
+  "birth_hijri": null,
+  "death_hijri": 545,
+  "date_uncertainty": "Seventh naqib (head) of the Sayyids of Termez, first half of 12th century; died 545/1150 per local research. Birth year unknown.",
+  "occupation_id": "fan",
+  "discipline": "Statesmanship, patronage of science (astronomy)",
+  "summary": {
+   "uz": "Termizda rasadxona qurdirgan (1135–1146) va shaharni ilm markaziga aylantirgan davlat arbobi, ilm homiysi.",
+   "en": "Built an observatory in Termez (construction c.530-541/1135-1146), attracted scholars, and made Termez a centre of learning; al-Shahrastani dedicated Kitab al-Milal wa'l-Nihal (written 521/1127) to a naqib of Termez; Adib Sabir praised him and the observatory."
+  },
+  "achievements": [
+   "Built an observatory in Termez (construction c.530-541/1135-1146), attracted scholars, and made Termez a centre of learning; al-Shahrastani dedicated Kitab al-Milal wa'l-Nihal (written 521/1127) to a naqib of Termez; Adib Sabir praised him and the observatory."
+  ],
+  "works": [],
+  "teachers": [],
+  "students": [],
+  "legacy": "Termez observatory is the peak of the Surxon astronomical school in local historiography; family necropolis is the Sultan Saodat complex.",
+  "memorial": "Sultan Saodat mausoleum complex (10th-17th c.), Termez — necropolis of the Termez Sayyids.",
+  "tradition": null,
+  "association_type": "Yashagan / faoliyat yuritgan",
+  "association_note": "Governor/naqib of Termez from the hereditary Sayyid house settled there since the 9th century; birthplace in Termez is plausible from family seat but not separately documented — classify as residence/professional activity, not confirmed native.",
+  "sources": [
+   {
+    "title": "Astronomy in Termez in the Islamic period — Oriental Renaissance (Chutmatov 2021)",
+    "url": "https://oriens.uz/en/journal/article/chutmatov-j-r-2021-astronomy-in-termez-in-the-islamic-period-oriental-renaissance-innovative-educational-natural-and-social-sciences-19-697707/"
+   },
+   {
+    "title": "Mausoleum of Sultan Sadat — Eurasian Journal of Academic Research (2022)",
+    "url": "https://zenodo.org/records/7266539/files/EJAR11225.pdf?download=1"
+   },
+   {
+    "title": "The Sayyids of Termez: family history of Burhan al-Din Muhaqqiq Termezi — symposium proceedings",
+    "url": "https://isamveri.org/pdfdrg/G01112/2021/2021_MIRZAEVD.pdf"
+   }
+  ]
+ },
+ {
+  "id": "ala-al-mulk-tirmidhi",
+  "slug": "ala-al-mulk-tirmidhi",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Xudovandzoda Alo ul-Mulk at-Termiziy",
+   "en": "Khudawandzada Ala al-Mulk al-Tirmidhi"
+  },
+  "aliases": [
+   "Ala al-Mulk Tirmidhi",
+   "Alo ul-Mulk",
+   "Sayyid Ala al-Mulk"
+  ],
+  "original_name": null,
+  "territory_id": null,
+  "birthplace_wording": "A Husaynid sayyid of Tirmidh summoned from Tirmidh by Khwarazmshah Ala al-Din Muhammad; family seat Termez, exact birthplace undocumented.",
+  "birth_year": null,
+  "death_year": null,
+  "birth_hijri": null,
+  "death_hijri": null,
+  "date_uncertainty": "Flourished early 13th century; proclaimed rival caliph in 614/1217. Birth and death years not securely documented in sources consulted.",
+  "occupation_id": "davlat",
+  "discipline": "Statesmanship, religious leadership",
+  "summary": {
+   "uz": "Termizlik sayyid; 1217-yilda Xorazmshoh uni Abbosiy xalifa o'rniga «qonuniy xalifa» deb e'lon qilgan.",
+   "en": "Named by the Khwarazmshah as 'lawful caliph' in place of the Abbasid al-Nasir (khutba read in his name) during the 1217 march on Baghdad — a Termez sayyid placed at the centre of a bid to remake the caliphate."
+  },
+  "achievements": [
+   "Named by the Khwarazmshah as 'lawful caliph' in place of the Abbasid al-Nasir (khutba read in his name) during the 1217 march on Baghdad — a Termez sayyid placed at the centre of a bid to remake the caliphate."
+  ],
+  "works": [],
+  "teachers": [],
+  "students": [],
+  "legacy": "Episode recorded by Juvayni and modern historians of the Khwarazmshah state (Bunyatov); high-water mark of the Termez Sayyids' political standing.",
+  "memorial": "Sultan Saodat complex, Termez (family necropolis).",
+  "tradition": null,
+  "association_type": "Tarixiy bog'liqlik",
+  "association_note": "A Husaynid sayyid of Tirmidh summoned from Tirmidh by Khwarazmshah Ala al-Din Muhammad; family seat Termez, exact birthplace undocumented.",
+  "sources": [
+   {
+    "title": "Muhammad II of Khwarazm — Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Muhammad_II_of_Khwarazm"
+   },
+   {
+    "title": "Anushteginid foreign policy and ideological war with the Abbasid Caliphate — journal article",
+    "url": "https://grnjournal.us/index.php/STEM/article/download/9594/9300/18256"
+   }
+  ]
+ },
+ {
+  "id": "burhan-al-din-muhaqqiq-tirmidhi",
+  "slug": "burhan-al-din-muhaqqiq-tirmidhi",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Sayyid Burhoniddin Muhaqqiq Termiziy",
+   "en": "Sayyid Burhan al-Din Muhaqqiq Tirmidhi"
+  },
+  "aliases": [
+   "Burhaneddin Muhakkik Tirmidhi",
+   "Sayyid-i Sirdan",
+   "Burhoniddin Termiziy"
+  ],
+  "original_name": "سید برهان‌الدین محقق ترمذی",
+  "territory_id": null,
+  "birthplace_wording": "Born in Termez, son of Sayyid Hasan Tirmidhi, of the Termez Sayyid house; educated in Termez, returned there 616/1219 after Balkh years, left for Konya 629/1232.",
+  "birth_year": 1166,
+  "death_year": null,
+  "birth_hijri": 561,
+  "death_hijri": null,
+  "date_uncertainty": "Born in Termez 561/1165-66 or 565/1169 (sources differ); died in Kayseri 638/1240, 639/1241 or 642/1244 — all three reported. Note: some local articles erroneously give 1275-1342; do not use.",
+  "occupation_id": "diniy-ilm",
+  "discipline": "Sufism, spiritual education",
+  "summary": {
+   "uz": "Termizda tug'ilgan tasavvuf ustozi, Jaloliddin Rumiyning birinchi murabbiyi va piri.",
+   "en": "Disciple of Baha al-Din Walad and first spiritual master (lala/atabeg, then sheikh for nine years) of Jalal al-Din Rumi; sent Rumi to Aleppo and Damascus for study. Author of Ma'arif, showing command of tafsir, hadith, Arabic and kalam."
+  },
+  "achievements": [
+   "Disciple of Baha al-Din Walad and first spiritual master (lala/atabeg, then sheikh for nine years) of Jalal al-Din Rumi; sent Rumi to Aleppo and Damascus for study. Author of Ma'arif, showing command of tafsir, hadith, Arabic and kalam."
+  ],
+  "works": [
+   "Ma'arif — extant, edited and studied"
+  ],
+  "teachers": [
+   "Baha al-Din Walad (father of Rumi)",
+   "Sayyid Hasan Tirmidhi (father)"
+  ],
+  "students": [
+   "Jalal al-Din Rumi"
+  ],
+  "legacy": "Formative influence on Rumi before Shams Tabrizi; revered in Mevlevi tradition; tomb in Kayseri is a pilgrimage site.",
+  "memorial": "Tomb in Kayseri, Türkiye; family necropolis Sultan Saodat, Termez.",
+  "tradition": null,
+  "association_type": "Tug'ilgan joyi tasdiqlangan",
+  "association_note": "Born in Termez, son of Sayyid Hasan Tirmidhi, of the Termez Sayyid house; educated in Termez, returned there 616/1219 after Balkh years, left for Konya 629/1232.",
+  "sources": [
+   {
+    "title": "Mawlana's teacher Burhaneddin Muhakkik Tirmidhi — Sarkiyat Mecmuasi 41 (2022), DOI 10.26650/jos.1138485",
+    "url": "https://cdn.istanbul.edu.tr/file/JTA6CLJ8T5/6254E156343A4E4C8F53EBCB9C039CAC"
+   },
+   {
+    "title": "The Sayyids of Termez — symposium proceedings",
+    "url": "https://isamveri.org/pdfdrg/G01112/2021/2021_MIRZAEVD.pdf"
+   }
+  ]
+ },
+ {
+  "id": "sayyid-baraka",
+  "slug": "sayyid-baraka",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Mir Said Baraka",
+   "en": "Sayyid Baraka (Mir Sayyid Baraka)"
+  },
+  "aliases": [
+   "Said Baraka",
+   "Sayyid Barakah",
+   "Mir Said Baraka"
+  ],
+  "original_name": null,
+  "territory_id": null,
+  "birthplace_wording": "Holy man of Tirmidh in local tradition ('from old Termez'); Barthold describes him as an emigrant from Mecca claiming descent from Muhammad. Birthplace not established — association with Termez, not confirmed native.",
+  "birth_year": 1343,
+  "death_year": 1403,
+  "birth_hijri": null,
+  "death_hijri": null,
+  "date_uncertainty": "Dates 1343-1403 commonly assigned; contemporary detail on birth/early life is limited, death sometimes 1403-1404.",
+  "occupation_id": "diniy-ilm",
+  "discipline": "Religious leadership, counsel to Timur",
+  "summary": {
+   "uz": "Amir Temurning ma'naviy ustozi va maslahatchisi; u bilan taxminan 1370-yilda uchrashgan.",
+   "en": "Spiritual teacher and adviser of Amir Timur from their meeting c.1370 at the Iron Gate; presented Timur the drum and banner as symbols of power, accompanied campaigns, blessed him before the Tokhtamysh battle (1391)."
+  },
+  "achievements": [
+   "Spiritual teacher and adviser of Amir Timur from their meeting c.1370 at the Iron Gate; presented Timur the drum and banner as symbols of power, accompanied campaigns, blessed him before the Tokhtamysh battle (1391)."
+  ],
+  "works": [],
+  "teachers": [],
+  "students": [
+   "Amir Timur (spiritual counsel)"
+  ],
+  "legacy": "Buried at the head of Timur in the Gur-e Amir mausoleum, Samarkand — an exceptional honour reflecting his standing.",
+  "memorial": "Tomb within Gur-e Amir, Samarkand.",
+  "tradition": null,
+  "association_type": "Tarixiy bog'liqlik",
+  "association_note": "Holy man of Tirmidh in local tradition ('from old Termez'); Barthold describes him as an emigrant from Mecca claiming descent from Muhammad. Birthplace not established — association with Termez, not confirmed native.",
+  "sources": [
+   {
+    "title": "Sayyid Baraka — Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sayyid_Baraka"
+   },
+   {
+    "title": "Gur-e Amir — Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gur-e_Amir"
+   }
+  ]
+ },
+ {
+  "id": "mir-sayyid-ali",
+  "slug": "mir-sayyid-ali",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Mir Sayyid Ali",
+   "en": "Mir Sayyid Ali"
+  },
+  "aliases": [
+   "Mir Saeed Ali",
+   "Mir Sayyid Ali of Tabriz"
+  ],
+  "original_name": "میرسید علی",
+  "territory_id": null,
+  "birthplace_wording": "Father Mir Musavvir was a painter from Termez who worked in Badakhshan and Tabriz; son's own birthplace is contested. Present both accounts; classify as associated/probable, not confirmed native.",
+  "birth_year": null,
+  "death_year": 1572,
+  "birth_hijri": null,
+  "death_hijri": null,
+  "date_uncertainty": "Born probably 1510s (Britannica: second quarter of 16th c.); death 1572 per reference works. Birthplace disputed: Tabriz (Britannica/Wikipedia) vs Termez (Uzbek art historiography citing Sadiqi Kitabdar's contemporary notice calling him 'a gentleman born in Termez').",
+  "occupation_id": "sanat",
+  "discipline": "Miniature painting",
+  "summary": {
+   "uz": "Musavvir; Humoyun va Akbar saroyida Mo'g'ul miniatyura maktabining asoschilaridan, «Hamzanoma» tasvirlariga rahbarlik qilgan.",
+   "en": "Co-founder, with Abd al-Samad, of Mughal painting under Humayun and Akbar; headed the imperial kitabkhana and directed the Hamzanama illustration project (c.1,400 large paintings); taught drawing to the young Akbar; titled Nadir al-Mulk ('Wonder of the Realm')."
+  },
+  "achievements": [
+   "Co-founder, with Abd al-Samad, of Mughal painting under Humayun and Akbar; headed the imperial kitabkhana and directed the Hamzanama illustration project (c.1,400 large paintings); taught drawing to the young Akbar; titled Nadir al-Mulk ('Wonder of the Realm')."
+  ],
+  "works": [
+   "Miniatures in Shah Tahmasp's Shahnama (attributed)",
+   "Direction of the Hamzanama paintings",
+   "Young Scribe (1555-56, signed)"
+  ],
+  "teachers": [
+   "Mir Musavvir (father)"
+  ],
+  "students": [
+   "Akbar (drawing instruction, with Abd al-Samad)"
+  ],
+  "legacy": "Bridge from Persian to Mughal miniature; works in major museum collections (Met, LACMA and others).",
+  "memorial": null,
+  "tradition": null,
+  "association_type": "Tarixiy bog'liqlik",
+  "association_note": "Father Mir Musavvir was a painter from Termez who worked in Badakhshan and Tabriz; son's own birthplace is contested. Present both accounts; classify as associated/probable, not confirmed native.",
+  "sources": [
+   {
+    "title": "Mir Sayyid Ali — Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Mir-Sayyid-Ali"
+   },
+   {
+    "title": "The art of Termez painters Mir Musavvir and Mir Saeed Ali — San'at magazine archive",
+    "url": "https://sanat.orexca.com/2009/2009-3/nodir_normatov-10/"
+   }
+  ]
+ },
+ {
+  "id": "khoja-samandar-tirmidhi",
+  "slug": "khoja-samandar-tirmidhi",
+  "collection": "historical",
+  "status": "approved",
+  "name": {
+   "uz": "Xoja Samandar Termiziy",
+   "en": "Khoja Samandar Tirmidhi"
+  },
+  "aliases": [
+   "Khoja Samandar Termizi",
+   "Sayyid Amir Abdullah Khoja Samandar Tirmidhi"
+  ],
+  "original_name": null,
+  "territory_id": null,
+  "birthplace_wording": "Born into a sayyid family near Termez per local/institutional sources; shrine in Koptokay village, Qumqo'rg'on district, where descendants still live. Birthplace evidence is local tradition — mark probable.",
+  "birth_year": null,
+  "death_year": null,
+  "birth_hijri": null,
+  "death_hijri": null,
+  "date_uncertainty": "17th-18th century (Ashtarkhanid period); active under Abdulaziz Khan (1645-1681) and Subhanquli Khan (1681-1702); said to have lived almost a hundred years. Exact years undocumented in sources consulted.",
+  "occupation_id": "davlat",
+  "discipline": "Statecraft, history, diplomacy, poetry, Sufism",
+  "summary": {
+   "uz": "Davlat arbobi, diplomat va tarixchi; «Dastur ul-muluk» — boshqaruv haqidagi risola muallifi.",
+   "en": "Author of Dastur al-Muluk ('Manual for Kings'), a didactic treatise on governance and chronicle of the Ashtarkhanid era; served as diplomat (missions to Samarkand, Balkh, India) and military figure."
+  },
+  "achievements": [
+   "Author of Dastur al-Muluk ('Manual for Kings'), a didactic treatise on governance and chronicle of the Ashtarkhanid era; served as diplomat (missions to Samarkand, Balkh, India) and military figure."
+  ],
+  "works": [
+   "Dastur al-Muluk (Dastur ul-Muluk) — extant, studied in Uzbek scholarship"
+  ],
+  "teachers": [],
+  "students": [],
+  "legacy": "Dastur al-Muluk is a key source for 17th-century Bukhara Khanate political thought; his shrine is a local pilgrimage site in Qumqo'rg'on.",
+  "memorial": "Khoja Samandar shrine/mausoleum, Koptokay village, Qumqo'rg'on district (17th-18th c. architecture).",
+  "tradition": null,
+  "association_type": "Tug'ilgan joyi ehtimoliy",
+  "association_note": "Born into a sayyid family near Termez per local/institutional sources; shrine in Koptokay village, Qumqo'rg'on district, where descendants still live. Birthplace evidence is local tradition — mark probable.",
+  "sources": [
+   {
+    "title": "Khoja Samandar Termizi — Termizi.uz",
+    "url": "https://termizi.uz/en/8455/"
+   },
+   {
+    "title": "Complex analysis of historical persons and sites in Surkhandarya — journal article (2021)",
+    "url": "http://revistageintec.net/old/wp-content/uploads/2022/02/2060.pdf"
+   }
+  ]
+ }
+]

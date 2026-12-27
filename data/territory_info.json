@@ -1,0 +1,1012 @@
+{
+ "angor": {
+  "socio": {
+   "population": {
+    "value": 149500.0,
+    "year": 2026
+   },
+   "births_rate": {
+    "value": 26.0,
+    "year": 2025
+   },
+   "unemployment": {
+    "value": 5.4,
+    "year": 2025
+   },
+   "wage": {
+    "value": 3143492.0,
+    "year": 2025
+   },
+   "water_share": {
+    "value": 47.8,
+    "year": 2025
+   },
+   "doctors_rate": {
+    "value": 15.4,
+    "year": 2025
+   },
+   "enterprises_rate": {
+    "value": 8.6,
+    "year": 2026
+   },
+   "retail_pc": {
+    "value": 8900400.0,
+    "year": 2025
+   }
+  },
+  "eco": {
+   "pm25": {
+    "value": 34.93,
+    "year": 2024,
+    "unit": "µg/m³"
+   },
+   "vegetation_fraction_sentinel": {
+    "value": 41.97,
+    "period": "summer 2025",
+    "unit": "%"
+   },
+   "vegetation_change": {
+    "value": -2.56,
+    "period": "2019–20 vs 2024–26",
+    "unit": "percentage points"
+   },
+   "summer_lst_population_weighted": {
+    "value": 43.78,
+    "period": "summer 2025",
+    "unit": "°C"
+   },
+   "built_up_share_ghsl": {
+    "value": 4.36,
+    "period": "2025",
+    "unit": "%"
+   },
+   "climatic_water_deficit": {
+    "value": 1298.81,
+    "period": "1991–2020 baseline",
+    "unit": "mm/year"
+   }
+  }
+ },
+ "bandixon": {
+  "socio": {
+   "population": {
+    "value": 85500.0,
+    "year": 2026
+   },
+   "births_rate": {
+    "value": 33.1,
+    "year": 2025
+   },
+   "unemployment": {
+    "value": 4.8,
+    "year": 2025
+   },
+   "wage": {
+    "value": 3071438.0,
+    "year": 2025
+   },
+   "water_share": {
+    "value": 45.4,
+    "year": 2025
+   },
+   "doctors_rate": {
+    "value": 12.6,
+    "year": 2025
+   },
+   "enterprises_rate": {
+    "value": 7.5,
+    "year": 2026
+   },
+   "retail_pc": {
+    "value": 5506700.0,
+    "year": 2025
+   }
+  },
+  "eco": {
+   "pm25": {
+    "value": 27.7,
+    "year": 2024,
+    "unit": "µg/m³"
+   },
+   "vegetation_fraction_sentinel": {
+    "value": 26.86,
+    "period": "summer 2025",
+    "unit": "%"
+   },
+   "vegetation_change": {
+    "value": -0.11,
+    "period": "2019–20 vs 2024–26",
+    "unit": "percentage points"
+   },
+   "summer_lst_population_weighted": {
+    "value": 46.63,
+    "period": "summer 2025",
+    "unit": "°C"
+   },
+   "built_up_share_ghsl": {
+    "value": 1.74,
+    "period": "2025",
+    "unit": "%"
+   },
+   "climatic_water_deficit": {
+    "value": 1172.26,
+    "period": "1991–2020 baseline",
+    "unit": "mm/year"
+   }
+  }
+ },
+ "boysun": {
+  "socio": {
+   "population": {
+    "value": 127800.0,
+    "year": 2026
+   },
+   "births_rate": {
+    "value": 27.0,
+    "year": 2025
+   },
+   "unemployment": {
+    "value": 5.6,
+    "year": 2025
+   },
+   "wage": {
+    "value": 2950070.0,
+    "year": 2025
+   },
+   "water_share": {
+    "value": 48.1,
+    "year": 2025
+   },
+   "doctors_rate": {
+    "value": 13.5,
+    "year": 2025
+   },
+   "enterprises_rate": {
+    "value": 7.3,
+    "year": 2026
+   },
+   "retail_pc": {
+    "value": 8515400.0,
+    "year": 2025
+   }
+  },
+  "eco": {
+   "pm25": {
+    "value": 23.59,
+    "year": 2024,
+    "unit": "µg/m³"
+   },
+   "vegetation_fraction_sentinel": {
+    "value": 5.22,
+    "period": "summer 2025",
+    "unit": "%"
+   },
+   "vegetation_change": {
+    "value": -6.01,
+    "period": "2019–20 vs 2024–26",
+    "unit": "percentage points"
+   },
+   "summer_lst_population_weighted": {
+    "value": 45.99,
+    "period": "summer 2025",
+    "unit": "°C"
+   },
+   "built_up_share_ghsl": {
+    "value": 0.34,
+    "period": "2025",
+    "unit": "%"
+   },
+   "climatic_water_deficit": {
+    "value": 837.75,
+    "period": "1991–2020 baseline",
+    "unit": "mm/year"
+   }
+  }
+ },
+ "denov": {
+  "socio": {
+   "population": {
+    "value": 438400.0,
+    "year": 2026
+   },
+   "births_rate": {
+    "value": 29.0,
+    "year": 2025
+   },
+   "unemployment": {
+    "value": 4.2,
+    "year": 2025
+   },
+   "wage": {
+    "value": 3030441.0,
+    "year": 2025
+   },
+   "water_share": {
+    "value": 72.9,
+    "year": 2025
+   },
+   "doctors_rate": {
+    "value": 15.5,
+    "year": 2025
+   },
+   "enterprises_rate": {
+    "value": 6.4,
+    "year": 2026
+   },
+   "retail_pc": {
+    "value": 15862200.0,
+    "year": 2025
+   }
+  },
+  "eco": {
+   "pm25": {
+    "value": 34.41,
+    "year": 2024,
+    "unit": "µg/m³"
+   },
+   "vegetation_fraction_sentinel": {
+    "value": 35.87,
+    "period": "summer 2025",
+    "unit": "%"
+   },
+   "vegetation_change": {
+    "value": -5.53,
+    "period": "2019–20 vs 2024–26",
+    "unit": "percentage points"
+   },
+   "summer_lst_population_weighted": {
+    "value": 43.79,
+    "period": "summer 2025",
+    "unit": "°C"
+   },
+   "built_up_share_ghsl": {
+    "value": 4.23,
+    "period": "2025",
+    "unit": "%"
+   },
+   "climatic_water_deficit": {
+    "value": 868.64,
+    "period": "1991–2020 baseline",
+    "unit": "mm/year"
+   }
+  }
+ },
+ "jarqorgon": {
+  "socio": {
+   "population": {
+    "value": 253900.0,
+    "year": 2026
+   },
+   "births_rate": {
+    "value": 28.1,
+    "year": 2025
+   },
+   "unemployment": {
+    "value": 4.3,
+    "year": 2025
+   },
+   "wage": {
+    "value": 3249452.0,
+    "year": 2025
+   },
+   "water_share": {
+    "value": 69.8,
+    "year": 2025
+   },
+   "doctors_rate": {
+    "value": 15.0,
+    "year": 2025
+   },
+   "enterprises_rate": {
+    "value": 7.4,
+    "year": 2026
+   },
+   "retail_pc": {
+    "value": 6286800.0,
+    "year": 2025
+   }
+  },
+  "eco": {
+   "pm25": {
+    "value": 28.95,
+    "year": 2024,
+    "unit": "µg/m³"
+   },
+   "vegetation_fraction_sentinel": {
+    "value": 33.81,
+    "period": "summer 2025",
+    "unit": "%"
+   },
+   "vegetation_change": {
+    "value": -4.06,
+    "period": "2019–20 vs 2024–26",
+    "unit": "percentage points"
+   },
+   "summer_lst_population_weighted": {
+    "value": 44.84,
+    "period": "summer 2025",
+    "unit": "°C"
+   },
+   "built_up_share_ghsl": {
+    "value": 3.69,
+    "period": "2025",
+    "unit": "%"
+   },
+   "climatic_water_deficit": {
+    "value": 1249.15,
+    "period": "1991–2020 baseline",
+    "unit": "mm/year"
+   }
+  }
+ },
+ "muzrabot": {
+  "socio": {
+   "population": {
+    "value": 153900.0,
+    "year": 2026
+   },
+   "births_rate": {
+    "value": 27.7,
+    "year": 2025
+   },
+   "unemployment": {
+    "value": 5.1,
+    "year": 2025
+   },
+   "wage": {
+    "value": 3241194.0,
+    "year": 2025
+   },
+   "water_share": {
+    "value": 58.2,
+    "year": 2025
+   },
+   "doctors_rate": {
+    "value": 13.0,
+    "year": 2025
+   },
+   "enterprises_rate": {
+    "value": 6.6,
+    "year": 2026
+   },
+   "retail_pc": {
+    "value": 7909100.0,
+    "year": 2025
+   }
+  },
+  "eco": {
+   "pm25": {
+    "value": 35.43,
+    "year": 2024,
+    "unit": "µg/m³"
+   },
+   "vegetation_fraction_sentinel": {
+    "value": 49.98,
+    "period": "summer 2025",
+    "unit": "%"
+   },
+   "vegetation_change": {
+    "value": 3.85,
+    "period": "2019–20 vs 2024–26",
+    "unit": "percentage points"
+   },
+   "summer_lst_population_weighted": {
+    "value": 44.11,
+    "period": "summer 2025",
+    "unit": "°C"
+   },
+   "built_up_share_ghsl": {
+    "value": 3.38,
+    "period": "2025",
+    "unit": "%"
+   },
+   "climatic_water_deficit": {
+    "value": 1294.81,
+    "period": "1991–2020 baseline",
+    "unit": "mm/year"
+   }
+  }
+ },
+ "oltinsoy": {
+  "socio": {
+   "population": {
+    "value": 193300.0,
+    "year": 2026
+   },
+   "births_rate": {
+    "value": 29.9,
+    "year": 2025
+   },
+   "unemployment": {
+    "value": 5.3,
+    "year": 2025
+   },
+   "wage": {
+    "value": 2879180.0,
+    "year": 2025
+   },
+   "water_share": {
+    "value": 75.1,
+    "year": 2025
+   },
+   "doctors_rate": {
+    "value": 11.1,
+    "year": 2025
+   },
+   "enterprises_rate": {
+    "value": 6.5,
+    "year": 2026
+   },
+   "retail_pc": {
+    "value": 5793200.0,
+    "year": 2025
+   }
+  },
+  "eco": {
+   "pm25": {
+    "value": 28.18,
+    "year": 2024,
+    "unit": "µg/m³"
+   },
+   "vegetation_fraction_sentinel": {
+    "value": 31.35,
+    "period": "summer 2025",
+    "unit": "%"
+   },
+   "vegetation_change": {
+    "value": -3.1,
+    "period": "2019–20 vs 2024–26",
+    "unit": "percentage points"
+   },
+   "summer_lst_population_weighted": {
+    "value": 45.63,
+    "period": "summer 2025",
+    "unit": "°C"
+   },
+   "built_up_share_ghsl": {
+    "value": 2.7,
+    "period": "2025",
+    "unit": "%"
+   },
+   "climatic_water_deficit": {
+    "value": 977.94,
+    "period": "1991–2020 baseline",
+    "unit": "mm/year"
+   }
+  }
+ },
+ "qiziriq": {
+  "socio": {
+   "population": {
+    "value": 122000.0,
+    "year": 2026
+   },
+   "births_rate": {
+    "value": 29.6,
+    "year": 2025
+   },
+   "unemployment": {
+    "value": 5.0,
+    "year": 2025
+   },
+   "wage": {
+    "value": 2808385.0,
+    "year": 2025
+   },
+   "water_share": {
+    "value": 74.4,
+    "year": 2025
+   },
+   "doctors_rate": {
+    "value": 11.2,
+    "year": 2025
+   },
+   "enterprises_rate": {
+    "value": 8.7,
+    "year": 2026
+   },
+   "retail_pc": {
+    "value": 9128100.0,
+    "year": 2025
+   }
+  },
+  "eco": {
+   "pm25": {
+    "value": 30.81,
+    "year": 2024,
+    "unit": "µg/m³"
+   },
+   "vegetation_fraction_sentinel": {
+    "value": 57.64,
+    "period": "summer 2025",
+    "unit": "%"
+   },
+   "vegetation_change": {
+    "value": 6.36,
+    "period": "2019–20 vs 2024–26",
+    "unit": "percentage points"
+   },
+   "summer_lst_population_weighted": {
+    "value": 43.2,
+    "period": "summer 2025",
+    "unit": "°C"
+   },
+   "built_up_share_ghsl": {
+    "value": 2.99,
+    "period": "2025",
+    "unit": "%"
+   },
+   "climatic_water_deficit": {
+    "value": 1233.71,
+    "period": "1991–2020 baseline",
+    "unit": "mm/year"
+   }
+  }
+ },
+ "qumqorgon": {
+  "socio": {
+   "population": {
+    "value": 257400.0,
+    "year": 2026
+   },
+   "births_rate": {
+    "value": 28.6,
+    "year": 2025
+   },
+   "unemployment": {
+    "value": 5.2,
+    "year": 2025
+   },
+   "wage": {
+    "value": 3205288.0,
+    "year": 2025
+   },
+   "water_share": {
+    "value": 88.8,
+    "year": 2025
+   },
+   "doctors_rate": {
+    "value": 12.1,
+    "year": 2025
+   },
+   "enterprises_rate": {
+    "value": 6.2,
+    "year": 2026
+   },
+   "retail_pc": {
+    "value": 4727000.0,
+    "year": 2025
+   }
+  },
+  "eco": {
+   "pm25": {
+    "value": 29.98,
+    "year": 2024,
+    "unit": "µg/m³"
+   },
+   "vegetation_fraction_sentinel": {
+    "value": 14.43,
+    "period": "summer 2025",
+    "unit": "%"
+   },
+   "vegetation_change": {
+    "value": -0.69,
+    "period": "2019–20 vs 2024–26",
+    "unit": "percentage points"
+   },
+   "summer_lst_population_weighted": {
+    "value": 46.08,
+    "period": "summer 2025",
+    "unit": "°C"
+   },
+   "built_up_share_ghsl": {
+    "value": 1.39,
+    "period": "2025",
+    "unit": "%"
+   },
+   "climatic_water_deficit": {
+    "value": 1201.13,
+    "period": "1991–2020 baseline",
+    "unit": "mm/year"
+   }
+  }
+ },
+ "sariosiyo": {
+  "socio": {
+   "population": {
+    "value": 234000.0,
+    "year": 2026
+   },
+   "births_rate": {
+    "value": 28.2,
+    "year": 2025
+   },
+   "unemployment": {
+    "value": 5.3,
+    "year": 2025
+   },
+   "wage": {
+    "value": 3845818.0,
+    "year": 2025
+   },
+   "water_share": {
+    "value": 70.0,
+    "year": 2025
+   },
+   "doctors_rate": {
+    "value": 14.9,
+    "year": 2025
+   },
+   "enterprises_rate": {
+    "value": 6.0,
+    "year": 2026
+   },
+   "retail_pc": {
+    "value": 4560500.0,
+    "year": 2025
+   }
+  },
+  "eco": {
+   "pm25": {
+    "value": 29.05,
+    "year": 2024,
+    "unit": "µg/m³"
+   },
+   "vegetation_fraction_sentinel": {
+    "value": 22.86,
+    "period": "summer 2025",
+    "unit": "%"
+   },
+   "vegetation_change": {
+    "value": -6.97,
+    "period": "2019–20 vs 2024–26",
+    "unit": "percentage points"
+   },
+   "summer_lst_population_weighted": {
+    "value": 45.88,
+    "period": "summer 2025",
+    "unit": "°C"
+   },
+   "built_up_share_ghsl": {
+    "value": 2.0,
+    "period": "2025",
+    "unit": "%"
+   },
+   "climatic_water_deficit": {
+    "value": 748.63,
+    "period": "1991–2020 baseline",
+    "unit": "mm/year"
+   }
+  }
+ },
+ "sherobod": {
+  "socio": {
+   "population": {
+    "value": 209800.0,
+    "year": 2026
+   },
+   "births_rate": {
+    "value": 27.0,
+    "year": 2025
+   },
+   "unemployment": {
+    "value": 5.0,
+    "year": 2025
+   },
+   "wage": {
+    "value": 2910412.0,
+    "year": 2025
+   },
+   "water_share": {
+    "value": 44.4,
+    "year": 2025
+   },
+   "doctors_rate": {
+    "value": 13.8,
+    "year": 2025
+   },
+   "enterprises_rate": {
+    "value": 8.3,
+    "year": 2026
+   },
+   "retail_pc": {
+    "value": 7637500.0,
+    "year": 2025
+   }
+  },
+  "eco": {
+   "pm25": {
+    "value": 36.04,
+    "year": 2024,
+    "unit": "µg/m³"
+   },
+   "vegetation_fraction_sentinel": {
+    "value": 11.7,
+    "period": "summer 2025",
+    "unit": "%"
+   },
+   "vegetation_change": {
+    "value": -1.78,
+    "period": "2019–20 vs 2024–26",
+    "unit": "percentage points"
+   },
+   "summer_lst_population_weighted": {
+    "value": 45.94,
+    "period": "summer 2025",
+    "unit": "°C"
+   },
+   "built_up_share_ghsl": {
+    "value": 0.87,
+    "period": "2025",
+    "unit": "%"
+   },
+   "climatic_water_deficit": {
+    "value": 1141.86,
+    "period": "1991–2020 baseline",
+    "unit": "mm/year"
+   }
+  }
+ },
+ "shorchi": {
+  "socio": {
+   "population": {
+    "value": 240300.0,
+    "year": 2026
+   },
+   "births_rate": {
+    "value": 29.3,
+    "year": 2025
+   },
+   "unemployment": {
+    "value": 5.3,
+    "year": 2025
+   },
+   "wage": {
+    "value": 3011959.0,
+    "year": 2025
+   },
+   "water_share": {
+    "value": 89.3,
+    "year": 2025
+   },
+   "doctors_rate": {
+    "value": 11.8,
+    "year": 2025
+   },
+   "enterprises_rate": {
+    "value": 6.7,
+    "year": 2026
+   },
+   "retail_pc": {
+    "value": 11351900.0,
+    "year": 2025
+   }
+  },
+  "eco": {
+   "pm25": {
+    "value": 33.89,
+    "year": 2024,
+    "unit": "µg/m³"
+   },
+   "vegetation_fraction_sentinel": {
+    "value": 46.36,
+    "period": "summer 2025",
+    "unit": "%"
+   },
+   "vegetation_change": {
+    "value": -4.08,
+    "period": "2019–20 vs 2024–26",
+    "unit": "percentage points"
+   },
+   "summer_lst_population_weighted": {
+    "value": 44.17,
+    "period": "summer 2025",
+    "unit": "°C"
+   },
+   "built_up_share_ghsl": {
+    "value": 5.12,
+    "period": "2025",
+    "unit": "%"
+   },
+   "climatic_water_deficit": {
+    "value": 1099.69,
+    "period": "1991–2020 baseline",
+    "unit": "mm/year"
+   }
+  }
+ },
+ "termiz-tumani": {
+  "socio": {
+   "population": {
+    "value": 136400.0,
+    "year": 2026
+   },
+   "births_rate": {
+    "value": 20.9,
+    "year": 2025
+   },
+   "unemployment": {
+    "value": 5.6,
+    "year": 2025
+   },
+   "wage": {
+    "value": 3704142.0,
+    "year": 2025
+   },
+   "water_share": {
+    "value": 45.8,
+    "year": 2025
+   },
+   "doctors_rate": {
+    "value": 16.9,
+    "year": 2025
+   },
+   "enterprises_rate": {
+    "value": 12.0,
+    "year": 2026
+   },
+   "retail_pc": {
+    "value": 5718600.0,
+    "year": 2025
+   }
+  },
+  "eco": {
+   "pm25": {
+    "value": 49.99,
+    "year": 2024,
+    "unit": "µg/m³"
+   },
+   "vegetation_fraction_sentinel": {
+    "value": 22.49,
+    "period": "summer 2025",
+    "unit": "%"
+   },
+   "vegetation_change": {
+    "value": -2.43,
+    "period": "2019–20 vs 2024–26",
+    "unit": "percentage points"
+   },
+   "built_up_share_ghsl": {
+    "value": 2.12,
+    "period": "2025",
+    "unit": "%"
+   },
+   "climatic_water_deficit": {
+    "value": 1314.72,
+    "period": "1991–2020 baseline",
+    "unit": "mm/year"
+   }
+  }
+ },
+ "uzun": {
+  "socio": {
+   "population": {
+    "value": 195300.0,
+    "year": 2026
+   },
+   "births_rate": {
+    "value": 28.5,
+    "year": 2025
+   },
+   "unemployment": {
+    "value": 5.3,
+    "year": 2025
+   },
+   "wage": {
+    "value": 2936533.0,
+    "year": 2025
+   },
+   "water_share": {
+    "value": 78.5,
+    "year": 2025
+   },
+   "doctors_rate": {
+    "value": 13.8,
+    "year": 2025
+   },
+   "enterprises_rate": {
+    "value": 6.1,
+    "year": 2026
+   },
+   "retail_pc": {
+    "value": 6146400.0,
+    "year": 2025
+   }
+  },
+  "eco": {
+   "pm25": {
+    "value": 30.62,
+    "year": 2024,
+    "unit": "µg/m³"
+   },
+   "vegetation_fraction_sentinel": {
+    "value": 42.31,
+    "period": "summer 2025",
+    "unit": "%"
+   },
+   "vegetation_change": {
+    "value": -2.65,
+    "period": "2019–20 vs 2024–26",
+    "unit": "percentage points"
+   },
+   "summer_lst_population_weighted": {
+    "value": 43.94,
+    "period": "summer 2025",
+    "unit": "°C"
+   },
+   "built_up_share_ghsl": {
+    "value": 6.74,
+    "period": "2025",
+    "unit": "%"
+   },
+   "climatic_water_deficit": {
+    "value": 971.07,
+    "period": "1991–2020 baseline",
+    "unit": "mm/year"
+   }
+  }
+ },
+ "termiz-shahri": {
+  "socio": {
+   "population": {
+    "value": 184400.0,
+    "year": 2026
+   },
+   "births_rate": {
+    "value": 26.9,
+    "year": 2025
+   },
+   "unemployment": {
+    "value": 4.1,
+    "year": 2025
+   },
+   "wage": {
+    "value": 5403903.0,
+    "year": 2025
+   },
+   "water_share": {
+    "value": 72.5,
+    "year": 2025
+   },
+   "doctors_rate": {
+    "value": 95.5,
+    "year": 2025
+   },
+   "enterprises_rate": {
+    "value": 27.0,
+    "year": 2026
+   },
+   "retail_pc": {
+    "value": 26889800.0,
+    "year": 2025
+   }
+  },
+  "eco": {
+   "pm25": {
+    "value": 62.92,
+    "year": 2024,
+    "unit": "µg/m³"
+   },
+   "vegetation_fraction_sentinel": {
+    "value": 18.77,
+    "period": "summer 2025",
+    "unit": "%"
+   },
+   "vegetation_change": {
+    "value": -6.83,
+    "period": "2019–20 vs 2024–26",
+    "unit": "percentage points"
+   },
+   "built_up_share_ghsl": {
+    "value": 27.02,
+    "period": "2025",
+    "unit": "%"
+   },
+   "climatic_water_deficit": {
+    "value": 1313.78,
+    "period": "1991–2020 baseline",
+    "unit": "mm/year"
+   }
+  }
+ }
+}

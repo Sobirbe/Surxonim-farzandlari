@@ -1,0 +1,64 @@
+// Directory / historical filtering with shareable URLs and cross-script search.
+(function () {
+  function norm(s) {
+    s = (s || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+    var repl = {"ş":"sh","ç":"ch","ğ":"g","ö":"o","ü":"u","‘":"'","’":"'","`":"'",
+      "қ":"q","ғ":"g","ҳ":"h","ў":"o","ж":"j","ш":"sh","ч":"ch","х":"x","я":"ya","ю":"yu","ё":"yo","а":"a","б":"b","в":"v","г":"g","д":"d","е":"e","з":"z","и":"i","й":"y","к":"k","л":"l","м":"m","н":"n","о":"o","п":"p","р":"r","с":"s","т":"t","у":"u","ф":"f","ц":"ts","щ":"sh","ъ":"","ы":"i","ь":"","э":"e","'":""};
+    Object.keys(repl).forEach(function (k) { s = s.split(k).join(repl[k]); });
+    return s.replace(/[^a-z0-9' ]/g, " ").trim();
+  }
+  var list = document.getElementById("directory-list");
+  if (list) {
+    var q = document.getElementById("q"),
+        ft = document.getElementById("f-territory"),
+        fo = document.getElementById("f-occupation"),
+        clear = document.getElementById("f-clear"),
+        count = document.getElementById("result-count"),
+        none = document.getElementById("no-results"),
+        items = Array.prototype.slice.call(list.children);
+    function apply(push) {
+      var query = norm(q ? q.value : ""), shown = 0;
+      items.forEach(function (li) {
+        var ok = (!query || norm(li.dataset.search).indexOf(query) !== -1) &&
+                 (!ft || !ft.value || li.dataset.territory === ft.value) &&
+                 (!fo || !fo.value || li.dataset.occupation === fo.value);
+        li.hidden = !ok; if (ok) shown++;
+      });
+      if (count) count.textContent = shown + " / " + items.length;
+      if (none) none.hidden = shown !== 0;
+      if (push) {
+        var p = new URLSearchParams();
+        if (q && q.value) p.set("q", q.value);
+        if (ft && ft.value) p.set("hudud", ft.value);
+        if (fo && fo.value) p.set("soha", fo.value);
+        history.replaceState(null, "", p.toString() ? "?" + p.toString() : location.pathname);
+      }
+    }
+    var params = new URLSearchParams(location.search);
+    if (q && params.get("q")) q.value = params.get("q");
+    if (ft && params.get("hudud")) ft.value = params.get("hudud");
+    if (fo && params.get("soha")) fo.value = params.get("soha");
+    [q, ft, fo].forEach(function (el) {
+      if (el) el.addEventListener("input", function () { apply(true); });
+    });
+    if (clear) clear.addEventListener("click", function () {
+      if (q) q.value = ""; if (ft) ft.value = ""; if (fo) fo.value = ""; apply(true);
+    });
+    apply(false);
+  }
+  var form = document.getElementById("nominate-form");
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var d = new FormData(form), lines = ["Surxon vohasi — nomzod tavsiyasi", ""];
+      d.forEach(function (v, k) { lines.push(k + ": " + String(v).replace(/[<>&]/g, "")); });
+      var blob = new Blob([lines.join("\n")], {type: "text/plain;charset=utf-8"});
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob); a.download = "nomzod.txt"; a.click();
+      URL.revokeObjectURL(a.href);
+    });
+  }
+})();
+// Mahalla layer toggle on the B&W map
+(function(){var t=document.getElementById("toggle-mahalla");if(!t)return;
+ t.addEventListener("change",function(){document.querySelectorAll(".mahalla-layer").forEach(function(g){g.style.display=t.checked?"":"none";});});})();
