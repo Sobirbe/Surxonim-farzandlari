@@ -717,43 +717,17 @@ shunday deb ko'rsatiladi, rivoyatlar tarixiy faktdan ajratiladi.</p>
 
 
     def tourism(self, lang):
-        def mon(slug, label):
-            return f'<a href="{self.url(lang, "yodgorliklar/" + slug + "/")}">{label}</a>'
+        cards = ""
+        for m in self.monuments:
+            terr = self.tmap.get(m.get("district_id"), {})
+            cards += (f'<article class="story-card">{self.monument_img(m)}'
+                      f'<h2><a href="{self.url(lang, "yodgorliklar/" + m["slug"] + "/")}">{esc(m["name_uz"])}</a></h2>'
+                      f'<p class="small">{esc(m.get("era",""))} · {esc(m.get("centuries",""))}</p>'
+                      f'<p class="small"><strong>Manzil:</strong> {esc(terr["name"][lang]) if terr else ""}, Surxondaryo viloyati</p></article>')
         body = f"""
 <h1 class="centre">Sayyohlik</h1>
-<p class="centre lede">Surxon vohasiga sayohat: buddaviy Termiz, tog' Boysun, qoyatosh rasmlari</p>
-<p>Surxondaryo — Özbekistonning janubiy darvozasi. Bu yerda bir kunda Kushon davri
-buddaviy ibodatxonalarini ham, ö'rta asr maqbaralarini ham, tog' qishloqlarini ham
-körish mumkin. Quyidagi marshrutlar {self.url(lang, "yodgorliklar/") and ""}<a href="{self.url(lang, 'yodgorliklar/')}">Tarixiy yodgorliklar</a>
-sahifasidagi obidalarga asoslangan.</p>
-<h2 class="centre">1 kun: Termiz</h2>
-<p>{mon("termiz-arxeologiya-muzeyi", "Termiz arxeologiya muzeyi")}dan boshlang, keyin
-{mon("fayoztepa", "Fayoztepa")}, {mon("qoratepa", "Qoratepa")} va
-{mon("zurmala-stupasi", "Zurmala stupasi")} — buddaviy Termiz izlari. Tushdan keyin
-{mon("hakim-at-termiziy-majmuasi", "Hakim at-Termiziy majmuasi")},
-{mon("sulton-saodat-majmuasi", "Sulton Saodat")} va {mon("qirq-qiz-qalasi", "Qirq qiz qal'asi")}.
-Qoratepa chegara hududida joylashgan — borishdan oldin ruxsat tartibini aniqlang.</p>
-<h2 class="centre">2 kun: Şerobod va Zarautsoy</h2>
-<p>{mon("abu-iso-at-termiziy-maqbarasi", "Abu Iso at-Termiziy maqbarasi")} ziyorati va
-{mon("zarautsoy-qoyatosh-rasmlari", "Zarautsoy qoyatosh rasmlari")} — ming yillar oldingi
-ov sahnalari toshga öyilgan.</p>
-<h2 class="centre">2–3 kun: Boysun</h2>
-<p>Boysun madaniy muhiti UNESCO nomoddiy meros röyxatida. {mon("darband-darasi-temir-darvoza", "Darband darasi")},
-{mon("sayrob-chinori", "Sayrob chinorlari")}, {mon("teshiktosh-gori", "Teşiktosh ğori")} va
-{mon("omonxona-bulogi", "Omonxona buloği")} — tog', buloq va
-qadimiy qishloqlar.</p>
-<h2 class="centre">3–4 kun: Denov — Sariosiyo</h2>
-<p>{mon("xolchayon", "Xolchayon")}, {mon("dalvarzintepa", "Dalvarzintepa")} va Sangardak
-şarşarasi tomonga yöl. Yöl uzoq, lekin vohaning eng yashil qismi shu tomonda.</p>
-<h2 class="centre">Amaliy ma'lumot</h2>
-<ul>
-<li>Toşkent–Termiz: samolyot taxminan 1 soat 10–20 daqiqa; tungi poyezd taxminan 14 soat; avtomobil yöli 650 km atrofida.</li>
-<li>Eng qulay mavsum: bahor va kuz. Yozda harorat 40°C dan oshadi — suv va bosh kiyim oling.</li>
-<li>Ziyoratgohlarda kiyimga e'tibor bering; suratga olishdan oldin ruxsat sörang.</li>
-<li>Har bir yodgorlik sahifasida manzil va xarita havolasi bor.</li>
-</ul>
-<p class="small centre">Ma'lumotlar manbalarga tayanadi; narx va ish vaqtlari özgarishi mumkin,
-sayohatdan oldin aniqlashtiring.</p>"""
+<p class="centre lede">Surxon vohasining diqqatga sazovor joylari</p>
+<div class="story-grid">{cards}</div>"""
         self.page(lang, "sayyohlik/", "Sayyohlik", body, current="sayyohlik/")
 
     def contribute(self, lang):
