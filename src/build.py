@@ -438,7 +438,7 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
         for x in sibs:
             parts.append(f'<a href="{self.url(lang, "mahalla/" + x["id"] + "/")}"><path class="mahalla" d="{x["path"]}"><title>{esc(x["name"])} mahallasi</title></path></a>')
         d = self.geometry["paths"].get(t["id"], "")
-        if d: parts.append(f'<path class="bw-district" fill="none" stroke="#164E43" stroke-width="2" d="{d}"></path>')
+        if d: parts.append(f'<path class="bw-district" fill="none" stroke="#164E43" stroke-width="3" d="{d}"></path>')
         parts.append(f'<path class="mahalla hl" d="{m["path"]}"></path></svg>')
         lang_code = {"uz": "uz", "uz_cyrl": "uzc", "ru": "ru", "en": "en"}[lang]
         body = f"""
