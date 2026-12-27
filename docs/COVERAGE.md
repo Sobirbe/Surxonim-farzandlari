@@ -1,21 +1,21 @@
 # Coverage report (updated 2026-12-27, after wave 9)
 
-Published atlas biographies: 187 (region-only: 5 — Mirzo Kenjabek, Guljanoy Naimova, Sharafuddin Lutfillaev, Bahodir Xolnazarov, Asad Usmonov)
+Published atlas biographies: 189 (region-only: 5 — Mirzo Kenjabek, Guljanoy Naimova, Sharafuddin Lutfillaev, Bahodir Xolnazarov, Asad Usmonov)
 Published historical figures: 24
-Candidates held: 258; withdrawn/rejected: 53
+Candidates held: 256; withdrawn/rejected: 53
 
 | Territory | Published |
 |---|---:|
 | Angor tumani | 5 |
 | Bandixon tumani | 0 |
 | Boysun tumani | 21 |
-| Denov tumani | 28 |
+| Denov tumani | 29 |
 | Jarqörğon tumani | 15 |
 | Muzrabot tumani | 8 |
 | Oltinsoy tumani | 7 |
 | Qiziriq tumani | 2 |
 | Qumqörğon tumani | 8 |
-| Sariosiyo tumani | 11 |
+| Sariosiyo tumani | 12 |
 | Şerobod tumani | 14 |
 | Şörçi tumani | 14 |
 | Termiz tumani | 9 |
@@ -115,4 +115,8 @@ directorship). Bahodir Xolnazarov and Asad Usmonov published region-only
 (district not established). Saypulla Tursunov merged into approved
 Sayfulla Tursunov (same person), no duplicate. 19 insufficient held
 candidate, 4 rejected withdrawn. Bandixon still 0, Qiziriq still 2 —
-wave-9 Qiziriq finds were appointment-only.
+wave-9 Qiziriq finds were appointment-only. Owner decision 2026-12-27:
+two of the twelve held davlat records published — Jasurbek Choriyev
+(Denov, Deputy Minister of Transport) and Zaynilobiddin Nizomiddinov
+(Sariosiyo, Head of the Presidential Administration 2018–2022) —
+187 -> 189 atlas; the other ten remain candidate.

@@ -7930,6 +7930,74 @@
   ]
  },
  {
+  "id": "jasurbek-choriyev",
+  "slug": "jasurbek-choriyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Jasurbek Ergashevich Choriyev"
+  },
+  "aliases": [],
+  "territory_id": "denov",
+  "birthplace_wording": "1978-yilda Denov tumanida tug'ilgan",
+  "birth_year": 1978,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Denovdan chiqqan davlat arbobi; xalqaro iqtisodiy munosabatlar va aviatsiya boshqaruvi bo'yicha ta'lim olgan, O'zbekiston transport vaziri o'rinbosari.",
+   "en": "A state official from Denov, educated in international economic relations and aviation management; Deputy Minister of Transport of Uzbekistan."
+  },
+  "achievements": [
+   "Transport vaziri o'rinbosari"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Transport vazirligi — tayinlov",
+    "url": "https://www.mintrans.uz/news/tayinlov-transport-vaziriga-yangi-o-rinbosar-tayinlandi"
+   },
+   {
+    "title": "Spot — Jasurbek Choriyev",
+    "url": "https://www.spot.uz/oz/2026/09/09/jasurbek-choriev/"
+   }
+  ]
+ },
+ {
+  "id": "zaynilobiddin-nizomiddinov",
+  "slug": "zaynilobiddin-nizomiddinov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Zaynilobiddin Shahobiddinovich Nizomiddinov"
+  },
+  "aliases": [],
+  "territory_id": "sariosiyo",
+  "birthplace_wording": "1974-yilda Sariosiyo tumanida tug'ilgan",
+  "birth_year": 1974,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Sariosiyodan chiqqan iqtisodchi va davlat arbobi; 2018–2022-yillarda O'zbekiston Prezidenti Administratsiyasi rahbari bo'lgan.",
+   "en": "An economist and state official from Sariosiyo; Head of the Administration of the President of Uzbekistan in 2018–2022."
+  },
+  "achievements": [
+   "Prezident Administratsiyasi rahbari 2018–2022"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Spot — hokim tayinlovi",
+    "url": "https://www.spot.uz/oz/2026/10/12/governor-syrdarya/"
+   },
+   {
+    "title": "Shaxs.uz — profil",
+    "url": "https://shaxs.uz/uz/persons/zayniddin-nizomiddinov"
+   }
+  ]
+ },
+ {
   "id": "irik-almeev",
   "slug": "irik-almeev",
   "collection": "atlas",
