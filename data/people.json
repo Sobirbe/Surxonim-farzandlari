@@ -11969,10 +11969,18 @@
    "2017-yilda yilning eng yahşi karateçisi deb topilgan (Kun.uz)"
   ],
   "sources": [
-   "https://sports.uz/oz/news/view/Sadriddin-Saymatov-Maqsadim-Olimpiya-oyinlari-golibi-bolish02-04-2018",
-   "https://kun.uz/news/2018/08/26/osie-ujinlari-sakkizinci-kunda-zami-5-medal",
-   "https://kun.uz/news/2017/09/13/sadriddin-sajmatov-2017-jilning-eng-ahsi-karatecisi",
-   "https://en.wikipedia.org/wiki/Sadriddin_Saymatov"
+   {
+    "url": "https://sports.uz/oz/news/view/Sadriddin-Saymatov-Maqsadim-Olimpiya-oyinlari-golibi-bolish02-04-2018"
+   },
+   {
+    "url": "https://kun.uz/news/2018/08/26/osie-ujinlari-sakkizinci-kunda-zami-5-medal"
+   },
+   {
+    "url": "https://kun.uz/news/2017/09/13/sadriddin-sajmatov-2017-jilning-eng-ahsi-karatecisi"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sadriddin_Saymatov"
+   }
   ],
   "status": "approved"
  },
@@ -11997,9 +12005,15 @@
    "Superligada «Obod», «Dinamo» (Samarqand), «Buhoro», «Bunyodkor», «Söğdiyona» va «Neftçi» klublarida öynagan"
   ],
   "sources": [
-   "https://championat.asia/news/intervyu-javohir-qahramonov-bunyodkor-meni-dinamoga-ijaraga-berib-togri-qilgan",
-   "https://stadion.uz/uz/news/detail/429538",
-   "https://uz.wikipedia.org/wiki/Javohir_Qahramonov"
+   {
+    "url": "https://championat.asia/news/intervyu-javohir-qahramonov-bunyodkor-meni-dinamoga-ijaraga-berib-togri-qilgan"
+   },
+   {
+    "url": "https://stadion.uz/uz/news/detail/429538"
+   },
+   {
+    "url": "https://uz.wikipedia.org/wiki/Javohir_Qahramonov"
+   }
   ],
   "status": "approved"
  },
@@ -12024,9 +12038,15 @@
    "Omskda front orti mehnatkaşlari yodgorligi loyihasi tanlovi ğolibi (me'mor bilan hamkorlikda; 2010-yilda örnatilgan)"
   ],
   "sources": [
-   "https://ngs55.ru/text/culture/2022/04/09/71238650/",
-   "https://omsklib.ru/files/news/our_izdania/kalendar-kzd/k2007.pdf",
-   "http://n-i-p.ru/news/media/2022/2/28/omskij-skulptor-sergej-noryishev-izgotovit-byust-pochyotnogo-grazhdanina-bolsherechenskogo-rajona-v-d/"
+   {
+    "url": "https://ngs55.ru/text/culture/2022/04/09/71238650/"
+   },
+   {
+    "url": "https://omsklib.ru/files/news/our_izdania/kalendar-kzd/k2007.pdf"
+   },
+   {
+    "url": "http://n-i-p.ru/news/media/2022/2/28/omskij-skulptor-sergej-noryishev-izgotovit-byust-pochyotnogo-grazhdanina-bolsherechenskogo-rajona-v-d/"
+   }
   ],
   "status": "approved"
  },
@@ -12051,10 +12071,18 @@
    "Hayoti va ijodiga bağışlangan alohida kitob çap etilgan (2021)"
   ],
   "sources": [
-   "https://dsmi.uz/wp-content/uploads/2026/04/ip-2026-03.pdf",
-   "https://uzhurriyat.uz/2020/10/14/qor-ostida-qolgan-izlar/?lang=lat",
-   "https://www.abebooks.com/9786200628954/SANAT-ILM-MARIFAT-YOLIDAN-Ozbekistonda-xizmat-6200628955/plp",
-   "http://www.ich.uz/en/ich-of-uzbekistan/national-list/domain-2/283-surkhan-dances"
+   {
+    "url": "https://dsmi.uz/wp-content/uploads/2026/04/ip-2026-03.pdf"
+   },
+   {
+    "url": "https://uzhurriyat.uz/2020/10/14/qor-ostida-qolgan-izlar/?lang=lat"
+   },
+   {
+    "url": "https://www.abebooks.com/9786200628954/SANAT-ILM-MARIFAT-YOLIDAN-Ozbekistonda-xizmat-6200628955/plp"
+   },
+   {
+    "url": "http://www.ich.uz/en/ich-of-uzbekistan/national-list/domain-2/283-surkhan-dances"
+   }
   ],
   "status": "approved"
  },
@@ -12078,8 +12106,12 @@
    "«Tojikam» qoşiği bilan keng tanilgan"
   ],
   "sources": [
-   "https://tg.wikipedia.org/wiki/%D0%A5%D0%B0%D0%B9%D1%80%D1%83%D0%BB%D0%BB%D0%BE%D2%B3_%D0%9D%D0%B0%D1%81%D1%80%D1%83%D0%B4%D0%B4%D0%B8%D0%BD",
-   "https://ovozitojik.uz/news/14654"
+   {
+    "url": "https://tg.wikipedia.org/wiki/%D0%A5%D0%B0%D0%B9%D1%80%D1%83%D0%BB%D0%BB%D0%BE%D2%B3_%D0%9D%D0%B0%D1%81%D1%80%D1%83%D0%B4%D0%B4%D0%B8%D0%BD"
+   },
+   {
+    "url": "https://ovozitojik.uz/news/14654"
+   }
   ],
   "status": "approved"
  },
