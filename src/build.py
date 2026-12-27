@@ -727,15 +727,15 @@ map.fitBounds(layer.getBounds());}});}})();</script></section>
                 terr = self.tmap.get(st.get("district_id"), {})
                 ph = st.get("photo") or {}
                 img = f'<img class="story-img" src="{esc(ph["url"])}" alt="" loading="lazy">' if ph.get("url") else ""
-                cards += (f'<article class="story-card">{img}<h2><a href="{self.url(lang, "hikoyalar/" + st["slug"] + "/")}">{esc(st["title"])}</a></h2>'
-                          f'<p>{esc(st["dek"])}</p><p class="small">{esc(st.get("place") or "")}'
+                cards += (f'<article class="story-card">{img}<h2><a href="{self.url(lang, "hikoyalar/" + st["slug"] + "/")}">{esc(st.get("title_"+lang) or st["title"])}</a></h2>'
+                          f'<p>{esc(st.get("dek_"+lang) or st["dek"])}</p><p class="small">{esc(st.get("place") or "")}'
                           f'{" · " + esc(terr["name"][lang]) if terr else ""}</p></article>')
                 self.place_story_page(lang, st)
                 continue
             terr = self.tmap.get(p.get("territory_id"), {})
             img = self.photo_img(p, "story-img") or ""
-            cards += (f'<article class="story-card">{img}<h2><a href="{self.url(lang, "hikoyalar/" + st["slug"] + "/")}">{esc(st["title"])}</a></h2>'
-                      f'<p>{esc(st["dek"])}</p><p class="small">{esc(name_of(p, lang))}'
+            cards += (f'<article class="story-card">{img}<h2><a href="{self.url(lang, "hikoyalar/" + st["slug"] + "/")}">{esc(st.get("title_"+lang) or st["title"])}</a></h2>'
+                      f'<p>{esc(st.get("dek_"+lang) or st["dek"])}</p><p class="small">{esc(name_of(p, lang))}'
                       f'{" · " + esc(terr["name"][lang]) if terr else ""}</p></article>')
             self.story_page(lang, st, p)
         body = f"""
@@ -754,8 +754,8 @@ shunday deb belgilanadi.</p>
         tl = "".join(f'<li><strong>{esc(e.get("year",""))}</strong> {esc(e.get("text",""))}</li>' for e in p.get("timeline", []))
         body = f"""
 <p class="centre eyebrow">{esc(terr["name"][lang]) if terr else ""}</p>
-<h1 class="centre">{esc(st["title"])}</h1>
-<p class="centre lede">{esc(st["dek"])}</p>
+<h1 class="centre">{esc(st.get("title_"+lang) or st["title"])}</h1>
+<p class="centre lede">{esc(st.get("dek_"+lang) or st["dek"])}</p>
 <div class="centre">{self.photo_img(p, "story-hero") or ""}{self.photo_credit(p)}</div>
 <p class="intro">{esc(summary)}</p>
 <p>{esc(p.get("birthplace_wording") or "")}</p>
@@ -770,11 +770,11 @@ shunday deb belgilanadi.</p>
         terr = self.tmap.get(st.get("district_id"), {})
         ph = st.get("photo") or {}
         img = f'<img class="story-hero" src="{esc(ph["url"])}" alt="" loading="lazy">' if ph.get("url") else ""
-        paras = "".join(f"<p>{esc(x)}</p>" for x in (st.get("narrative_uz") or "").split("\n\n") if x.strip())
+        paras = "".join(f"<p>{esc(x)}</p>" for x in (st.get("narrative_"+lang) or st.get("narrative_uz") or "").split("\n\n") if x.strip())
         body = f"""
 <p class="centre eyebrow">{esc(st.get("place") or "")}{" · " + esc(terr["name"][lang]) if terr else ""}</p>
-<h1 class="centre">{esc(st["title"])}</h1>
-<p class="centre lede">{esc(st["dek"])}</p>
+<h1 class="centre">{esc(st.get("title_"+lang) or st["title"])}</h1>
+<p class="centre lede">{esc(st.get("dek_"+lang) or st["dek"])}</p>
 <div class="centre">{img}</div>
 {paras}
 {f'<h2 class="centre">Afsona va an\'ana</h2><p>{esc(st["legend_note_uz"])}</p>' if st.get("legend_note_uz") else ""}
