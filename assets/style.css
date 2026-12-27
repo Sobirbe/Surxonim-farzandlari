@@ -87,3 +87,7 @@ footer{border-top:1px solid var(--rule);margin-top:44px;padding:20px 0 34px;colo
 .filters.contrib{flex-direction:column;align-items:stretch;max-width:640px;margin:18px auto}
 .filters.contrib input,.filters.contrib select,.filters.contrib textarea{width:100%}
 .filters.contrib button{align-self:center}
+img.photo{object-fit:cover;filter:grayscale(100%)}
+.avatar.photo{border-radius:50%}
+.avatar.big.photo{width:160px;height:160px}
+.photo-credit{margin-top:6px}

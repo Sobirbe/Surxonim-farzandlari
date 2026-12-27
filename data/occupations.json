@@ -1,12 +1,111 @@
 [
- {"id":"adabiyot","name":{"uz":"Adabiyot","uz_cyrl":"Адабиёт","ru":"Литература","en":"Literature"},"color":"#8a5a2b"},
- {"id":"sport","name":{"uz":"Sport","uz_cyrl":"Спорт","ru":"Спорт","en":"Sport"},"color":"#1f7a5c"},
- {"id":"fan","name":{"uz":"Fan va ta'lim","uz_cyrl":"Фан ва таълим","ru":"Наука и образование","en":"Science & education"},"color":"#2b5ea7"},
- {"id":"tibbiyot","name":{"uz":"Tibbiyot","uz_cyrl":"Тиббиёт","ru":"Медицина","en":"Medicine"},"color":"#b03a48"},
- {"id":"sanat","name":{"uz":"San'at","uz_cyrl":"Санъат","ru":"Искусство","en":"Arts"},"color":"#7a4a9e"},
- {"id":"davlat","name":{"uz":"Davlat va jamoat","uz_cyrl":"Давлат ва жамоат","ru":"Государство и общество","en":"Public life"},"color":"#555f6e"},
- {"id":"texnologiya","name":{"uz":"Muhandislik va texnologiya","uz_cyrl":"Муҳандислик ва технология","ru":"Инженерия и технологии","en":"Engineering & technology"},"color":"#0e7c86"},
- {"id":"tadbirkorlik","name":{"uz":"Tadbirkorlik","uz_cyrl":"Тадбиркорлик","ru":"Предпринимательство","en":"Business"},"color":"#a06a00"},
- {"id":"diniy-ilm","name":{"uz":"Diniy ilm","uz_cyrl":"Диний илм","ru":"Религиозная наука","en":"Religious scholarship"},"color":"#6b7c3a"},
- {"id":"falsafa","name":{"uz":"Falsafa","uz_cyrl":"Фалсафа","ru":"Философия","en":"Philosophy"},"color":"#4a4a8a"}
+ {
+  "id": "adabiyot",
+  "name": {
+   "uz": "Adabiyot",
+   "uz_cyrl": "Адабиёт",
+   "ru": "Литература",
+   "en": "Literature"
+  },
+  "color": "#8a5a2b"
+ },
+ {
+  "id": "sport",
+  "name": {
+   "uz": "Sport",
+   "uz_cyrl": "Спорт",
+   "ru": "Спорт",
+   "en": "Sport"
+  },
+  "color": "#1f7a5c"
+ },
+ {
+  "id": "fan",
+  "name": {
+   "uz": "Fan va ta'lim",
+   "uz_cyrl": "Фан ва таълим",
+   "ru": "Наука и образование",
+   "en": "Science & education"
+  },
+  "color": "#2b5ea7"
+ },
+ {
+  "id": "tibbiyot",
+  "name": {
+   "uz": "Tibbiyot",
+   "uz_cyrl": "Тиббиёт",
+   "ru": "Медицина",
+   "en": "Medicine"
+  },
+  "color": "#b03a48"
+ },
+ {
+  "id": "sanat",
+  "name": {
+   "uz": "San'at",
+   "uz_cyrl": "Санъат",
+   "ru": "Искусство",
+   "en": "Arts"
+  },
+  "color": "#7a4a9e"
+ },
+ {
+  "id": "davlat",
+  "name": {
+   "uz": "Davlat va jamoat",
+   "uz_cyrl": "Давлат ва жамоат",
+   "ru": "Государство и общество",
+   "en": "Public life"
+  },
+  "color": "#555f6e"
+ },
+ {
+  "id": "texnologiya",
+  "name": {
+   "uz": "Muhandislik va texnologiya",
+   "uz_cyrl": "Муҳандислик ва технология",
+   "ru": "Инженерия и технологии",
+   "en": "Engineering & technology"
+  },
+  "color": "#0e7c86"
+ },
+ {
+  "id": "tadbirkorlik",
+  "name": {
+   "uz": "Tadbirkorlik",
+   "uz_cyrl": "Тадбиркорлик",
+   "ru": "Предпринимательство",
+   "en": "Business"
+  },
+  "color": "#a06a00"
+ },
+ {
+  "id": "diniy-ilm",
+  "name": {
+   "uz": "Diniy ilm",
+   "uz_cyrl": "Диний илм",
+   "ru": "Религиозная наука",
+   "en": "Religious scholarship"
+  },
+  "color": "#6b7c3a"
+ },
+ {
+  "id": "falsafa",
+  "name": {
+   "uz": "Falsafa",
+   "uz_cyrl": "Фалсафа",
+   "ru": "Философия",
+   "en": "Philosophy"
+  },
+  "color": "#4a4a8a"
+ },
+ {
+  "id": "mehnat",
+  "name": {
+   "uz": "Mehnat va qishloq xo'jaligi",
+   "uz_cyrl": "Меҳнат ва қишлоқ хўжалиги",
+   "ru": "Труд и сельское хозяйство",
+   "en": "Labour & agriculture"
+  }
+ }
 ]

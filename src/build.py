@@ -200,6 +200,23 @@ class Site:
         out.write_text(doc, encoding="utf-8")
         self.pages.append("/" + LANG_PREFIX[lang] + path)
 
+
+    def photo_img(self, p, cls="avatar"):
+        ph = p.get("photo")
+        if not ph:
+            return None
+        return (f'<img class="{cls} photo" src="{BASE}/assets/photos/{esc(ph["file"])}" '
+                f'alt="{esc(name_of(p, "uz"))}" loading="lazy">')
+
+    def photo_credit(self, p):
+        ph = p.get("photo")
+        if not ph:
+            return ""
+        kind = "Maqbara / yodgorlik surati" if ph.get("kind") == "memorial" else "Surat"
+        return (f'<p class="small centre photo-credit">{kind}: {esc(ph.get("author",""))}, '
+                f'<a href="{esc(ph.get("license_url",""))}">{esc(ph.get("license",""))}</a>, '
+                f'<a href="{esc(ph.get("source_url",""))}">Wikimedia Commons</a></p>')
+
     def person_row(self, lang, p):
         occ = self.omap.get(p.get("occupation_id"), {})
         occ_name = occ.get("name", {}).get(lang, "")
@@ -208,9 +225,10 @@ class Site:
         terr_name = terr.get("name", {}).get(lang, "")
         summary = (p.get("summary") or {}).get(lang) or (p.get("summary") or {}).get("uz", "")
         initials = "".join(w[0] for w in name_of(p, "uz").split()[:2]).upper()
+        avatar = self.photo_img(p) or f'<span class="avatar" style="--c:{color}" aria-hidden="true">{esc(initials)}</span>'
         return (f'<li class="person" data-search="{esc(normalize(name_of(p, lang) + " " + " ".join(p.get("aliases", [])) + " " + terr_name + " " + occ_name))}" '
                 f'data-territory="{esc(p.get("territory_id") or "")}" data-occupation="{esc(p.get("occupation_id") or "")}">'
-                f'<span class="avatar" style="--c:{color}" aria-hidden="true">{esc(initials)}</span>'
+                f'{avatar}'
                 f'<span class="p-main"><a href="{self.person_url(lang, p)}">{esc(name_of(p, lang))}</a>'
                 f'<span class="p-meta">{esc(years(p))}{" · " if years(p) and occ_name else ""}{esc(occ_name)}'
                 f'{" · " + esc(terr_name) if terr_name else ""}</span>'
@@ -475,7 +493,7 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0), Ochiq Mahalla orqali. Tadqiqot ch
 <h1 class="centre">{esc(name_of(p, lang))}</h1>
 <p class="centre lede">{esc(years(p))}</p>
 <div class="profile-grid">
- <aside><span class="avatar big" style="--c:{occ.get('color', '#888')}" aria-hidden="true">{esc(initials)}</span>
+ <aside>{self.photo_img(p, 'avatar big') or ''}{self.photo_credit(p)}
  <dl>
   <dt>{esc(UI['birthplace'][lang])}</dt>
   <dd>{f'<a href="{self.url(lang, "hudud/" + terr["id"] + "/")}">{esc(terr["name"][lang])}</a>' if terr else '—'}
@@ -545,7 +563,7 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0), Ochiq Mahalla orqali. Tadqiqot ch
 {f'<p class="centre original" dir="rtl" lang="ar">{esc(p["original_name"])}</p>' if p.get('original_name') else ''}
 <p class="centre lede">{esc(years(p))}{esc(hijri)}{' · ' + esc(p['date_uncertainty']) if p.get('date_uncertainty') else ''}</p>
 <div class="profile-grid">
- <aside><span class="avatar big" style="--c:{occ.get('color', '#6b7c3a')}" aria-hidden="true">{esc(initials)}</span>
+ <aside>{self.photo_img(p, 'avatar big') or ''}{self.photo_credit(p)}
  <dl>
   <dt>{esc(UI['birthplace'][lang])}</dt>
   <dd>{esc(p.get('association_type') or '')}<span class="small">{esc(p.get('association_note') or '')}</span></dd>
