@@ -4715,7 +4715,16 @@
     "title": "Tug'ilgan joy manbasi",
     "url": "https://uz.wikipedia.org/wiki/Erkin_A%CA%BCzam"
    }
-  ]
+  ],
+  "photo": {
+   "file": "erkin-azam.jpg",
+   "kind": "portrait",
+   "author": "Oqsaqol",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Erkin_A%CA%BCzam.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erkin%20A%CA%BCzam.jpg?width=800"
+  }
  },
  {
   "id": "olim-toshboyev",
@@ -7256,7 +7265,16 @@
     "title": "In the footsteps of Ibn Battuta — Uzbekistan Travel",
     "url": "https://uzbekistan.travel/en/o/in-the-footsteps-of-ibn-battuta/"
    }
-  ]
+  ],
+  "photo": {
+   "file": "ibn-battuta.jpg",
+   "kind": "memorial",
+   "author": "Boubloub",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Morocco_Tangier_IbnBattuta.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Morocco%20Tangier%20IbnBattuta.jpg?width=800"
+  }
  },
  {
   "id": "sufi-olloyor",
@@ -8026,6 +8044,1079 @@
    {
     "title": "Open.kg — Almeev Irik Abdullaevich",
     "url": "https://open.kg/about-kyrgyzstan/famous-personalities/1355-almeev-irik-abdullaevich-1937-doktor-selskohozyaystvennyh-nauk.html"
+   }
+  ]
+ },
+ {
+  "id": "gennadiy-sklyar",
+  "slug": "gennadiy-sklyar",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Gennadiy Sklyar"
+  },
+  "aliases": [],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Родился 17 мая 1952 года, город Термез, Сурхандарьинская область, Узбекская ССР.",
+  "birth_year": 1952,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Termiz şahrida tuğilgan muhandis va davlat arbobi; telekommunikatsiya sohasida rahbarlik qilgan, Rossiya Davlat Dumasi deputati bölgan.",
+   "en": "Engineer and statesman born in Termiz city; led telecommunications organisations and served as a deputy of the Russian State Duma."
+  },
+  "achievements": [
+   "Muhandis-konstruktor, Obninsk «Signal» zavodi",
+   "Rossiya televideniye va radioeshittirish tarmog'i bosh direktori (2001–2008)",
+   "Rossiya Davlat Dumasi deputati (2016-yildan)",
+   "Rossiya hukumati mukofoti laureati"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Скляр, Геннадий Иванович — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%BB%D1%8F%D1%80,_%D0%93%D0%B5%D0%BD%D0%BD%D0%B0%D0%B4%D0%B8%D0%B9_%D0%98%D0%BD%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "title": "Gennady Sklyar — en.wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gennady_Sklyar"
+   }
+  ]
+ },
+ {
+  "id": "tilla-mengliyev",
+  "slug": "tilla-mengliyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Tilla Mengliyev"
+  },
+  "aliases": [],
+  "territory_id": null,
+  "birthplace_wording": "Родился в 1940 году в Сурхандарьинской области.",
+  "birth_year": 1940,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Surxondaryo viloyatida tuğilgan sovet va özbek partiya-davlat arbobi; Sariosiyo, Denov hamda viloyat miqyosida rahbarlik lavozimlarida işlagan, deputat bölgan. (Tuman aniqlanmagan — viloyat darajasida e'lon qilingan.)",
+   "en": "Soviet and Uzbek party-state figure born in Surxondaryo region; held leadership posts in Sariosiyo, Denov and at regional level, and was a deputy. (District not established — published at region level.)"
+  },
+  "achievements": [
+   "Surxondaryo komsomol obkomi birinchi kotibi",
+   "Sariosiyo raykomi birinchi kotibi",
+   "Surxondaryo viloyat ijroiya qömitasi raisi",
+   "Denov tumani hokimi",
+   "ÖzSSR Oliy Soveti va Oliy Majlis deputati"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Менглиев, Тилла — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%BD%D0%B3%D0%BB%D0%B8%D0%B5%D0%B2,_%D0%A2%D0%B8%D0%BB%D0%BB%D0%B0"
+   }
+  ]
+ },
+ {
+  "id": "xolmomin-saparov",
+  "slug": "xolmomin-saparov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Xolmomin Saparov"
+  },
+  "aliases": [],
+  "territory_id": null,
+  "birthplace_wording": "Родился в 1942 году в Сурхандарьинской области.",
+  "birth_year": 1942,
+  "death_year": null,
+  "occupation_id": "mehnat",
+  "summary": {
+   "uz": "Surxondaryo viloyatida tuğilgan paxtakor-mexanizator; paxta brigadalariga rahbarlik qilgan, mehnatdagi yutuqlari uçun SSSR Davlat mukofotiga sazovor bölgan. (Tuman aniqlanmagan — viloyat darajasida e'lon qilingan.)",
+   "en": "Cotton-grower and mechaniser born in Surxondaryo region; led cotton brigades and received the USSR State Prize for his labour achievements. (District not established — published at region level.)"
+  },
+  "achievements": [
+   "«Surxon» sovxozida traktorçi va brigadir (1960–1975)",
+   "Budyonniy nomidagi sovxozda kompleks mexanizatsiyalaşgan brigada rahbari (1975–1991)",
+   "SSSR Davlat mukofoti laureati",
+   "SSSR Oliy Soveti 10-çaqiriq deputati"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Сапаров, Холмумин — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/Сапаров,_Холмумин"
+   }
+  ]
+ },
+ {
+  "id": "karim-umarov",
+  "slug": "karim-umarov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Karim Umarov"
+  },
+  "aliases": [],
+  "territory_id": null,
+  "birthplace_wording": "Родился в 1930 году в Сурхандарьинской области.",
+  "birth_year": 1930,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Surxondaryo viloyatida tuğilgan agronom va sovet xöjalik arbobi; Denovda sovxoz direktori, Şörçida partiya qömitasi rahbari bölgan. (Tuman aniqlanmagan — viloyat darajasida e'lon qilingan.)",
+   "en": "Agronomist and Soviet economic manager born in Surxondaryo region; directed a state farm in Denov and headed the party committee in Şörçi. (District not established — published at region level.)"
+  },
+  "achievements": [
+   "Agronom va qişloq xöjaligi taşkilotçisi",
+   "Denov tumani işlab çiqariş boshqarmasi boshliği",
+   "«Hazarbog'» sovxozi direktori (Denov)",
+   "Şörçi raykomi birinchi kotibi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Умаров, Карим — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BC%D0%B0%D1%80%D0%BE%D0%B2,_%D0%9A%D0%B0%D1%80%D0%B8%D0%BC"
+   }
+  ]
+ },
+ {
+  "id": "yuri-dallakyan",
+  "slug": "yuri-dallakyan",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Yuri Dallakyan"
+  },
+  "aliases": [],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Родился 22 мая 1928 года в Термезе.",
+  "birth_year": 1928,
+  "death_year": 2008,
+  "occupation_id": "texnologiya",
+  "summary": {
+   "uz": "Termizda tuğilgan muhandis-konstruktor; Yerevanda yirik inşootlar loyihalaşga rahbarlik qilgan, Armaniston Davlat mukofoti laureati.",
+   "en": "Design engineer born in Termiz; led the design of major construction projects in Yerevan and was a laureate of the Armenian State Prize."
+  },
+  "achievements": [
+   "Muhandis-konstruktor, Yerevan loyiha institutlarida yetakçi lavozimlar",
+   "Yerevandagi Muqaddas Grigoriy sobori baş konstruktori",
+   "Armaniston Davlat mukofoti (şaharsozlik/arxitektura, 2001)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Даллакян, Юрий Герасимович — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D0%BB%D0%BB%D0%B0%D0%BA%D1%8F%D0%BD,_%D0%AE%D1%80%D0%B8%D0%B9_%D0%93%D0%B5%D1%80%D0%B0%D1%81%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D1%87"
+   }
+  ]
+ },
+ {
+  "id": "abduvohid-jorayev",
+  "slug": "abduvohid-jorayev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Abduvohid Jörayev"
+  },
+  "aliases": [],
+  "territory_id": "jarqorgon",
+  "birthplace_wording": "Родился 18 февраля 1954 года в Джаркурганском районе Сурхандарьинской области.",
+  "birth_year": 1954,
+  "death_year": 2006,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Jarqörğon tumanida tuğilgan iqtisodçi olim; paxta yetiştiriş iqtisodiyoti bilan şuğullangan, Özbekiston qişloq va suv xöjaligi vaziri bölgan.",
+   "en": "Economist born in Jarqörğon district; worked on the economics of cotton production and served as Uzbekistan's Minister of Agriculture and Water Management."
+  },
+  "achievements": [
+   "Iqtisod fanlari doktori, professor",
+   "Ingiçka tolali paxta samaradorligi böyiça tadqiqotlar",
+   "Qişloq va suv xöjaligi vaziri örinbosari (1998–2003)",
+   "Qişloq va suv xöjaligi vaziri (2003–2004)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Джураев, Абдувохид Маматкулович — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D1%83%D1%80%D0%B0%D0%B5%D0%B2,_%D0%90%D0%B1%D0%B4%D1%83%D0%B2%D0%BE%D1%85%D0%B8%D0%B4_%D0%9C%D0%B0%D0%BC%D0%B0%D1%82%D0%BA%D1%83%D0%BB%D0%BE%D0%B2%D0%B8%D1%87"
+   }
+  ]
+ },
+ {
+  "id": "jiyanqul-rustamov",
+  "slug": "jiyanqul-rustamov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Jiyanqul Rustamov"
+  },
+  "aliases": [],
+  "territory_id": "sherobod",
+  "birthplace_wording": "Родился в 1942 году в Шерабадском районе Сурхандарьинской области Узбекской ССР.",
+  "birth_year": 1942,
+  "death_year": null,
+  "occupation_id": "mehnat",
+  "summary": {
+   "uz": "Şerobod tumanida tuğilgan paxtakor-mexanizator; paxta teriş maşinasida yuqori natijalarga erişib, Sotsialistik Mehnat Qahramoni unvonini olgan.",
+   "en": "Cotton-grower and mechaniser born in Şerobod district; achieved high results on a cotton-picking machine and received the title Hero of Socialist Labour."
+  },
+  "achievements": [
+   "Budyonniy nomidagi sovxozda paxta teriş maşinasi mexanik-haydovçisi va brigadir",
+   "1974-yilda 660 tonna paxta tergan",
+   "Sotsialistik Mehnat Qahramoni (6-noyabr 1974)",
+   "Lenin ordeni sohibi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Рустамов Джиянкул Алимкулович — warheroes.ru",
+    "url": "https://warheroes.ru/hero/hero.asp?Hero_id=37185"
+   }
+  ]
+ },
+ {
+  "id": "humoydin-sharafutdinov",
+  "slug": "humoydin-sharafutdinov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Humoydin Şarafutdinov"
+  },
+  "aliases": [],
+  "territory_id": "sariosiyo",
+  "birthplace_wording": "Родился в 1931 году в Сариасийском районе. В селе Дуоба.",
+  "birth_year": 1931,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Sariosiyo tumanining Duoba qişloğida tuğilgan sovet xöjalik va partiya arbobi; kolxoz raisi, tuman va viloyat miqyosida rahbar, SSSR Oliy Soveti deputati bölgan.",
+   "en": "Soviet economic and party figure born in Duoba village, Sariosiyo district; collective-farm chairman and district and regional leader, deputy of the USSR Supreme Soviet."
+  },
+  "achievements": [
+   "Agronom, «Leningrad» kolxozi raisi (Sariosiyo)",
+   "Boysun tuman ijroiya qömitasi raisi",
+   "Denov raykomi birinchi kotibi",
+   "Surxondaryo viloyat ijroiya qömitasi raisi örinbosari",
+   "SSSR Oliy Soveti 6-çaqiriq deputati"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Шарафутдинов, Химайдин Шарафутдинович — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D1%80%D0%B0%D1%84%D1%83%D1%82%D0%B4%D0%B8%D0%BD%D0%BE%D0%B2,_%D0%A5%D0%B8%D0%BC%D0%B0%D0%B9%D0%B4%D0%B8%D0%BD_%D0%A8%D0%B0%D1%80%D0%B0%D1%84%D1%83%D1%82%D0%B4%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87"
+   }
+  ]
+ },
+ {
+  "id": "ahmad-siddiqov",
+  "slug": "ahmad-siddiqov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Ahmad Siddiqov"
+  },
+  "aliases": [],
+  "territory_id": "denov",
+  "birthplace_wording": "Born in Denov, Surxondaryo Region (per journal article).",
+  "birth_year": null,
+  "death_year": 1943,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Denovda tuğilgan ikkinçi jahon uruşi qatnaşçisi; Leningrad partizanlar brigadasida polk komandiri bölgan va 1943-yilda halok bölgan.",
+   "en": "Second World War participant born in Denov; commanded a regiment in a Leningrad partisan brigade and was killed in 1943."
+  },
+  "achievements": [
+   "1939-yilda harbiy xizmatga çaqirilgan",
+   "1941-yil avgustdan partizanlar sa fida",
+   "3-Leningrad partizanlar brigadasida polk komandiri darajasiga kötirilgan",
+   "1942-yil 2-iyun temir yöl diversiya operatsiyasida qatnaşgan",
+   "1943-yil 15-iyunda halok bölgan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Узбекистанцы в годы войны — zur-spb.ru",
+    "url": "https://zur-spb.ru/news/article/uzbekistancy-v-gody-voyny-podvigi-i-pamyat-o-zashchitnikah-leningrada-234985/"
+   },
+   {
+    "title": "Journal article PDF — neojournals.com",
+    "url": "https://neojournals.com/index.php/nspj/article/download/464/443/485"
+   }
+  ]
+ },
+ {
+  "id": "ilhom-bekpulatov",
+  "slug": "ilhom-bekpulatov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Ilhom Bekpulatov"
+  },
+  "aliases": [],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Bekpulatov Ilhom Rustamovich 1985-yil Surxondaryo viloyati Termiz shahrida tug'ilgan.",
+  "birth_year": 1985,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Fizik olim; Termiz va Samarqand universitetlarida tahsil olgan, Toshkent davlat texnika universitetida kafedra mudiri bölgan, 2023-yildan Qarshi davlat universiteti prorektori.",
+   "en": "Physicist; studied at Termiz and Samarkand universities, headed a department at Tashkent State Technical University, and from 2023 vice-rector of Qarshi State University."
+  },
+  "achievements": [
+   "Fizika-matematika fanlari doktori, dotsent",
+   "Qarshi davlat universiteti ilmiy ishlar va innovatsiyalar böyicha prorektori (2023-yildan)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Ilmiy ishlar va innovatsiyalar bo'yicha prorektor — QarshiDU",
+    "url": "https://host1.qarshidu.uz/oz/page/ilmiy-ishlar-va-innovatsiyalar-boyicha-prorektor"
+   }
+  ]
+ },
+ {
+  "id": "oybek-abdimurotov",
+  "slug": "oybek-abdimurotov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Oybek Abdimurotov"
+  },
+  "aliases": [],
+  "territory_id": "shorchi",
+  "birthplace_wording": "Abdimurotov Oybek Uralovich 1989-yil 30-aprelda Surxondaryo viloyati Sho'rchi tumanida tug'ilgan.",
+  "birth_year": 1989,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Geografiya öqitish metodikasi böyicha olim; Chirchiq davlat pedagogika universitetida kafedra mudiri, geografiyadan darslik va öquv qöllanmalar muallifi.",
+   "en": "Scholar of geography teaching methodology; head of department at Chirchiq State Pedagogical University and author of geography textbooks and study guides."
+  },
+  "achievements": [
+   "Pedagogika fanlari doktori (DSc, 2026), dotsent",
+   "Chirchiq davlat pedagogika universiteti Geografiya kafedrasi mudiri (2023-yildan)",
+   "100 dan ortiq maqola, monografiya va darsliklar muallifi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Abdimurotov Oybek Urolovich — Chirchiq davlat pedagogika universiteti",
+    "url": "https://cspu.uz/abdimurotov-oybek-urolovich"
+   }
+  ]
+ },
+ {
+  "id": "anvar-absamatov",
+  "slug": "anvar-absamatov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Anvar Absamatov"
+  },
+  "aliases": [],
+  "territory_id": "sherobod",
+  "birthplace_wording": "Absamatov Anvar Ergashevich 1975-yilda Sherobod tumanida tug'ilgan (viloyat hokimligi tayinlov e'loni).",
+  "birth_year": 1975,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Iqtisodchi olim; Termiz davlat universitetida öqituvchi, kafedra mudiri, dekan va prorektor bölgan, 2025-yilda Termiz iqtisodiyot va servis universiteti rektori etib tayinlangan.",
+   "en": "Economist; teacher, head of department, dean and vice-rector at Termiz State University, appointed rector of Termiz University of Economics and Service in 2025."
+  },
+  "achievements": [
+   "Iqtisodiyot fanlari doktori, dotsent",
+   "Termiz iqtisodiyot va servis universiteti rektori (2025-yildan)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tayinlov: Anvar Absamatov rektor etib tayinlandi — Surxondaryo viloyati hokimligi (Instagram)",
+    "url": "https://www.instagram.com/p/DOf_je1jO_4/"
+   },
+   {
+    "title": "Rector Anvar Ergashevich Absamatov — TUES",
+    "url": "https://tues.uz/about/organizational-structure/leader/3"
+   }
+  ]
+ },
+ {
+  "id": "ulugbek-turamuratov",
+  "slug": "ulugbek-turamuratov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Ulug'bek Turamuratov"
+  },
+  "aliases": [],
+  "territory_id": null,
+  "birthplace_wording": "Ulug'bek Turamuratov Surxondaryo viloyatida tug'ilgan (tuman körsatilmagan).",
+  "birth_year": null,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Pedagog olim; Pedagogika kafedrasi mudiri bölgan, 2024-yilda Termiz davlat pedagogika institutining yoshlar masalalari böyicha birinchi prorektori etib tayinlangan. (Tuman aniqlanmagan — viloyat darajasida e'lon qilingan.)",
+   "en": "Pedagogy scholar; headed the Pedagogy department and in 2024 was appointed first vice-rector for youth affairs at Termiz State Pedagogical Institute. (District not established — published at region level.)"
+  },
+  "achievements": [
+   "Pedagogika fanlari böyicha falsafa doktori (PhD)",
+   "Termiz davlat pedagogika instituti birinchi prorektori (2024-yildan)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tayinlov — Termiz davlat pedagogika instituti",
+    "url": "https://terdpi.uz/news/view/2194"
+   }
+  ]
+ },
+ {
+  "id": "otabek-abduganiyev",
+  "slug": "otabek-abduganiyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Otabek Abdug'aniyev"
+  },
+  "aliases": [],
+  "territory_id": null,
+  "birthplace_wording": "Otabek Abdug'aniyev 1987-yil Surxondaryo viloyatida tug'ilgan (tuman körsatilmagan).",
+  "birth_year": 1987,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Iqtisodchi; Termiz davlat universiteti Axborot texnologiyalari fakulteti dekani bölgan, keyin universitet prorektori etib tayinlangan. (Tuman aniqlanmagan — viloyat darajasida e'lon qilingan.)",
+   "en": "Economist; dean of the Information Technologies faculty at Termiz State University, later appointed vice-rector of the university. (District not established — published at region level.)"
+  },
+  "achievements": [
+   "Iqtisodiyot fanlari böyicha falsafa doktori (PhD)",
+   "Termiz davlat universiteti moliya-iqtisod ishlari böyicha prorektori"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tayinlov — Edu.uz (Telegram)",
+    "url": "https://t.me/s/eduuz/7842"
+   }
+  ]
+ },
+ {
+  "id": "qahramon-davranov",
+  "slug": "qahramon-davranov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Qahramon Davranov"
+  },
+  "aliases": [],
+  "territory_id": null,
+  "birthplace_wording": "Tug'ilgan joyi: Surxondaryo viloyati (Fanlar akademiyasi royxati; tuman körsatilmagan).",
+  "birth_year": 1945,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Biolog olim, Özbekiston Fanlar akademiyasi akademigi (2023). (Tuman aniqlanmagan — viloyat darajasida e'lon qilingan.)",
+   "en": "Biologist, academician of the Academy of Sciences of Uzbekistan (2023). (District not established — published at region level.)"
+  },
+  "achievements": [
+   "Özbekiston Respublikasi Fanlar akademiyasi haqiqiy a'zosi (2023-yilda saylangan)",
+   "Biologiya böyicha mutaxassis"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Fanlar akademiyasining haqiqiy a'zolari — academy.uz",
+    "url": "https://www.academy.uz/uz/academics?page=2"
+   }
+  ]
+ },
+ {
+  "id": "shafoat-nomozov",
+  "slug": "shafoat-nomozov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Shafoat Nomozov"
+  },
+  "aliases": [],
+  "territory_id": null,
+  "birthplace_wording": "Tug'ilgan joyi: Surxondaryo viloyati (Fanlar akademiyasi royxati; tuman körsatilmagan).",
+  "birth_year": 1942,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Muhandis-texnolog olim, Özbekiston Fanlar akademiyasi akademigi (2017). (Tuman aniqlanmagan — viloyat darajasida e'lon qilingan.)",
+   "en": "Engineering-technology scholar, academician of the Academy of Sciences of Uzbekistan (2017). (District not established — published at region level.)"
+  },
+  "achievements": [
+   "Özbekiston Respublikasi Fanlar akademiyasi haqiqiy a'zosi (2017-yilda saylangan)",
+   "Muhandis-texnolog"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Fanlar akademiyasining haqiqiy a'zolari — academy.uz",
+    "url": "https://www.academy.uz/uz/academics?page=3"
+   }
+  ]
+ },
+ {
+  "id": "xushboq-rahim",
+  "slug": "xushboq-rahim",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Xushboq Rahim"
+  },
+  "aliases": [],
+  "territory_id": "shorchi",
+  "birthplace_wording": "Xushboq Rahim 1940-yil 15-oktyabrda Surxondaryo viloyati Sho'rchi tumanining Kultepa qishlog'ida tug'ilgan.",
+  "birth_year": 1940,
+  "death_year": null,
+  "occupation_id": "falsafa",
+  "summary": {
+   "uz": "Faylasuf va pedagog; Toshkent politexnika institutida dotsent bölgan, keyin Nizomiy nomidagi Toshkent pedagogika universitetida dars bergan.",
+   "en": "Philosopher and pedagogue; associate professor at Tashkent Polytechnic Institute, later taught at Nizomiy Tashkent Pedagogical University."
+  },
+  "achievements": [
+   "Falsafa fanlari nomzodi (1983), dotsent",
+   "«Ijodkor öqituvchi» kökrak nishoni (2000)",
+   "Turon fanlar akademiyasi faxriy akademigi (2023)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Hushboq Rahim asarlari, kitoblari — Kitobxon",
+    "url": "https://kitobxon.com/oz/yozuvchi/rahim_hushbok"
+   }
+  ]
+ },
+ {
+  "id": "ilhom-choriyev",
+  "slug": "ilhom-choriyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Ilhom Choriyev"
+  },
+  "aliases": [],
+  "territory_id": "angor",
+  "birthplace_wording": "Tug'ilgan joyi: 08.11.1982, Surxondaryo viloyati, Angor tumani.",
+  "birth_year": 1982,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Jismoniy tarbiya va sport mashğulotlari nazariyasi böyicha olim, Chirchiq davlat pedagogika universiteti dotsenti.",
+   "en": "Scholar of the theory of physical education and sports training, associate professor at Chirchiq State Pedagogical University."
+  },
+  "achievements": [
+   "Pedagogika fanlari böyicha falsafa doktori (PhD), dotsent",
+   "Chirchiq davlat pedagogika universiteti Jismoniy madaniyat nazariyasi kafedrasi dotsenti"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Choriyev Ilhom Ruzibayovich — Chirchiq davlat pedagogika universiteti",
+    "url": "https://cspu.uz/choriyev-ilhom-ruzibayovich"
+   }
+  ]
+ },
+ {
+  "id": "ramazon-ashurov",
+  "slug": "ramazon-ashurov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Ramazon Ashurov"
+  },
+  "aliases": [],
+  "territory_id": "boysun",
+  "birthplace_wording": "Ramazon Ashur 1960-yilda Boysun tumanida tug'ilgan.",
+  "birth_year": 1960,
+  "death_year": null,
+  "occupation_id": "media",
+  "summary": {
+   "uz": "Jurnalist va shoir; televideniye direktori, viloyat gazetasi bosh muharriri hamda viloyat hokimligi matbuot kotibi bölgan.",
+   "en": "Journalist and poet; television director, editor-in-chief of the regional newspaper and press secretary of the regional administration."
+  },
+  "achievements": [
+   "«Közgu» televideniyesi direktori",
+   "«Surxon tongi» gazetasi bosh muharriri",
+   "Surxondaryo viloyat hokimligi matbuot kotibi",
+   "«Yuragimda bitiksan, Vatan» she'riy toplami muallifi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Ramazon Ashurov. Mening o'g'lim tirik — Xurshid Davron kutubxonasi",
+    "url": "https://kh-davron.uz/kutubxona/uzbek/memuarlar/ramazon-ashurov-mening-oglim-tirik.html"
+   }
+  ]
+ },
+ {
+  "id": "abdukarim-mirzayev",
+  "slug": "abdukarim-mirzayev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Abdukarim Mirzayev"
+  },
+  "aliases": [],
+  "territory_id": "denov",
+  "birthplace_wording": "Mirzayev Abdukarim Rustamovich 1982-yil 20-fevralda Surxondaryo viloyati Denov tumanida tug'ilgan.",
+  "birth_year": 1982,
+  "death_year": null,
+  "occupation_id": "media",
+  "summary": {
+   "uz": "Jurnalist, radio va televideniye boshlovchisi, hujjatli film rejissyori; keyinchalik Turkiyada jurnalistika böyicha magistraturada öqigan.",
+   "en": "Journalist, radio and television presenter and documentary film director; later studied for a master's degree in journalism in Türkiye."
+  },
+  "achievements": [
+   "«Yoshlar» teleradiokanali jurnalisti va boshlovchisi (2003–2017)",
+   "«Poytaxt» va «Zamin FM» radiolari boshlovchisi",
+   "Hujjatli filmlar rejissyori"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Abdukarim Mirzayev — Wikipedia (EN)",
+    "url": "https://en.wikipedia.org/wiki/Abdukarim_Mirzayev"
+   },
+   {
+    "title": "Abdukarim Mirzayev biografiyasi — Shaxs.uz",
+    "url": "https://shaxs.uz/uz/persons/abdukarim-mirzayev"
+   }
+  ]
+ },
+ {
+  "id": "asadullo-shukurov",
+  "slug": "asadullo-shukurov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Asadullo Shukurov"
+  },
+  "aliases": [],
+  "territory_id": "sariosiyo",
+  "birthplace_wording": "Asadullo Shukurov 1970-yil 7-iyunda Surxondaryo viloyati Sariosiyo tumani Chorbog' qishlog'ida tug'ilgan (tojikcha manba).",
+  "birth_year": 1970,
+  "death_year": null,
+  "occupation_id": "media",
+  "summary": {
+   "uz": "Tojik tilida ijod qiluvchi jurnalist va adib; Samarqand viloyat gazetasida bosh muharrir örinbosari bölgan.",
+   "en": "Tajik-language journalist and writer; deputy editor-in-chief of the Samarkand regional newspaper."
+  },
+  "achievements": [
+   "«Ovozi Samarqand» gazetasi bosh muharriri örinbosari",
+   "Samarqand radio va televideniyesi tojik bölümü muharriri",
+   "«Namozgohi xurshid» kitobi muallifi (2003)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Асадулло Шукуров — Wikipedia (TG)",
+    "url": "https://tg.wikipedia.org/wiki/%D0%90%D1%81%D0%B0%D0%B4%D1%83%D0%BB%D0%BB%D0%BE_%D0%A8%D1%83%D0%BA%D1%83%D1%80%D0%BE%D0%B2"
+   }
+  ]
+ },
+ {
+  "id": "muxiddin-jabborov",
+  "slug": "muxiddin-jabborov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Muxiddin Jabborov"
+  },
+  "aliases": [],
+  "territory_id": "boysun",
+  "birthplace_wording": "Jabborov Muxiddin Rustamovich 1976-yilda Boysun tumanida tug'ilgan (viloyat hokimligi tayinlov e'loni).",
+  "birth_year": 1976,
+  "death_year": null,
+  "occupation_id": "media",
+  "summary": {
+   "uz": "Jurnalist; viloyat televideniyesida muharrirdan direktor örinbosarigacha bölgan, 2026-yilda Surxondaryo teleradiokanali direktori etib tayinlangan.",
+   "en": "Journalist; rose from editor to deputy director at regional television, appointed director of the Surxondaryo TV and radio channel in 2026."
+  },
+  "achievements": [
+   "Surxondaryo viloyati teleradiokanali direktori (2026-yildan)",
+   "«Ishonch» jamoatchilik televideniyesi bosh muharriri",
+   "«Janub vaqti» gazetasi bosh muharriri"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tayinlov: Jabborov Muxiddin Rustamovich — Surxondaryo viloyati hokimligi (Facebook)",
+    "url": "https://www.facebook.com/groups/uzedu/permalink/2162623311198659/"
+   }
+  ]
+ },
+ {
+  "id": "mengziyo-safarov",
+  "slug": "mengziyo-safarov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Mengziyo Safarov"
+  },
+  "aliases": [],
+  "territory_id": "denov",
+  "birthplace_wording": "Mengziyo Safarov 1938-yil 10-iyunda Denov tumanining Xayrobod qishlog'ida tug'ilgan.",
+  "birth_year": 1938,
+  "death_year": null,
+  "occupation_id": "media",
+  "summary": {
+   "uz": "Jurnalist va adabiyot tashkilotchisi; viloyat gazetasi va radiosida ishlagan, Yozuvchilar uyushmasining viloyat bölimiga uzoq yillar rahbarlik qilgan.",
+   "en": "Journalist and literary organiser; worked at the regional newspaper and radio and led the regional branch of the Writers' Union for many years."
+  },
+  "achievements": [
+   "«Lenin bayrog'i» (hozirgi «Surxon tongi») gazetasi va viloyat radioeshittirish qömitasida ishlagan",
+   "Özbekiston Yozuvchilar uyushmasi Surxondaryo viloyat bölimini 20 yil boshqargan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Surxondaryo matbuoti tarixi — Tamaddun nuri jurnali, 2024, 5-son",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/90/55"
+   }
+  ]
+ },
+ {
+  "id": "alimardon-boronov",
+  "slug": "alimardon-boronov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Alimardon Bo'ronov"
+  },
+  "aliases": [],
+  "territory_id": "oltinsoy",
+  "birthplace_wording": "Alimardon Bo'ronov 1948-yil 5-mayda Surxondaryo viloyatining Oltinsoy tumanida tug'ilgan.",
+  "birth_year": 1948,
+  "death_year": null,
+  "occupation_id": "media",
+  "summary": {
+   "uz": "Jurnalist va yozuvchi; «Surxon tongi» gazetasida ishlagan, hajviy va publitsistik kitoblari chiqqan.",
+   "en": "Journalist and writer; worked at the «Surxon tongi» newspaper and published satirical and journalistic books."
+  },
+  "achievements": [
+   "«Oltin qalam» va «Mushtum» mukofotlari sovrindori",
+   "«Surxon tabassumi», «Boshsiz odam» kabi kitoblar muallifi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Surxondaryo matbuoti tarixi — Tamaddun nuri jurnali, 2024, 5-son",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/90/55"
+   }
+  ]
+ },
+ {
+  "id": "xojamurod-toshtemirov",
+  "slug": "xojamurod-toshtemirov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Xo'jamurod Toshtemirov"
+  },
+  "aliases": [],
+  "territory_id": "angor",
+  "birthplace_wording": "Adib va jurnalist X. Toshtemirov (1949—1998) Surxondaryo viloyati Angor tumanida tug'ilgan.",
+  "birth_year": 1949,
+  "death_year": 1998,
+  "occupation_id": "media",
+  "summary": {
+   "uz": "Jurnalist va adib; Angor tumani gazetasida muxbir, bölim mudiri va bosh muharrir bölgan.",
+   "en": "Journalist and writer; correspondent, department head and editor-in-chief at the Angor district newspaper."
+  },
+  "achievements": [
+   "«Ilg'or» (hozirgi «Angor yog'dusi») gazetasi bosh muharriri",
+   "«Oynadan öpkalama» (1995), «Chorrahasi köpdir umrning» (1997) kitoblari muallifi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Surxondaryo matbuoti tarixi — Tamaddun nuri jurnali, 2024, 5-son",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/90/55"
+   }
+  ]
+ },
+ {
+  "id": "rustam-eshmurodov",
+  "slug": "rustam-eshmurodov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Rustam Eshmurodov"
+  },
+  "aliases": [],
+  "territory_id": "sherobod",
+  "birthplace_wording": "Eshmurodov Rustam Ro'ziboyevich 1955-yil 4-aprelda Sherobod tumanida tug'ilgan.",
+  "birth_year": 1955,
+  "death_year": null,
+  "occupation_id": "media",
+  "summary": {
+   "uz": "Jurnalist; Qiziriq, Bandixon va Angor tuman gazetalarida muharrir bölgan, viloyat tibbiyoti tarixi böyicha kitoblar yozgan.",
+   "en": "Journalist; editor at the Qiziriq, Bandixon and Angor district newspapers and author of books on the history of regional medicine."
+  },
+  "achievements": [
+   "«Bandixon ovozi» gazetasi muharriri (2009–2010)",
+   "«Angor yog'dusi» gazetasi muharriri (2012–2020)",
+   "Surxondaryo tibbiyoti tarixiga oid kitoblar muallifi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Surxondaryo matbuoti tarixi — Tamaddun nuri jurnali, 2024, 5-son",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/90/55"
+   }
+  ]
+ },
+ {
+  "id": "joraqul-tursunov",
+  "slug": "joraqul-tursunov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Jo'raqul Tursunov"
+  },
+  "aliases": [],
+  "territory_id": "denov",
+  "birthplace_wording": "Jo'raqul Tursunov 1961-yilning 1-aprelida Denov tumanida tug'ilgan.",
+  "birth_year": 1961,
+  "death_year": null,
+  "occupation_id": "media",
+  "summary": {
+   "uz": "Televideniye jurnalisti; Denov TV direktori va «Axborot» dasturining maxsus muxbiri bölgan, 2026-yilda 65 yoshligi va 45 yillik jurnalistlik faoliyati viloyatda nishonlangan.",
+   "en": "Television journalist; director of Denov TV and special correspondent of the «Axborot» programme; in 2026 the region marked his 65th birthday and 45 years in journalism."
+  },
+  "achievements": [
+   "Denov televideniyesi bosh muharriri va direktori (1992–1997)",
+   "Özbekiston teleradiokompaniyasi «Axborot» körsatuvida maxsus muxbir (1997–2014)",
+   "«Shuhrat» medali (1999)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Surxondaryo matbuoti tarixi — Tamaddun nuri jurnali, 2024, 5-son",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/90/55"
+   }
+  ]
+ },
+ {
+  "id": "shuhrat-azizov",
+  "slug": "shuhrat-azizov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Shuhrat Azizov"
+  },
+  "aliases": [],
+  "territory_id": "denov",
+  "birthplace_wording": "Shuhrat Azizov 1978-yil 28-mayda Surxondaryo viloyatining Denov tumanida tug'ilgan.",
+  "birth_year": 1978,
+  "death_year": null,
+  "occupation_id": "media",
+  "summary": {
+   "uz": "Jurnalist va shoir; «Chag'oniyon» gazetasida yigirma yil ishlagan, «Özbekiston adabiyoti va san'ati» gazetasida mas'ul kotib bölgan.",
+   "en": "Journalist and poet; worked twenty years at the «Chag'oniyon» newspaper and was executive secretary of «Özbekiston adabiyoti va san'ati»."
+  },
+  "achievements": [
+   "Denov tumani «Chag'oniyon» gazetasi bosh muharriri örinbosari",
+   "«Bir tomchi osmon» she'riy, «Zoyir akaning gulxanlari» publitsistik toplamlari muallifi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Surxondaryo matbuoti tarixi — Tamaddun nuri jurnali, 2024, 5-son",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/90/55"
+   }
+  ]
+ },
+ {
+  "id": "ilhom-boboqalanov",
+  "slug": "ilhom-boboqalanov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Ilhom Boboqalanov"
+  },
+  "aliases": [],
+  "territory_id": "uzun",
+  "birthplace_wording": "Boboqalanov Ilhom O'rinboyevich 1983-yil Uzun tumanida tug'ilgan.",
+  "birth_year": 1983,
+  "death_year": null,
+  "occupation_id": "media",
+  "summary": {
+   "uz": "Jurnalist; xalqaro jurnalistika böyicha tahsil olgan, 2016-yildan Uzun tumani «Bobotog' tongi» gazetasi bosh muharriri.",
+   "en": "Journalist; studied international journalism and since 2016 editor-in-chief of the Uzun district newspaper «Bobotog' tongi»."
+  },
+  "achievements": [
+   "«Bobotog' tongi» gazetasi bosh muharriri (2016-yildan)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Surxondaryo matbuoti tarixi — Tamaddun nuri jurnali, 2024, 5-son",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/90/55"
+   }
+  ]
+ },
+ {
+  "id": "feruza-torayeva",
+  "slug": "feruza-torayeva",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Feruza To'rayeva"
+  },
+  "aliases": [],
+  "territory_id": "denov",
+  "birthplace_wording": "Feruza To'rayeva 1986-yil 28-dekabrda Surxondaryo viloyatining Denov tumanida tug'ilgan.",
+  "birth_year": 1986,
+  "death_year": null,
+  "occupation_id": "media",
+  "summary": {
+   "uz": "Jurnalist; «Chag'oniyon» gazetasida muharrir örinbosari bölgan, Denov tumani hokimligi axborot xizmati rahbari sifatida respublika reytingida birinchi örinni olgan.",
+   "en": "Journalist; deputy editor of the «Chag'oniyon» newspaper and, as head of the Denov district administration's information service, took first place in the national rating."
+  },
+  "achievements": [
+   "Denov tumani hokimi matbuot kotibi",
+   "Axborot xizmatlari rahbarlari reytingida 1-örin"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Surxondaryo matbuoti tarixi — Tamaddun nuri jurnali, 2024, 5-son",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/90/55"
+   }
+  ]
+ },
+ {
+  "id": "gavhar-jumayeva",
+  "slug": "gavhar-jumayeva",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Gavhar Jumayeva"
+  },
+  "aliases": [],
+  "territory_id": "angor",
+  "birthplace_wording": "Jumayeva Gavhar Toshtemirovna 1989-yil Angor tumanida tug'ilgan.",
+  "birth_year": 1989,
+  "death_year": null,
+  "occupation_id": "media",
+  "summary": {
+   "uz": "Televideniye jurnalisti; viloyat televideniyesida ishlagan, «Angor yog'dusi» muxbiri va tuman hokimligi axborot xizmati rahbari bölgan.",
+   "en": "Television journalist; worked at regional television, correspondent of «Angor yog'dusi» and head of the district administration's information service."
+  },
+  "achievements": [
+   "Surxondaryo viloyati televideniyesida uzoq yillar ishlagan",
+   "Angor tumani hokimligi axborot xizmati rahbari"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Surxondaryo matbuoti tarixi — Tamaddun nuri jurnali, 2024, 5-son",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/90/55"
+   }
+  ]
+ },
+ {
+  "id": "ravshan-bozorov",
+  "slug": "ravshan-bozorov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Ravshan Bozorov"
+  },
+  "aliases": [],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Termiz (Surxondaryo viloyati Termiz shahri)",
+  "birth_year": 1968,
+  "death_year": null,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Ravshan Bozorov 1968-yil 10-mayda Termizda tuğilgan futbolçi va murabbiy. U «Surxon», «Pomir», «Neftçi», «Paxtakor» kabi jamoalarda öynagan, Özbekiston terma jamoasi safida 26 öyin ötkazgan, keyingi faoliyatida murabbiylik qilgan.",
+   "en": "Footballer and coach born in Termiz on 10 May 1968. He played for «Surxon», «Pomir», «Neftçi» and «Paxtakor», made 26 appearances for the Uzbekistan national team, and later worked as a coach."
+  },
+  "achievements": [
+   "«Surxon» (Termiz) hujumçisi, 1986–1989: 67 öyin, 20 gol",
+   "Özbekiston terma jamoasi, 1992–1997: 26 öyin, 5 gol",
+   "«NBU-Osiyo» bosh murabbiyi (2014); «Norin» bosh murabbiyi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Ravshan Bozorov «NBU-Osiyo» bosh murabbiyi — Championat.asia",
+    "url": "https://championat.asia/news/ravshan-bozorov-nbu-osiyo-bosh-murabbiji"
+   },
+   {
+    "title": "Ravshan Bozorov «Norin» bosh murabbiyi — UzFifa",
+    "url": "https://uzfifa.net:443/uzfifa/9912-ravshan-bozorov-quot-norin-quot-bosh-murabbiyi.html"
+   }
+  ]
+ },
+ {
+  "id": "otkir-mengliyev",
+  "slug": "otkir-mengliyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "O'tkir Mengliyev"
+  },
+  "aliases": [],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Surxondaryo viloyati Termiz shahri",
+  "birth_year": 1977,
+  "death_year": null,
+  "occupation_id": "sanat",
+  "summary": {
+   "uz": "Ötkir Mengliyev 1977-yil 15-dekabrda Termiz shahrida tuğilgan teatr va kino aktyori. U Abror Hidoyatov drama teatrida, Surxondaryo musiqali drama teatrida va Özbek milliy akademik drama teatrida faoliyat yuritgan.",
+   "en": "Theatre and film actor born in Termiz city on 15 December 1977. He has worked at the Abror Hidoyatov drama theatre, the Surxondaryo musical drama theatre and the Uzbek National Academic Drama Theatre."
+  },
+  "achievements": [
+   "Mannon Uyğur nomidagi san'at institutini tamomlagan (2001)",
+   "Surxondaryo Mannon Uyğur musiqali drama teatrida aktyor (2002–2006)",
+   "«Sardor» serialida katta serjant Eshjonov roli bilan tanilgan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "O'tkir Mengliyev haqida — Daryo",
+    "url": "https://daryo.uz/2026/12/15/otkir-mengliyev-49-yoshda-sardor-serialidagi-roli-bilan-tanilgan-va-60-kiloga-ozgan-aktyor-haqida-video/"
    }
   ]
  }

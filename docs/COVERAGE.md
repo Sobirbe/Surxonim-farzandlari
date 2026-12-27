@@ -1,26 +1,26 @@
-# Coverage report (updated 2026-12-27, after wave 9)
+# Coverage report (updated 2026-12-27, after wave 10)
 
-Published atlas biographies: 189 (region-only: 5 — Mirzo Kenjabek, Guljanoy Naimova, Sharafuddin Lutfillaev, Bahodir Xolnazarov, Asad Usmonov)
+Published atlas biographies: 222 (region-only: 12 — Mirzo Kenjabek, Guljanoy Naimova, Sharafuddin Lutfillaev, Bahodir Xolnazarov, Asad Usmonov, Tilla Mengliyev, Xolmomin Saparov, Karim Umarov, Ulug'bek Turamuratov, Otabek Abdug'aniyev, Qahramon Davranov, Shafoat Nomozov)
 Published historical figures: 24
-Candidates held: 256; withdrawn/rejected: 53
+Candidates held: 296; withdrawn/rejected: 64
 
 | Territory | Published |
 |---|---:|
-| Angor tumani | 5 |
+| Angor tumani | 8 |
 | Bandixon tumani | 0 |
-| Boysun tumani | 21 |
-| Denov tumani | 29 |
-| Jarqörğon tumani | 15 |
+| Boysun tumani | 23 |
+| Denov tumani | 35 |
+| Jarqörğon tumani | 16 |
 | Muzrabot tumani | 8 |
-| Oltinsoy tumani | 7 |
+| Oltinsoy tumani | 8 |
 | Qiziriq tumani | 2 |
 | Qumqörğon tumani | 8 |
-| Sariosiyo tumani | 12 |
-| Şerobod tumani | 14 |
-| Şörçi tumani | 14 |
+| Sariosiyo tumani | 14 |
+| Şerobod tumani | 17 |
+| Şörçi tumani | 16 |
 | Termiz tumani | 9 |
-| Uzun tumani | 10 |
-| Termiz şahri | 30 |
+| Uzun tumani | 11 |
+| Termiz şahri | 35 |
 
 Counts are published biographies, not a measure of a district's talent.
 Wave 4 (thin districts + women + Bandixon) added 45 published: Tog'ay Murod resolved as
@@ -120,3 +120,5 @@ two of the twelve held davlat records published — Jasurbek Choriyev
 (Denov, Deputy Minister of Transport) and Zaynilobiddin Nizomiddinov
 (Sariosiyo, Head of the Presidential Administration 2018–2022) —
 187 -> 189 atlas; the other ten remain candidate.
+
+Wave 10 (Soviet/veterans/industry, academia/media, music/sport) added 33 published (189 → 222; women 40 → 42 with Feruza To'rayeva and Gavhar Jumayeva; 7 region-only). New occupation `media` (Matbuot va televideniye): 13 journalists/TV published under it instead of davlat. 40 insufficient → candidate, 11 rejected → withdrawn. Bandixon and Qiziriq unchanged (0 and 2).

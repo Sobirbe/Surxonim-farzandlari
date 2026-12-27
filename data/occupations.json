@@ -107,5 +107,15 @@
    "ru": "Труд и сельское хозяйство",
    "en": "Labour & agriculture"
   }
+ },
+ {
+  "id": "media",
+  "name": {
+   "uz": "Matbuot va televideniye",
+   "uz_cyrl": "Матбуот ва телевидение",
+   "ru": "СМИ и телевидение",
+   "en": "Media"
+  },
+  "color": "#2f6f8f"
  }
 ]
