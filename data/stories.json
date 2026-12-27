@@ -197,43 +197,6 @@
   "category": "tarix"
  },
  {
-  "slug": "qirq-qiz-qalasi",
-  "title": "Qirq qiz qal'asi: Guloyim afsonasi",
-  "dek": "Termiz tashqarisidagi sirli xom ğişt qal'a — qizlar akademiyasimi, saroy mi, xonaqoh mi?",
-  "place": "Namuna qişloği yaqini, Termiz tumani",
-  "district_id": "termiz-tumani",
-  "narrative_uz": "Eski Termiz xarobalaridan uncha uzoq bölmagan dalalar orasida, rejada deyarli kvadrat (taxminan 53×55 metr) xom ğişt bino vayronalari turadi. Burchaklaridagi minoralar, tört tomondan kiriş joylari va ellikdan ortiq hujralari bilan u qal'aga öxşaydi, ammo ichki tuzilishi saroy yoki xonaqohni ham eslatadi. Xalq uni «Qirq qiz» deb ataydi — va şu nomning özida butun bir doston yashiringan.\n\nRivoyatga köra, bu yerda jasur qiz Guloyim özining qirq dugonasi bilan yaşagan. Düşman Termizni qamal qilganda qizlar qal'ani bir neça kun himoya qilgan; rivoyatning bir variantida oxirgi himoyaçi Guloyim duşman sardorini yakkama-yakka jangga çaqirgan. Yana bir mahalliy an'ana binoni mintaqadagi qizlar uchun birinchi akademiya deb biladi: go'yo bu yerda hukmdorlarning qizlari diniy va dunyoviy ilmlar — hisob, astronomiya, tibbiyot va harb işini örgangan. Uchinçi, qorongiroq rivoyatda esa hukmdor özining qirq xotinini şu qal'aga surgun qilgani aytiladi.\n\nTarixçilar va arxeologlar uchun manzara boshqacha: köpçilik tadqiqotçilar binoni IX–X asrlarda, Somoniylar davrida qurilgan deb hisoblaydi, u XV asrgaça bir neça bor qayta qurilgan, ikkinçi qavati moğullar hujumi davrida vayron bölgan deyiladi. XX asrgaça atrof «Şahri Somon» deb ham atalgan. Biroq binoning aniq vazifasi — qal'a, şahar tashqarisidagi saroy, xonaqoh, karvonsaroy yoki qizlar madrasasi ekani — haligacha isbotlanmagan; har bir talqin öz daliliga ega.\n\nŞu noaniqlik Qirq qizni Surxonning eng jozibali yodgorliklaridan biriga aylantiradi. Devorlar jim, ammo nom gapiradi: qirq qiz obrazi — xoh jangçi, xoh olima bölşin — vohada ayollarning jasorati va ilmi haqidagi xalq xotirasining ramziga aylangan. Qal'a bugun respublika ahamiyatidagi moddiy madaniy meros röyxatida turadi.",
-  "legend_note_uz": "Afsona qatlami: Guloyim va qirq jangçi qiz, qizlar akademiyasi/madrasasi va qirq xotin surgunı haqidagi rivoyatlar — ogzaki an'ana; ularning tarixiy asosi hujjatlar bilan tasdiqlanmagan.",
-  "documented_note_uz": "Hujjatlangan qism: bino Termiz tumanida joylaşgan, ölchami taxminan 53,3×54,8 m, 50 dan ortiq hujraga ega; IX–X asrlarga nisbat beriladi va IX–XV asrlarda qayta qurilgani aytiladi, vazifasi bahsli; respublika ahamiyatidagi meros obyekti.",
-  "sources": [
-   {
-    "title": "Qirqqiz Fortress — Wikipedia (EN)",
-    "url": "https://en.wikipedia.org/wiki/Qirqqiz_Fortress"
-   },
-   {
-    "title": "Qirqqiz qal'asi — Wikipedia (UZ)",
-    "url": "http://uz.wikipedia.org/wiki/Qirqqiz_qal%CA%BCasi"
-   },
-   {
-    "title": "Крепость Кырккыз — Wikipedia (RU)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D1%8C_%D0%9A%D1%8B%D1%80%D0%BA%D0%BA%D1%8B%D0%B7"
-   }
-  ],
-  "photo": {
-   "author": "TwoWings",
-   "commons_title": "File:Kirk-Kiz fortress - Interior-6.jpg",
-   "license": "CC BY-SA 4.0",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Kirk-Kiz_fortress_-_Interior-6.jpg"
-  },
-  "title_en": "Qirq Qiz fortress: the legend of Guloyim",
-  "dek_en": "The mysterious mud-brick fortress outside Termiz — a girls' academy, a palace, or a khanqah?",
-  "narrative_en": "Among the fields not far from the ruins of Old Termiz stand the remains of a mud-brick building almost square in plan (about 53×55 metres). With towers at its corners, entrances on four sides and more than fifty cells, it resembles a fortress, yet its internal layout also recalls a palace or a khanqah. The people call it “Qirq Qiz” — “Forty Girls” — and in that very name a whole dastan is hidden.\n\nAccording to legend, the brave girl Guloyim lived here with her forty companions. When the enemy besieged Termiz, the girls defended the fortress for several days; in one version of the tale, the last defender, Guloyim, challenged the enemy commander to single combat. Another local tradition regards the building as the first academy for girls in the region: supposedly the daughters of rulers studied religious and secular sciences here — arithmetic, astronomy, medicine and the art of war. In a third, darker tale, a ruler is said to have exiled his forty wives to this fortress.\n\nFor historians and archaeologists the picture is different: most researchers believe the building was erected in the 9th–10th centuries, in the Samanid era, rebuilt several times until the 15th century, with its second floor destroyed during the Mongol invasion. Until the 20th century the surroundings were also called “Shahri Somon”. Yet the building's exact purpose — fortress, suburban palace, khanqah, caravanserai or girls' madrasa — has still not been proven; every interpretation has its own evidence.\n\nIt is this uncertainty that makes Qirq Qiz one of Surkhan's most captivating monuments. The walls are silent, but the name speaks: the image of the forty girls — whether warriors or scholars — has become a symbol of folk memory about the courage and learning of women in the valley. Today the fortress is on the list of material cultural heritage of republican significance.",
-  "title_ru": "Крепость Кырк-Кыз: легенда о Гулойим",
-  "dek_ru": "Таинственная крепость из сырцового кирпича за Термезом — академия для девушек, дворец или ханака?",
-  "narrative_ru": "Среди полей недалеко от руин Старого Термеза стоят остатки здания из сырцового кирпича, почти квадратного в плане (примерно 53×55 метров). С башнями по углам, входами с четырёх сторон и более чем пятьюдесятью кельями оно напоминает крепость, но внутренняя планировка напоминает также дворец или ханаку. Народ называет его «Кырк-Кыз» — «Сорок девушек», — и в самом этом названии скрыт целый дастан.\n\nПо преданию, здесь жила смелая девушка Гулойим со своими сорока подругами. Когда враг осадил Термез, девушки несколько дней обороняли крепость; в одном варианте сказания последняя защитница, Гулойим, вызвала вражеского полководца на поединок. Другая местная традиция считает здание первой академией для девушек в регионе: якобы здесь дочери правителей изучали религиозные и светские науки — счёт, астрономию, медицину и военное дело. В третьем, более мрачном предании рассказывается, что правитель сослал в эту крепость своих сорок жён.\n\nДля историков и археологов картина иная: большинство исследователей полагает, что здание было построено в IX–X веках, в эпоху Саманидов, несколько раз перестраивалось до XV века, а его второй этаж был разрушен во время монгольского нашествия. До XX века окрестности называли также «Шахри Сомон». Однако точное назначение здания — крепость, загородный дворец, ханака, караван-сарай или женское медресе — до сих пор не доказано; у каждой трактовки есть свои доводы.\n\nИменно эта неопределённость делает Кырк-Кыз одним из самых притягательных памятников Сурхана. Стены молчат, но название говорит: образ сорока девушек — будь то воительницы или учёные — стал символом народной памяти о мужестве и учёности женщин долины. Сегодня крепость входит в список материального культурного наследия республиканского значения.",
-  "category": "tarix"
- },
- {
   "slug": "sherobod-bekligi",
   "title": "Sherobod bekligi: Şer Ali xonidan Buxoro amirligigaça",
   "dek": "Amudaryo kechuvlari va tog daralarini nazorat qilgan Surxonning strategik bekligi tarixi.",
@@ -302,70 +265,6 @@
   "category": "tarix"
  },
  {
-  "slug": "zarautsoy",
-  "title": "Zarautsoy: qizil oxra bilan chizilgan ov manzaralari",
-  "dek": "Köhitang darasidagi qoyatosh rasmlari — Markaziy Osiyoning eng qadimgi san'at yodgorliklaridan biri.",
-  "place": "Zarautsoy darasi, Köhitang togları, Sherobod tumani (Surxon qöriqxonasi)",
-  "district_id": "sherobod",
-  "narrative_uz": "Sheroboddan taxminan 30 kilometr şimoli-ğarbda, Köhitang toglarining janubi-şarqiy yonbağrida Zarautsoy darasi ochiladi. Uning qoyali devorlaridagi ungur va kamarlarda qizil oxra bilan chizilgan kichkina shakllar saqlangan: kamon ushlagan ovçilar, itlar, yovvoyi buqalar, tog echkilari va jayronlar. Ba'zi ovçilar qush niqobi kiygandek tasvirlangan — go'yo ov oldidan marosim ötkazilayotgandek.\n\nRasmlar 1939-yilda ilmiy dunyoga ma'lum böldi; 1940-yillarda G. V. Parfyonov boshchiligidagi ekspeditsiyalar ularni örgandi. Zaraut-kamar ungurida taxminan 40 shakl, butun darada esa 200 dan ortiq tasvir sanab chiqilgani aytiladi; shakllarning köpi atigi 4–20 santimetr. Eng mashhur kompozitsiyada öq tekkan katta buqa va uning atrofidagi ovçilar tasvirlangan.\n\nRasmlarning yoshi — eng bahsli masala. Dastlab ular paleolitga nisbat berilgan, keyinroq A. A. Formozov ularni mezolitdan boshlangan deb asosladi; UNESCOga taqdim etilgan materiallarda tasvirlar mezolit, neolit, bronza davri va örta asrlargaça bölgan uzoq davrni qamrab olişi aytiladi. Ya'ni Zarautsoy bitta davrning emas, ming yilliklar davomida qayta-qayta kelingan muqaddas ov joyining galereyasidir.\n\n2008-yil 18-yanvarda Zarautsoy qoyatosh rasmlari UNESCO Butunjahon merosi Dastlabki röyxatiga kiritildi. Dara bugun Surxon davlat tabiat qöriqxonasi hududida joylaşgan, şuning uchun u yerga borish tartibi cheklangan. Ammo rasmlarning özi — ov, marosim va tabiat bilan munosabat haqida yozuv paydo bölişidan ming yillar oldin chizilgan hikoyadir.",
-  "legend_note_uz": "Afsona/talqin qatlami: qush niqobli ovçilar «ov sehr-jodusi» marosimi deb talqin qilinadi — bu ilmiy faraz, isbotlangan fakt emas; rasmlarning aniq yoshi ham bahsli (mezolitdan örta asrlargaça turli qatlamlar).",
-  "documented_note_uz": "Hujjatlangan qism: rasmlar 1939-yilda aniqlangani, 1940-yillarda örganilgani, qizil oxrada bajarilgani, ov sahnalarini tasvirlashi va 2008-yilda UNESCO Dastlabki röyxatiga (ref. 5299) kiritilgani rasman qayd etilgan.",
-  "sources": [
-   {
-    "title": "UNESCO WHC Tentative List — Zarautsoy Rock Paintings",
-    "url": "https://whc.unesco.org/en/tentativelists/5299"
-   },
-   {
-    "title": "Zarautsoy Rock Paintings — Wikipedia (EN)",
-    "url": "https://en.wikipedia.org/wiki/Zarautsoy_Rock_Paintings"
-   },
-   {
-    "title": "Zarautsay Rock Paintings — TRIDM",
-    "url": "https://tridm.uz/en/guides/unified-texts/?r=surxondaryo&o=12"
-   }
-  ],
-  "photo": null,
-  "title_en": "Zarautsoy: hunting scenes drawn in red ochre",
-  "dek_en": "The rock paintings of the Kohitang gorge — one of the oldest art monuments of Central Asia.",
-  "narrative_en": "About 30 kilometres north-west of Sherobod, on the south-eastern slope of the Kohitang mountains, opens the Zarautsoy gorge. In the grottoes and shelters of its rocky walls, small figures drawn in red ochre are preserved: hunters holding bows, dogs, wild bulls, mountain goats and gazelles. Some hunters appear to wear bird masks — as if a rite were being performed before the hunt.\n\nThe paintings became known to the scholarly world in 1939; in the 1940s expeditions led by G. V. Parfyonov studied them. It is said that about 40 figures were counted in the Zaraut-kamar grotto and more than 200 images in the whole gorge; most figures are only 4–20 centimetres. In the most famous composition, a large bull struck by an arrow and the hunters around it are depicted.\n\nThe age of the paintings is the most debated question. At first they were attributed to the Palaeolithic; later A. A. Formozov argued that they began in the Mesolithic; materials submitted to UNESCO state that the images span a long period from the Mesolithic, Neolithic and Bronze Age to the Middle Ages. In other words, Zarautsoy is not the gallery of a single era, but of a sacred hunting place visited again and again over millennia.\n\nOn 18 January 2008 the Zarautsoy rock paintings were inscribed on UNESCO's Tentative List for World Heritage. The gorge today lies within the Surkhan State Nature Reserve, so access there is restricted. But the paintings themselves are a story drawn thousands of years before writing appeared — about hunting, ritual and the relationship with nature.",
-  "title_ru": "Зараутсой: охотничьи сцены, нарисованные красной охрой",
-  "dek_ru": "Наскальные рисунки ущелья Кухитанг — один из древнейших памятников искусства Центральной Азии.",
-  "narrative_ru": "Примерно в 30 километрах к северо-западу от Шерабада, на юго-восточном склоне гор Кухитанг, открывается ущелье Зараутсой. В гротах и навесах его скалистых стен сохранились маленькие фигуры, нарисованные красной охрой: охотники с луками, собаки, дикие быки, горные козлы и джейраны. Некоторые охотники изображены словно в птичьих масках — будто перед охотой совершается обряд.\n\nРисунки стали известны научному миру в 1939 году; в 1940-х годах их изучали экспедиции под руководством Г. В. Парфёнова. Говорят, что в гроте Зараут-камар насчитали около 40 фигур, а во всём ущелье — более 200 изображений; большинство фигур всего 4–20 сантиметров. В самой известной композиции изображены большой бык, поражённый стрелой, и охотники вокруг него.\n\nВозраст рисунков — самый спорный вопрос. Сначала их относили к палеолиту, позднее А. А. Формозов обосновал, что они начались в мезолите; в материалах, представленных ЮНЕСКО, говорится, что изображения охватывают долгий период от мезолита, неолита и бронзового века до Средневековья. Иначе говоря, Зараутсой — галерея не одной эпохи, а священного охотничьего места, куда возвращались снова и снова на протяжении тысячелетий.\n\n18 января 2008 года наскальные рисунки Зараутсоя были включены в Предварительный список Всемирного наследия ЮНЕСКО. Ущелье сегодня находится на территории Сурханского государственного природного заповедника, поэтому доступ туда ограничен. Но сами рисунки — история, нарисованная за тысячи лет до появления письма, — об охоте, обряде и отношениях с природой.",
-  "category": "tarix"
- },
- {
-  "slug": "darband-temir-darvoza",
-  "title": "Darband va Temir darvoza: Baqtriya bilan Söğd orasidagi eshik",
-  "dek": "Syuan Szyan va Klavixo yozib qoldirgan mashhur tog ötkeli hamda Darband mudofaa devori.",
-  "place": "Darband qişloği va Buzğalaxona darasi, Boysun tumani",
-  "district_id": "boysun",
-  "narrative_uz": "Boysun toglarida, Darband qişloği atrofida, qadimda shimol bilan janubni boğlagan yagona qulay yol tor daradan ötgan. Forslar uni Darband, turklar Temir qapiğ, xitoylar Temen — hammasi «Temir darvoza» ma'nosida — deb atagan. Bu ötkeldan Samarqand, Buxoro va Şoshdan Baqtriya va Hindistonga karvonlar ham, qöshinlar ham ötgan; darani qölida tutgan kishi Amudaryo vodiysi bilan Söğdiyonaga boradigan yolni nazorat qilgan.\n\nBu joy haqida yozma manbalar hayratlanarli darajada köp. Taxminan 630-yilda xitoylik sayyoh Syuan Szyan darani temir bilan qoplangan, qöngiroqlar osilgan ikki pallali eshik bilan yopiladigan ötkeldir deb tasvirlagan. IX asrda arab geografi al-Yoqubiy «Dar-i ahanin»ni tilga olgan, VII–VIII asr turkiy runik bitiklarida ham Temir qapiğ chegara sifatida eslanadi. 1404-yilda Amir Temur huzuriga ketayotgan ispan elchisi Rui Gonsales de Klavixo bu yerdan ötib, darani «qöl bilan kesilgandek» deb yozgan va Temur bu yerdan katta boj daromadi olişini qayd etgan.\n\nArxeologiya bu hikoyaga yangi qatlam qöshdi: 1986-yilda Darband va Şurob qişloqlari orasida ulkan mudofaa devori qoldiqlari topildi. Uzoq vaqt devorning eng yaxshi saqlangan qismlari Kushon davriga (I–III asrlar) nisbat berilgan; yangi radiokarbon sanalari esa qurilish miloddan avvalgi III asrning boshi yoki örtasida, Salavkiylar yoki ilk Yunon-Baqtriya davrida boshlanganini, keyinroq Kushonlar kengayishi davrida qayta qurilganini körsatadi. Devor Baqtriya bilan Söğdiyona orasidagi taxminiy chegarani belgilagan deb hisoblanadi.\n\nBugun katta yol Darband darasidan ötadi, ammo tarixiy Temir darvoza — Buzğalaxona tomondagi torroq dara — chetroqda qolgan; temir eshiklarning özi allaqachon yöq. Şunga qaramay, bu joy Surxonning eng kuchli ramzlaridan biri: ming yillar davomida imperiyalar, sayyohlar va karvonlar aynan şu «eshik» oldida toxtab ötgan.",
-  "legend_note_uz": "Afsona/talqin qatlami: temir eshiklarning özi saqlanmagan; ularning shakli faqat sayyohlar tasvirlaridan ma'lum. Darband devorining aniq quruvchisi va Baqtriya–Söğd chegarasining aniq chizığı bahsli; devor sanasi radiokarbon asosida qayta körilmoqda.",
-  "documented_note_uz": "Hujjatlangan qism: Syuan Szyan (taxminan 630), al-Yoqubiy (IX asr), turkiy bitiklar va Klavixo (1404) Temir darvozani tilga olgani; Darband devori 1986-yilda topilgani va yangi radiokarbon sanalari miloddan avvalgi III asrga ishora qilişi ilmiy maqolada e'lon qilingan.",
-  "sources": [
-   {
-    "title": "Revising the chronology of the Darband Wall — Antiquity (Cambridge)",
-    "url": "https://www.cambridge.org/core/journals/antiquity/article/revising-the-chronology-of-the-darband-wall-in-central-asia/360A90F92AD20CC270429FF72ECB1461"
-   },
-   {
-    "title": "Temir darvoza (Söğdiyona) — Uzbekistan Travel",
-    "url": "https://uzbekistan.travel/uz/o/temir-darvoza-sugdiyona/"
-   },
-   {
-    "title": "Железные Ворота (Согдиана) — Wikipedia (RU)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D1%8B%D0%B5_%D0%92%D0%BE%D1%80%D0%BE%D1%82%D0%B0_(%D0%A1%D0%BE%D0%B3%D0%B4%D0%B8%D0%B0%D0%BD%D0%B0)"
-   }
-  ],
-  "photo": null,
-  "title_en": "Darband and the Iron Gate: the door between Bactria and Sogdiana",
-  "dek_en": "The famous mountain pass described by Xuanzang and Clavijo, and the Darband defensive wall.",
-  "narrative_en": "In the Boysun mountains, around the village of Darband, the only convenient road linking north and south in antiquity passed through a narrow gorge. The Persians called it Darband, the Turks Temir Qapigh, the Chinese Temen — all meaning “Iron Gate”. Through this pass caravans and armies alike travelled from Samarkand, Bukhara and Shosh to Bactria and India; whoever held the gorge controlled the road to the Amu Darya valley and Sogdiana.\n\nWritten sources about this place are astonishingly numerous. Around 630 the Chinese traveller Xuanzang described the gorge as a pass closed by a double door covered with iron and hung with bells. In the 9th century the Arab geographer al-Yaqubi mentioned “Dar-i ahanin”, and in 7th–8th-century Turkic runic inscriptions Temir Qapigh is also recalled as a border. In 1404 the Spanish envoy Rui González de Clavijo, on his way to Amir Timur, passed through here, wrote that the gorge looked “as if cut by hand”, and noted that Timur received great customs revenue from this place.\n\nArchaeology added a new layer to this story: in 1986, between the villages of Darband and Shurob, the remains of a huge defensive wall were found. For a long time the wall's best-preserved parts were attributed to the Kushan period (1st–3rd centuries); new radiocarbon dates, however, show that construction began at the beginning or middle of the 3rd century BC, in the Seleucid or early Greco-Bactrian period, and was later rebuilt during the Kushan expansion. The wall is believed to have marked the approximate border between Bactria and Sogdiana.\n\nToday the main road passes through the Darband gorge, but the historic Iron Gate — the narrower gorge towards Buzghalakhona — has remained to the side; the iron doors themselves are long gone. Even so, this place is one of Surkhan's strongest symbols: for thousands of years empires, travellers and caravans stopped at this very “door”.",
-  "title_ru": "Дарбанд и Железные ворота: дверь между Бактрией и Согдианой",
-  "dek_ru": "Знаменитый горный проход, описанный Сюаньцзаном и Клавихо, и оборонительная стена Дарбанда.",
-  "narrative_ru": "В Байсунских горах, в окрестностях села Дарбанд, единственная удобная дорога, связывавшая в древности север и юг, проходила через узкое ущелье. Персы называли его Дарбанд, тюрки — Темир Капыг, китайцы — Темень, и всё это означает «Железные ворота». Через этот проход из Самарканда, Бухары и Шаша в Бактрию и Индию шли и караваны, и войска; кто держал ущелье, контролировал дорогу к долине Амударьи и Согдиане.\n\nПисьменных источников об этом месте удивительно много. Около 630 года китайский путешественник Сюаньцзан описал ущелье как проход, закрывавшийся двустворчатой дверью, обитой железом и увешанной колокольчиками. В IX веке арабский географ аль-Якуби упомянул «Дар-и аханин», а в тюркских рунических надписях VII–VIII веков Темир Капыг также вспоминается как граница. В 1404 году испанский посол Руй Гонсалес де Клавихо, направляясь к Амиру Темуру, прошёл здесь, написал, что ущелье выглядит «словно вырезанное рукой», и отметил, что Темур получал с этого места большой таможенный доход.\n\nАрхеология добавила к этой истории новый слой: в 1986 году между сёлами Дарбанд и Шуроб были найдены остатки огромной оборонительной стены. Долгое время лучше всего сохранившиеся части стены относили к кушанскому периоду (I–III века); новые радиоуглеродные даты, однако, показывают, что строительство началось в начале или середине III века до н. э., в селевкидский или ранний греко-бактрийский период, а позднее было перестроено во время кушанской экспансии. Считается, что стена обозначала приблизительную границу между Бактрией и Согдианой.\n\nСегодня главная дорога проходит через ущелье Дарбанд, но исторические Железные ворота — более узкое ущелье в сторону Бузгалахоны — остались в стороне; самих железных дверей давно нет. Тем не менее это место — один из сильнейших символов Сурхана: тысячи лет империи, путешественники и караваны останавливались именно у этой «двери».",
-  "category": "tarix"
- },
- {
   "slug": "qirqqiz-guloyim-kokildor",
   "title": "Qirqqiz: Guloyim va kokilli yigit",
   "dek": "Termiz yonidagi qal'a nomi atrofida jangchi qizlar, qizlar maktabi va Kokildor ota haqidagi bir necha rivoyat birlashgan.",
@@ -413,49 +312,6 @@
   "category": "tarix"
  },
  {
-  "slug": "sulton-saodat-sayyidlari",
-  "title": "Sulton Saodat: yetti asrlik hovli",
-  "dek": "Termiz sayyidlarining maqbaralar majmuasi — nasab rivoyati, Amir Temurga berilgan bayroq va bir hovli böylab ösgan shahar.",
-  "place": "Sulton Saodat majmuasi, Namuna mahallasi",
-  "district_id": "termiz-tumani",
-  "narrative_uz": "Termiz sayyidlari öz nasabini Payğambar Muhammadning nabirasi Husayn orqali ularga boğlagan xonadon edi. Rivoyatga köra, bu şajaraga Hasan al-Amir asos solgan: u IX asrda oilasi bilan avval Samarqand va Balxda yaşab, keyin Termizga kelib muqim qolgan. Başqa an'anada «Sulton Saodat» — «Sayyidlar sultoni» — IX asr oxiri yoki X asr boshida vafot etgan Sayyid Ali Akbar Termiziyning laqabi bölib, majmua nomi şundan qolgan, deyiladi.\n\nXonadon avlodlari asrlar davomida şu hovliga yangi maqbaralar qöşib borgan. Eng qadimgi ikki katta gumbazli maqbara yoniga keyingi asrlarda masjid, xonaqoh va yana öndan ortiq maqbara tizilgan. Şuning uçun Sulton Saodat bitta binodan köra, bir oilaning yetti asrlik tarixi toşga bitilgan hovliga öxşaydi.\n\nSayyidlar nomi Amir Temur tarixi bilan ham boğlanadi. Manbalarda aytilishicha, yosh Temur Termiz yaqinidagi Buyo qishloğida Şayx Sayyid Baraka bilan uçraşgan va undan kelajakdagi ğalabalar ramzi sifatida bayroq hamda nog'ora olgan. Keyinchalik Temuriylar bilan Termiz sayyidlari orasida quda-andalik aloqalari ham bölib ötgan.\n\nBugun ham hovli böylab yurgan kishi bir vaqtda bir neça davrni köradi: ilk örta asr ğişt terimi, Temuriylar davri ravoği va keyingi asrlar qöşimçalarini. Rivoyat bu toşlarni bir nasab şajarasiga boğlasa, me'morlik tarixi ularni Surxon me'morligining rivojlanish xronikasiga aylantiradi.",
-  "legend_note_uz": "Nasabning Payğambarga ulanishi va Hasan al-Amirning köçiş tafsilotlari xonadon an'anasi va tarixiy rivoyat qatlamidir; «Sulton Saodat» nomining Ali Akbarga tegishliligi ham an'analardan biri. Temurning bayroq va nog'ora olishi manbalarda rivoyat sifatida beriladi.",
-  "documented_note_uz": "Majmua X–XVII asrlarda şakllangan: eng qadimgi qismi X asrga oid ikki kvadrat gumbazli maqbara, ularni XV asrda ayvon birlaştigan; atrofida keyingi asrlar maqbaralari, masjid va xonaqoh joylaşgan. Termiz tumani Namuna mahallasida, shahar çekkasida joylaşgan ziyoratgoh va me'moriy yodgorlikdir.",
-  "sources": [
-   {
-    "title": "Sultan Saodat — en.wikipedia (Hasan al-Amir, Ali Akbar an'anasi)",
-    "url": "https://en.wikipedia.org/wiki/Sultan_Saodat"
-   },
-   {
-    "title": "Sultan Saodat Complex — TRIDM, Surxondaryo gid matnlari",
-    "url": "https://tridm.uz/en/guides/unified-texts/?r=surxondaryo&o=05"
-   },
-   {
-    "title": "Sultan Saodat Ensemble — All Uzbekistan (Temur va Sayyid Baraka)",
-    "url": "https://alluzbekistan.com/en/joylar/sulton-saodat-majmuasi"
-   },
-   {
-    "title": "Sulton Saodat va Termiz ziyoratgohlari — AroundCA (uz)",
-    "url": "https://aroundca.com/uz/blog/sultan-saodat-and-shrines-of-termez/"
-   }
-  ],
-  "photo": {
-   "commons_title": "File:Sultan Saodat Komplex Seit.JPG",
-   "author": "Lechhansl",
-   "license": "CC BY-SA 3.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Sultan_Saodat_Komplex_Seit.JPG",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan%20Saodat%20Komplex%20Seit.JPG?width=800"
-  },
-  "title_en": "Sultan Saodat: a courtyard of seven centuries",
-  "dek_en": "The mausoleum complex of the Termiz sayyids — the genealogy legend, the banner given to Amir Timur, and a city grown along one courtyard.",
-  "narrative_en": "The Termiz sayyids were a household that traced its lineage to the Prophet Muhammad through his grandson Husayn. According to legend, this genealogy was founded by Hasan al-Amir: in the 9th century he lived with his family first in Samarkand and Balkh, then came to Termiz and settled there. In another tradition, “Sultan Saodat” — “Sultan of the Sayyids” — was the epithet of Sayyid Ali Akbar Termiziy, who died in the late 9th or early 10th century, and the complex's name remained from that.\n\nOver the centuries, generations of the household kept adding new mausoleums to this courtyard. Beside the two oldest large domed mausoleums, in later centuries a mosque, a khanqah and more than ten further mausoleums were lined up. That is why Sultan Saodat resembles less a single building than a courtyard where one family's seven-century history is written in stone.\n\nThe sayyids' name is also linked with the history of Amir Timur. Sources say that the young Timur met Shaykh Sayyid Baraka in the village of Buyo near Termiz and received from him a banner and a drum as symbols of future victories. Later there were also marriage ties between the Timurids and the Termiz sayyids.\n\nEven today, a person walking along the courtyard sees several eras at once: early medieval brickwork, a Timurid-era arch and additions of later centuries. If legend binds these stones into one genealogy, architectural history turns them into a chronicle of the development of Surkhan architecture.",
-  "title_ru": "Султан Саодат: двор семи столетий",
-  "dek_ru": "Комплекс мавзолеев термезских сейидов — предание о родословной, знамя, данное Амиру Темуру, и город, выросший вдоль одного двора.",
-  "narrative_ru": "Термезские сейиды были родом, возводившим свою родословную к пророку Мухаммаду через его внука Хусейна. По преданию, эту генеалогию основал Хасан аль-Амир: в IX веке он жил с семьёй сначала в Самарканде и Балхе, затем приехал в Термез и обосновался там. По другой традиции, «Султан Саодат» — «Султан сейидов» — было прозвищем Сейида Али Акбара Термизи, умершего в конце IX или начале X века, и название комплекса осталось от этого.\n\nНа протяжении веков поколения рода продолжали добавлять к этому двору новые мавзолеи. Рядом с двумя древнейшими большими купольными мавзолеями в последующие века выстроились мечеть, ханака и ещё более десяти мавзолеев. Поэтому Султан Саодат похож не столько на одно здание, сколько на двор, где семисотлетняя история одной семьи записана в камне.\n\nИмя сейидов связано и с историей Амира Темура. Источники говорят, что молодой Темур встретился в селе Буё близ Термеза с шейхом Сейидом Баракой и получил от него знамя и барабан как символы будущих побед. Позднее между Темуридами и термезскими сейидами были и брачные связи.\n\nИ сегодня человек, идущий по двору, видит сразу несколько эпох: раннесредневековую кирпичную кладку, арку эпохи Темуридов и пристройки последующих веков. Если предание связывает эти камни в одну родословную, то история архитектуры превращает их в хронику развития зодчества Сурхана.",
-  "category": "tarix"
- },
- {
   "slug": "hakim-termiziy-termiz-ota",
   "title": "Termiz ota: Hakim at-Termiziy afsonalari",
   "dek": "Ön yoshida vahiy olgan bola, ota-onasi uyida kamtar yaşagan donişmand va uni buzishga qöli bormagan ğolib haqidagi rivoyatlar.",
@@ -496,45 +352,6 @@
   "title_ru": "Термиз-ота: легенды о Хакиме ат-Термизи",
   "dek_ru": "Сказания о мальчике, получившем откровение в десять лет, мудреце, скромно жившем в доме родителей, и завоевателе, не поднявшем на него руку.",
   "narrative_ru": "В народе комплекс называют «Термиз-ота». По легенде, Абу Абдаллаху Мухаммаду аль-Хакиму ат-Термизи в десять лет пришло откровение, и некий старец дал ему знание. Со временем он обрёл славу, но продолжал скромно жить в доме родителей, говорят.\n\nСказания о его смерти тоже неодинаковы. В одном варианте в старости он принял мученическую смерть от рук врагов, ворвавшихся в город, — голова его была отделена от тела; в другом враги задушили его платком у городских ворот. Обе истории напоминают, что мудрец встретил сопротивление современников.\n\nЕщё одна легенда — о самом комплексе: Чингисхан, поражённый этим уникальным зданием и подумав, что его создали не люди, а боги, якобы приказал войску не вредить памятнику. Так захватчик, разрушивший Термез, остановился и перед мавзолеем мудреца — такой образ сохранился в народной памяти.\n\nНа самом деле жизнь Хакима ат-Термизи отчасти известна по автобиографии, написанной им самим: он изучал хадисы и фикх, после хаджа встал на путь аскетизма и подвергался критике за взгляды на святость. Легенды — это форма, в которой это историческое напряжение — слава и сопротивление, смирение и величие — было переведено на язык народа.",
-  "category": "tarix"
- },
- {
-  "slug": "zulkifl-tobuti",
-  "title": "Oqimga qarşi suzgan tobut: Zul-Kifl",
-  "dek": "Amudaryodagi Payğambar oroli nomi qanday paydo bölgan — vasiyat, daryo va töxtagan tobut haqidagi afsona.",
-  "place": "Zul-Kifl maqbarasi, Orol Payğambar (Amudaryo)",
-  "district_id": "termiz-tumani",
-  "narrative_uz": "Afsonaga köra, daryoning narigi sohilida yaşagan solih zot şogirdlariga vasiyat qilgan: «Ölganimda tanamni tobut bilan Amudaryoga tuşiringlar. Tobut qayerda töxtasa, meni öşa yerda dafn etinglar». Şogirdlar vasiyatni bajarib, tobutni suvga qöyib yuboribdi.\n\nAmmo Amudaryo qançalik tez oqmasin, tobut oqim böylab emas, oqimga qarşi suzib ketibdi. Hayratda qolgan muridlar sohil böylab ustozlarini kuzatib boribdi. Daryo ikkiga bölinib, örtada orol hosil bölgan joyga yetganda tobut töxtabdi. Şogirdlar uni öşa orolga dafn etibdi va şundan keyin orol «Payğambar oroli» deb atala boshlabdi, deyiladi.\n\nRivoyatda bu zot Qur'onda nomi tilga olingan Zul-Kifl payğambar, Ayyub payğambarning öğli deb hisoblanadi. «Zul-Kifl» sözi «kafolat egasi» degan ma'noni bildiradi. Balxlik olim Mahmud ibn Valiy XVII asrda yozgan «Bahr ul-asror» asarida şu qabr haqida yozib qoldirgan.\n\nBugun orol qöriqxona hududi va davlat çekarasida joylaşgani uçun oddiy taşriflar uçun yopiq. Şuning uçun Zul-Kifl hikoyasi köpçilik uçun köriladigan joydan köra, daryo narisida qolgan, faqat rivoyat orqali yetib keladigan maskandir.",
-  "legend_note_uz": "Tobuting oqimga qarşi suzişi va orol nomining kelib çiqişi — xalq afsonasi. Maqbarada aynan Zul-Kifl dafn etilgani isbotlanmagan; bu nisbat rivoyat sifatida berilişi kerak.",
-  "documented_note_uz": "Maqbara XI–XII asrlarga oid me'moriy yodgorlik bölib, Amudaryodagi Orol Payğambar janubida joylaşgan: gumbazli masjid, ğörxona va ikki xonadan iborat. Tarixiy manbalarda bu yerda abbosiy lashkarboşi Ishoq ibn Kunaja (992/993-yilda vafot etgan) ham dafn etilgani qayd qilingan. Orol Surxon davlat qöriqxonasi tarkibida, çekara hududi sababli taşrif çeklangan.",
-  "sources": [
-   {
-    "title": "Zulkifl maqbarasi — uz.wikipedia (afsona va Ishoq ibn Kunaja)",
-    "url": "https://uz.wikipedia.org/wiki/Zulkifl_maqbarasi"
-   },
-   {
-    "title": "Zulkifl Mausoleum — en.wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Zulkifl_Mausoleum"
-   },
-   {
-    "title": "Mausoleum von Zul-Kifl — Uzbekistan Travel (de, tobut afsonasi tafsiloti)",
-    "url": "https://uzbekistan.travel/de/o/mausoleum-von-zul-kifl/"
-   }
-  ],
-  "photo": {
-   "commons_title": "File:Zulkifl maqbarasi16.jpg",
-   "author": "Jonibek Qo'zimurodov",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Zulkifl_maqbarasi16.jpg",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zulkifl%20maqbarasi16.jpg?width=800"
-  },
-  "title_en": "The coffin that swam against the current: Zul-Kifl",
-  "dek_en": "How the name of Prophet's Island in the Amu Darya arose — a legend of a will, a river and a coffin that stopped.",
-  "narrative_en": "According to legend, a righteous man who lived on the far bank of the river left his disciples a will: “When I die, lower my body in a coffin into the Amu Darya. Wherever the coffin stops, bury me there.” The disciples carried out the will and set the coffin afloat.\n\nBut however fast the Amu Darya flowed, the coffin swam not with the current but against it. The astonished murids followed their master along the bank. When it reached the place where the river divides in two and forms an island in the middle, the coffin stopped. The disciples buried it on that island, and from then on the island began to be called “Prophet's Island”, it is said.\n\nIn the tale, this man is considered to be the prophet Zul-Kifl, mentioned in the Qur'an, son of the prophet Ayyub. The word “Zul-Kifl” means “possessor of the guarantee”. The Balkh scholar Mahmud ibn Vali, in his “Bahr ul-asror” written in the 17th century, left an account of this grave.\n\nToday the island lies within a reserve and on the state border, so it is closed to ordinary visits. That is why the story of Zul-Kifl is for most people not a place to be seen, but a site left across the river, reaching us only through legend.",
-  "title_ru": "Гроб, плывший против течения: Зуль-Кифль",
-  "dek_ru": "Как возникло название острова Пророка на Амударье — легенда о завещании, реке и остановившемся гробе.",
-  "narrative_ru": "По легенде, праведник, живший на другом берегу реки, оставил ученикам завещание: «Когда я умру, опустите моё тело в гробу в Амударью. Где гроб остановится, там меня и похороните». Ученики исполнили завещание и пустили гроб по воде.\n\nНо как бы быстро ни текла Амударья, гроб поплыл не по течению, а против него. Изумлённые мюриды шли вдоль берега за своим наставником. Когда он достиг места, где река делится надвое и посредине образует остров, гроб остановился. Ученики похоронили его на этом острове, и с тех пор остров стали называть «островом Пророка», говорят.\n\nВ предании этот человек считается пророком Зуль-Кифлем, упомянутым в Коране, сыном пророка Айюба. Слово «Зуль-Кифль» означает «обладатель поручительства». Балхский учёный Махмуд ибн Вали в своём «Бахр ул-асрор», написанном в XVII веке, оставил запись об этой могиле.\n\nСегодня остров находится на территории заповедника и на государственной границе, поэтому закрыт для обычных посещений. Поэтому история Зуль-Кифля для большинства людей — не место, которое можно увидеть, а святыня, оставшаяся за рекой и доходящая до нас только через предание.",
   "category": "tarix"
  },
  {
@@ -599,49 +416,6 @@
   "narrative_ru": "Примерно в двадцати километрах от Байсуна, среди известняковых холмов, лежит село Аманхана. Родник бьёт прямо из скалы и остаётся холодным даже в июле. На скале над ним стоит мавзолей Ходжи Султана Вали; семьи приходят и к святыне, и за водой.\n\nПо преданию, Хазрат Султан Вали родился и вырос в Балхе. В юности, ища наставника, он вместе со сподвижником Сиддиком поселился в нынешнем ущелье Аманхана. Там он провёл сорок дней в уединении (чилла) и получил прозвище «Балогардон» — отвращающий беды. После смерти его похоронили там же; говорят, там покоятся и его жёны и двое детей.\n\nРассказывают также, что его младший сын исчез в месте Камари Азиз в сторону Аманханы. Султана Вали помнят как того, кто избавлял людей от разных болезней, — балогардона. В другой научной статье приводится иная версия: сайиды Аманханы — потомки балхского аскета Султана Вали, ученика Хакима ат-Термизи.\n\nСегодня Аманхана — горное село примерно на двести тридцать дворов; у родника работает санаторий, воду уносят домой в сосудах. В 2024 году село получило статус туристического. Образ «балогардона» из предания живёт вместе со славой воды как целебной.",
   "title_en": "Omonxona: forty days of retreat and Balogardon",
   "title_ru": "Аманхана: сорок дней уединения и Балогардон",
-  "category": "tarix"
- },
- {
-  "slug": "sangardak-sharshara-mozor",
-  "title": "Sangardak: Sharshara-mozor va Javzo suvi",
-  "dek": "Qoyalar içidan otilib çiquvchi sharshara, yiliga bir oy oqadigan sirli buloq va kamalak haqidagi hikoyalar.",
-  "place": "Sangardak sharsharasi, Sangardak qishloği",
-  "district_id": "sariosiyo",
-  "narrative_uz": "Sariosiyo tumanidagi Sangardak qishloği yaqinida sharshara toğ daryosidan emas, qoyalar içidagi karst suvlardan hosil böladi. Suv balanddan atrofdagi qoyalarga urilib oqadi, atrofida anjir, na'matak va uzum ösadi. Xalq orasida u «Sharshara-mozor» yoki «Sharrak-mozor» nomi bilan ham mashhur bölib, har yili ziyoratçilar bilan gavjum böladi.\n\nRivoyatlarga köra, sharshara XVI–XVII asrlarda paydo bölgan; XVI asr manbalarida, jumladan Seydi Ali Rais asarida tilga olingan, deyiladi. Odamlar uning suvi shifobaxsh ekaniga işonadi, atrofida hosil böladigan serjilo kamalak esa kelganlarni hayratga soladi. Yozuvchi Sanjar Tursunov sharsharani «odamni tuşunadigan» deb tasvirlagan: unga qoşiq aytsang raqsga tuşadi, maftunligingni bildirsang boshing uzra kamalak yasaydi.\n\nSharsharaning öng tomonida, undan ikki yuz metr balandlikda mahalliy aholi «Javzo suvi» deb ataydigan ğaroyib buloq bor. U bir yilda bir marta, faqat javzo oyida — may oxiridan iyun oxirigaça — toğ bağridan oqa boshlaydi; oy tugaşi bilan suv ham töxtaydi. Bu jumboq hali ilmiy asosda örganilmagan, deb yoziladi.\n\n«Sangardak» nomining özi ham bahsli: bir talqinda fors-tojikça «toshlar bilan öralgan joy», başqasida «sangar» — qal'a, istehkom sözi bilan boğlanadi. Örta asr mualliflari Sankarda shahrini Çağoniyon bilan boğlab tilga olgan. Şunday qilib, sharshara atrofida tabiat, ziyorat odati va qadimgi joy nomi üçalasi bir hikoyaga aylangan.",
-  "legend_note_uz": "Sharsharaning XVI–XVII asrda «paydo bölişi», suvning shifobaxşligi va Javzo suvining sirli rejimi — rivoyat va mahalliy kuzatuv qatlami; Javzo bulog'i ilmiy örganilmagani manbalarda ham aytiladi. Nom etimologiyasi bahsli.",
-  "documented_note_uz": "Sangardak sharsharasi Sariosiyo tumanida, Termizdan taxminan 205 km, Denovdan 30 km uzoqlikda joylaşgan; karst buloqlaridan hosil böladi, suvi 150 metrdan ortiq balandlikdan qoyalarga urilib oqadi, deb beriladi (ölçovlar manbalarda farq qiladi). Örta asr manbalarida Sankarda/Sangardak Çağoniyon hududidagi joy sifatida tilga olingan.",
-  "sources": [
-   {
-    "title": "Sangardak sharsharasi tarixi — Journal of Multidisciplinary Innovation in Science and Education, 2025",
-    "url": "https://insightpublishing.org/index.php/jme/article/download/51/47"
-   },
-   {
-    "title": "Surkhandarya — cradle of ancient civilizations — Uzbekistan Travel (en)",
-    "url": "https://uzbekistan.travel/en/o/surkhandarya-cradle-ancient-civilizations/"
-   },
-   {
-    "title": "Sanjar Tursunov. Sangardak qoşiği — Ziyouz",
-    "url": "https://ziyouz.uz/ozbek-nasri/sanjar-tursunov/sanjar-tursunov-sangardak-qoshigi/?lng=lat"
-   },
-   {
-    "title": "Tabiiy yodgorliklar — sharsharalar, köl va buloqlar (Surxondaryo misolida) — Zenodo",
-    "url": "https://zenodo.org/records/7840009/files/D.A. Xudoyberdiyeva.pdf?download=1"
-   }
-  ],
-  "photo": {
-   "commons_title": "File:Sangardak sharsharasi - 17.jpg",
-   "author": "Jonibek Qo'zimurodov",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Sangardak_sharsharasi_-_17.jpg",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sangardak%20sharsharasi%20-%2017.jpg?width=800"
-  },
-  "dek_en": "A waterfall bursting from the rocks, a mysterious spring that flows one month a year, and tales of rainbows.",
-  "dek_ru": "Водопад, бьющий из скал, таинственный родник, текущий один месяц в году, и рассказы о радуге.",
-  "narrative_en": "Near the village of Sangardak in Sariosiyo district, the waterfall is formed not by a mountain river but by karst waters inside the rocks. The water falls from a height onto the surrounding cliffs; figs, rosehips and grapes grow around it. Locally it is also known as 'Sharshara-mozor' or 'Sharrak-mozor' — the Shrine Waterfall — and every year it fills with pilgrims.\n\nTradition says the waterfall appeared in the 16th–17th centuries; it is said to be mentioned in 16th-century sources, including the work of Seydi Ali Reis. People believe its water is healing, and the vivid rainbow that forms around it amazes visitors. The writer Sanjar Tursunov described the waterfall as one that 'understands people': sing to it and it dances; show your admiration and it makes a rainbow over your head.\n\nTo the right of the waterfall, two hundred metres above it, is a strange spring locals call the 'Javzo water'. Once a year, only in the month of Javzo — from late May to late June — it begins to flow from the mountainside; when the month ends, the water stops. This puzzle, it is written, has not yet been scientifically studied.\n\nThe name 'Sangardak' itself is disputed: in one reading it is Persian-Tajik for 'a place surrounded by stones', in another it is linked to 'sangar' — a fortress, a stronghold. Medieval authors mentioned the city of Sankarda in connection with Chaghaniyan. Thus nature, pilgrimage custom and an ancient place-name have merged into one story around the waterfall.",
-  "narrative_ru": "У села Сангардак в Сарыасийском районе водопад образуют не горная река, а карстовые воды внутри скал. Вода падает с высоты на окружающие утёсы; вокруг растут инжир, шиповник и виноград. В народе его называют также «Шаршара-мозор» или «Шаррак-мозор» — водопад-святыня, и каждый год он полон паломников.\n\nПо преданию, водопад появился в XVI–XVII веках; говорят, он упомянут в источниках XVI века, в том числе у Сейди Али Реиса. Люди верят, что его вода целебна, а яркая радуга вокруг поражает приезжих. Писатель Санжар Турсунов описал водопад как «понимающий человека»: спой ему — он танцует, покажи восхищение — он сделает радугу над твоей головой.\n\nСправа от водопада, на двести метров выше, есть странный родник, который местные называют «вода Джауза». Раз в году, только в месяц Джауза — с конца мая до конца июня, — он начинает течь из склона горы; месяц кончается — вода останавливается. Эта загадка, как пишут, ещё не изучена научно.\n\nСамо название «Сангардак» спорно: в одном толковании это персидско-таджикское «место, окружённое камнями», в другом оно связано со словом «сангар» — крепость, укрепление. Средневековые авторы упоминали город Санкарда в связи с Чаганианом. Так природа, обычай паломничества и древний топоним слились у водопада в одну историю.",
-  "title_en": "Sangardak: the Shrine Waterfall and the Javzo water",
-  "title_ru": "Сангардак: водопад-святыня и вода Джауза",
   "category": "tarix"
  },
  {
