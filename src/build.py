@@ -313,12 +313,11 @@ class Site:
             hero = (f'<div class="hero"><img src="{esc(ph["url"].replace("width=800", "width=1600"))}" '
                     f'alt="{esc(hero_m["name_uz"])}">'
                     f'<div class="hero-overlay"><h1>{esc(UI["tagline"][lang])}</h1>'
-                    f'<p>{self.L(lang, "Ular ham shu yerdan boshlagan.", "Улар ҳам шу ердан бошлаган.", "Они тоже начинали отсюда.", "They started here too.")}</p></div>'
                     f'<p class="hero-credit">{esc(hero_m["name_uz"])} · {esc(ph.get("author",""))}, {esc(ph.get("license",""))}</p></div>'
                     f'<script>window.HERO_POOL={_json.dumps(hero_pool, ensure_ascii=False)};</script>')
         body = f"""
 {hero}
-{'<p class="centre lede">' + self.L(lang, "Surxon vohasida tug'ilib, ilm-fan, adabiyot, san'at, sport va boshqa sohalarda iz qoldirgan insonlarni kashf eting. Ular ham shu yerdan boshlagan.", "Сурхон воҳасида туғилиб, илм-фан, адабиёт, санъат, спорт ва бошқа соҳаларда из қолдирган инсонларни кашф этинг. Улар ҳам шу ердан бошлаган.", "Откройте людей, родившихся в Сурханской долине и оставивших след в науке, литературе, искусстве и спорте. Они тоже начинали отсюда.", "Discover people born in the Surkhan Valley who left their mark on science, literature, art and sport. They started here too.") + '</p>'}
+{'<p class="centre lede">' + self.L(lang, "Surxon vohasida tug'ilib, ilm-fan, adabiyot, san'at, sport va boshqa sohalarda iz qoldirgan insonlarni kashf eting.", "Сурхон воҳасида туғилиб, илм-фан, адабиёт, санъат, спорт ва бошқа соҳаларда из қолдирган инсонларни кашф этинг.", "Откройте людей, родившихся в Сурханской долине и оставивших след в науке, литературе, искусстве и спорте.", "Discover people born in the Surkhan Valley who left their mark on science, literature, art and sport.") + '</p>'}
 <p class="centre lede">{esc(UI['published'][lang])}: <strong>{len(self.atlas)}</strong></p>
 <form class="home-search" action="{self.url(lang, 'katalog/')}" method="get">
 <input type="search" name="q" placeholder="{self.L(lang, "Ism, tuman yoki kasb bo'yicha qidiring", "Исм, туман ёки касб бўйича қидиринг", "Поиск по имени, району или профессии", "Search by name, district or profession")}" aria-label="Search">
