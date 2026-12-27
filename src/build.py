@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 BASE = os.environ.get("BASE_PATH", "").rstrip("/")  # e.g. /Surxonim-farzandlari on GitHub Pages
 DATA, DIST, ASSETS = ROOT / "data", ROOT / "dist", ROOT / "assets"
 
-LANGS = ["uz", "uz_cyrl", "ru", "en"]
+LANGS = ["uz", "uz_cyrl", "ru"]  # English removed at owner request 2026-12-27
 LANG_PREFIX = {"uz": "", "uz_cyrl": "uz-cyrl/", "ru": "ru/", "en": "en/"}
 LANG_LABEL = {"uz": "O'zbekcha", "uz_cyrl": "Ўзбекча", "ru": "Русский", "en": "English"}
 
@@ -164,7 +164,7 @@ class Site:
                  ("tarixiy-siymolar/", UI["historical"][lang]),
                  ("adabiy-meros/", UI["literature"][lang]),
                  ("surxondan-dunyoga/", UI["world"][lang]),
-                 ("metodologiya/", UI["method"][lang])]
+                 ("hissa/", {"uz": "Hissa qo'shish", "uz_cyrl": "Ҳисса қўшиш", "ru": "Предложить"}[lang])]
         links = "".join(
             f'<a href="{self.url(lang, p)}"{" aria-current=page" if p == current else ""}>{esc(t)}</a>'
             for p, t in items)
@@ -189,7 +189,9 @@ class Site:
 <footer><div class="wrap">
 <p>{esc(UI['published'][lang])}: {len(self.atlas)} · {esc(UI['historical'][lang])}: {len(self.historical)}</p>
 <p class="small">Xarita chegaralari: OpenStreetMap (ODbL), HDX COD-AB (CC BY-IGO), pdlpad/SOATO (CC BY 4.0) — tadqiqot chegaralari, rasmiy emas.</p>
-<p class="small"><a href="{self.url(lang, 'nomzod/')}">{esc(UI['nominate'][lang])}</a> ·
+<p class="small"><a href="{self.url(lang, 'hissa/')}">Hissa qo'shish</a> ·
+<a href="{self.url(lang, 'metodologiya/')}">{esc(UI['method'][lang])}</a> ·
+<a href="{self.url(lang, 'nomzod/')}">{esc(UI['nominate'][lang])}</a> ·
 <a href="{self.url(lang, 'nomzod/')}">{esc(UI['report_error'][lang])}</a></p>
 </div></footer>
 <script src="{BASE}/assets/app.js" defer></script></body></html>"""
@@ -246,7 +248,7 @@ class Site:
             for p in self.atlas: self.person_page(lang, p)
             self.historical_index(lang)
             for p in self.historical: self.historical_page(lang, p)
-            self.literature(lang); self.world(lang); self.methodology(lang); self.nominate(lang)
+            self.literature(lang); self.world(lang); self.methodology(lang); self.nominate(lang); self.contribute(lang)
         # public JSON (allowlist only)
         public = [{k: p.get(k) for k in PUBLIC_PERSON_FIELDS} for p in self.people]
         (DIST / "data.json").write_text(json.dumps(
@@ -600,6 +602,44 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0), Ochiq Mahalla orqali. Tadqiqot ch
         }
         body = f'<h1 class="centre">{esc(UI["method"][lang])}</h1>{text.get(lang, text["uz"])}'
         self.page(lang, "metodologiya/", UI["method"][lang], body)
+
+
+    def contribute(self, lang):
+        terr_opts = "".join(f'<option>{esc(t["name"][lang])}</option>' for t in self.territories)
+        occ_opts = "".join(f'<option>{esc(o["name"][lang])}</option>' for o in self.occupations)
+        body = f"""
+<h1 class="centre">Hissa qo'shish</h1>
+<p class="centre lede">Ro'yxatda yo'q, lekin o'rinli deb bilgan insoningiz bormi?</p>
+<p>Surxon vohasidan chiqqan, ammo saytda hali yo'q mashhur yoki xizmat ko'rsatgan
+insonni bilsangiz, uning tarjimayi holini yozib yuboring. Takliflar ko'rib chiqiladi:
+tug'ilgan joyi va yutuqlari manbalar bilan tasdiqlangan shaxslar saytga qo'shiladi.</p>
+<h2 class="centre">Nima kerak?</h2>
+<ul>
+<li><strong>Tug'ilgan joyi</strong> — tuman (va bilsangiz, qishloq/mahalla), buni tasdiqlovchi manba havolasi bilan;</li>
+<li><strong>Yutuqlari</strong> — kitob, mukofot, chempionlik, ilmiy ish kabi tekshiriladigan natija;</li>
+<li><strong>Tarjimayi holi</strong> — o'z so'zingiz bilan qisqa yozing, tayyor matnni ko'chirmang;</li>
+<li><strong>Manbalar</strong> — havolalar, kitob yoki gazeta nomi va yili.</li>
+</ul>
+<p>Familiya, ish joyi yoki yashash joyidan tug'ilgan joy xulosa qilinmaydi.
+Har bir taklif e'lon qilinishi kafolatlanmaydi; tekshiruvdan o'tganlari qo'shiladi.</p>
+<h2 class="centre">Taklif yozish</h2>
+<form class="filters contrib" id="contrib-form">
+<label>Shaxs ismi *<input name="name" required></label>
+<label>Tug'ilgan yili<input name="birth_year" inputmode="numeric"></label>
+<label>Tug'ilgan hududi *<select name="territory">{terr_opts}</select></label>
+<label>Qishloq / mahalla<input name="settlement"></label>
+<label>Soha<select name="field">{occ_opts}</select></label>
+<label>Tarjimayi holi *<textarea name="biography" rows="6" required></textarea></label>
+<label>Asosiy yutuqlari *<textarea name="achievements" rows="3" required></textarea></label>
+<label>Manbalar (havolalar) *<textarea name="sources" rows="3" required></textarea></label>
+<label>Ismingiz (ixtiyoriy)<input name="suggester"></label>
+<button type="submit">GitHub orqali yuborish</button>
+<button type="button" id="contrib-download">Matn faylini yuklab olish</button>
+</form>
+<p class="small centre">«GitHub orqali yuborish» tayyor matn bilan loyiha sahifasini ochadi —
+u yerda «Submit new issue» tugmasini bosasiz. GitHub hisobingiz bo'lmasa, matn faylini
+yuklab olib, uni yetkazishingiz mumkin.</p>"""
+        self.page(lang, "hissa/", "Hissa qo'shish", body)
 
     def nominate(self, lang):
         body = f"""

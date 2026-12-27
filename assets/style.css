@@ -84,3 +84,6 @@ footer{border-top:1px solid var(--rule);margin-top:44px;padding:20px 0 34px;colo
 .stat-label{color:var(--muted);font-size:14px}
 @media (max-width:760px){.mahalla-list{columns:2}}
 .bwmap.locator{max-width:560px;margin:0 auto}
+.filters.contrib{flex-direction:column;align-items:stretch;max-width:640px;margin:18px auto}
+.filters.contrib input,.filters.contrib select,.filters.contrib textarea{width:100%}
+.filters.contrib button{align-self:center}

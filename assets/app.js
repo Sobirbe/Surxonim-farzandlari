@@ -62,3 +62,24 @@
 // Mahalla layer toggle on the B&W map
 (function(){var t=document.getElementById("toggle-mahalla");if(!t)return;
  t.addEventListener("change",function(){document.querySelectorAll(".mahalla-layer").forEach(function(g){g.style.display=t.checked?"":"none";});});})();
+// Contribution form: prefilled GitHub issue or local draft download
+(function(){
+ var form=document.getElementById("contrib-form"); if(!form) return;
+ function text(){
+  var d=new FormData(form), g=function(k){return String(d.get(k)||"").trim();};
+  return {title:"Taklif: "+g("name"),
+   body:["## Shaxs",g("name")+(g("birth_year")?" ("+g("birth_year")+")":""),"",
+    "## Tug'ilgan joyi",g("territory")+(g("settlement")?", "+g("settlement"):""),"",
+    "## Soha",g("field"),"","## Tarjimayi holi",g("biography"),"",
+    "## Asosiy yutuqlari",g("achievements"),"","## Manbalar",g("sources"),"",
+    g("suggester")?"Taklif qiluvchi: "+g("suggester"):""].join("\n")};
+ }
+ form.addEventListener("submit",function(e){e.preventDefault();var t=text();
+  window.open("https://github.com/Sobirbe/Surxonim-farzandlari/issues/new?title="+
+   encodeURIComponent(t.title)+"&body="+encodeURIComponent(t.body),"_blank");});
+ var dl=document.getElementById("contrib-download");
+ if(dl) dl.addEventListener("click",function(){var t=text();
+  var blob=new Blob([t.title+"\n\n"+t.body],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a");a.href=URL.createObjectURL(blob);
+  a.download="taklif.txt";a.click();URL.revokeObjectURL(a.href);});
+})();
