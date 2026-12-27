@@ -75,7 +75,7 @@ footer{border-top:1px solid var(--rule);margin-top:44px;padding:20px 0 34px;colo
 .bwmap .bw-district.hl{stroke:#164E43;stroke-width:2.5}
 .bwmap a:hover .bw-district{filter:brightness(1.07)}
 .bwmap .mahalla{fill:none;stroke:#bbb;stroke-width:.5}
-.bwmap .mahalla.hl{fill:#111;stroke:#111}
+.bwmap .mahalla.hl{fill:#2E7D64;stroke:#164E43;stroke-width:1.4}
 .bwmap .bw-label{font:600 13px Georgia,serif;fill:#111;text-anchor:middle;paint-order:stroke;stroke:#fff;stroke-width:3px;pointer-events:none}
 .mahalla-list{list-style:none;padding:0;columns:4;column-gap:24px;font-size:15px}
 .mahalla-list li{padding:3px 0;break-inside:avoid}
