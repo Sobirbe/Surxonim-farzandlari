@@ -313,7 +313,7 @@ class Site:
             hero = (f'<div class="hero"><img src="{esc(ph["url"].replace("width=800", "width=1600"))}" '
                     f'alt="{esc(hero_m["name_uz"])}">'
                     f'<div class="hero-overlay"><h1>{esc(UI["tagline"][lang])}</h1>'
-                    f'<p class="hero-credit">{esc(hero_m["name_uz"])} · {esc(ph.get("author",""))}, {esc(ph.get("license",""))}</p></div>'
+                    f'</div><p class="hero-credit">{esc(hero_m["name_uz"])} · {esc(ph.get("author",""))}, {esc(ph.get("license",""))}</p></div>'
                     f'<script>window.HERO_POOL={_json.dumps(hero_pool, ensure_ascii=False)};</script>')
         body = f"""
 {hero}
