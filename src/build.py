@@ -481,7 +481,17 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
 <p class="crumb"><a href="{self.url(lang, 'hududlar/')}">{esc(UI['territories'][lang])}</a> / {esc(t['name'][lang])}</p>
 <h1 class="centre">{esc(heading)}</h1>
 <p class="centre lede">{esc(UI['published'][lang])}: <strong>{len(people)}</strong> / {len(self.atlas)}</p>
-<div class="place-grid"><section>{self.bw_map(lang, highlight=t['id'], labels=False)}</section>
+<div class="place-grid"><section><div id="district-map" class="district-map" data-soato="{t['soato']}" data-base="{BASE}"></div>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>(function(){{var el=document.getElementById('district-map');var map=L.map(el);
+var topo=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{{z}}/{{y}}/{{x}}',{{attribution:'Esri'}});
+var sat=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{{z}}/{{y}}/{{x}}',{{attribution:'Esri'}});
+topo.addTo(map);L.control.layers({{'Geografik':topo,'Sun\'iy yo\'ldosh':sat}}).addTo(map);
+fetch(el.dataset.base+'/assets/geo/'+el.dataset.soato+'.json').then(function(r){{return r.json()}}).then(function(g){{
+var layer=L.geoJSON(g,{{style:{{color:'#fff',weight:1,fillColor:'#164E43',fillOpacity:.08}},
+onEachFeature:function(f,l){{l.bindTooltip(f.properties.name+' mahallasi');l.on('click',function(){{location.href=el.dataset.base+'/mahalla/'+f.properties.id+'/';}});}}}}).addTo(map);
+map.fitBounds(layer.getBounds());}});}})();</script></section>
 <section><div class="chips">{chips}</div>
 <h2 class="centre">{esc(UI['born_here'][lang])}</h2>
 <ul class="people">{rows or f'<li class="empty">{esc(UI["none_yet"][lang])}</li>'}</ul></section></div>
