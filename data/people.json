@@ -10511,5 +10511,1033 @@
    }
   ],
   "status": "approved"
+ },
+ {
+  "id": "batu-mulyukov",
+  "slug": "batu-mulyukov",
+  "name": {
+   "uz": "Batu Mulyukov"
+  },
+  "birth_year": 1928,
+  "death_year": 1999,
+  "territory_id": "boysun",
+  "occupation_id": "sanat",
+  "birthplace_wording": "1928-yilda Boysun qishlog'ida tug'ilgan",
+  "summary": {
+   "uz": "Tatar bastakori va pedagogi; Qozonda yashab ijod qilgan, opera, simfonik va bayan uchun asarlar yozgan."
+  },
+  "achievements": [
+   "Tatariston ASSRda xizmat ko'rsatgan san'at arbobi (1977)",
+   "G. Tuqay nomidagi Tatariston Davlat mukofoti laureati",
+   "Hayoti va ijodiga alohida kitob bag'ishlangan (2013)"
+  ],
+  "sources": [
+   {
+    "title": "Мулюков, Бату Гатауллович — Vikipediya (Tatar ensiklopedik lug'atiga tayanadi)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%BB%D1%8E%D0%BA%D0%BE%D0%B2,_%D0%91%D0%B0%D1%82%D1%83_%D0%93%D0%B0%D1%82%D0%B0%D1%83%D0%BB%D0%BB%D0%BE%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "title": "Бату Мулюков. Жизнь. Творчество. Судьба (2013)",
+    "url": "https://kuchaknig.org/trial/txt/67240065.a4.pdf"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "sattor-tursun",
+  "slug": "sattor-tursun",
+  "name": {
+   "uz": "Sattor Tursun"
+  },
+  "birth_year": 1946,
+  "death_year": 2023,
+  "territory_id": "boysun",
+  "occupation_id": "adabiyot",
+  "birthplace_wording": "1946-yilda Boysun tumanidagi Pasurx qishlog'ida tug'ilgan",
+  "summary": {
+   "uz": "Tojik yozuvchisi va tarjimoni; «Kamon-i Rustam» romani va «Se ro'z-i yak bahor» asari bilan tanilgan, asarlari 20 dan ortiq tilga tarjima qilingan."
+  },
+  "achievements": [
+   "Tojikiston xalq yozuvchisi (1998)",
+   "Rudakiy nomidagi Tojikiston Davlat mukofoti laureati",
+   "Tojikiston Yozuvchilar uyushmasi a'zosi (1972)"
+  ],
+  "sources": [
+   {
+    "title": "Саттор Турсун — Tojikiston Yozuvchilar uyushmasi",
+    "url": "https://navisandagan.tj/tj/%d1%81%d0%b0%d1%82%d1%82%d0%be%d1%80-%d1%82%d1%83%d1%80%d1%81%d1%83%d0%bd/"
+   },
+   {
+    "title": "Sattor Tursun tarjimai holi (Pasurx, Boysun tumani)",
+    "url": "https://www.goodreads.com/book/show/127852719-darakhti-azorsola"
+   },
+   {
+    "title": "Xovar: Sattor Tursun vafoti (2023)",
+    "url": "https://khovar.tj/category/far-ang-va-varzish/culture/page/134/"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "gennadiy-kosarev",
+  "slug": "gennadiy-kosarev",
+  "name": {
+   "uz": "Gennadiy Kosarev"
+  },
+  "birth_year": 1960,
+  "death_year": 2025,
+  "territory_id": "denov",
+  "occupation_id": "sanat",
+  "birthplace_wording": "1960-yilda Denov shahrida tug'ilgan",
+  "summary": {
+   "uz": "Teatr va kino aktyori; Moskvadagi Mayakovskiy teatrida, so'ng 30 yildan ortiq Sankt-Peterburgdagi Fontanka yoshlar teatrida ishlagan."
+  },
+  "achievements": [
+   "GITIS bitiruvchisi (1981)",
+   "Fontanka yoshlar teatrida 30 yildan ortiq xizmat",
+   "45 ga yaqin kino va serial rollari"
+  ],
+  "sources": [
+   {
+    "title": "Геннадий Косарев — Kino-Teatr.ru",
+    "url": "https://www.kino-teatr.ru/kino/acter/m/ros/8269/bio/"
+   },
+   {
+    "title": "Vedomosti: aktyor vafoti haqida",
+    "url": "https://www.vedomosti.ru/society/news/2025/02/20/1093310-umer-akter"
+   }
+  ],
+  "status": "approved",
+  "photo": {
+   "author": "Vvvsmirnov",
+   "commons_title": "File:Геннадий Косарев.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B5%D0%BD%D0%BD%D0%B0%D0%B4%D0%B8%D0%B9_%D0%9A%D0%BE%D1%81%D0%B0%D1%80%D0%B5%D0%B2.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%93%D0%B5%D0%BD%D0%BD%D0%B0%D0%B4%D0%B8%D0%B9_%D0%9A%D0%BE%D1%81%D0%B0%D1%80%D0%B5%D0%B2.jpg?width=800"
+  }
+ },
+ {
+  "id": "abdul-aziz-yusupov",
+  "slug": "abdul-aziz-yusupov",
+  "name": {
+   "uz": "Abdul Aziz Yusupov"
+  },
+  "birth_year": 1993,
+  "death_year": null,
+  "territory_id": "denov",
+  "occupation_id": "sport",
+  "birthplace_wording": "1993-yilda Denovda tug'ilgan",
+  "summary": {
+   "uz": "Futbolchi, hujumchi; O'zbekiston Superligasida «Surxon», «Lokomotiv» va boshqa klublarda o'ynagan."
+  },
+  "achievements": [
+   "O'zbekiston Superligasida muntazam o'yinlar («Surxon», «Lokomotiv»)",
+   "O'zbekiston U20 terma jamoasida o'ynagan",
+   "O'zbekiston Birinchi ligasi g'olibi (2017)"
+  ],
+  "sources": [
+   {
+    "title": "Abdul Aziz Yusupov — o'zbek Vikipediyasi (tug'ilgan joyi Denov)",
+    "url": "https://uz.wikipedia.org/wiki/Abdul_Aziz_Yusupov"
+   },
+   {
+    "title": "FotMob profili (Superliga, U20)",
+    "url": "https://www.fotmob.com/en-GB/players/533381/abdul-aziz-yusupov"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "irina-petelyayeva",
+  "slug": "irina-petelyayeva",
+  "name": {
+   "uz": "Irina Petelyayeva"
+  },
+  "birth_year": 1959,
+  "death_year": null,
+  "territory_id": "denov",
+  "occupation_id": "davlat",
+  "birthplace_wording": "1959-yilda Denov shahrida tug'ilgan",
+  "summary": {
+   "uz": "Rossiya siyosatchisi, matematik o'qituvchi; Kareliya parlamentida bir necha chaqiriq deputat bo'lgan."
+  },
+  "achievements": [
+   "Kareliya Qonunchilik majlisi deputati (1998–2006, 2011–2021), vitse-spiker",
+   "Rossiya Davlat dumasi deputati (2016)",
+   "Kareliya rahbarligi saylovida 18,05% ovoz olgan (2017)"
+  ],
+  "sources": [
+   {
+    "title": "Petrozavodsk govorit: tarjimai hol (Denovda tug'ilgan)",
+    "url": "https://ptzgovorit.ru/taxonomy/term/18061/feed"
+   },
+   {
+    "title": "Петеляева, Ирина Владимировна — Vikipediya",
+    "url": "https://ru.wikipedia.org/wiki/Петеляева,_Ирина_Владимировна"
+   }
+  ],
+  "status": "approved",
+  "photo": {
+   "author": "http://duma.gov.ru/",
+   "commons_title": "File:Irina Petelyaeva.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Irina_Petelyaeva.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Irina_Petelyaeva.jpg?width=800"
+  }
+ },
+ {
+  "id": "muhammadali-ikramov",
+  "slug": "muhammadali-ikramov",
+  "name": {
+   "uz": "Muhammadali Ikramov"
+  },
+  "birth_year": 2004,
+  "death_year": 2024,
+  "territory_id": "denov",
+  "occupation_id": "media",
+  "birthplace_wording": "Denov tumanida tug'ilgan",
+  "summary": {
+   "uz": "O'zbekcha Vikipediya administratori va faol muharriri; WikiStipendiya marafoni g'oliblaridan, 25 mingdan ortiq tahrir qilgan."
+  },
+  "achievements": [
+   "O'zbekcha Vikipediya administratori (2023)",
+   "WikiStipendiya marafoni birinchi mavsumida kuchli o'nlik",
+   "Vikimedia loyihalarida 25 000 dan ortiq hissa"
+  ],
+  "sources": [
+   {
+    "title": "Kun.uz: Denov tumanida tug'ilgan talaba haqida",
+    "url": "https://kun.uz/news/2024/06/22/borijarga-chokib-ketgan-talaba-ozbekcha-vikipediya-admini-ekani-malum-qilindi"
+   },
+   {
+    "title": "Zakovat klubi profili",
+    "url": "https://www.zakovatklubi.uz/persons/319903"
+   }
+  ],
+  "status": "approved",
+  "photo": {
+   "author": "MarjonaKhidirova",
+   "commons_title": "File:User Salazarov in 3rd season press conference of the WikiStipendiya project.jpg",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:User_Salazarov_in_3rd_season_press_conference_of_the_WikiStipendiya_project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/User_Salazarov_in_3rd_season_press_conference_of_the_WikiStipendiya_project.jpg?width=800"
+  }
+ },
+ {
+  "id": "shahnoza-qurbonova",
+  "slug": "shahnoza-qurbonova",
+  "name": {
+   "uz": "Shahnoza Qurbonova"
+  },
+  "birth_year": 2000,
+  "death_year": null,
+  "territory_id": "denov",
+  "occupation_id": "sport",
+  "birthplace_wording": "2000-yilda Denovda tug'ilgan",
+  "summary": {
+   "uz": "Futbolchi, hujumchi; O'zbekiston ayollar terma jamoasida o'ynagan, yoshlar termalarida ko'p gol urgan."
+  },
+  "achievements": [
+   "O'zbekiston ayollar milliy terma jamoasi a'zosi (2018, 2 gol)",
+   "AFC U19 saralashida 10 gol bilan to'purarlar qatorida (2019)",
+   "«So'g'diyona» bilan AFC ayollar klublari chempionati (2022, G'arb)"
+  ],
+  "sources": [
+   {
+    "title": "Shahnoza Kurbonova — ingliz Vikipediyasi (tug'ilgan joyi Denov)",
+    "url": "https://en.wikipedia.org/wiki/Shahnoza_Kurbonova"
+   },
+   {
+    "title": "AFC: U19 saralashi haqida",
+    "url": "https://www.the-afc.com/en/more/news/teams_ready_for_final_step_on_road_to_thailand.html"
+   },
+   {
+    "title": "Sports.uz: AFC U19 kuzatiladigan o'yinchilar",
+    "url": "https://sports.uz/en/news/view/AFC-U-19-Women%E2%80%99s-Championship-China-2017-Players-to-watch16-10-2017"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "andrey-vardamatskiy",
+  "slug": "andrey-vardamatskiy",
+  "name": {
+   "uz": "Andrey Vardamatskiy"
+  },
+  "birth_year": 1956,
+  "death_year": null,
+  "territory_id": "jarqorgon",
+  "occupation_id": "falsafa",
+  "birthplace_wording": "1956-yilda Jarqo'rg'on posyolkasida tug'ilgan",
+  "summary": {
+   "uz": "Belarus sotsiologi va faylasufi; mustaqil sotsiologik tadqiqotlar (NOVAK laboratoriyasi) asoschisi, Varshava universiteti professori."
+  },
+  "achievements": [
+   "Sotsiologiya fanlari doktori (1992)",
+   "NOVAK sotsiologik laboratoriyasi asoschisi va rahbari",
+   "«Belarus madaniyati» ensiklopediyasiga kiritilgan"
+  ],
+  "sources": [
+   {
+    "title": "Энцыклапедыя Культура Беларусі (Jarqo'rg'onda tug'ilgan)",
+    "url": "https://knihi-online.com/kultura-bielarusi-u-6-i-t-t-2.html?page=84"
+   },
+   {
+    "title": "Belarus Analytical Workshop: jamoa",
+    "url": "https://bawlab.eu/?view=article&id=286:pochemu-sluchilsya-avgust-2020&catid=58:video"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "tursunali-qoziyev",
+  "slug": "tursunali-qoziyev",
+  "name": {
+   "uz": "Tursunali Qo'ziyev"
+  },
+  "birth_year": 1951,
+  "death_year": null,
+  "territory_id": "jarqorgon",
+  "occupation_id": "sanat",
+  "birthplace_wording": "Jarqo'rg'on tumanidagi Makedon (Surxon) qishlog'ida tug'ilgan",
+  "summary": {
+   "uz": "Rassom, kandakor va foto san'ati ustasi; O'zbekiston Badiiy akademiyasi raisi va madaniyat vaziri bo'lgan."
+  },
+  "achievements": [
+   "O'zbekiston Respublikasi san'at arbobi, «Do'stlik» ordeni sohibi",
+   "O'zbekiston Badiiy akademiyasi raisi (1997–2012)",
+   "Madaniyat va sport ishlari vaziri (2011–2013)",
+   "«O'zbek fotografiyasi. 125 yil» antologiyasi muallifi"
+  ],
+  "sources": [
+   {
+    "title": "Кузиев, Турсунали Каримович — Vikipediya (Makedonskiy, Jarqo'rg'on tumani)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%B7%D0%B8%D0%B5%D0%B2,_%D0%A2%D1%83%D1%80%D1%81%D1%83%D0%BD%D0%B0%D0%BB%D0%B8_%D0%9A%D0%B0%D1%80%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "title": "UzA: Tursunali Qo'ziyev bilan suhbat",
+    "url": "https://uza.uz/oz/posts/tursunali-qoziyev-istiqlol-rassomlar-tafakkuriga-erkinlik-berdi_894443"
+   }
+  ],
+  "status": "approved",
+  "photo": {
+   "author": "Evgeniy-Sklyarevskiy",
+   "commons_title": "File:Kuziev8.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kuziev8.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuziev8.jpg?width=800"
+  }
+ },
+ {
+  "id": "saidali-gulov",
+  "slug": "saidali-gulov",
+  "name": {
+   "uz": "Saidali Gulov"
+  },
+  "birth_year": 1954,
+  "death_year": null,
+  "territory_id": "sariosiyo",
+  "occupation_id": "fan",
+  "birthplace_wording": "1954-yilda Sariosiyo tumanida tug'ilgan",
+  "summary": {
+   "uz": "Biolog olim, bog'dorchilik mutaxassisi; Tojikiston agrar universiteti professori, sitrus yetishtirish bo'yicha tadqiqotchi."
+  },
+  "achievements": [
+   "Biologiya fanlari doktori (1998), professor (2001)",
+   "Tojikiston Fanlar akademiyasi muxbir a'zosi",
+   "Tojikistonda xizmat ko'rsatgan xodim (2011), Prezident mukofoti (2014)"
+  ],
+  "sources": [
+   {
+    "title": "Саидалӣ Гулов — tojik Vikipediyasi (Sariosiyo tumani)",
+    "url": "https://tg.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B8%D0%B4%D0%B0%D0%BB%D3%A3_%D0%93%D1%83%D0%BB%D0%BE%D0%B2"
+   },
+   {
+    "title": "UC Davis Horticulture Innovation Lab profili",
+    "url": "https://horticulture.ucdavis.edu/people/saidali-gulov"
+   },
+   {
+    "title": "Xovar: professor Saidali Gulov",
+    "url": "https://khovar.tj/rus/2023/01/sezon-limonov-v-razgare-bolee-poloviny-urozhaya-etogo-tsitrusovogo-frukta-tadzhikistana-idet-na-eksport/"
+   }
+  ],
+  "status": "approved",
+  "photo": {
+   "author": "VASHGIRD",
+   "commons_title": "File:Gulov Saidali Mamurovich.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gulov_Saidali_Mamurovich.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gulov_Saidali_Mamurovich.jpg?width=800"
+  }
+ },
+ {
+  "id": "sulaymon-aliyev",
+  "slug": "sulaymon-aliyev",
+  "name": {
+   "uz": "Sulaymon Aliyev"
+  },
+  "birth_year": 1945,
+  "death_year": 2021,
+  "territory_id": "sariosiyo",
+  "occupation_id": "fan",
+  "birthplace_wording": "1945-yilda Sariosiyo tumanida tug'ilgan",
+  "summary": {
+   "uz": "Psixolog va pedagog; chet tili o'qitish metodikasi mutaxassisi, Dushanbedagi pedagogika universiteti professori."
+  },
+  "achievements": [
+   "Pedagogika fanlari doktori (2009), professor (2010)",
+   "Psixologiya fanlari nomzodi (1974)",
+   "Dissertatsiyalarga ilmiy rahbarlik qilgan"
+  ],
+  "sources": [
+   {
+    "title": "Сулаймон Алиев — tojik Vikipediyasi",
+    "url": "https://tg.wikipedia.org/wiki/%D0%A1%D1%83%D0%BB%D0%B0%D0%B9%D0%BC%D0%BE%D0%BD_%D0%90%D0%BB%D0%B8%D0%B5%D0%B2"
+   },
+   {
+    "title": "TGPU dissertatsiya avtoreferati (ilmiy rahbar)",
+    "url": "https://www.tgpu.tj/images/stories/6D.KOA-001 ZA/HalimovaZR_/avto.pdf"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "vasiliy-nikitin",
+  "slug": "vasiliy-nikitin",
+  "name": {
+   "uz": "Vasiliy Nikitin"
+  },
+  "birth_year": 1971,
+  "death_year": null,
+  "territory_id": "sariosiyo",
+  "occupation_id": "davlat",
+  "birthplace_wording": "1971-yilda Sariosiyo tumanidagi Sharg'un posyolkasida tug'ilgan",
+  "summary": {
+   "uz": "Tadbirkor va siyosatchi; 2014-yilda o'zini «Lugansk xalq respublikasi» deb e'lon qilgan tuzilmaning birinchi «bosh vaziri» bo'lgan, xalqaro sanksiyalar ro'yxatiga kiritilgan."
+  },
+  "achievements": [
+   "«LXR» birinchi bosh vaziri (2014-yil may–iyul)",
+   "Yevropa Ittifoqi, AQSh va Shveysariya sanksiyalari ro'yxatida"
+  ],
+  "sources": [
+   {
+    "title": "Никитин, Василий Александрович — Vikipediya (Sharg'un, Sariosiyo tumani)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BA%D0%B8%D1%82%D0%B8%D0%BD,_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "title": "Sanctions Finder: Nikitin (tug'ilgan joyi Shargun)",
+    "url": "https://sanctions-finder.com/sanction/nikitin-vasyl-oleksandrovych/Nikitin%20Vasyl%20Oleksandrovych"
+   }
+  ],
+  "status": "approved",
+  "photo": {
+   "author": "канал «Че Гевара»",
+   "commons_title": "File:Василий Никитин.jpg",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%9D%D0%B8%D0%BA%D0%B8%D1%82%D0%B8%D0%BD.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%9D%D0%B8%D0%BA%D0%B8%D1%82%D0%B8%D0%BD.jpg?width=800"
+  }
+ },
+ {
+  "id": "venera-sharipova",
+  "slug": "venera-sharipova",
+  "name": {
+   "uz": "Venera Sharipova"
+  },
+  "birth_year": 1927,
+  "death_year": 1989,
+  "territory_id": "sherobod",
+  "occupation_id": "sanat",
+  "birthplace_wording": "1927-yilda Sherobod shahrida tug'ilgan",
+  "summary": {
+   "uz": "Opera xonandasi (lirik-koloratura soprano); Qozondagi Tatar opera va balet teatrining yetakchi solisti bo'lgan."
+  },
+  "achievements": [
+   "Tatariston ASSR xalq artisti (1964)",
+   "RSFSR xalq artisti (1970)",
+   "M. Jalil nomidagi Tatar opera va balet teatri solisti (1950–1972)"
+  ],
+  "sources": [
+   {
+    "title": "Шарипова, Венера Гареевна — Vikipediya",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D1%80%D0%B8%D0%BF%D0%BE%D0%B2%D0%B0,_%D0%92%D0%B5%D0%BD%D0%B5%D1%80%D0%B0_%D0%93%D0%B0%D1%80%D0%B5%D0%B5%D0%B2%D0%BD%D0%B0"
+   },
+   {
+    "title": "Teatr ensiklopediyasi sahifasi (Sherobodda tug'ilgan)",
+    "url": "https://salomatin.ru/old74/gostichel/442.pdf"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "askarali-rajabzoda",
+  "slug": "askarali-rajabzoda",
+  "name": {
+   "uz": "Askarali Rajabzoda"
+  },
+  "birth_year": 1944,
+  "death_year": null,
+  "territory_id": "sariosiyo",
+  "occupation_id": "fan",
+  "birthplace_wording": "Sariosiyo tumani",
+  "summary": {
+   "uz": "Musiqa madaniyati tarixchisi, tarix fanlari doktori va professor. Tojik va boshqa Sharq xalqlari musiqa tarixi hamda Shashmaqom merosini oʻrganib keladi, Tojikiston Milliy fanlar akademiyasi Tarix institutida sanʼat tarixi boʻlimini boshqaradi."
+  },
+  "achievements": [
+   "Tarix fanlari doktori (1994), professor (1999)",
+   "Tojikiston xizmat koʻrsatgan sanʼat arbobi (1991)",
+   "Tojikiston Bastakorlar uyushmasining Borbad nomidagi mukofoti (1992)",
+   "«Shashmaqom donishnomasi» (2009) mualliflaridan biri"
+  ],
+  "sources": [
+   {
+    "title": "Аскаралӣ Раҷабзода — tg.wikipedia (Sariosiyo tumanida tugʻilgani, unvon va mukofotlar)",
+    "url": "https://tg.wikipedia.org/wiki/%D0%90%D1%81%D0%BA%D0%B0%D1%80%D0%B0%D0%BB%D3%A3_%D0%A0%D0%B0%D2%B7%D0%B0%D0%B1%D0%B7%D0%BE%D0%B4%D0%B0"
+   },
+   {
+    "title": "Maqom sanʼati boʻyicha II xalqaro konferensiya — gov.uz (boʻlim mudiri, doktor, professor)",
+    "url": "https://gov.uz/ru/madaniyat/news/view/15021"
+   },
+   {
+    "title": "Ilmiy maslahatchi maʼlumoti — Tojikiston Tarix instituti",
+    "url": "https://institute-history.tj/wp-content/uploads/2019/VAK/BobojonovaN/svedeine.o.nauch.kons.pdf"
+   }
+  ],
+  "status": "approved",
+  "photo": {
+   "author": "Шухрат Саъдиев",
+   "commons_title": "File:Аскарали Раҷабов.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%81%D0%BA%D0%B0%D1%80%D0%B0%D0%BB%D0%B8_%D0%A0%D0%B0%D2%B7%D0%B0%D0%B1%D0%BE%D0%B2.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%90%D1%81%D0%BA%D0%B0%D1%80%D0%B0%D0%BB%D0%B8_%D0%A0%D0%B0%D2%B7%D0%B0%D0%B1%D0%BE%D0%B2.jpg?width=800"
+  }
+ },
+ {
+  "id": "tatsyana-kozlova",
+  "slug": "tatsyana-kozlova",
+  "name": {
+   "uz": "Tatsyana Kozlova"
+  },
+  "birth_year": 1944,
+  "death_year": null,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "texnologiya",
+  "birthplace_wording": "Termiz shahri, Surxondaryo viloyati",
+  "summary": {
+   "uz": "Belaruslik meʼmor; Belarus politexnika institutini tugatib, «Belgosproyekt»da katta meʼmor boʻlib ishlagan. Mualliflar jamoasi tarkibida yirik oʻquv va sanoat binolari loyihalarida qatnashgan."
+  },
+  "achievements": [
+   "Belarus politexnika instituti 11-oʻquv-laboratoriya korpusi (1970–1980, jamoa tarkibida)",
+   "Baykal–Amur magistralidagi Taksimo stansiyasi temiryoʻlchilar posyolkasi (1985–1987, jamoa tarkibida)",
+   "SSSR Meʼmorlar uyushmasi aʼzosi (1972-yildan)",
+   "«Sovet Belarusiyasi meʼmorlari» biografik maʼlumotnomasiga kiritilgan (1991)"
+  ],
+  "sources": [
+   {
+    "title": "Таццяна Міхайлаўна Казлова — be.wikipedia (Termizda tugʻilgani, asarlari, maʼlumotnoma)",
+    "url": "https://be.wikipedia.org/wiki/Таццяна_Міхайлаўна_Казлова"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "stanislav-mamchiy",
+  "slug": "stanislav-mamchiy",
+  "name": {
+   "uz": "Stanislav Mamchiy"
+  },
+  "birth_year": 1983,
+  "death_year": 2016,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "davlat",
+  "birthplace_wording": "Termiz shahri, Surxondaryo viloyati",
+  "summary": {
+   "uz": "Ukraina Qurolli kuchlari askari; Chernivtsida oʻsib, 81-alohida aeromobil brigada tarkibida jang qilgan va 2016-yilda Avdiyivka yaqinida halok boʻlgan."
+  },
+  "achievements": [
+   "Ukraina Prezidenti farmoni bilan vafotidan keyin «Jasorat uchun» ordeni III darajasi (2016)",
+   "Chernivtsidagi koʻcha akasi bilan birga «Mamchiylar» nomi bilan atalgan"
+  ],
+  "sources": [
+   {
+    "title": "Мамчій Станіслав Юрійович — uk.wikipedia (Termizda tugʻilgani, orden)",
+    "url": "https://uk.wikipedia.org/wiki/Мамчій_Станіслав_Юрійович"
+   },
+   {
+    "title": "Ikki halok boʻlgan oʻgʻil otasi bilan intervyu — 24 Kanal",
+    "url": "https://24tv.ua/bil-pomnozheniy-dva-vidverte-intervyu-batkom-ukrayina-novini_n1748931?utm_source=gravitec&utm_medium=push&utm_campaign"
+   },
+   {
+    "title": "Chernivtsi koʻchalarini qayta nomlash — Suspilne Chernivtsi",
+    "url": "https://suspilne.media/amp/chernivtsi/233080-vulicu-komarova-na-ukrainskih-dobrovolciv-stalo-vidomo-ak-planuut-perejmenuvati-ponad-50-vulic-u-cernivcah/"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "abdusamat-dormonov",
+  "slug": "abdusamat-dormonov",
+  "name": {
+   "uz": "Abdusamat Doʻrmonov"
+  },
+  "birth_year": 1965,
+  "death_year": 2026,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "sport",
+  "birthplace_wording": "Termiz shahri",
+  "summary": {
+   "uz": "Yarim himoyachi va murabbiy; «Surxon», «Paxtakor» va ayniqsa Fargʻonaning «Neftchi» jamoasida oʻynab, Oʻzbekiston terma jamoasi bilan 1994-yilgi Osiyo oʻyinlarida oltin medal yutgan."
+  },
+  "achievements": [
+   "1994-yilgi Osiyo oʻyinlari oltin medali (finalda Xitoyga qarshi toʻliq oʻyin)",
+   "«Neftchi» bilan besh karra Oʻzbekiston chempioni (1992, 1993, 1994, 1995, 2001)",
+   "Oʻzbekiston terma jamoasida 7 oʻyin (1992–1994)",
+   "Oʻzbekiston xizmat koʻrsatgan sportchi va murabbiy"
+  ],
+  "sources": [
+   {
+    "title": "Abdusamad Durmonov — en.wikipedia (Termizda tugʻilgani, Osiyo oʻyinlari)",
+    "url": "https://en.wikipedia.org/wiki/Abdusamad_Durmonov"
+   },
+   {
+    "title": "Oʻzbek futboli afsonasi Abdusamat Doʻrmonov vafot etdi — Zamin.uz",
+    "url": "https://zamin.uz/en/sport/198910-uzbek-football-legend-abdusamad-do-rmonov-has-passed-away.html"
+   },
+   {
+    "title": "Futbol faxriysi Abdusamat Doʻrmonov vafot etdi — Nova24.uz",
+    "url": "https://nova24.uz/en/incidents/uzbek-football-veteran-abdusamad-durmonov-has-passed-away/"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "azizxon-isoqov",
+  "slug": "azizxon-isoqov",
+  "name": {
+   "uz": "Azizxon Isoqov"
+  },
+  "birth_year": 2000,
+  "death_year": null,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "sport",
+  "birthplace_wording": "Azizxon Isoqov 2000-yil 23-dekabrda Termizda tuğilgan.",
+  "summary": {
+   "uz": "Termizda tuğilgan darvozabon; «Surxon» va «Qöqon-1912» safida Özbekiston Superligasida öynagan, Özbekiston olimpiya terma jamoasi yığınlariga çaqirilgan."
+  },
+  "achievements": [
+   "«Surxon» safida 13, «Qöqon-1912» safida 51 liga öyini (2026-yil iyul holatiga)",
+   "Özbekiston olimpiya terma jamoasi tarkibida xalqaro turnirga çaqirilgan (2019)"
+  ],
+  "sources": [
+   {
+    "title": "Azizxon Isoqov — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Azizxon_Isoqov"
+   },
+   {
+    "title": "Özbekiston olimpiya terma jamoasi Dubaydagi xalqaro turnirda qatnashadi — sports.uz",
+    "url": "https://sports.uz/oz/news/view/ozbekiston-olimpiya-terma-jamoasi-dubaydagi-xalqaro-turnirda-qatnashadi-03-11-2019"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "dmitriy-jukovskiy",
+  "slug": "dmitriy-jukovskiy",
+  "name": {
+   "uz": "Dmitriy Jukovskiy"
+  },
+  "birth_year": 1973,
+  "death_year": 2004,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "sport",
+  "birthplace_wording": "Dmitriy Jukovskiy 1973-yil 2-aprelda Termiz şahrida tuğilgan.",
+  "summary": {
+   "uz": "Termizda tuğilgan himoyaçi va yarim himoyaçi; Andijonning «Navröz» jamoasida Özbekiston çempionatida, keyin Vladimirning «Torpedo»sida öynagan, faoliyatidan söng hakamlik qilgan."
+  },
+  "achievements": [
+   "1993-yilda «Navröz» (Andijon) safida Özbekiston oliy ligasida 26 öyin",
+   "«Torpedo» (Vladimir) safida 131 öyin (1994–1999)",
+   "Futbolçilikdan keyin hakam bölgan"
+  ],
+  "sources": [
+   {
+    "title": "Жуковский, Дмитрий Владимирович — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%96%D1%83%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9,_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "title": "Dmitriy Zhukovskiy — Transfermarkt",
+    "url": "https://www.transfermarkt.co.za/dmitriy-zhukovskiy/profil/spieler/747138"
+   },
+   {
+    "title": "Жуковский Дмитрий Владимирович — footballfakts.ru",
+    "url": "https://footballfakts.ru/person/6118-zhukovskiydmitriyvladimirovich"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "farid-alyukov",
+  "slug": "farid-alyukov",
+  "name": {
+   "uz": "Farid Alyukov"
+  },
+  "birth_year": 1957,
+  "death_year": null,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "sport",
+  "birthplace_wording": "Farid Alyukov 1957-yil 10-oktabrda Termizda tuğilgan.",
+  "summary": {
+   "uz": "Termizda tuğilgan sovet futbolçisi, himoyaçi va yarim himoyaçi; SSSR ösmirlar terma jamoasi bilan 1976-yilgi UEFA ösmirlar turnirida ğolib bölgan, asosan Termizning «Avtomobilist»/«Surxon» jamoasida öynagan."
+  },
+  "achievements": [
+   "1976-yilgi UEFA ösmirlar turniri ğolibi (SSSR ösmirlar terma jamoasi)",
+   "«Paxtakor» safida 4 öyin (1976), «Surxon» safida köp yillik faoliyat"
+  ],
+  "sources": [
+   {
+    "title": "Farid Alyukov — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Farid_Alyukov"
+   },
+   {
+    "title": "Алюков, Фарид Камильевич — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D1%8E%D0%BA%D0%BE%D0%B2,_%D0%A4%D0%B0%D1%80%D0%B8%D0%B4_%D0%9A%D0%B0%D0%BC%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "title": "Botir Kishkinbayev intervyusi — stadion.uz",
+    "url": "https://m.stadion.uz/uz/news/detail/252645"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "lev-olexnovich",
+  "slug": "lev-olexnovich",
+  "name": {
+   "uz": "Lev Olexnovich"
+  },
+  "birth_year": 1940,
+  "death_year": 2004,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "fan",
+  "birthplace_wording": "Lev Petroviç Olexnoviç 1940-yil 14-avgustda Termizda tuğilgan.",
+  "summary": {
+   "uz": "Termizda tuğilgan kimyogar olim, kimyo fanlari doktori; organik kimyoda asilotropiya hodisasining kaşfiyotçilaridan biri."
+  },
+  "achievements": [
+   "1974-yilda V. I. Minkin va Yu. A. Jdanov bilan asilotropiya hodisasini kaşf etgan (kaşfiyot diplomi № 146)",
+   "Kimyo fanlari doktori, tautomeriya va stereodinamika tadqiqotlarining peshqadamlaridan",
+   "«Molekulyar dizayn» monografiyasi hammuallifi (1977; inglizça naşri 1988)"
+  ],
+  "sources": [
+   {
+    "title": "Олехнович, Лев Петрович — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B5%D1%85%D0%BD%D0%BE%D0%B2%D0%B8%D1%87,_%D0%9B%D0%B5%D0%B2_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "title": "Vladimir Minkin — en.wikipedia (acylotrophy discovery)",
+    "url": "https://en.wikipedia.org/wiki/Vladimir_Minkin"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "muhammadali-abdurahmonov",
+  "slug": "muhammadali-abdurahmonov",
+  "name": {
+   "uz": "Muhammadali Abdurahmonov"
+  },
+  "birth_year": 2000,
+  "death_year": null,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "sport",
+  "birthplace_wording": "Muhammadali Abdurahmonov 2000-yil 5-oktabrda Termizda tuğilgan.",
+  "summary": {
+   "uz": "Termizda tuğilgan hujumçi; «Surxon»ning asosiy öyinçilaridan biri bölgan, Superligada muntazam gol urib keladi."
+  },
+  "achievements": [
+   "«Surxon» safida Superligada köp mavsum, 2025-yilda 31 öyinda 8 gol (Tribuna)",
+   "2026-yilda «Şörtan»da ijara asosida 29 öyinda 8 gol"
+  ],
+  "sources": [
+   {
+    "title": "Muhammadali Abdurahmonov — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Muhammadali_Abdurahmonov"
+   },
+   {
+    "title": "Muhammadali Abdurahmonov «Surxon»ga qaytdi — Tribuna.uz",
+    "url": "https://tribuna.uz/news/muhammadali-abdurahmonov-surxonga-qaytdi-va-klub-bilan-shartnomasini-uzaytirdi-1456160/"
+   }
+  ],
+  "status": "approved",
+  "photo": {
+   "author": "Umarxon III",
+   "commons_title": "File:Muhammadali Abdurahmonov.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Muhammadali_Abdurahmonov.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Muhammadali_Abdurahmonov.jpg?width=800"
+  }
+ },
+ {
+  "id": "nina-maslova",
+  "slug": "nina-maslova",
+  "name": {
+   "uz": "Nina Maslova"
+  },
+  "birth_year": 1949,
+  "death_year": null,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "sport",
+  "birthplace_wording": "Nina Ivanovna Maslova 1949-yil 27-dekabrda Termiz şahrida tuğilgan.",
+  "summary": {
+   "uz": "Termizda tuğilgan öq otiş sportçisi va murabbiy; SSSR sport ustasi, Ukrainada xizmat körsatgan murabbiy, Xersonda köp yillar murabbiylik qilgan."
+  },
+  "achievements": [
+   "Öq otiş böyiça SSSR sport ustasi",
+   "Ukrainada xizmat körsatgan murabbiy (1997)",
+   "Ukrainada xizmat körsatgan jismoniy tarbiya va sport xodimi (2013)",
+   "Şogirdlari orasida xalqaro toifadagi sport ustalari bor"
+  ],
+  "sources": [
+   {
+    "title": "Маслова Ніна Іванівна — Енциклопедія Сучасної України",
+    "url": "https://esu.com.ua/pdf/file/64215.pdf"
+   },
+   {
+    "title": "Nina Maslova — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Nina_Maslova"
+   },
+   {
+    "title": "Маслова Ніна Іванівна — uk.wikipedia",
+    "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D0%BB%D0%BE%D0%B2%D0%B0_%D0%9D%D1%96%D0%BD%D0%B0_%D0%86%D0%B2%D0%B0%D0%BD%D1%96%D0%B2%D0%BD%D0%B0"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "ravshan-durmonov",
+  "slug": "ravshan-durmonov",
+  "name": {
+   "uz": "Ravshan Durmonov"
+  },
+  "birth_year": 1971,
+  "death_year": 2018,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "sport",
+  "birthplace_wording": "Ravshan Durmonov 1971-yil 4-martda Termizda tuğilgan.",
+  "summary": {
+   "uz": "Termizda tuğilgan hujumçi, Durmonovlar futbol sulolasining kenja vakili; oliy ligada 72 gol urgan, keyin Termizda yoshlar murabbiyi bölgan."
+  },
+  "achievements": [
+   "Özbekiston oliy ligasida 72 gol (RSSSF all-time topscorers)",
+   "«Surxon», «Dinamo» (Samarqand), «Neftçi» jamoalarida öynagan",
+   "Termizda yosh futbolçilar murabbiyi bölgan"
+  ],
+  "sources": [
+   {
+    "title": "Ravshan Doʻrmonov — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Ravshan_Do%CA%BBrmonov"
+   },
+   {
+    "title": "Uzbekistan - List of Topscorers — RSSSF",
+    "url": "https://www.rsssf.org/tableso/oeztops.html"
+   },
+   {
+    "title": "Ravshan Do‘rmonov 47 yoshida vafot etdi — stadion.uz",
+    "url": "https://stadion.uz/uz/news/detail/213528"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "rinat-aitov",
+  "slug": "rinat-aitov",
+  "name": {
+   "uz": "Rinat Aitov"
+  },
+  "birth_year": 1972,
+  "death_year": null,
+  "territory_id": "uzun",
+  "occupation_id": "sport",
+  "birthplace_wording": "Rinat Aitov 1972-yil 10-avgustda Surxondaryo viloyatining Uzun tumanida tuğilgan.",
+  "summary": {
+   "uz": "Uzun tumanida tuğilgan himoyaçi va murabbiy; Qozogiston oliy ligasida öynagan, keyin Ulyanovskning «Volga» jamoasini boşqargan, viloyat futbol federatsiyasi prezidenti bölgan."
+  },
+  "achievements": [
+   "1993-yilda «Uralets-ARMA» safida Qozogiston oliy ligasida 10 öyin, 3 gol",
+   "«Volga» (Ulyanovsk) boş murabbiyi (2019–2022)",
+   "Ulyanovsk viloyati futbol federatsiyasi prezidenti (2023-yildan)"
+  ],
+  "sources": [
+   {
+    "title": "Аитов, Ринат Нуралиевич — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B8%D1%82%D0%BE%D0%B2,_%D0%A0%D0%B8%D0%BD%D0%B0%D1%82_%D0%9D%D1%83%D1%80%D0%B0%D0%BB%D0%B8%D0%B5%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "title": "Rinat Aitov — Transfermarkt",
+    "url": "https://www.transfermarkt.co.uk/rinat-aitov/profil/spieler/89721/sort/matches"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "sapar-murataliyev",
+  "slug": "sapar-murataliyev",
+  "name": {
+   "uz": "Sapar Murataliyev"
+  },
+  "birth_year": 1904,
+  "death_year": null,
+  "territory_id": "jarqorgon",
+  "occupation_id": "mehnat",
+  "birthplace_wording": "Sapar Murataliyev 1904-yilda Buxoro amirligining Kalif bekligidagi Mengli qişloğida, hozirgi Jarqörğon tumani hududida tuğilgan.",
+  "summary": {
+   "uz": "Hozirgi Jarqörğon tumani hududidagi Mengli qişloğida tuğilgan paxtakor. Tojikiston SSR Şahrtuz tumanidagi Stalin nomli kolxozda paxta zvenosi başliği bölgan; 1947-yilda zvenosi beş gektarning har gektaridan örtacha 60,2 sentner Misr paxtasi olgan. 1948-yilda Sotsialistik Mehnat Qahramoni unvoniga sazovor bölgan."
+  },
+  "achievements": [
+   "Sotsialistik Mehnat Qahramoni (1-mart 1948)",
+   "Lenin ordeni (1948 va 23-iyun 1949)",
+   "Tojikiston SSR paxta ustasi (1957)",
+   "1947-yilda 5 gektarda gektaridan örtacha 60,2 sentner Misr paxtasi hosili"
+  ],
+  "sources": [
+   {
+    "title": "Герой Социалистического Труда Мураталиев Сапар — Герои страны (warheroes.ru)",
+    "url": "https://warheroes.ru/hero/hero.asp?Hero_id=37114"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "dilrabo-norxulova",
+  "slug": "dilrabo-norxulova",
+  "name": {
+   "uz": "Dilrabo Norxulova"
+  },
+  "birth_year": 1993,
+  "death_year": null,
+  "territory_id": "denov",
+  "occupation_id": "adabiyot",
+  "birthplace_wording": "Dilrabo Sheraliyevna Norxulova 1993-yil 8-oktyabrda Surxondaryo viloyatining Denov şahrida tuğilgan.",
+  "summary": {
+   "uz": "Denov şahrida tuğilgan şoira; 2012-yili adabiyot yōnalişida Zulfiya nomidagi Davlat mukofotiga sazovor bōlgan, bir neça şe'riy kitobi çap etilgan."
+  },
+  "achievements": [
+   "2012-yili adabiyot yōnalişida Zulfiya nomidagi Davlat mukofoti laureati",
+   "«Kaftimga in qurar laylaklar», «Gulu gul ōynagan menman» va «Quyoshga yaqin maskan» (2011) kitoblari çap etilgan",
+   "Özbekiston Milliy universiteti talabasi bōlgan"
+  ],
+  "sources": [
+   {
+    "title": "Dilrabo Sheraliyevna Norkhulova — Zulfiyaxonim (laureatlar)",
+    "url": "https://zulfiyaxonim.uz/page/4/?lang=en"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "iroda-orozova",
+  "slug": "iroda-orozova",
+  "name": {
+   "uz": "Iroda Örozova"
+  },
+  "birth_year": null,
+  "death_year": null,
+  "territory_id": "qiziriq",
+  "occupation_id": "adabiyot",
+  "birthplace_wording": "Men Iroda O'rozova Surxondaryo viloyatining Qiziriq tumanida tug'ilganman (ÖzA suhbatida öz sözlari).",
+  "summary": {
+   "uz": "Qiziriq tumanida tuğilgan yoş şoira; şaşka böyiça respublika musobaqalarida ikki marta ğolib bölgan, 2019 yilda Moskvadagi «Central Asia's Got Talent» körsatuvida öz şe'rini öqigan."
+  },
+  "achievements": [
+   "Şaşka sport turi böyiça ötkazilgan respublika musobaqalarida 2 marta ğoliblikni qölga kiritgan (ÖzA, 2021)",
+   "2019 yilda Moskva şahrida «Central Asia's Got Talent» körsatuvida şukronalik haqidagi öz şe'rini öqib bergan",
+   "Şe'r yozadi; Toşkentdagi 100-sonli ixtisoslaşgan maktab-internat öquvçisi (2021 yilda 8-sinf, 15 yoş)"
+  ],
+  "sources": [
+   {
+    "title": "O'zi kichik, ammo orzulari osmon qiz — UzA (2021-12-03)",
+    "url": "https://uza.uz/oz/posts/ozi-kichik-ammo-orzulari-osmon-qiz_325954"
+   },
+   {
+    "title": "Iroda O'rozova haqida — UzA (2020-02-11)",
+    "url": "https://uza.uz/uz/posts/-llari-va-oye-larida-nu-soni-bor-bolalar-ayeti-a-ida--11-02-2020_205945"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "orol-ahmedov",
+  "slug": "orol-ahmedov",
+  "name": {
+   "uz": "Örol Ahmedov"
+  },
+  "birth_year": 1978,
+  "death_year": null,
+  "territory_id": null,
+  "occupation_id": "fan",
+  "birthplace_wording": "O‘rol Ahmedov 1978 yil Surxondaryo viloyatida tug‘ilgan. 2000 yilda Termiz davlat universiteti va 2002 yilda O‘zbekiston Milliy universitetini tamomlagan. Kimyo fanlari nomzodi, dotsent.",
+  "summary": {
+   "uz": "Surxondaryo viloyatida tuğilgan kimyogar olim, kimyo fanlari nomzodi, dotsent. Toşkent davlat texnika universiteti Termiz filiali direktori (2021), keyin Termiz muhandislik-texnologiya instituti rektori (2022) lavozimlarida işlagan."
+  },
+  "achievements": [
+   "Kimyo fanlari nomzodi, dotsent",
+   "Toşkent davlat texnika universiteti Termiz filiali direktori etib tayinlangan (2021)",
+   "Termiz muhandislik-texnologiya instituti rektori etib tayinlangan (2022)"
+  ],
+  "sources": [
+   {
+    "title": "Texnika universitetining Termiz filialiga direktor tayinlandi — Kun.uz (2021)",
+    "url": "http://kun.uz/news/2021/03/10/texnika-universitetining-termiz-filialiga-direktor-tayinlandi"
+   },
+   {
+    "title": "Termiz muhandislik-texnologiya institutiga rektor tayinlandi — Daryo.uz (2022)",
+    "url": "https://daryo.uz/2022/04/30/termiz-muhandislik-texnologiya-institutiga-rektor-tayinlandi/"
+   },
+   {
+    "title": "Marifatli, manaviyatli jamiyat öz maqsadiga albatta erişadi — Özbekiston Milliy axborot agentligi",
+    "url": "https://uza.uz/oz/posts/marifatli-manaviyatli-jamiyat-oz-maqsadiga-albatta-erishadi_388896"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "abdimumin-qurbonnazarov",
+  "slug": "abdimumin-qurbonnazarov",
+  "name": {
+   "uz": "Abdimumin Qurbonnazarov"
+  },
+  "birth_year": 1974,
+  "death_year": null,
+  "territory_id": "boysun",
+  "occupation_id": "fan",
+  "birthplace_wording": "Abdimumin Ibraximovich Qurbonnazarov — O‘zbekistonlik matematik va tadqiqotchi. 1974-yil 14-sentabrda Surxondaryo viloyati Boysun tumanida tug‘ilgan.",
+  "summary": {
+   "uz": "Boysun tumanida tuğilgan matematik, fizika-matematika fanlari böyiça falsafa doktori (PhD), dotsent. Hisoblaş matematikası, optimal kvadratura formulalari va kompyuter tomografiyasida tasvirni tiklaş masalalari bilan şuğullanadi."
+  },
+  "achievements": [
+   "Termiz davlat universiteti fizika-matematika fakultetini bitirgan (1998)",
+   "Özbekiston Fanlar akademiyasi V.I. Romanovskiy nomidagi Matematika instituti tayanç doktoranturasida tahsil olgan (2022–2025); dissertatsiya mavzusi OAK Byulleteni reyestrida qayd etilgan (B2024.2.PhD/FM1065, ilmiy rahbar A.R. Hayotov)",
+   "2026-yil 27-fevralda falsafa doktori (PhD) dissertatsiyasini himoya qilgan (iş beruvçi universitet sahifasi malumoti)",
+   "22 ilmiy iş muallifi: 8 maqola va 14 konferensiya tezisi (universitet sahifasi malumoti)"
+  ],
+  "sources": [
+   {
+    "title": "Iqtisodiyot va biznesni boşqariş kafedrasi xodimlari — Nordic University",
+    "url": "https://nordicuniversity.org/uz/university/structure/iqtisodiyot-va-biznesni-boshqarish"
+   },
+   {
+    "title": "Hisoblaş matematikası va diskret matematika (01.01.03) dissertatsiya mavzulari reyestri — OAK Byulleteni asosida",
+    "url": "https://oak.datamaster.uz/mavzular/ixtisoslik/01.01.03/sahifa-2/"
+   }
+  ],
+  "status": "approved"
  }
 ]
