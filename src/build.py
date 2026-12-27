@@ -487,7 +487,7 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
 <script>(function(){{var el=document.getElementById('district-map');var map=L.map(el);
 var topo=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{{z}}/{{y}}/{{x}}',{{attribution:'Esri'}});
 var sat=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{{z}}/{{y}}/{{x}}',{{attribution:'Esri'}});
-topo.addTo(map);L.control.layers({'Geografik':topo,'Satellite':sat}).addTo(map);
+topo.addTo(map);L.control.layers({{'Geografik':topo,'Satellite':sat}}).addTo(map);
 fetch(el.dataset.base+'/assets/geo/'+el.dataset.soato+'.json').then(function(r){{return r.json()}}).then(function(g){{
 var layer=L.geoJSON(g,{{style:{{color:'#fff',weight:1,fillColor:'#164E43',fillOpacity:.08}},
 onEachFeature:function(f,l){{l.bindTooltip(f.properties.name+' mahallasi');l.on('click',function(){{location.href=el.dataset.base+'/mahalla/'+f.properties.id+'/';}});}}}}).addTo(map);
