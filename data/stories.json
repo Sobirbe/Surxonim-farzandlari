@@ -63,5 +63,659 @@
   "slug": "toshtemir-muhammadiyev",
   "title": "Kurashning mutlaq chempioni",
   "dek": "Boysunlik Toshtemir Muhammadiyev 1999-yilda og'ir vaznda jahonning mutlaq chempioni bo'ldi."
+ },
+ {
+  "slug": "alpomish-dostoni-boysun",
+  "title": "Alpomish va Boysun yurti",
+  "dek": "Qöngirot botirining dostoni nega Surxon baxshilari tilida hamon tirik yangraydi?",
+  "place": "Boysun va Sherobod baxşichilik maktablari, Surxondaryo",
+  "district_id": "boysun",
+  "narrative_uz": "«Alpomish» — özbek xalq dostonchiligining eng mashhur qahramonlik eposlaridan biri. Dostonning köp variantlarida voqealar Jideli Boysun yurtida boshlanadi: Boyböri va Boysari oilalaridan tugilgan Alpomish bilan Barchinoy bir-biriga unashtiriladi, ammo qabilalar ajralishi, Qalmoq şohi qiziga sovchilik, yetti yillik zindon va qahramonning qaytishi ularni uzoq sinovlardan ötkazadi. Barchinoy bu hikoyada faqat gözal kelin emas — u öz şartlarini qöyadigan, erkinlik va vafoni himoya qiladigan kuchli obrazdir.\n\nSurxon vohasi bu doston uchun alohida örin tutadi. Tadqiqotçilar Boysun, Sherobod va Beşqötonni dostonning Qöngirot versiyasi rivojlangan markazlar qatorida sanaydi. 1890-yilda Termiz yaqinidagi Solihobodda rus şarqşunosi Ye. F. Kal Omonnazar baxşidan «Alpomish»ni tinglagani, 1929-yilda folklor ekspeditsiyasi Boysunning Padang qişloğida «Qöngirot botiri Alpomish» dostonini eşitgani yozib qoldirilgan. Keyingi ön yilliklarda Sherobod, Denov, Qiziriq va Muzrabod baxşilaridan yangi variantlar yozib olindi.\n\nSurxon variantlarining öziga xosligi şundaki, bu yerda «Alpomish» bitta doston emas, balki nasliy turkum sifatida yaşagan: «Yodgor»dan taşqari, faqat shu voha baxşilari repertuarida uchraydigan «Beva Barchin», «Oytovka» va «Yölchiboy» kabi davomlar ham qayd etilgan. Şu bois Boysun atrofi qişloqlarida «Alpomish izdoshlari» yoki «Barchinoydek jasur qizlar» degan iboralar bugun ham mahalliy özlikning bir qismi sifatida tilga olinadi.\n\nDostonni tarixiy xronika deb öqish xato bölardi: uning arxaik qatlami qadimgi turkiy mifologik tasavvurlarga borib taqaladi, syujet esa asrlar davomida har bir baxşi ijrosida yangilangan. Ammo aynan şu jonli ijro an'anasi — dömbira jorligida, ustoz-şogird zanjiri orqali — Surxonni dostonning haqiqiy vatanlaridan biriga aylantiradi: bu yerda Alpomish kitob sahifasida emas, odamlar xotirasida yaşaydi.",
+  "legend_note_uz": "Afsona/doston qatlami: Alpomish va Barchinoyning hayoti, Qalmoq yurti, zindon va qaytish voqealari — epik syujet; Jideli Boysunning aniq geografik joyi bahsli, qozoq variantlarida u afsonaviy yurt sifatida ham talqin qilinadi. Doston qahramonlarining tarixiy prototiplari isbotlanmagan.",
+  "documented_note_uz": "Hujjatlangan qism: Surxondaryo baxşilaridan «Alpomish» variantlari 1890-yildan boshlab yozib olingani, Boysun–Sherobod baxşichilik maktabi va Surxonga xos davom dostonlar («Beva Barchin», «Oytovka», «Yölchiboy») folklorşunoslik adabiyotida qayd etilgan.",
+  "sources": [
+   {
+    "title": "Surxon baxşichilik san'ati (Zenodo)",
+    "url": "https://zenodo.org/records/19413718/files/MMMS%200327.pdf"
+   },
+   {
+    "title": "Janubiy Özbekistonda baxşi san'atining etnologik xususiyatlari",
+    "url": "https://arxiv.publishscience.uz/443/1/fulltext.pdf"
+   },
+   {
+    "title": "Tamaddun nuri — baxşilar haqida maqola",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/1198/667"
+   },
+   {
+    "title": "Qozoq va özbek «Alpomish» versiyalari (Zenodo)",
+    "url": "https://zenodo.org/records/7301589/files/008.pdf"
+   }
+  ],
+  "photo": {
+   "author": "Betta27",
+   "commons_title": "File:Boysun Surkhandarya.JPG",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Boysun_Surkhandarya.JPG"
+  }
+ },
+ {
+  "slug": "qirq-qiz-qalasi",
+  "title": "Qirq qiz qal'asi: Guloyim afsonasi",
+  "dek": "Termiz tashqarisidagi sirli xom ğişt qal'a — qizlar akademiyasimi, saroy mi, xonaqoh mi?",
+  "place": "Namuna qişloği yaqini, Termiz tumani",
+  "district_id": "termiz-tumani",
+  "narrative_uz": "Eski Termiz xarobalaridan uncha uzoq bölmagan dalalar orasida, rejada deyarli kvadrat (taxminan 53×55 metr) xom ğişt bino vayronalari turadi. Burchaklaridagi minoralar, tört tomondan kiriş joylari va ellikdan ortiq hujralari bilan u qal'aga öxşaydi, ammo ichki tuzilishi saroy yoki xonaqohni ham eslatadi. Xalq uni «Qirq qiz» deb ataydi — va şu nomning özida butun bir doston yashiringan.\n\nRivoyatga köra, bu yerda jasur qiz Guloyim özining qirq dugonasi bilan yaşagan. Düşman Termizni qamal qilganda qizlar qal'ani bir neça kun himoya qilgan; rivoyatning bir variantida oxirgi himoyaçi Guloyim duşman sardorini yakkama-yakka jangga çaqirgan. Yana bir mahalliy an'ana binoni mintaqadagi qizlar uchun birinchi akademiya deb biladi: go'yo bu yerda hukmdorlarning qizlari diniy va dunyoviy ilmlar — hisob, astronomiya, tibbiyot va harb işini örgangan. Uchinçi, qorongiroq rivoyatda esa hukmdor özining qirq xotinini şu qal'aga surgun qilgani aytiladi.\n\nTarixçilar va arxeologlar uchun manzara boshqacha: köpçilik tadqiqotçilar binoni IX–X asrlarda, Somoniylar davrida qurilgan deb hisoblaydi, u XV asrgaça bir neça bor qayta qurilgan, ikkinçi qavati moğullar hujumi davrida vayron bölgan deyiladi. XX asrgaça atrof «Şahri Somon» deb ham atalgan. Biroq binoning aniq vazifasi — qal'a, şahar tashqarisidagi saroy, xonaqoh, karvonsaroy yoki qizlar madrasasi ekani — haligacha isbotlanmagan; har bir talqin öz daliliga ega.\n\nŞu noaniqlik Qirq qizni Surxonning eng jozibali yodgorliklaridan biriga aylantiradi. Devorlar jim, ammo nom gapiradi: qirq qiz obrazi — xoh jangçi, xoh olima bölşin — vohada ayollarning jasorati va ilmi haqidagi xalq xotirasining ramziga aylangan. Qal'a bugun respublika ahamiyatidagi moddiy madaniy meros röyxatida turadi.",
+  "legend_note_uz": "Afsona qatlami: Guloyim va qirq jangçi qiz, qizlar akademiyasi/madrasasi va qirq xotin surgunı haqidagi rivoyatlar — ogzaki an'ana; ularning tarixiy asosi hujjatlar bilan tasdiqlanmagan.",
+  "documented_note_uz": "Hujjatlangan qism: bino Termiz tumanida joylaşgan, ölchami taxminan 53,3×54,8 m, 50 dan ortiq hujraga ega; IX–X asrlarga nisbat beriladi va IX–XV asrlarda qayta qurilgani aytiladi, vazifasi bahsli; respublika ahamiyatidagi meros obyekti.",
+  "sources": [
+   {
+    "title": "Qirqqiz Fortress — Wikipedia (EN)",
+    "url": "https://en.wikipedia.org/wiki/Qirqqiz_Fortress"
+   },
+   {
+    "title": "Qirqqiz qal'asi — Wikipedia (UZ)",
+    "url": "http://uz.wikipedia.org/wiki/Qirqqiz_qal%CA%BCasi"
+   },
+   {
+    "title": "Крепость Кырккыз — Wikipedia (RU)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D1%8C_%D0%9A%D1%8B%D1%80%D0%BA%D0%BA%D1%8B%D0%B7"
+   }
+  ],
+  "photo": {
+   "author": "TwoWings",
+   "commons_title": "File:Kirk-Kiz fortress - Interior-6.jpg",
+   "license": "CC BY-SA 4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kirk-Kiz_fortress_-_Interior-6.jpg"
+  }
+ },
+ {
+  "slug": "sherobod-bekligi",
+  "title": "Sherobod bekligi: Şer Ali xonidan Buxoro amirligigaça",
+  "dek": "Amudaryo kechuvlari va tog daralarini nazorat qilgan Surxonning strategik bekligi tarixi.",
+  "place": "Sherobod şahri va atrofi",
+  "district_id": "sherobod",
+  "narrative_uz": "Sherobod nomi atrofida ikki xil tushuntirish aylanadi. Mahalliy rivoyat uni «Şohrabot» — bosh rabot, bosh bekat — deb izohlaydi: go'yo bu yer Termiz yolıdagi eng katta toxtaş joyi bölgan. Tarixçi V. V. Bartold esa nomni XVIII asr boshida Sheroboddaryo sohilida qal'a qurgan qöngirot hukmdori Şer Ali nomi bilan boğlagan. Ikkala talqin ham şahar mohiyatini ochadi: Sherobod — yol va hokimiyat kesışgan joy.\n\nXVIII asr boshida qöngirotlarning bir qismi Şeralixonga qöşilib, Termizga böysunmaydigan kichik mustaqil davlat markazini tuzgani, 1704–1705-yillarda şahar mudofaa qal'asi vujudga kelib, Darband va Poshxurt qal'alarida hokimiyat mustahkamlangani yoziladi. Keyinroq Buxoro kuchaygach, 1757–1758-yillarda Muhammad Rahimxon davrida Sherobod bekligi rasman tashkil etilib, amirlik tarkibidagi yirik bekliklardan biriga aylandi; Amir Şohmurod davrida hudud toliq böysundirildi.\n\nBeklikning kuchi geografiyasida edi: janubda Amudaryoning Qorakamar kechuvidan Pattakesargaça bölgan sohillar, şarqda Surxondaryo öng qirgoği, şimoli-ğarbda Istara arığı va tog yonbağirlari. Beklik oltita amlokdorlikka — Tallashqon, Saidobod, Tallimaron, Gilambop, Jarqörğon va Solihobodga — bölingan, Sherobod shahrining özi alohida boshqaruvga ega bölgan. Kechuvlar, savdo yollari va sugorish suvi beklikni Surxon vohasining eng strategik hududlaridan biriga aylantirgan.\n\nAmmo beklik hayoti tinç bölmagan: 1885–1886-yillarda amir siyosatiga qarşi xalq norozilik harakatlari bölgan, 1912-yilda esa amirlik yerlarining katta qismi rus muhandisi A. G. Anan'yevga foydalaniş uchun berilgani haqidagi şartnoma mustamlaka bosimining kuchayganini körsatadi. Şunday qilib, Sherobod bekligi tarixi — mahalliy xonlik orzusidan Buxoro amirligi ma'muriy birligigaça bölgan yolning qisqa, ammo boy sahifasidir.",
+  "legend_note_uz": "Afsona/rivoyat qatlami: «Şohrabot — bosh bekat» etimologiyasi mahalliy rivoyat; şahar nomining Şer Ali bilan boğliqligi Bartold taxmini sifatida keltiriladi, qat'iy isbot emas.",
+  "documented_note_uz": "Hujjatlangan qism: beklik 1757–1758-yillarda Buxoro amirligi tarkibida tashkil etilgani, amlokdorliklar tarkibi, 1885–1886-yillardagi noroziliklar va 1912-yilgi yer şartnomasi manbalarda qayd etilgan; tashkil topiş yili manbalarda 1757 yoki 1758 deb beriladi.",
+  "sources": [
+   {
+    "title": "Sherobod bekligi — Wikipedia (UZ)",
+    "url": "https://uz.wikipedia.org/wiki/Sherobod_bekligi"
+   },
+   {
+    "title": "Sherobod bekligining tarixiy geografiyasi (InLibrary)",
+    "url": "https://inlibrary.uz/index.php/universal-scientific-research/article/download/115418/117068/164859"
+   },
+   {
+    "title": "Surxon vohasining ma'muriy-hududiy holati (CyberLeninka)",
+    "url": "https://cyberleninka.ru/article/n/surxon-vohasining-ma-muriy-hududiy-holati-va-boshqaruv-tizimi"
+   },
+   {
+    "title": "Sherobod — Wikipedia (UZ)",
+    "url": "https://uz.wikipedia.org/wiki/Sherobod"
+   }
+  ],
+  "photo": null
+ },
+ {
+  "slug": "boysun-bahori",
+  "title": "Boysun bahori: toglar orasidagi jonli meros bayrami",
+  "dek": "UNESCO e'tirof etgan Boysun madaniy makoni va uning bahor festivali.",
+  "place": "Padang qişloği va Boysun tumani",
+  "district_id": "boysun",
+  "narrative_uz": "Boysun — Hisor toglarining janubi-ğarbiy tarmoqlari orasiga yashiringan tog tumani. Uzoq vaqt nisbatan yopiq yaşagani bois bu yerda qadimgi urf-odatlar, dostonchilik, kashtachilik va gilamchilik an'analari öziga xos şaklda saqlanib qolgan. 2001-yilda UNESCO «Boysun tumani madaniy makoni»ni insoniyatning ogzaki va nomoddiy merosi durdonasi deb e'lon qildi — u ilk 19 nominatsiya orasida tanlangan edi; 2008-yilda esa u Nomoddiy madaniy merosning Reprezentativ röyxatiga kiritildi.\n\nŞu e'tirofdan keyin, 2002-yil may oyida ilk «Boysun bahori» ochiq folklor festivali ötkazildi: unda Özbekiston, Tojikiston va Qirğiziston xalq ijrochilari qatnashdi. Festival an'anaviy tarzda aprel–may oylarida, Boysun tumanining Padang qişloğida ötkaziladi; 2020–2021-yillarda pandemiya sabab toxtatilgan, 2022-yildan boshlab esa ikki yilda bir marta tashkil etiladigan böldi.\n\nFestival kunlarida tog yonbağirlari rang-barang libosli folklor jamoalar, baxşilarning dostonlari, lapar va qöşiqlar, kurash va köpkari, hunarmandlar körgazmalari bilan to'ladi. 2024-yilgi festival uchun boysunlik hunarmandlar uzunligi 31 metr, eni 5,2 metr bölgan ulkan sözana tikkan — bu ham festivalning miqyosini körsatadi. UNESCO homiyligidagi ekspeditsiyalarda dostonlar, laparlar va xalq qöşiqlaridan yuzga yaqin namuna yozib olingani aytiladi.\n\n«Boysun bahori»ni faqat sahna bayrami deb qarash torlik bölardi. Uning asl ahamiyati şundaki, u tog qişloqlarida hamon yaşayotgan madaniyatni — Navroz arafasidagi ekish marosimidan tortib toy va dafn odatlarigacha — körinadigan qiladi va yosh avlodga uzatishga yordam beradi. Festival — merosning özı emas, uning bahoriy nafasidir.",
+  "legend_note_uz": "Afsona qatlami: Boysun madaniyatida qişloq nomlari kelib chiqişini tushuntiradigan köp rivoyat va ertaklar bor; festival dasturidagi doston va marosimlarning bir qismi islomdan oldingi tasavvurlar bilan boğlanadi — bular an'ana sifatida qimmatli, tarixiy fakt sifatida emas.",
+  "documented_note_uz": "Hujjatlangan qism: UNESCO 2001-yilda Boysun madaniy makonini durdona deb e'lon qilgani, 2008-yilda Reprezentativ röyxatga kiritgani; ilk festival 2002-yil mayda ötkazilgani, 2022-yildan ikki yilda bir marta ötkazilişi manbalarda qayd etilgan.",
+  "sources": [
+   {
+    "title": "UNESCO ICH — Cultural space of Boysun District",
+    "url": "https://ich.unesco.org/en/RL/cultural-space-of-boysun-district-00019"
+   },
+   {
+    "title": "Boysun bahori — Wikipedia (UZ)",
+    "url": "https://uz.wikipedia.org/wiki/Boysun_bahori"
+   },
+   {
+    "title": "Cultural Space of Boysun — ich.uz",
+    "url": "http://www.ich.uz/en/ich-of-uzbekistan/elements-included/71-boysun"
+   }
+  ],
+  "photo": null
+ },
+ {
+  "slug": "zarautsoy",
+  "title": "Zarautsoy: qizil oxra bilan chizilgan ov manzaralari",
+  "dek": "Köhitang darasidagi qoyatosh rasmlari — Markaziy Osiyoning eng qadimgi san'at yodgorliklaridan biri.",
+  "place": "Zarautsoy darasi, Köhitang togları, Sherobod tumani (Surxon qöriqxonasi)",
+  "district_id": "sherobod",
+  "narrative_uz": "Sheroboddan taxminan 30 kilometr şimoli-ğarbda, Köhitang toglarining janubi-şarqiy yonbağrida Zarautsoy darasi ochiladi. Uning qoyali devorlaridagi ungur va kamarlarda qizil oxra bilan chizilgan kichkina shakllar saqlangan: kamon ushlagan ovçilar, itlar, yovvoyi buqalar, tog echkilari va jayronlar. Ba'zi ovçilar qush niqobi kiygandek tasvirlangan — go'yo ov oldidan marosim ötkazilayotgandek.\n\nRasmlar 1939-yilda ilmiy dunyoga ma'lum böldi; 1940-yillarda G. V. Parfyonov boshchiligidagi ekspeditsiyalar ularni örgandi. Zaraut-kamar ungurida taxminan 40 shakl, butun darada esa 200 dan ortiq tasvir sanab chiqilgani aytiladi; shakllarning köpi atigi 4–20 santimetr. Eng mashhur kompozitsiyada öq tekkan katta buqa va uning atrofidagi ovçilar tasvirlangan.\n\nRasmlarning yoshi — eng bahsli masala. Dastlab ular paleolitga nisbat berilgan, keyinroq A. A. Formozov ularni mezolitdan boshlangan deb asosladi; UNESCOga taqdim etilgan materiallarda tasvirlar mezolit, neolit, bronza davri va örta asrlargaça bölgan uzoq davrni qamrab olişi aytiladi. Ya'ni Zarautsoy bitta davrning emas, ming yilliklar davomida qayta-qayta kelingan muqaddas ov joyining galereyasidir.\n\n2008-yil 18-yanvarda Zarautsoy qoyatosh rasmlari UNESCO Butunjahon merosi Dastlabki röyxatiga kiritildi. Dara bugun Surxon davlat tabiat qöriqxonasi hududida joylaşgan, şuning uchun u yerga borish tartibi cheklangan. Ammo rasmlarning özi — ov, marosim va tabiat bilan munosabat haqida yozuv paydo bölişidan ming yillar oldin chizilgan hikoyadir.",
+  "legend_note_uz": "Afsona/talqin qatlami: qush niqobli ovçilar «ov sehr-jodusi» marosimi deb talqin qilinadi — bu ilmiy faraz, isbotlangan fakt emas; rasmlarning aniq yoshi ham bahsli (mezolitdan örta asrlargaça turli qatlamlar).",
+  "documented_note_uz": "Hujjatlangan qism: rasmlar 1939-yilda aniqlangani, 1940-yillarda örganilgani, qizil oxrada bajarilgani, ov sahnalarini tasvirlashi va 2008-yilda UNESCO Dastlabki röyxatiga (ref. 5299) kiritilgani rasman qayd etilgan.",
+  "sources": [
+   {
+    "title": "UNESCO WHC Tentative List — Zarautsoy Rock Paintings",
+    "url": "https://whc.unesco.org/en/tentativelists/5299"
+   },
+   {
+    "title": "Zarautsoy Rock Paintings — Wikipedia (EN)",
+    "url": "https://en.wikipedia.org/wiki/Zarautsoy_Rock_Paintings"
+   },
+   {
+    "title": "Zarautsay Rock Paintings — TRIDM",
+    "url": "https://tridm.uz/en/guides/unified-texts/?r=surxondaryo&o=12"
+   }
+  ],
+  "photo": null
+ },
+ {
+  "slug": "darband-temir-darvoza",
+  "title": "Darband va Temir darvoza: Baqtriya bilan Söğd orasidagi eshik",
+  "dek": "Syuan Szyan va Klavixo yozib qoldirgan mashhur tog ötkeli hamda Darband mudofaa devori.",
+  "place": "Darband qişloği va Buzğalaxona darasi, Boysun tumani",
+  "district_id": "boysun",
+  "narrative_uz": "Boysun toglarida, Darband qişloği atrofida, qadimda shimol bilan janubni boğlagan yagona qulay yol tor daradan ötgan. Forslar uni Darband, turklar Temir qapiğ, xitoylar Temen — hammasi «Temir darvoza» ma'nosida — deb atagan. Bu ötkeldan Samarqand, Buxoro va Şoshdan Baqtriya va Hindistonga karvonlar ham, qöshinlar ham ötgan; darani qölida tutgan kishi Amudaryo vodiysi bilan Söğdiyonaga boradigan yolni nazorat qilgan.\n\nBu joy haqida yozma manbalar hayratlanarli darajada köp. Taxminan 630-yilda xitoylik sayyoh Syuan Szyan darani temir bilan qoplangan, qöngiroqlar osilgan ikki pallali eshik bilan yopiladigan ötkeldir deb tasvirlagan. IX asrda arab geografi al-Yoqubiy «Dar-i ahanin»ni tilga olgan, VII–VIII asr turkiy runik bitiklarida ham Temir qapiğ chegara sifatida eslanadi. 1404-yilda Amir Temur huzuriga ketayotgan ispan elchisi Rui Gonsales de Klavixo bu yerdan ötib, darani «qöl bilan kesilgandek» deb yozgan va Temur bu yerdan katta boj daromadi olişini qayd etgan.\n\nArxeologiya bu hikoyaga yangi qatlam qöshdi: 1986-yilda Darband va Şurob qişloqlari orasida ulkan mudofaa devori qoldiqlari topildi. Uzoq vaqt devorning eng yaxshi saqlangan qismlari Kushon davriga (I–III asrlar) nisbat berilgan; yangi radiokarbon sanalari esa qurilish miloddan avvalgi III asrning boshi yoki örtasida, Salavkiylar yoki ilk Yunon-Baqtriya davrida boshlanganini, keyinroq Kushonlar kengayishi davrida qayta qurilganini körsatadi. Devor Baqtriya bilan Söğdiyona orasidagi taxminiy chegarani belgilagan deb hisoblanadi.\n\nBugun katta yol Darband darasidan ötadi, ammo tarixiy Temir darvoza — Buzğalaxona tomondagi torroq dara — chetroqda qolgan; temir eshiklarning özi allaqachon yöq. Şunga qaramay, bu joy Surxonning eng kuchli ramzlaridan biri: ming yillar davomida imperiyalar, sayyohlar va karvonlar aynan şu «eshik» oldida toxtab ötgan.",
+  "legend_note_uz": "Afsona/talqin qatlami: temir eshiklarning özi saqlanmagan; ularning shakli faqat sayyohlar tasvirlaridan ma'lum. Darband devorining aniq quruvchisi va Baqtriya–Söğd chegarasining aniq chizığı bahsli; devor sanasi radiokarbon asosida qayta körilmoqda.",
+  "documented_note_uz": "Hujjatlangan qism: Syuan Szyan (taxminan 630), al-Yoqubiy (IX asr), turkiy bitiklar va Klavixo (1404) Temir darvozani tilga olgani; Darband devori 1986-yilda topilgani va yangi radiokarbon sanalari miloddan avvalgi III asrga ishora qilişi ilmiy maqolada e'lon qilingan.",
+  "sources": [
+   {
+    "title": "Revising the chronology of the Darband Wall — Antiquity (Cambridge)",
+    "url": "https://www.cambridge.org/core/journals/antiquity/article/revising-the-chronology-of-the-darband-wall-in-central-asia/360A90F92AD20CC270429FF72ECB1461"
+   },
+   {
+    "title": "Temir darvoza (Söğdiyona) — Uzbekistan Travel",
+    "url": "https://uzbekistan.travel/uz/o/temir-darvoza-sugdiyona/"
+   },
+   {
+    "title": "Железные Ворота (Согдиана) — Wikipedia (RU)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D1%8B%D0%B5_%D0%92%D0%BE%D1%80%D0%BE%D1%82%D0%B0_(%D0%A1%D0%BE%D0%B3%D0%B4%D0%B8%D0%B0%D0%BD%D0%B0)"
+   }
+  ],
+  "photo": null
+ },
+ {
+  "slug": "qirqqiz-guloyim-kokildor",
+  "title": "Qirqqiz: Guloyim va kokilli yigit",
+  "dek": "Termiz yonidagi qal'a nomi atrofida jangchi qizlar, qizlar maktabi va Kokildor ota haqidagi bir necha rivoyat birlashgan.",
+  "place": "Qirqqiz qal'asi, Namuna mahallasi",
+  "district_id": "termiz-tumani",
+  "narrative_uz": "Rivoyatga köra, qadimda bu yurtni qirq nafar jangchi qiz qöriqlagan. Ular uzoq sayohatdan söng Termiz yonidagi qal'ada töxtagan paytda shahar dushman qurshovida qolgan ekan. Qizlar yordam yetib kelgunça qal'ani himoya qilishga qaror qilib, bir neça kun va tun jang olib boribdi. Oxirida faqat sarkarda Guloyim tirik qolibdi.\n\nYaralangan Guloyim qal'a darvozasidan çiqib, dubulğasini yeçib, dushman sarkardasini yakkama-yakka jangga çaqiribdi. Sarkarda uning közlariga qarab öz ölmini körgandek bölibdi, jasoratiga tan berib, qöshinini qaytaribdi va bu shaharning haqiqiy gavharini körganini aytibdi. Guloyim esa yordamga şoşayotgan askarlarni körib yerga yiqilibdi, deydi afsona.\n\nBaşqa bir variantda qal'aga erkaklar yaqinlaşa olmas, uni malika Guloyim va qirq kanizagi himoya qilar ekan. Bir yigit soçini uzun östirib, kokil qilib, qizlar orasiga kirishga muvaffaq bölibdi. Uning hiylasi fosh bölganda malika unga oshiq bölib, katta töy bölibdi. Shu yigit keyinchalik Kokildor ota deb atalgan, deyiladi. Yana bir rivoyatda esa bu yer qirq qiz tahsil olgan ayollar madrasasi bölib, unga Ruhayda binti Varroq rahbarlik qilgan.\n\n«Qirq qiz» — Childuxtaron — obrazi Surxonning başqa joylarida ham uçraydi. Boysun tumanidagi Möçay qishloğida qirq qiz dushman qöliga tuşmaslik uçun toshga aylangan, Sariosiyodagi Xonjiza toğida esa qirq archa qizlarning özidan qolgan, deb aytiladi. Şunday qilib, bitta qal'a nomi butun voha böylab tarqalgan qizlar haqidagi xalq xotirasining bir tuguniga aylangan.",
+  "legend_note_uz": "Guloyim, jangchi qizlar, kokilli yigitning qal'aga kirishi, qizlar madrasasi va tosh/archa aylanishi — bularning bari xalq rivoyati va afsona qatlamidir; variantlar bir-biriga zid ham keladi (qizlar halok böladimi, töy böladimi, maktabda öqiydimi). Kokildor otaning tarixiy shaxsi bilan afsonadagi yigitni bir deb hisoblash isbotlanmagan.",
+  "documented_note_uz": "Qirqqiz — Termiz tumanidagi, qadimgi Termizdan taxminan 3 km uzoqlikdagi me'moriy yodgorlik; odatda IX–X asrlarga oid deb beriladi, ayrim tadqiqotçilar XIV–XV asr sanasini taklif qilgan. Bino taxminan 53×55 m, xom ğişt va paxsadan qurilgan; saroy, xonaqoh, karvonsaroy yoki turar bino bölgani aniq emas. 1926-yilda ilk bor ilmiy örganilgan, respublika ahamiyatidagi meros röyxatida turadi.",
+  "sources": [
+   {
+    "title": "Крепость Кырккыз — ru.wikipedia (Guloyim afsonasi, qizlar madrasasi varianti)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D1%8C_%D0%9A%D1%8B%D1%80%D0%BA%D0%BA%D1%8B%D0%B7"
+   },
+   {
+    "title": "Qirqqiz Fortress — en.wikipedia (naming legends, dating dispute)",
+    "url": "https://en.wikipedia.org/wiki/Qirqqiz_Fortress"
+   },
+   {
+    "title": "Surxondaryoning tarixiy obidalari — Zenodo konferensiya materiali (Kokildor-ota varianti)",
+    "url": "https://zenodo.org/records/7146011/files/TAFPS0416.pdf"
+   },
+   {
+    "title": "O'lkashunoslik axborotlari — Termiz axborot-kutubxona markazi (Childuxtaron, Möçay va Xonjiza variantlari)",
+    "url": "https://termiz.natlib.uz/bbs/content/94_220882"
+   },
+   {
+    "title": "Consulate General of Uzbekistan in Saint Petersburg — Kyrk-Kyz legend",
+    "url": "https://spetersburg.mfa.uz/news/2644?language=en"
+   }
+  ],
+  "photo": {
+   "commons_title": "File:Kirk-Kiz fortress - Interior-6.jpg",
+   "author": "TwoWings",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kirk-Kiz_fortress_-_Interior-6.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kirk-Kiz%20fortress%20-%20Interior-6.jpg?width=800"
+  }
+ },
+ {
+  "slug": "sulton-saodat-sayyidlari",
+  "title": "Sulton Saodat: yetti asrlik hovli",
+  "dek": "Termiz sayyidlarining maqbaralar majmuasi — nasab rivoyati, Amir Temurga berilgan bayroq va bir hovli böylab ösgan shahar.",
+  "place": "Sulton Saodat majmuasi, Namuna mahallasi",
+  "district_id": "termiz-tumani",
+  "narrative_uz": "Termiz sayyidlari öz nasabini Payğambar Muhammadning nabirasi Husayn orqali ularga boğlagan xonadon edi. Rivoyatga köra, bu şajaraga Hasan al-Amir asos solgan: u IX asrda oilasi bilan avval Samarqand va Balxda yaşab, keyin Termizga kelib muqim qolgan. Başqa an'anada «Sulton Saodat» — «Sayyidlar sultoni» — IX asr oxiri yoki X asr boshida vafot etgan Sayyid Ali Akbar Termiziyning laqabi bölib, majmua nomi şundan qolgan, deyiladi.\n\nXonadon avlodlari asrlar davomida şu hovliga yangi maqbaralar qöşib borgan. Eng qadimgi ikki katta gumbazli maqbara yoniga keyingi asrlarda masjid, xonaqoh va yana öndan ortiq maqbara tizilgan. Şuning uçun Sulton Saodat bitta binodan köra, bir oilaning yetti asrlik tarixi toşga bitilgan hovliga öxşaydi.\n\nSayyidlar nomi Amir Temur tarixi bilan ham boğlanadi. Manbalarda aytilishicha, yosh Temur Termiz yaqinidagi Buyo qishloğida Şayx Sayyid Baraka bilan uçraşgan va undan kelajakdagi ğalabalar ramzi sifatida bayroq hamda nog'ora olgan. Keyinchalik Temuriylar bilan Termiz sayyidlari orasida quda-andalik aloqalari ham bölib ötgan.\n\nBugun ham hovli böylab yurgan kishi bir vaqtda bir neça davrni köradi: ilk örta asr ğişt terimi, Temuriylar davri ravoği va keyingi asrlar qöşimçalarini. Rivoyat bu toşlarni bir nasab şajarasiga boğlasa, me'morlik tarixi ularni Surxon me'morligining rivojlanish xronikasiga aylantiradi.",
+  "legend_note_uz": "Nasabning Payğambarga ulanishi va Hasan al-Amirning köçiş tafsilotlari xonadon an'anasi va tarixiy rivoyat qatlamidir; «Sulton Saodat» nomining Ali Akbarga tegishliligi ham an'analardan biri. Temurning bayroq va nog'ora olishi manbalarda rivoyat sifatida beriladi.",
+  "documented_note_uz": "Majmua X–XVII asrlarda şakllangan: eng qadimgi qismi X asrga oid ikki kvadrat gumbazli maqbara, ularni XV asrda ayvon birlaştigan; atrofida keyingi asrlar maqbaralari, masjid va xonaqoh joylaşgan. Termiz tumani Namuna mahallasida, shahar çekkasida joylaşgan ziyoratgoh va me'moriy yodgorlikdir.",
+  "sources": [
+   {
+    "title": "Sultan Saodat — en.wikipedia (Hasan al-Amir, Ali Akbar an'anasi)",
+    "url": "https://en.wikipedia.org/wiki/Sultan_Saodat"
+   },
+   {
+    "title": "Sultan Saodat Complex — TRIDM, Surxondaryo gid matnlari",
+    "url": "https://tridm.uz/en/guides/unified-texts/?r=surxondaryo&o=05"
+   },
+   {
+    "title": "Sultan Saodat Ensemble — All Uzbekistan (Temur va Sayyid Baraka)",
+    "url": "https://alluzbekistan.com/en/joylar/sulton-saodat-majmuasi"
+   },
+   {
+    "title": "Sulton Saodat va Termiz ziyoratgohlari — AroundCA (uz)",
+    "url": "https://aroundca.com/uz/blog/sultan-saodat-and-shrines-of-termez/"
+   }
+  ],
+  "photo": {
+   "commons_title": "File:Sultan Saodat Komplex Seit.JPG",
+   "author": "Lechhansl",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sultan_Saodat_Komplex_Seit.JPG",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan%20Saodat%20Komplex%20Seit.JPG?width=800"
+  }
+ },
+ {
+  "slug": "hakim-termiziy-termiz-ota",
+  "title": "Termiz ota: Hakim at-Termiziy afsonalari",
+  "dek": "Ön yoshida vahiy olgan bola, ota-onasi uyida kamtar yaşagan donişmand va uni buzishga qöli bormagan ğolib haqidagi rivoyatlar.",
+  "place": "Hakim at-Termiziy majmuasi, Eski Termiz",
+  "district_id": "termiz-tumani",
+  "narrative_uz": "Xalq orasida majmua «Termiz ota» deb ataladi. Afsonaga köra, Abu Abdulloh Muhammad al-Hakim at-Termiziyga ön yoshida vahiy kelgan va bir qariya unga bilim bergan. Vaqt ötişi bilan u şöhrat qozongan, ammo ota-onasining uyida kamtarona yaşaşni davom ettirgan, deyiladi.\n\nUning ölmi haqida ham rivoyatlar bir xil emas. Bir variantda u qarilik çoğida shaharga bostirib kirgan duşmanlar qölida şahid bölgan — boshi tanasidan judo qilingan; başqa variantda duşmanlar uni shahar darvozasida römol bilan böğib öldirgan. Ikkala hikoya ham donişmandning öz zamondoshlarining qarşiligi bilan uçraşganini eslatadi.\n\nYana bir afsona majmuaning özi haqida: Çingizxon bu noyob binodan hayratda qolib, uni odamlar emas, xudolar yaratgan deb öylab, qöshiniga yodgorlikka zarar bermaslikni buyurgan ekan. Şunday qilib, Termizni vayron qilgan bosqinçi ham donişmand maqbarasi oldida töxtagan, degan tasavvur xalq xotirasida qolgan.\n\nAslida Hakim at-Termiziyning hayoti uning öz yozgan tarjimai holi orqali qisman ma'lum: u hadis va fiqh örganib, haj safaridan keyin zohidlik yölini tutgan, avliyolik haqidagi qarashlari uçun tanqidga uçragan. Afsonalar şu tarixiy ziddiyatni — şöhrat va qarşilik, kamtarlik va uluğlikni — xalq tiliga köçirgan shakldir.",
+  "legend_note_uz": "Ön yoshdagi vahiy va qariya ustoz, şahidlik tafsilotlari (boshi kesilishi yoki böğilishi) hamda Çingizxonning binoni asrab qolişi — afsona qatlami. Variantlar özaro zid; ularni tarixiy fakt sifatida berib bölmaydi.",
+  "documented_note_uz": "Al-Hakim at-Termiziy IX asr söfiy mutafakkiri; tuğilgan va vafot etgan yillari aniq emas (ilmiy baholarda taxminan 820–830 — 907–912; mahalliy an'anadagi 750–869 sanalari tasdiqlanmagan). «Bad' şa'n Abi Abdulloh» tarjimai holi va «Xatm al-avliyo» asari saqlangan. Eski Termiz çekkasidagi majmua IX–XV asrlarda şakllangan: maqbara, masjid, xonaqoh va V–X asrlarga oid çillaxonalar bor.",
+  "sources": [
+   {
+    "title": "Termiziy me'moriy majmui — uz.wikipedia (afsonalar)",
+    "url": "https://uz.wikipedia.org/wiki/Termiziy_me%CA%BCmoriy_majmui"
+   },
+   {
+    "title": "Termizi Memorial Complex — en.wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Termizi_Memorial_Complex"
+   },
+   {
+    "title": "Al-Hakim al-Tirmidhi biography — Shaxs.uz (sana noaniqligi, tarjimai hol)",
+    "url": "https://shaxs.uz/en/persons/hakim-at-termiziy"
+   },
+   {
+    "title": "The Limbs and the Soul — Royal Islamic Strategic Studies Centre (kirish qismi)",
+    "url": "https://rissc.jo/wp-content/uploads/2023/08/LimbsandtheSoul_EnglishArabic_LowRes_13-07-23.pdf"
+   }
+  ],
+  "photo": {
+   "commons_title": "File:Khakim-at-Termezi-Komplex Gesamt.jpg",
+   "author": "Lechhansl",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Khakim-at-Termezi-Komplex_Gesamt.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Khakim-at-Termezi-Komplex%20Gesamt.jpg?width=800"
+  }
+ },
+ {
+  "slug": "zulkifl-tobuti",
+  "title": "Oqimga qarşi suzgan tobut: Zul-Kifl",
+  "dek": "Amudaryodagi Payğambar oroli nomi qanday paydo bölgan — vasiyat, daryo va töxtagan tobut haqidagi afsona.",
+  "place": "Zul-Kifl maqbarasi, Orol Payğambar (Amudaryo)",
+  "district_id": "termiz-tumani",
+  "narrative_uz": "Afsonaga köra, daryoning narigi sohilida yaşagan solih zot şogirdlariga vasiyat qilgan: «Ölganimda tanamni tobut bilan Amudaryoga tuşiringlar. Tobut qayerda töxtasa, meni öşa yerda dafn etinglar». Şogirdlar vasiyatni bajarib, tobutni suvga qöyib yuboribdi.\n\nAmmo Amudaryo qançalik tez oqmasin, tobut oqim böylab emas, oqimga qarşi suzib ketibdi. Hayratda qolgan muridlar sohil böylab ustozlarini kuzatib boribdi. Daryo ikkiga bölinib, örtada orol hosil bölgan joyga yetganda tobut töxtabdi. Şogirdlar uni öşa orolga dafn etibdi va şundan keyin orol «Payğambar oroli» deb atala boshlabdi, deyiladi.\n\nRivoyatda bu zot Qur'onda nomi tilga olingan Zul-Kifl payğambar, Ayyub payğambarning öğli deb hisoblanadi. «Zul-Kifl» sözi «kafolat egasi» degan ma'noni bildiradi. Balxlik olim Mahmud ibn Valiy XVII asrda yozgan «Bahr ul-asror» asarida şu qabr haqida yozib qoldirgan.\n\nBugun orol qöriqxona hududi va davlat çekarasida joylaşgani uçun oddiy taşriflar uçun yopiq. Şuning uçun Zul-Kifl hikoyasi köpçilik uçun köriladigan joydan köra, daryo narisida qolgan, faqat rivoyat orqali yetib keladigan maskandir.",
+  "legend_note_uz": "Tobuting oqimga qarşi suzişi va orol nomining kelib çiqişi — xalq afsonasi. Maqbarada aynan Zul-Kifl dafn etilgani isbotlanmagan; bu nisbat rivoyat sifatida berilişi kerak.",
+  "documented_note_uz": "Maqbara XI–XII asrlarga oid me'moriy yodgorlik bölib, Amudaryodagi Orol Payğambar janubida joylaşgan: gumbazli masjid, ğörxona va ikki xonadan iborat. Tarixiy manbalarda bu yerda abbosiy lashkarboşi Ishoq ibn Kunaja (992/993-yilda vafot etgan) ham dafn etilgani qayd qilingan. Orol Surxon davlat qöriqxonasi tarkibida, çekara hududi sababli taşrif çeklangan.",
+  "sources": [
+   {
+    "title": "Zulkifl maqbarasi — uz.wikipedia (afsona va Ishoq ibn Kunaja)",
+    "url": "https://uz.wikipedia.org/wiki/Zulkifl_maqbarasi"
+   },
+   {
+    "title": "Zulkifl Mausoleum — en.wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Zulkifl_Mausoleum"
+   },
+   {
+    "title": "Mausoleum von Zul-Kifl — Uzbekistan Travel (de, tobut afsonasi tafsiloti)",
+    "url": "https://uzbekistan.travel/de/o/mausoleum-von-zul-kifl/"
+   }
+  ],
+  "photo": {
+   "commons_title": "File:Zulkifl maqbarasi16.jpg",
+   "author": "Jonibek Qo'zimurodov",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zulkifl_maqbarasi16.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zulkifl%20maqbarasi16.jpg?width=800"
+  }
+ },
+ {
+  "slug": "xojaipok-sahoba-rivoyati",
+  "title": "Xöjaipok: ğordan chiqqan shifobaxsh suv",
+  "dek": "Oltinsoydagi oltingugurtli buloq va uni sahoba Abdurahmon ibn Avf nomi bilan boğlaydigan mahalliy rivoyat.",
+  "place": "Xöjaipok ota ziyoratgohi va buloği",
+  "district_id": "oltinsoy",
+  "narrative_uz": "Oltinsoy tumanida, Keragatog' etagida, katta ğor içidan zilol suv tinimsiz oqib turadi. Buloq suvida oltingugurt bor: soyni körmasingizdan oldin hidini sezasiz, suv toğ daryosiga qöşilgan joyda atrofdagi suvdan oçroq havorang tusda oqadi. Mahalliy aholi bu suvni qadimdan shifobaxsh deb biladi.\n\nBuloq yonidagi ziyoratgoh Xöjaipok ota nomi bilan tanilgan. Rivoyatlarga köra, bu yerdagi qabrda Payğambar Muhammad hayotlik çoğida jannatiy ekani bashorat qilingan ön sahobadan biri — Abdurahmon ibn Avf xoki mangu qönim topgan. Ayrim maqolalarda ziyoratgohning paydo bölişi milodiy 650–700-yillarga, sahoba sharofatiga boğlanadi.\n\nZiyoratgohdan sakkiz kilometr uzoqlikdagi Hovuz qishloğida Abdurahmon ibn Avf nomidagi masjid bor: u dastlab 1895-yilda qishloq aholisi tomonidan qurilib, 2017-yilda hashar yoli bilan qayta ta'mirlangan. Qarluqdagi jome masjidi hovlisida esa toqqiz yuz yillik chinor saqlanib qolgan, deyiladi.\n\nBugun buloq yonida oltingugurtli suv atrofida qurilgan sihatgoh işlaydi, viloyatning turli çekkalaridan ziyoratçilar keladi. Şunday qilib, bitta maskanda üç qatlam uçraşadi: ğor va buloqning tabiiy siri, sahoba haqidagi rivoyat va zamonaviy davolanish maskani.",
+  "legend_note_uz": "Qabrning Abdurahmon ibn Avfga tegishliligi va ziyoratgohning VII asrga borishi — mahalliy rivoyat; tarixiy jihatdan isbotlanmagan. Suvning kasalliklarni davolaşi haqidagi da'volar ham manbalarda xalq e'tiqodi va mutaxassislar fikri sifatida beriladi, tibbiy xulosa emas.",
+  "documented_note_uz": "Xöjaipok — Oltinsoy tumanidagi oltingugurtli buloq, ziyoratgoh va 180 örinli sanatoriy joylaşgan maskan. UzA xabariga köra, ğordagi suv tarkibida fosfor, oltingugurt, tuz va başqa moddalar borligi aytiladi; sihatgohga suv quvur orqali keltirilgan. Hovuz qishloğidagi masjid 1895-yilda qurilib, 2017–2018-yillarda ta'mirlangan.",
+  "sources": [
+   {
+    "title": "Prezident topshirig'i amalda: Oltinsoy — UzA (rivoyat va suv tarkibi)",
+    "url": "https://uza.uz/oz/posts/prezident-topshirigi-amalda-oltinsoy-ziyorat-tibbiyot-eko-va-etnoturizm-rivojlangan-hududga-aylanadi_480396"
+   },
+   {
+    "title": "Xo'jaipok ziyoratgohi va sanatoriysi — jurnal maqolasi (Hovuz masjidi, chinor)",
+    "url": "https://universalpublishings.uz/id/eprint/10604/contents"
+   },
+   {
+    "title": "Surxondaryodagi Omonxona va Xöjaipok buloqlari — AroundCA (uz)",
+    "url": "https://aroundca.com/uz/blog/omonkhona-khojaipok-springs-surkhandarya/"
+   }
+  ],
+  "photo": null
+ },
+ {
+  "slug": "omonxona-sulton-valiy",
+  "title": "Omonxona: qirq kun çilla va Balogardon",
+  "dek": "Boysun toğlaridagi sovuq buloq tepasida Xöja Sulton Valiy mozori — ustoz izlagan zohid haqidagi rivoyat.",
+  "place": "Omonxona qishloği va buloği",
+  "district_id": "boysun",
+  "narrative_uz": "Boysundan taxminan yigirma kilometr narida, ohaktoşli tepaliklar bağrida Omonxona qishloği joylaşgan. Buloq töğridan-töğri qoyadan chiqadi va iyulda ham sovuq böladi. Uning tepasidagi qoyada Xöja Sulton Valiy mozori turadi; oilalar ziyoratgohga ham, suvga ham birga kelişadi.\n\nRivoyatlarga köra, Hazrat Sulton Valiy Balxda tuğilib, kamolga yetgan. Yoshligida öziga ustoz izlab, Siddiq sahoba bilan hozirgi Omonxona darasiga kelib joylaşgan. Şu yerda qirq kun çillada ötirib, «Balogardon» — balolarni qaytaruvchi — laqabiga ega bölgan. Vafotidan söng şu yerda dafn etilgan; ayollari va ikki farzandi ham şu yerda qönim topgan, deyiladi.\n\nYana aytilishicha, uning kenja öğillari Omonxona tarafdagi Kamari aziz degan joyda ğoyib bölgan. Sulton Valiy odamlarni turli kasalliklardan foriğ etgan, balogardon bölgan, deb eslanadi. Başqa bir ilmiy maqolada esa Omonxonadagi sayyidlar Balxdan kelgan zohid Sulton Valiy avlodlari bölib, u Hakim Termiziyga şogird bölgan, degan variant keltiriladi.\n\nBugun Omonxona ikki yuz öttizga yaqin xonadonli toğ qishloği; buloq yonida sihatgoh işlaydi, suv idişlarga solib uyga olib ketiladi. 2024-yilda qishloq turistik qishloq maqomini oldi. Rivoyatdagi «balogardon» obrazi esa suvning shifobaxsh degan şöhrati bilan birga yaşab kelmoqda.",
+  "legend_note_uz": "Sulton Valiyning Balxdan kelişi, qirq kun çilla, «Balogardon» laqabi va öğlining ğoyib bölişi — rivoyat qatlami. Variantlar davr jihatidan ham zid: birida u XIV asrda yaşagan, başqasida IX asr Hakim Termiziy şogirdi deb beriladi; ikkalasini bir vaqtda tarixiy fakt deb bölmaydi.",
+  "documented_note_uz": "Omonxona — Boysun tumanidagi toğ qishloği; buloq suvi harorati taxminan 13 °C, tepasida Xöja Sulton Valiy mozori joylaşgan. Buloq yonida XX asr oxirida sihatgoh qurilgan, 2014-yildan «Özbekiston temir yöllari»ga qaraydi. Qishloq 2024-yilda turistik qishloq maqomini olgan, 2025-yilda UN Tourism Best Tourism Villages rivojlanish dasturiga kiritilgan.",
+  "sources": [
+   {
+    "title": "Boysunda «Olma sayli» festivali ötkazildi — UzA (Sulton Valiy rivoyati)",
+    "url": "https://uza.uz/oz/posts/boysunda-olma-sayli-festivali-otkazildi_416869"
+   },
+   {
+    "title": "Surxondaryodagi Omonxona va Xöjaipok buloqlari — AroundCA (uz)",
+    "url": "https://aroundca.com/uz/blog/omonkhona-khojaipok-springs-surkhandarya/"
+   },
+   {
+    "title": "B.X. Karmisheva talqinida Surxon vohasi «xöjalari» — Surxondaryo: ilm va tafakkur, 2024/1",
+    "url": "https://surxon-ilmtafakkur.uz/media/articles/pdfs/2026/08/07/2024-yil_1-son-150-155_g5RI3fP.pdf"
+   }
+  ],
+  "photo": null
+ },
+ {
+  "slug": "sangardak-sharshara-mozor",
+  "title": "Sangardak: Sharshara-mozor va Javzo suvi",
+  "dek": "Qoyalar içidan otilib çiquvchi sharshara, yiliga bir oy oqadigan sirli buloq va kamalak haqidagi hikoyalar.",
+  "place": "Sangardak sharsharasi, Sangardak qishloği",
+  "district_id": "sariosiyo",
+  "narrative_uz": "Sariosiyo tumanidagi Sangardak qishloği yaqinida sharshara toğ daryosidan emas, qoyalar içidagi karst suvlardan hosil böladi. Suv balanddan atrofdagi qoyalarga urilib oqadi, atrofida anjir, na'matak va uzum ösadi. Xalq orasida u «Sharshara-mozor» yoki «Sharrak-mozor» nomi bilan ham mashhur bölib, har yili ziyoratçilar bilan gavjum böladi.\n\nRivoyatlarga köra, sharshara XVI–XVII asrlarda paydo bölgan; XVI asr manbalarida, jumladan Seydi Ali Rais asarida tilga olingan, deyiladi. Odamlar uning suvi shifobaxsh ekaniga işonadi, atrofida hosil böladigan serjilo kamalak esa kelganlarni hayratga soladi. Yozuvchi Sanjar Tursunov sharsharani «odamni tuşunadigan» deb tasvirlagan: unga qoşiq aytsang raqsga tuşadi, maftunligingni bildirsang boshing uzra kamalak yasaydi.\n\nSharsharaning öng tomonida, undan ikki yuz metr balandlikda mahalliy aholi «Javzo suvi» deb ataydigan ğaroyib buloq bor. U bir yilda bir marta, faqat javzo oyida — may oxiridan iyun oxirigaça — toğ bağridan oqa boshlaydi; oy tugaşi bilan suv ham töxtaydi. Bu jumboq hali ilmiy asosda örganilmagan, deb yoziladi.\n\n«Sangardak» nomining özi ham bahsli: bir talqinda fors-tojikça «toshlar bilan öralgan joy», başqasida «sangar» — qal'a, istehkom sözi bilan boğlanadi. Örta asr mualliflari Sankarda shahrini Çağoniyon bilan boğlab tilga olgan. Şunday qilib, sharshara atrofida tabiat, ziyorat odati va qadimgi joy nomi üçalasi bir hikoyaga aylangan.",
+  "legend_note_uz": "Sharsharaning XVI–XVII asrda «paydo bölişi», suvning shifobaxşligi va Javzo suvining sirli rejimi — rivoyat va mahalliy kuzatuv qatlami; Javzo bulog'i ilmiy örganilmagani manbalarda ham aytiladi. Nom etimologiyasi bahsli.",
+  "documented_note_uz": "Sangardak sharsharasi Sariosiyo tumanida, Termizdan taxminan 205 km, Denovdan 30 km uzoqlikda joylaşgan; karst buloqlaridan hosil böladi, suvi 150 metrdan ortiq balandlikdan qoyalarga urilib oqadi, deb beriladi (ölçovlar manbalarda farq qiladi). Örta asr manbalarida Sankarda/Sangardak Çağoniyon hududidagi joy sifatida tilga olingan.",
+  "sources": [
+   {
+    "title": "Sangardak sharsharasi tarixi — Journal of Multidisciplinary Innovation in Science and Education, 2025",
+    "url": "https://insightpublishing.org/index.php/jme/article/download/51/47"
+   },
+   {
+    "title": "Surkhandarya — cradle of ancient civilizations — Uzbekistan Travel (en)",
+    "url": "https://uzbekistan.travel/en/o/surkhandarya-cradle-ancient-civilizations/"
+   },
+   {
+    "title": "Sanjar Tursunov. Sangardak qoşiği — Ziyouz",
+    "url": "https://ziyouz.uz/ozbek-nasri/sanjar-tursunov/sanjar-tursunov-sangardak-qoshigi/?lng=lat"
+   },
+   {
+    "title": "Tabiiy yodgorliklar — sharsharalar, köl va buloqlar (Surxondaryo misolida) — Zenodo",
+    "url": "https://zenodo.org/records/7840009/files/D.A. Xudoyberdiyeva.pdf?download=1"
+   }
+  ],
+  "photo": {
+   "commons_title": "File:Sangardak sharsharasi - 17.jpg",
+   "author": "Jonibek Qo'zimurodov",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sangardak_sharsharasi_-_17.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sangardak%20sharsharasi%20-%2017.jpg?width=800"
+  }
+ },
+ {
+  "slug": "xoja-gur-gur-ota-bulogi",
+  "title": "Xöja Ğur-Ğur ota: barcha ğorlarning otasi",
+  "dek": "Boysun toğlaridagi massiv, tuşda körsatilgan buloq va uning ostidagi dunyodagi eng çuqur ğorlardan biri.",
+  "place": "Xöja Ğur-Ğur ota massivi, Boysuntov",
+  "district_id": "boysun",
+  "narrative_uz": "Xöja Ğur-Ğur ota nomi «barcha ğorlarning otasi» degan ma'noni anglatadi. Dengiz sathidan taxminan 3700 metr balandlikdagi bu massiv bir tomondan besh yuz metrli tik qoya devor, başqa tomondan yoriqlar va çuqur kanyonlar bilan tugaydi. Qoya yon bağrida köplab ğorlarga kirish tirqishlari bor, ularning aksariyati hali örganilmagan.\n\nAfsonaga köra, toğ qishloği aholisi qiyin paytda Xudoga yolvorgan. Öşa keça solih Xumajoy ota tuş körgan: unga ajoyib buloq yashiringan joy körsatilgan. Ertasi kuni u daraga kötarilib, tuşida körgan joyga hassasini urganida öşa yerdan baliqqa töla buloq otilib çiqqan. Xumajoy ota umrining oxirigaça şu buloqni qöriqlagan, keyin yaqin joyga dafn etilgan, deyiladi.\n\nBugun ham ğordan oqib çiqadigan buloq tosh hovuzga quyiladi, içida marinka balig'i borligi aytiladi; qarşisida avliyoning qabri joylaşgan. Yaqin atrofdagi Kaptarxona darasida minglab yovvoyi kaptarlar uya qurgan, nomi ham şundan — «kaptarxona».\n\nMassiv devorida esa boshqa, zamonaviy afsona yaşaydi: «Qorong'u yulduz» (Dark Star) ğori toqqiz yuz metrdan çuqur, yölaklari ön yetti kilometrdan uzun, tubiga hali hech kim yetmagan. Yaqin atrofdagi Boybuloq 2025-yilgi ekspeditsiyadan keyin 1523 metr çuqurlikda qayd etilib, Osiyoning ğarbiy qismidan tashqari eng çuqur ğori hisoblanadi. Teşiktoshda esa 1938-yilda neandertal bola qoldiqlari topilgan. Şunday qilib, Boysun ğorlarida xalq afsonasi bilan speleologiya va arxeologiya yonma-yon turadi.",
+  "legend_note_uz": "Xumajoy otaning tuşi, hassasi bilan buloq çiqarişi va buloqni qöriqlaşi — afsona qatlami. «Barcha ğorlarning otasi» talqini ham xalq etimologiyasi sifatida beriladi.",
+  "documented_note_uz": "Massiv balandligi manbalarda taxminan 3700–3720 m deb beriladi; yon bağrida dinozavr izlari va Xumajoy ota dafn joyi körsatiladi. Dark Star ğori 900 m dan çuqur va 17 km dan uzun yölaklarga ega, tubiga yetilmagan; Boybuloq 2025-yilda 1523 m çuqurlik va taxminan 19,9 km uzunlik bilan qayd etilgan. Teşiktosh ğorida 1938–1939-yillarda neandertal bola qoldiqlari topilgan, DNK tahlili 2007-yilda buni tasdiqlagan.",
+  "sources": [
+   {
+    "title": "Hodja Gur Gur Ata Mountains and Caves in Boysun — Bookatour (Xumajoy ota afsonasi)",
+    "url": "https://bookatour.me/uzbekistan/attraction/hodja-gur-gur-ata-mountains-and-caves-boysun.html"
+   },
+   {
+    "title": "Surxondaryo — qadimiy sivilizatsiyalar beshigi — Uzbekistan Travel (uz)",
+    "url": "https://uzbekistan.travel/uz/o/surxondaryo-qadimiy-sivilizatsiyalar-beshigi/"
+   },
+   {
+    "title": "Boybuloq — en.wikipedia (1523 m, 2025)",
+    "url": "https://en.wikipedia.org/wiki/Boybuloq"
+   },
+   {
+    "title": "Teshik-Tash cave: Neanderthal site in Surkhandarya — AroundCA (en)",
+    "url": "https://aroundca.com/blog/teshik-tash-cave-surkhandarya/"
+   }
+  ],
+  "photo": {
+   "commons_title": "File:Khoja Gur Gur Ota 05.jpg",
+   "author": "Humoyun Mehridinov",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Khoja_Gur_Gur_Ota_05.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Khoja%20Gur%20Gur%20Ota%2005.jpg?width=800"
+  }
+ },
+ {
+  "slug": "kushan-budda-termiz",
+  "title": "Qum ostidagi Budda: Kuşon Termizi",
+  "dek": "Fayoztepa va Qoratepa — Amudaryo böyida ikki ming yil avvalgi monastir şahri.",
+  "place": "Fayoztepa va Qoratepa, Qadimgi Termiz",
+  "district_id": "termiz-tumani",
+  "narrative_uz": "1968-yilda Termiz yaqinidagi qum tepaliklarida bir çöpon toşdan yasalgan Budda haykaliga duch keldi. Qazişmalar başlanğaç, qum ostida butun bir monastir yotgani ma'lum böldi: ibodatxona, rohiblar hujralari, oshxona va alohida turgan stupa. Bu Fayoztepa edi — milodiy I asrda asos solingan, Kuşonlar davrida gullab-yashnagan buddaviy majmua.\n\nKuşon imperiyasi davrida Termiz Şimoliy Baqtriyaning yirik ma'muriy va mafkuraviy markazi bölgan. Yaqin atrofdagi Qoratepada rohiblar qoyalarni öyib ibodatxonalar va hujralar qurgan, Zurmala stupasi esa taxminan 1,2 million xom ğıştdan terilib, bugun ham 13 metrga yaqin balandlikda turibdi. Devoriy rasmlar, haykallar va turli tillardagi yozuvlar bu yerda din, savdo va sayohat yöllari kesişganini körsatadi.\n\nMonastirlar IV–V asrlarga kelib söna boshladi, qum esa ularni asrlar davomida yashirib saqladi. Bugun Fayoztepa stupasi zamonaviy himoya gumbazi ostida turadi: tashrifçi qadimgi inshootni shisha orqali köradi. Bu gumbaz asl me'moriy shakl emas, konservatsiya vositasidir — buni sayt matnida aniq aytiş kerak.",
+  "legend_note_uz": "Xalq orasida tepaliklar va eski inshootlar atrofida turli rivoyatlar yuradi, ammo Fayoztepaning topilişi haqidagi çöpon hikoyasi ham har bir qayta aytishda bezatilgan bölişi mumkin. Rivoyat qismi sifatida berilişi lozim.",
+  "documented_note_uz": "Hujjatlangan qism: UNESCOning Qadimgi Termiz tavsifi Kuşon davrida Fayoztepa va Qoratepa monastirlarini, numizmatik materiallar asosida I–IV asrlar sanasini qayd etadi. 1968-yilgi topilma va 1968–1976-yillardagi qazişmalar arxeologik adabiyotda tasvirlangan.",
+  "sources": [
+   {
+    "title": "UNESCO World Heritage Centre — Ancient Termiz (tentative list)",
+    "url": "https://whc.unesco.org/en/tentativelists/5298"
+   },
+   {
+    "title": "UNESCO — Silk Roads Sites in Uzbekistan",
+    "url": "https://whc.unesco.org/en/tentativelists/5500"
+   }
+  ],
+  "photo": {
+   "commons_title": "File:Fayaz Tepe, Stupa.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fayaz_Tepe,_Stupa.jpg",
+   "author": "Jona Lendering",
+   "license": "CC0 1.0",
+   "caption_uz": "Fayoztepa stupasi. Foto: Jona Lendering, Wikimedia Commons, CC0."
+  }
+ },
+ {
+  "slug": "chaghaniyon-denov",
+  "title": "Denov ortidagi unutilgan mamlakat: Çağoniyon",
+  "dek": "Surxon vodiysida öz hukmdori, tangasi va şoirlari bölgan örta asr knyazligi.",
+  "place": "Budrochtepa, Denov yaqini",
+  "district_id": "denov",
+  "narrative_uz": "Bugungi Denovdan janubi-şarqda, Budrochtepa xarobalari ostida bir paytlar Çağoniyonning poytaxti yotgan. Arab manbalarida Sağaniyon deb atalgan bu yurt Surxondaryoning örta va yuqori oqimi böylab çözilgan, janubda Amudaryoga tayangan. VII asrda xitoylik sayyoh Syuan-szan uni Termizdan şarqdagi alohida mamlakat sifatida tasvirlagan.\n\nÇağoniyonning öz hukmdorlari — çağon-xudotlar bölgan. Ular goh eftaliylar, goh ğarbiy turklar, goh sosoniylar bilan ittifoq tuzgan, goh ularga qarşi chiqqan. 705-yilda hukmdor Tish arab sarkardasi Qutayba ibn Muslimga itoat bildirdi, biroq 718-yilda u Samarkand hukmdori Gurak bilan birga Xitoy Tan sulolasidan arablarga qarşi yordam söradi. Bu ikki qadam örta asr siyosatining mohiyatini körsatadi: kichik knyazlik katta kuchlar orasida omon qolişga harakat qilgan.\n\nX asrda Çağoniyon Muhtojiylar qölida kuchli viloyatga aylandi, amir Ahmad ibn Muhammad esa Daqiqiy, Farruxiy kabi şoirlarning homiysi sifatida şöhrat qozondi. Keyinchalik ğaznaviylar, saljuqiylar va boshqalar keldi, XII asrga kelib Çağoniyon nomi manbalardan yoqola boshladi, markaz esa asta-sekin Dehinav — bugungi Denovga köçdi.",
+  "legend_note_uz": "Çağoniyonni 'birinchi örta asr davlati' deb ataş haqidagi da'volar ba'zi mahalliy maqolalarda uchraydi, ammo bu bahsli talqin. Matnda knyazlik/viloyat deb atagan ma'qul; davlatchilik bahsini alohida izoh sifatida beriş mumkin.",
+  "documented_note_uz": "Hujjatlangan qism: Syuan-szanning tasviri, 667-yilgi arab reydi, 705-yilda Tishning itoati, 718-yilgi Tan saroyiga elchilik va X asr Muhtojiylari yozma manbalar asosida tiklangan. Poytaxtning Budrochtepa bilan aynanlashtirilişi arxeologik talqin.",
+  "sources": [
+   {
+    "title": "Chaghaniyan — tarixiy sharh (manbalar bilan)",
+    "url": "https://the-epoch-institute.org/encyclopedia/chaghaniyan"
+   },
+   {
+    "title": "Ancient Termiz in Medieval Archeology (Budrochtepa va Çağoniyon)",
+    "url": "https://www.grnjournal.us/index.php/AJRCS/article/download/2466/2136/4299"
+   }
+  ],
+  "photo": {
+   "commons_title": "File:Denov qal'asi.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Denov_qal%27asi.jpg",
+   "author": null,
+   "license": "verify_on_commons_page",
+   "caption_uz": "Denov qal'asi. Foto: Wikimedia Commons (muallif va litsenziyani fayl sahifasida tekşiriş kerak)."
+  }
+ },
+ {
+  "slug": "arab-fathi-termiz",
+  "title": "Qal'ani egallagan isyonçi: Termiz 689–705",
+  "dek": "Arab fathi bir kunda bölmadi — Termizni avval isyonçi amir egallab turdi.",
+  "place": "Qadimgi Termiz qal'asi",
+  "district_id": "termiz-tumani",
+  "narrative_uz": "VII asr oxirida Amudaryoning şimoliy qirğoği hali xalifalikning mustahkam hududi emasdi. 689-yilda Xuroson hokimining öğli Muso ibn Abdulloh ibn Xozim Termiz qal'asini egallab, uni öz mulkiga aylantirdi. U xalifalikka ham, mahalliy hukmdorlarga ham töliq buysunmasdi; atrofdagi knyazliklar esa arab ichki nizolaridan foydalanib, öz mustaqilligini saqlab qolişga harakat qilardi.\n\nMuso Termizni taxminan ön beş yil uşlab turdi. Uning kuchi mahalliy ittifoqchilarga tayanardi, ittifoqlar buzilgaç esa vaziyat özgarib ketdi. 704-yilda umaviylar sarkardasi Usmon ibn Mas'ud mahalliy hukmdorlar bilan birlaşib Musoni mağlub qildi va Termiz xalifalik qöliga ötdi.\n\nKeyingi yil Xuroson hokimi bölgan Qutayba ibn Muslim Çağoniyon hukmdori Tishning itoatini qabul qilib, Toxariston knyazliklarini birin-ketin böysundira boshladi. Şunday qilib Surxon vodiysi uchun yangi davr başlandi — biroq bu davr ham bir tekis emasdi: Qutayba ölgaç, köp hududlar yana qödan chiqdi va musulmon hukmronligi faqat 740-yillarda, Talos jangidan keyin mustahkamlandi.",
+  "legend_note_uz": "Muso atrofidagi dramatik tafsilotlar keyingi solnomalarda kuchaytirilgan bölişi mumkin. 'Qahramon' yoki 'bosqinçi' degan bir tomonlama bahodan qaçiş kerak: u ham arab amiri, ham xalifalikka qarşi isyonçi edi.",
+  "documented_note_uz": "Hujjatlangan qism: 689-yilda qal'aning egallanişi, 704-yilda Musoning halokati va 705-yildan Qutayba yurishlari arab solnomalari asosida yozilgan. Sanalar manbalarda ba'zan bir yil farq qiladi.",
+  "sources": [
+   {
+    "title": "Muslim conquest of Transoxiana",
+    "url": "https://en.wikipedia.org/wiki/Muslim_conquest_of_Transoxiana"
+   },
+   {
+    "title": "Qutayba ibn Muslim",
+    "url": "https://en.wikipedia.org/wiki/Qutayba_ibn_Muslim"
+   }
+  ],
+  "photo": {
+   "commons_title": "File:Amu Darya Panorama.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amu_Darya_Panorama.jpg",
+   "author": "Voltmetro",
+   "license": "verify_on_commons_page",
+   "caption_uz": "Amudaryo manzarasi (Buxoro–Urganç orasida olingan; Termiz emas, daryo muhiti sifatida). Foto: Voltmetro, Wikimedia Commons."
+  }
+ },
+ {
+  "slug": "temuriy-termiz-sayyidlar",
+  "title": "Temurga bayroq bergan şayx şahri",
+  "dek": "Sulton Saodat sayyidlari va Temuriylar davrida qayta tiklangan Termiz ziyoratgohlari.",
+  "place": "Sulton Saodat va Hakim at-Termiziy majmuasi",
+  "district_id": "termiz-tumani",
+  "narrative_uz": "Rivoyatga köra, yosh Temur Termiz yaqinidagi Buyo qishloğida Şayx Sayyid Baraka bilan uçraşgan va şayx unga kelajak ğalabalari ramzi sifatida bayroq va noğora bergan. Bu uçraşuv qanchalik tarixiy bölmasin, uning ma'nosi aniq: Termiz sayyidlari Temuriylar saroyida katta hurmatga ega bölgan, ularning ayrimlari Şahrisabzdagi Gumbazi Sayyidon maqbarasiga dafn etilgan.\n\nSulton Saodat majmuasi — Termiz sayyidlarining oilaviy qabristoni. Eng qadimgi ikki gumbazli maqbara X asrga oid, XV asrda ular ayvon bilan birlashtirilgan, keyin esa XVI–XVII asrlargacha hovli böylab yangi maqbaralar, masjid va xonaqoh qurilgan. Bir hovli böylab yetti asrlik me'morchilik tarixini öqiş mumkin.\n\nYaqin atrofdagi Hakim at-Termiziy majmuasi ham Temuriylar davrida, Temurning nabirasi Xalil Sulton hukmronligi yillarida (1405–1409) katta xonaqoh va naqşinkor marmar saqana bilan boyitildi. Köpchiligi vayronaga aylangan eski şaharda aynan ziyoratgohlar hayotni uşlab turdi — Termiz savdo şahridan muqaddas şaharga aylandi.",
+  "legend_note_uz": "Bayroq va noğora hadya qilinişi — an'ana/rivoyat; uni hujjatlangan voqea deb beriş mumkin emas. Sayyidlarning nasab da'vosi ham an'ana sifatida körsatilişi kerak.",
+  "documented_note_uz": "Hujjatlangan qism: majmuaning X–XVII asrlar davomida bosqiçma-bosqiç qurilgani, XV asr ayvoni va 1405–1409-yillardagi Hakim at-Termiziy xonaqohi me'moriy tadqiqotlarda qayd etilgan.",
+  "sources": [
+   {
+    "title": "Sultan Saodat Ensemble",
+    "url": "https://alluzbekistan.com/en/joylar/sulton-saodat-majmuasi"
+   },
+   {
+    "title": "Memorial Complexes of Termez (Advantour)",
+    "url": "https://www.Advantour.com/uzbekistan/termez/memorial-complexes.htm"
+   }
+  ],
+  "photo": {
+   "commons_title": "File:Sulton Saodat Komplex.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sulton_Saodat_Komplex.jpg",
+   "author": "Farkhod Sayd",
+   "license": "CC0 1.0",
+   "caption_uz": "Sulton Saodat majmuasi. Foto: Farkhod Sayd, Wikimedia Commons, CC0."
+  }
+ },
+ {
+  "slug": "amu-daryo-chegara",
+  "title": "Daryo qaçondan chegara böldi?",
+  "dek": "1873-yil kelishuvi, 'Katta öyin' va Amudaryo böylab çiziq.",
+  "place": "Amudaryo, Termiz–Hayraton oralığı",
+  "district_id": "termiz-tumani",
+  "narrative_uz": "Bugun Termizdan qaraganda narigi qirğoq — boshqa davlat. Ammo Amudaryo har doim ham chegara bölmagan: asrlar davomida u savdo, köçiş va aloqa yoli edi, Termiz esa ikki qirğoqni boğlagan keçiç nuqtasi. Chegara daryoga XIX asrda, Rossiya va Britaniya imperiyalarining Markaziy Osiyodagi raqobati — 'Katta öyin' davrida çiziq sifatida tuşdi.\n\n1873-yilda London va Peterburg Amudaryoni Afğoniston chegarasi deb belgilashga kelishdi. 1885–1888-yillarda qöşma komissiya ğarbiy qismni aniqladi, 1893–1895-yillarda esa şarqiy qism yakunlandi: afğon amiri Abdurahmonxon daryoning şimolidagi yerlarga da'vodan voz keçdi. Şunday qilib Surxon vodiysi janubdan imperiyalar kelishuvi bilan yopildi.\n\nChegara hayotni özgartirdi: Pattakesarda rus harbiy qal'asi va Yangi Termiz ösdi, bojxona va chegara qöşinlari paydo böldi. Bugungi Özbekiston–Afğoniston chegarasi 144 kilometr bölib, toliq Amudaryo özanini kuzatadi; uning yagona doimiy köprigi Termiz–Hayraton oralığidadir.",
+  "legend_note_uz": "'Daryo tabiiy chegara' degan tasavvur keyingi davr qarashi. Tarixiy jihatdan daryo köproq boğlovchi bölgan; chegara roli siyosiy kelishuvlar mahsuli.",
+  "documented_note_uz": "Hujjatlangan qism: 1873-yil kelishuvi, 1885–1888 va 1893–1895-yillardagi delimitatsiya, 144 km uzunlikdagi zamonaviy chegara. Yangi Termiz va Pattakesar qal'asi tarixi arxiv tadqiqotlarida yoritilgan.",
+  "sources": [
+   {
+    "title": "Afghanistan–Uzbekistan border (tarixi bilan)",
+    "url": "https://en.wikipedia.org/wiki/Afghanistan%E2%80%93Uzbekistan_border"
+   },
+   {
+    "title": "History of the city of New Termez (XIX asr oxiri – XX asr başi)",
+    "url": "https://humanitiesjournals.com/assets/archives/2020/vol2issue1/2-1-21-631.pdf"
+   }
+  ],
+  "photo": {
+   "commons_title": "File:Aerial view of Amu Darya River on the border of Afghanistan and Uzbekistan.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Amu_Darya_River_on_the_border_of_Afghanistan_and_Uzbekistan.jpg",
+   "author": null,
+   "license": "verify_on_commons_page",
+   "caption_uz": "Amudaryo Afğoniston–Özbekiston chegarasida, yuqoridan köriniş. Foto: Wikimedia Commons (muallif va litsenziyani tekşiriş kerak)."
+  }
+ },
+ {
+  "slug": "termiz-porti",
+  "title": "Pattakesar: paroxodlar kelgan qirğoq",
+  "dek": "Termiz daryo porti, Amudaryo flotiliyasi va ipak yolidan temir yol davriga ötiş.",
+  "place": "Pattakesar, Termiz porti",
+  "district_id": "termiz-shahri",
+  "narrative_uz": "Termizning port tarixi paroxodlardan ancha oldin başlangan. Örta asr mualliflari bu yerda köp kema qurilganini yozadi, X–XI asrlarda esa termizlik ustalar katta şohona kemalar yasagan: Ğaznaviy sulton Mas'udning daryo orqali Termizga ovga kelgani Bayhaqiyda qayd etilgan. Qadimgi keçiçlar — Eski Termiz, Şörob, Pattakesar, Ayritom — har biri öz davrida işlagan.\n\nXIX asr ikkinchi yarmida manzara özgaradi. 1873-yilgi Rossiya–Buxoro şartnomasi rus kemalariga Amudaryoda erkin suzish va qirğoqda omborxona, port quriş huquqini berdi. 1887-yil 13-noyabrda Amudaryo harbiy flotiliyasi tuzildi, 1888-yildan paroxod va barjalar mahalliy qayiqlar yonida paydo böldi. Pattakesar rus paroxodlarining pristani, Yangi Termiz esa qal'a va savdo markaziga aylandi.\n\nPortning ösishi faqat iqtisodiyot emasdi: u Afğoniston chegarasidagi harbiy-siyosiy rejalar bilan boğliq edi. Keyin temir yol va köprik kelgaç, daryo taşişining ahamiyati kamaydi, ammo Termizning 'janub darvozasi' roli saqlanib qoldi — bugun u quruqlikdagi savdo va tranzit orqali davom etmoqda.",
+  "legend_note_uz": "Iskandar Zulqarnayn Burdaguy qal'asini qurgani haqidagi xabarlar keyingi manbalarga tayanadi va afsonaviy qatlamga ega; uni aniq fakt deb bermaslik kerak.",
+  "documented_note_uz": "Hujjatlangan qism: 1873-yil şartnomasi moddalari, 1887-yilda flotiliya tuzilişi, 1888-yildan paroxodlar, Pattakesarning pristanga aylanişi. Örta asr kema qurilişi haqidagi xabarlar Muqaddasiy va Bayhaqiy kabi mualliflarga tayanadi.",
+  "sources": [
+   {
+    "title": "The Development of Modern-Type Shipping at the Termez River Port",
+    "url": "https://www.manuscriptology.org/index.php/MHH/article/view/1157/1035"
+   },
+   {
+    "title": "Importance of Transport Networks in the Economy of Surkhandarya Region",
+    "url": "https://scholarexpress.net/index.php/wbss/article/download/307/309/714"
+   }
+  ],
+  "photo": {
+   "commons_title": "File:Amu Darya River near the border Uzbekistan 01.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amu_Darya_River_near_the_border_Uzbekistan_01.jpg",
+   "author": null,
+   "license": "verify_on_commons_page",
+   "caption_uz": "Amudaryo Özbekiston chegarasi yaqinida. Foto: Wikimedia Commons (muallif va litsenziyani tekşiriş kerak)."
+  }
+ },
+ {
+  "slug": "sovet-sugorish-surxon",
+  "title": "Çölga suv kelgan yillar: Janubiy Surxon va paxta",
+  "dek": "Kanallar, suv ombori va Surxon–Şerobod vohasining qayta yasalishi, 1946–1970.",
+  "place": "Janubiy Surxon suv ombori va Şerobod kanali",
+  "district_id": "qumqorgon",
+  "narrative_uz": "Ikkinchi jahon urushidan keyin Surxon–Şerobod vohasida katta sugoriş qurilişi başlandi. 1945–1946-yillardagi qarorlar asosida kolxozlar öz kuçi va mablag'i bilan kanallar qazdi: 1949-yilda 23 kilometrlik Kakaydi, 1956-yilda 90 kilometrlik Zang kanali işga tuşdi, Tallimaron va Hazarbog' massivlariga suv chiqarildi. Köp ish qöl mehnati bilan bajarildi.\n\nKeyingi bosqiç — Janubiy Surxon suv ombori. Loyiha 1958-yilda başlandi, 1961-yil 3-fevraldagi qarordan keyin katta quriliş ketdi: balandligi 30 metr, uzunligi 5,4 kilometrlik toğon, 800 million kub metr suv sig'imi. 1967-yilda işga tuşgan ombor bahorgi suvlarni yiğib, Şerobod va Qumqörğon kanallari orqali on minglab gektarni sugoriş imkonini berdi.\n\nNatija ikki tomonlama edi. Yangi yerlar, sovxozlar va qishloqlar paydo böldi, ingiçka tolali paxta maydonlari keskin köpaydi. Ayni paytda voha paxta yakkahokimligiga boğlanib qoldi: suv, yer va mehnat bitta ekin atrofida aylanadigan böldi, şörlaniş va suv tanqisligi muammolari esa hal bölmay qoldi. Bugungi Surxondaryo qishloq xöjaligi xaritasi köp jihatdan aynan şu yillarda çizilgan.",
+  "legend_note_uz": "'Çölni güllatgan qahramonlar' uslubidagi sovet ritorikasi voqeaning faqat bir tomonini körsatadi. Mahalliy xotirada quriliş ham faxr, ham og'ir mehnat va paxta majburiyati bilan eslanadi — ikkala qatlamni ham saqlash kerak.",
+  "documented_note_uz": "Hujjatlangan qism: kanal uzunliklari va yillari, 1961-yil qarori, ombor parametrlari va 1967-yilda işga tuşişi arxiv asosidagi tadqiqotlarda keltirilgan. Paxta maydonlari va hosildorlik raqamlari manbaga qarab farq qiladi, shuning uchun matnda umumiy ifoda ishlatildi.",
+  "sources": [
+   {
+    "title": "Post-War Irrigation Construction in the Surkhan-Sherabad Oasis (1946–1956)",
+    "url": "https://www.manuscriptology.org/index.php/MHH/article/view/1108/991"
+   },
+   {
+    "title": "The South Surkhan Reservoir and the Development of the Sherabad Steppe (1958–1970)",
+    "url": "https://journals.innoscie.com/index.php/wos/article/view/450"
+   },
+   {
+    "title": "Cotton monopoly policy in the Surkhandarya oasis 1946–1970",
+    "url": "https://peerianjournal.com/index.php/tpj/article/download/145/117/158"
+   }
+  ],
+  "photo": {
+   "commons_title": "File:Cotton plant kust.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cotton_plant_kust.jpg",
+   "author": "Ravshanbek Muxammadaliyev",
+   "license": "verify_on_commons_page",
+   "caption_uz": "Ğöza tupı (zamonaviy foto, tarixiy hujjat emas). Foto: Ravshanbek Muxammadaliyev, Wikimedia Commons."
+  }
+ },
+ {
+  "slug": "dostlik-koprigi",
+  "title": "Ikki köprik: 1979 va 1989",
+  "dek": "Pontondan doimiy köprikkacha — Termiz orqali Afğonistonga kirish va qaytiş.",
+  "place": "Döstlik köprigi, Termiz–Hayraton",
+  "district_id": "termiz-tumani",
+  "narrative_uz": "1979-yil 25-dekabrda sovet harbiy muhandislari Termiz yaqinida Amudaryo ustiga suzuvchi ponton köprik qurdilar — iş bir necha soatda bajarildi. Şu köprikdan Termizda joylashgan qöşinlar Afğonistonga öta boshladi. Urush yillarida Termiz janubga yuboriladigan yuk va qöşinlarning asosiy darvozasi böldi, barjalar Hayratonga texnika taşib, qaytişda gilam va quruq meva olib kelardi.\n\n1982-yil 12-mayda Termizdan 12 kilometr şarqda doimiy Döstlik köprigi ochildi: 816 metr uzunlikdagi polat köprikda yol örtasidan temir yol ötkazilgan. U urush ta'minoti uchun qurilgan bölsa-da, nomi tinçlik tilida qöyildi. 1989-yil 15-fevralda sovet qöşinlarining oxirgi bölümlari şu köprik orqali şimolga qaytdi; general Boris Gromovning köprikdan ötişi urush tugaganining ramziy kadri bölib qoldi.\n\nKeyin köprik bir necha bor yopildi va ochildi: 1997-yilda yopilib, 2001-yil dekabrda gumanitar yuk bilan qayta ochildi. Bugun u Özbekiston bilan Afğoniston orasidagi yagona doimiy köprik bölib, savdo va tranzitning asosiy nuqtasi hisoblanadi. Bitta inshootda urush, qaytiş va savdo tarixi ustma-ust yotadi.",
+  "legend_note_uz": "Gromov 'oxirgi askar' degan ibora ramziy: u qömondon sifatida oxirgi bölümlar bilan ötdi, ammo bu sahna televiziya uchun ham tayyorlangan edi. Matnda 'ramziy kadr' deb beriş aniqroq.",
+  "documented_note_uz": "Hujjatlangan qism: 1979-yil 25-dekabrdagi ponton, 1982-yil 12-maydagi ochiliş, 1989-yil 15-fevraldagi çiqiş yakuni, 1997–2001-yillardagi yopiliş. Köprik uzunligi manbalarda 800–816 metr deb beriladi.",
+  "sources": [
+   {
+    "title": "The Two Bridges of Termez (Times of Central Asia)",
+    "url": "https://timesca.com/the-two-bridges-of-termez-how-soviet-troops-entered-and-left-afghanistan-via-uzbekistan/"
+   },
+   {
+    "title": "Afghanistan–Uzbekistan Friendship Bridge",
+    "url": "https://en.wikipedia.org/wiki/Afghanistan%E2%80%93Uzbekistan_Friendship_Bridge"
+   }
+  ],
+  "photo": {
+   "commons_title": "File:The friendship bridge connects Mangusar, Uzbekistan and Hariatan, Afghanistan.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_friendship_bridge_connects_Mangusar,_Uzbekistan_and_Hariatan,_Afghanistan.jpg",
+   "author": "Bradley Lail / ISAF Headquarters Public Affairs Office",
+   "license": "CC BY 2.0",
+   "caption_uz": "Döstlik köprigi, Termiz–Hayraton. Foto: Bradley Lail, Wikimedia Commons, CC BY 2.0."
+  }
  }
 ]

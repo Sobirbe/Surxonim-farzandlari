@@ -724,6 +724,13 @@ map.fitBounds(layer.getBounds());}});}})();</script></section>
         for st in self.stories:
             p = by.get(st["slug"])
             if not p:
+                terr = self.tmap.get(st.get("district_id"), {})
+                ph = st.get("photo") or {}
+                img = f'<img class="story-img" src="{esc(ph["url"])}" alt="" loading="lazy">' if ph.get("url") else ""
+                cards += (f'<article class="story-card">{img}<h2><a href="{self.url(lang, "hikoyalar/" + st["slug"] + "/")}">{esc(st["title"])}</a></h2>'
+                          f'<p>{esc(st["dek"])}</p><p class="small">{esc(st.get("place") or "")}'
+                          f'{" · " + esc(terr["name"][lang]) if terr else ""}</p></article>')
+                self.place_story_page(lang, st)
                 continue
             terr = self.tmap.get(p.get("territory_id"), {})
             img = self.photo_img(p, "story-img") or ""
@@ -758,6 +765,22 @@ shunday deb belgilanadi.</p>
 {self.sources_html(lang, p)}"""
         self.page(lang, f"hikoyalar/{st['slug']}/", st["title"], body, current="hikoyalar/")
 
+
+    def place_story_page(self, lang, st):
+        terr = self.tmap.get(st.get("district_id"), {})
+        ph = st.get("photo") or {}
+        img = f'<img class="story-hero" src="{esc(ph["url"])}" alt="" loading="lazy">' if ph.get("url") else ""
+        paras = "".join(f"<p>{esc(x)}</p>" for x in (st.get("narrative_uz") or "").split("\n\n") if x.strip())
+        body = f"""
+<p class="centre eyebrow">{esc(st.get("place") or "")}{" · " + esc(terr["name"][lang]) if terr else ""}</p>
+<h1 class="centre">{esc(st["title"])}</h1>
+<p class="centre lede">{esc(st["dek"])}</p>
+<div class="centre">{img}</div>
+{paras}
+{f'<h2 class="centre">Afsona va an\'ana</h2><p>{esc(st["legend_note_uz"])}</p>' if st.get("legend_note_uz") else ""}
+{f'<h2 class="centre">Hujjatlashtirilgan qismi</h2><p>{esc(st["documented_note_uz"])}</p>' if st.get("documented_note_uz") else ""}
+{self.sources_html(lang, st)}"""
+        self.page(lang, f"hikoyalar/{st['slug']}/", st["title"], body, current="hikoyalar/")
 
     def monument_img(self, m, cls="story-img"):
         ph = m.get("photo")
