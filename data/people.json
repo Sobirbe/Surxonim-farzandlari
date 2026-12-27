@@ -11539,5 +11539,754 @@
    }
   ],
   "status": "approved"
+ },
+ {
+  "id": "zebiniso-xolmurodova",
+  "slug": "zebiniso-xolmurodova",
+  "name": {
+   "uz": "Zebiniso Xolmurodova"
+  },
+  "birth_year": 1985,
+  "death_year": null,
+  "territory_id": "sariosiyo",
+  "occupation_id": "adabiyot",
+  "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1985, Sariosiyo» (1-jadval, 2001-yilgi mukofot qatori).",
+  "summary": {
+   "uz": "Sariosiyoda tuğilgan; 2001-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Mukofot paytida Sariosiyo tumanidagi 4-maktabning 11-sinf öquvçisi bölgan."
+  },
+  "achievements": [
+   "2001-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
+  ],
+  "sources": [
+   {
+    "title": "Karimov A. Mustaqillik yillarida Surxondaryo viloyati yoshlarining davlat mukofotlari bilan rag'batlantirilishi tarixi (2000–2021) — Tamaddun nuri, 2026, 5-son; 1-jadval (manba: Surxondaryo viloyat hokimligi joriy arxivi)",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/3562/2273"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "manzura-xolmirzayeva",
+  "slug": "manzura-xolmirzayeva",
+  "name": {
+   "uz": "Manzura Xolmirzayeva"
+  },
+  "birth_year": 1986,
+  "death_year": null,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "fan",
+  "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1986, Termiz sh.» (1-jadval, 2002-yilgi mukofot qatori).",
+  "summary": {
+   "uz": "Termiz şahrida tuğilgan; 2002-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Keyinçalik Termiz davlat universitetida öqituvçi, falsafa doktori (PhD) bölgan."
+  },
+  "achievements": [
+   "2002-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati",
+   "Falsafa doktori (PhD)"
+  ],
+  "sources": [
+   {
+    "title": "Karimov A. Mustaqillik yillarida Surxondaryo viloyati yoshlarining davlat mukofotlari bilan rag'batlantirilishi tarixi (2000–2021) — Tamaddun nuri, 2026, 5-son; 1-jadval (manba: Surxondaryo viloyat hokimligi joriy arxivi)",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/3562/2273"
+   },
+   {
+    "title": "Manzura Xolmirzayeva maqolasi — CyberLeninka (Termiz davlat universiteti öqituvçisi)",
+    "url": "https://cyberleninka.ru/article/n/obespechenie-ideologicheskoy-zaschity-interesov-vneshneekonomicheskogo-mezhdunarodnogo-investitsionnogo-sotrudnichestva"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "aziza-shaymardanova",
+  "slug": "aziza-shaymardanova",
+  "name": {
+   "uz": "Aziza Şaymardanova"
+  },
+  "birth_year": 1986,
+  "death_year": null,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "fan",
+  "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1986, Termiz sh.» (1-jadval, 2003-yilgi mukofot qatori).",
+  "summary": {
+   "uz": "Termiz şahrida tuğilgan filolog; 2003-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Termiz davlat universiteti özbek tili va adabiyoti kafedrasi öqituvçisi, falsafa doktori (PhD)."
+  },
+  "achievements": [
+   "2003-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati",
+   "Falsafa doktori (PhD)"
+  ],
+  "sources": [
+   {
+    "title": "Karimov A. Mustaqillik yillarida Surxondaryo viloyati yoshlarining davlat mukofotlari bilan rag'batlantirilishi tarixi (2000–2021) — Tamaddun nuri, 2026, 5-son; 1-jadval (manba: Surxondaryo viloyat hokimligi joriy arxivi)",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/3562/2273"
+   },
+   {
+    "title": "Aziza Shaymardanova maqolasi — InLibrary (TerDU özbek tili va adabiyoti kafedrasi öqituvçisi)",
+    "url": "https://inlibrary.uz/index.php/science-research/article/view/58229"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "feruza-qurbonova",
+  "slug": "feruza-qurbonova",
+  "name": {
+   "uz": "Feruza Qurbonova"
+  },
+  "birth_year": 1986,
+  "death_year": null,
+  "territory_id": "sariosiyo",
+  "occupation_id": "fan",
+  "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1986, Sariosiyo» (1-jadval, 2004-yilgi mukofot qatori).",
+  "summary": {
+   "uz": "Sariosiyoda tuğilgan; 2004-yili ta'lim yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Mukofot paytida Denov tumanidagi 84-maktabning 11-sinf öquvçisi bölgan."
+  },
+  "achievements": [
+   "2004-yili ta'lim yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
+  ],
+  "sources": [
+   {
+    "title": "Karimov A. Mustaqillik yillarida Surxondaryo viloyati yoshlarining davlat mukofotlari bilan rag'batlantirilishi tarixi (2000–2021) — Tamaddun nuri, 2026, 5-son; 1-jadval (manba: Surxondaryo viloyat hokimligi joriy arxivi)",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/3562/2273"
+   },
+   {
+    "title": "Denov adabiy muhiti — UzA",
+    "url": "https://uza.uz/oz/posts/denov-adabiy-muhiti_873051"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "shahnoza-tursunova",
+  "slug": "shahnoza-tursunova",
+  "name": {
+   "uz": "Şahnoza Tursunova"
+  },
+  "birth_year": 1988,
+  "death_year": null,
+  "territory_id": "denov",
+  "occupation_id": "adabiyot",
+  "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1988, Denov» (1-jadval, 2005-yilgi mukofot qatori).",
+  "summary": {
+   "uz": "Denovda tuğilgan şoira; 2005-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan."
+  },
+  "achievements": [
+   "2005-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
+  ],
+  "sources": [
+   {
+    "title": "Karimov A. Mustaqillik yillarida Surxondaryo viloyati yoshlarining davlat mukofotlari bilan rag'batlantirilishi tarixi (2000–2021) — Tamaddun nuri, 2026, 5-son; 1-jadval (manba: Surxondaryo viloyat hokimligi joriy arxivi)",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/3562/2273"
+   },
+   {
+    "title": "Denov adabiy muhiti — UzA",
+    "url": "https://uza.uz/oz/posts/denov-adabiy-muhiti_873051"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "etiqod-otaqulova",
+  "slug": "etiqod-otaqulova",
+  "name": {
+   "uz": "E'tiqod Otaqulova"
+  },
+  "birth_year": 1988,
+  "death_year": null,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "fan",
+  "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1988, Termiz sh.» (1-jadval, 2006-yilgi mukofot qatori).",
+  "summary": {
+   "uz": "Termiz şahrida tuğilgan; 2006-yili ta'lim yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Keyinçalik Özbekiston jurnalistika va ommaviy kommunikatsiyalar universiteti öqituvçisi, filologiya böyiça falsafa doktori (PhD) bölgan."
+  },
+  "achievements": [
+   "2006-yili ta'lim yönalişida Zulfiya nomidagi Davlat mukofoti laureati",
+   "Filologiya böyiça falsafa doktori (PhD)"
+  ],
+  "sources": [
+   {
+    "title": "Karimov A. Mustaqillik yillarida Surxondaryo viloyati yoshlarining davlat mukofotlari bilan rag'batlantirilishi tarixi (2000–2021) — Tamaddun nuri, 2026, 5-son; 1-jadval (manba: Surxondaryo viloyat hokimligi joriy arxivi)",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/3562/2273"
+   },
+   {
+    "title": "E'tiqod Otaqulova maqolasi — Ziyouz (Hurriyat, 2008)",
+    "url": "https://ziyouz.uz/oila-va-jamiyat/inson-tabiati-imzolarga-kochganda/?lng=lat"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "guliniso-saydaliyeva",
+  "slug": "guliniso-saydaliyeva",
+  "name": {
+   "uz": "Guliniso Saydaliyeva"
+  },
+  "birth_year": 1989,
+  "death_year": null,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "fan",
+  "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1989, Termiz sh.» (1-jadval, 2008-yilgi mukofot qatori).",
+  "summary": {
+   "uz": "Termiz şahrida tuğilgan; 2008-yili fan (tarix) yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Mukofot paytida Termiz davlat universiteti qöşidagi litsey öquvçisi bölgan."
+  },
+  "achievements": [
+   "2008-yili fan (tarix) yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
+  ],
+  "sources": [
+   {
+    "title": "Karimov A. Mustaqillik yillarida Surxondaryo viloyati yoshlarining davlat mukofotlari bilan rag'batlantirilishi tarixi (2000–2021) — Tamaddun nuri, 2026, 5-son; 1-jadval (manba: Surxondaryo viloyat hokimligi joriy arxivi)",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/3562/2273"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "sevara-norboyeva",
+  "slug": "sevara-norboyeva",
+  "name": {
+   "uz": "Sevara Norboyeva"
+  },
+  "birth_year": 1990,
+  "death_year": 2011,
+  "territory_id": "jarqorgon",
+  "occupation_id": "fan",
+  "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1990, Jarqo'rg'on» (1-jadval, 2009-yilgi mukofot qatori).",
+  "summary": {
+   "uz": "Jarqörğonda tuğilgan; 2009-yili ta'lim (huquq) yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. 2011-yili vafot etgan."
+  },
+  "achievements": [
+   "2009-yili ta'lim (huquq) yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
+  ],
+  "sources": [
+   {
+    "title": "Karimov A. Mustaqillik yillarida Surxondaryo viloyati yoshlarining davlat mukofotlari bilan rag'batlantirilishi tarixi (2000–2021) — Tamaddun nuri, 2026, 5-son; 1-jadval (manba: Surxondaryo viloyat hokimligi joriy arxivi)",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/3562/2273"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "lutfiya-baratova",
+  "slug": "lutfiya-baratova",
+  "name": {
+   "uz": "Lutfiya Baratova"
+  },
+  "birth_year": 1996,
+  "death_year": null,
+  "territory_id": "termiz-tumani",
+  "occupation_id": "sport",
+  "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1996, Termiz t.» (1-jadval, 2014-yilgi mukofot qatori).",
+  "summary": {
+   "uz": "Termiz tumanida tuğilgan karateçi; 2014-yili sport (karate-do) yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan."
+  },
+  "achievements": [
+   "2014-yili sport (karate-do) yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
+  ],
+  "sources": [
+   {
+    "title": "Karimov A. Mustaqillik yillarida Surxondaryo viloyati yoshlarining davlat mukofotlari bilan rag'batlantirilishi tarixi (2000–2021) — Tamaddun nuri, 2026, 5-son; 1-jadval (manba: Surxondaryo viloyat hokimligi joriy arxivi)",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/3562/2273"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "manzura-sayfiddinova",
+  "slug": "manzura-sayfiddinova",
+  "name": {
+   "uz": "Manzura Sayfiddinova"
+  },
+  "birth_year": 1997,
+  "death_year": null,
+  "territory_id": "sariosiyo",
+  "occupation_id": "adabiyot",
+  "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1997, Sariosiyo» (1-jadval, 2015-yilgi mukofot qatori).",
+  "summary": {
+   "uz": "Sariosiyoda tuğilgan; 2015-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Keyinçalik Özbekiston xalqaro islom akademiyasida öqiğan va işlagan."
+  },
+  "achievements": [
+   "2015-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
+  ],
+  "sources": [
+   {
+    "title": "Karimov A. Mustaqillik yillarida Surxondaryo viloyati yoshlarining davlat mukofotlari bilan rag'batlantirilishi tarixi (2000–2021) — Tamaddun nuri, 2026, 5-son; 1-jadval (manba: Surxondaryo viloyat hokimligi joriy arxivi)",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/3562/2273"
+   },
+   {
+    "title": "President signs resolution On awarding the state prize named after Zulfiya (2015 laureatlar röyxati) — UzDaily",
+    "url": "https://www.uzdaily.uz/en/president-signs-resolution-on-awarding-the-state-prize-named-after-zulfiya/"
+   },
+   {
+    "title": "Özbekiston xalqaro islom akademiyasi rektori tabrigi (Manzura Sayfiddinova mukofoti) — iiau.uz",
+    "url": "https://www.iiau.uz/oz/news/1192"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "komila-shoyimova",
+  "slug": "komila-shoyimova",
+  "name": {
+   "uz": "Komila Şoyimova"
+  },
+  "birth_year": 1998,
+  "death_year": null,
+  "territory_id": "shorchi",
+  "occupation_id": "adabiyot",
+  "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1998, Sho'rchi» (1-jadval, 2016-yilgi mukofot qatori).",
+  "summary": {
+   "uz": "Şörçida tuğilgan; 2016-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Mukofot paytida Termiz davlat universiteti qöşidagi litsey öquvçisi bölgan."
+  },
+  "achievements": [
+   "2016-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
+  ],
+  "sources": [
+   {
+    "title": "Karimov A. Mustaqillik yillarida Surxondaryo viloyati yoshlarining davlat mukofotlari bilan rag'batlantirilishi tarixi (2000–2021) — Tamaddun nuri, 2026, 5-son; 1-jadval (manba: Surxondaryo viloyat hokimligi joriy arxivi)",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/3562/2273"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "shahribonu-temirova",
+  "slug": "shahribonu-temirova",
+  "name": {
+   "uz": "Şahribonu Temirova"
+  },
+  "birth_year": 1998,
+  "death_year": null,
+  "territory_id": "termiz-tumani",
+  "occupation_id": "adabiyot",
+  "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1998, Termiz t.» (1-jadval, 2017-yilgi mukofot qatori).",
+  "summary": {
+   "uz": "Termiz tumanida tuğilgan; 2017-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Keyinçalik Surxondaryo televideniyesida muxbir bölgan, publitsistik maqolalari çap etilgan."
+  },
+  "achievements": [
+   "2017-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
+  ],
+  "sources": [
+   {
+    "title": "Karimov A. Mustaqillik yillarida Surxondaryo viloyati yoshlarining davlat mukofotlari bilan rag'batlantirilishi tarixi (2000–2021) — Tamaddun nuri, 2026, 5-son; 1-jadval (manba: Surxondaryo viloyat hokimligi joriy arxivi)",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/3562/2273"
+   },
+   {
+    "title": "Şahribonu Temirova. Iztiroblar timsoli — Ziyouz",
+    "url": "https://ziyouz.uz/ilm-va-fan/adabiyot/shahribonu-temirova-iztiroblar-timsoli/?lng=lat"
+   },
+   {
+    "title": "2020-yilda Yangi Özbekiston publitsistlar minbariga aylandi — yuz.uz",
+    "url": "https://yuz.uz/uz/news/faoliyat-sarhisob-qilindi"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "dildora-aliqulova",
+  "slug": "dildora-aliqulova",
+  "name": {
+   "uz": "Dildora Aliqulova"
+  },
+  "birth_year": 2002,
+  "death_year": null,
+  "territory_id": "denov",
+  "occupation_id": "sport",
+  "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «2002, Denov» (1-jadval, 2019-yilgi mukofot qatori).",
+  "summary": {
+   "uz": "Denovda tuğilgan karateçi; 2019-yili sport (karate) yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. 2018-yili Buenos-Ayres ösmirlar Olimpiadasida bronza, 2021-yili MDH öyinlarida oltin medal olgan."
+  },
+  "achievements": [
+   "2019-yili sport (karate) yönalişida Zulfiya nomidagi Davlat mukofoti laureati",
+   "2018-yili ösmirlar Olimpiadasi bronza medali (karate, -53 kg)",
+   "2021-yili MDH öyinlari oltin medali (karate)"
+  ],
+  "sources": [
+   {
+    "title": "Karimov A. Mustaqillik yillarida Surxondaryo viloyati yoshlarining davlat mukofotlari bilan rag'batlantirilishi tarixi (2000–2021) — Tamaddun nuri, 2026, 5-son; 1-jadval (manba: Surxondaryo viloyat hokimligi joriy arxivi)",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/3562/2273"
+   },
+   {
+    "title": "Ösmirlar Olimpiadasi yakunlari — Kun.uz (Dildora Aliqulova bronza)",
+    "url": "https://kun.uz/news/2018/10/19/usmirlar-olimpiadasi-akunlari-eng-kup-medalni-uzbekiston-kajsi-sport-turlarida-kulga-kiritdi"
+   },
+   {
+    "title": "MDH öyinlari: Özbekiston delegatsiyasi 91 medal bilan 2-örinda — Gazeta.uz",
+    "url": "https://www.gazeta.uz/oz/2021/09/12/mdh-games/"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "ruxshonabonu-abdurazzoqova",
+  "slug": "ruxshonabonu-abdurazzoqova",
+  "name": {
+   "uz": "Ruxşonabonu Abdurazzoqova"
+  },
+  "birth_year": 2005,
+  "death_year": null,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "adabiyot",
+  "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «2005, Termiz sh.» (1-jadval, 2020-yilgi mukofot qatori).",
+  "summary": {
+   "uz": "Termiz şahrida tuğilgan; 2020-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Mukofot paytida Termiz şahrida 4-ixtisoslaşgan maktab-internat öquvçisi bölgan."
+  },
+  "achievements": [
+   "2020-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
+  ],
+  "sources": [
+   {
+    "title": "Karimov A. Mustaqillik yillarida Surxondaryo viloyati yoshlarining davlat mukofotlari bilan rag'batlantirilishi tarixi (2000–2021) — Tamaddun nuri, 2026, 5-son; 1-jadval (manba: Surxondaryo viloyat hokimligi joriy arxivi)",
+    "url": "https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/3562/2273"
+   },
+   {
+    "title": "Denov adabiy muhiti — UzA",
+    "url": "https://uza.uz/oz/posts/denov-adabiy-muhiti_873051"
+   },
+   {
+    "title": "Zulfiya mukofoti kimlarga berilgani ma'lum böldi (2020-yilgi qaror röyxati) — aniq.uz",
+    "url": "https://aniq.uz/uz/yangiliklar/zulfiya-mukofoti-kimlarga-berilgani-malum-buldi"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "sadriddin-saymatov",
+  "slug": "sadriddin-saymatov",
+  "name": {
+   "uz": "Sadriddin Saymatov"
+  },
+  "birth_year": 1997,
+  "death_year": null,
+  "territory_id": "sherobod",
+  "occupation_id": "sport",
+  "birthplace_wording": "Saymatov Sadriddin Sirojiddin öğli 1997 yil 28-iyulda Surxondaryo viloyati Şerabod tumanida tuğilgan. (Sports.uz; manbada tuman nomi «Şerabod» deb yozilgan)",
+  "summary": {
+   "uz": "Şerobod tumanida tuğilgan karate (WKF) ustasi, Özbekiston terma jamoasi a'zosi. Osiyo öyinlari bronza sovrindori, Islom birdamlik öyinlari va Osiyo çempionati ğolibi, köp karra Özbekiston çempioni."
+  },
+  "achievements": [
+   "Osiyo öyinlari bronza medali, Jakarta-2018, kumite -60 kg",
+   "Islom birdamlik öyinlari oltin medali, Boku-2017, -60 kg; Konya-2021, -67 kg",
+   "Osiyo çempionati oltin medali, Toshkent-2019, -60 kg; bronza, Toshkent-2022, -67 kg",
+   "9 karra Özbekiston çempioni (2009–2017), 7 karra Özbekiston kubogi ğolibi (2009–2015) — Sports.uz ma'lumoti",
+   "2017-yilda yilning eng yahşi karateçisi deb topilgan (Kun.uz)"
+  ],
+  "sources": [
+   "https://sports.uz/oz/news/view/Sadriddin-Saymatov-Maqsadim-Olimpiya-oyinlari-golibi-bolish02-04-2018",
+   "https://kun.uz/news/2018/08/26/osie-ujinlari-sakkizinci-kunda-zami-5-medal",
+   "https://kun.uz/news/2017/09/13/sadriddin-sajmatov-2017-jilning-eng-ahsi-karatecisi",
+   "https://en.wikipedia.org/wiki/Sadriddin_Saymatov"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "javohir-qahramonov",
+  "slug": "javohir-qahramonov",
+  "name": {
+   "uz": "Javohir Qahramonov"
+  },
+  "birth_year": 1996,
+  "death_year": null,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "sport",
+  "birthplace_wording": "O'zim 1996 yil Surxondaryo viloyatining Termiz shahrida tug'ilganman. (Championat.asia suhbatida öz sözlari; Stadion.uz: 1996 yil Termiz shahrida tug'ilgan)",
+  "summary": {
+   "uz": "Termiz şahrida tuğilgan professional futbolçi, yarim himoyaçi. Özbekiston Superligasida uzoq yillar öynagan, «Söğdiyona» bilan 2021-yilda Superliga kumuş sovrindori bölgan va OFK kubogida iştirok etgan."
+  },
+  "achievements": [
+   "Özbekiston Superligasi kumuş medali, «Söğdiyona» tarkibida, 2021-yil",
+   "OFK kubogi iştirokçisi, «Söğdiyona» tarkibida, 2022-yil",
+   "Özbekiston U-23 terma jamoasida 1 öyin, 2017-yil",
+   "Superligada «Obod», «Dinamo» (Samarqand), «Buhoro», «Bunyodkor», «Söğdiyona» va «Neftçi» klublarida öynagan"
+  ],
+  "sources": [
+   "https://championat.asia/news/intervyu-javohir-qahramonov-bunyodkor-meni-dinamoga-ijaraga-berib-togri-qilgan",
+   "https://stadion.uz/uz/news/detail/429538",
+   "https://uz.wikipedia.org/wiki/Javohir_Qahramonov"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "sergey-norishev",
+  "slug": "sergey-norishev",
+  "name": {
+   "uz": "Sergey Norişev"
+  },
+  "birth_year": 1957,
+  "death_year": null,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "sanat",
+  "birthplace_wording": "Родился 20 января 1957 года в городе Термезе (Узбекистан)",
+  "summary": {
+   "uz": "Termiz şahrida tuğilgan haykaltaroş va grafik rassom; keyingi ijodi asosan Rossiyaning Omsk şahri bilan boğliq."
+  },
+  "achievements": [
+   "Rassomlar uyuşmasi a'zosi (1995-yildan)",
+   "Omskdagi «Lyuboçka», «Stepaniç», «Farişta» va «Şahar posboni» haykallari muallifi",
+   "Çernobil fojiasiga bağışlangan yodgorliklar orasida «Farişta» haykali Rossiya böyiça ikkinçi örinni olgan va muallif medal bilan taqdirlangan",
+   "Omskda front orti mehnatkaşlari yodgorligi loyihasi tanlovi ğolibi (me'mor bilan hamkorlikda; 2010-yilda örnatilgan)"
+  ],
+  "sources": [
+   "https://ngs55.ru/text/culture/2022/04/09/71238650/",
+   "https://omsklib.ru/files/news/our_izdania/kalendar-kzd/k2007.pdf",
+   "http://n-i-p.ru/news/media/2022/2/28/omskij-skulptor-sergej-noryishev-izgotovit-byust-pochyotnogo-grazhdanina-bolsherechenskogo-rajona-v-d/"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "xoliq-xursandov",
+  "slug": "xoliq-xursandov",
+  "name": {
+   "uz": "Xoliq Xursandov"
+  },
+  "birth_year": 1945,
+  "death_year": null,
+  "territory_id": "boysun",
+  "occupation_id": "sanat",
+  "birthplace_wording": "1945-yil 9-may kuni Surxondaryo viloyati Boysun tumani Katarguzar qishlog'ida tavallud topgan",
+  "summary": {
+   "uz": "Boysun tumanining Katarguzar qişloğida tuğilgan xonanda, folklorşunos va dramaturg; Boysun folklorini saqlaş va tarğib qilişga katta hissa qoşgan."
+  },
+  "achievements": [
+   "Özbekistonda xizmat körsatgan madaniyat xodimi",
+   "«Ölding aziz bölding», «Kampir topaymi dadajon» va «Muhabbatim qismatim» sahna asarlari muallifi",
+   "Surxon raqs va folklor an'analarini taşuvçilar qatorida tilga olinadi",
+   "Hayoti va ijodiga bağışlangan alohida kitob çap etilgan (2021)"
+  ],
+  "sources": [
+   "https://dsmi.uz/wp-content/uploads/2026/04/ip-2026-03.pdf",
+   "https://uzhurriyat.uz/2020/10/14/qor-ostida-qolgan-izlar/?lang=lat",
+   "https://www.abebooks.com/9786200628954/SANAT-ILM-MARIFAT-YOLIDAN-Ozbekistonda-xizmat-6200628955/plp",
+   "http://www.ich.uz/en/ich-of-uzbekistan/national-list/domain-2/283-surkhan-dances"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "hayrullo-nasriddinov",
+  "slug": "hayrullo-nasriddinov",
+  "name": {
+   "uz": "Hayrullo Nasriddinov"
+  },
+  "birth_year": 1949,
+  "death_year": null,
+  "territory_id": "boysun",
+  "occupation_id": "sanat",
+  "birthplace_wording": "Хайрулло Насриддинов 1 ноябри соли 1949 дар деҳаи Пусурхии ноҳияи Бойсуни вилояти Сурхондарёи Узбакистон ба дунё омадааст",
+  "summary": {
+   "uz": "Boysun tumanining Pusurxii qişloğida tuğilgan tojik xonandasi va aktyori; ijodi Tojikiston hamda Surxon vohasi bilan boğliq."
+  },
+  "achievements": [
+   "Tojikistonda xizmat körsatgan artist (2008)",
+   "Tojikiston xalq hofizi (2023)",
+   "«Tojikam» qoşiği bilan keng tanilgan"
+  ],
+  "sources": [
+   "https://tg.wikipedia.org/wiki/%D0%A5%D0%B0%D0%B9%D1%80%D1%83%D0%BB%D0%BB%D0%BE%D2%B3_%D0%9D%D0%B0%D1%81%D1%80%D1%83%D0%B4%D0%B4%D0%B8%D0%BD",
+   "https://ovozitojik.uz/news/14654"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "otabek-sattoriy",
+  "slug": "otabek-sattoriy",
+  "name": {
+   "uz": "Otabek Sattoriy"
+  },
+  "birth_year": 1980,
+  "death_year": null,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "media",
+  "birthplace_wording": "1980-yilda Termiz şahrida tuğilgan (Daryo.uz sud xabari).",
+  "summary": {
+   "uz": "Termiz şahrida tuğilgan mustaqil bloger va fuqarolik jurnalisti; «Xalq Fikri» YouTube va Telegram kanallari orqali mahalliy muammolarni yoritib kelgan. 2021-yilda tovlamachilik va tuhmat ayblovlari bilan 6 yil 6 oyga ozodlikdan mahrum etilgan; BMTning Özboshimçalik bilan qamoqqa oliş böyiça işçi guruhi uning hibsga olinişi söz erkinligidan foydalaniş bilan boğliq degan xulosaga kelgan. 2024-yil fevralida jazo axloq tuzatiş işlariga almashtirilib, ozodlikka çiqarilgan."
+  },
+  "achievements": [
+   "«Xalq Fikri» blogi asosçisi (YouTube/Telegram)",
+   "Işi xalqaro tashkilotlar — BMT işçi guruhi, CPJ, Human Rights Watch, RSF — tomonidan yoritilgan",
+   "AQŞ Kongressi Tom Lantos inson huquqlari komissiyasi rasmiy sahifasida qayd etilgan"
+  ],
+  "sources": [
+   {
+    "title": "Daryo.uz — Otabek Sattoriyga 6 yil 6 oy muddatga ozodlikdan mahrum qiliş jazosi tayinlandi (2021-05-10)",
+    "url": "https://daryo.uz/2021/05/10/otabek-sattoriyga-6-yil-6-oy-muddatga-ozodlikdan-mahrum-qilish-jazosi-tayinlandi/"
+   },
+   {
+    "title": "Kun.uz — Bloger Otabek Sattoriy ochiqqa chiqarildi (2024-02-05)",
+    "url": "https://kun.uz/news/2024/02/05/bloger-otabek-sattoriy-ochiqqa-chiqarildi"
+   },
+   {
+    "title": "Tom Lantos Human Rights Commission — Otabek Sattoriy",
+    "url": "https://humanrightscommission.house.gov/DFP/Countries/Uzbekistan/Otabek-Sattoriy"
+   },
+   {
+    "title": "ecoi.net — UN Working Group on Arbitrary Detention opinion (Sattoriy)",
+    "url": "https://www.ecoi.net/en/document/2104455.html"
+   },
+   {
+    "title": "Wikipedia (en) — Otabek Sattoriy",
+    "url": "https://en.wikipedia.org/wiki/Otabek_Sattoriy"
+   }
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "hyecho",
+  "slug": "hyecho",
+  "name": {
+   "uz": "Hyecho (Xui Chao)"
+  },
+  "birth_year": 704,
+  "death_year": 787,
+  "territory_id": null,
+  "occupation_id": "diniy-ilm",
+  "birthplace_wording": "Silla (Koreya)dan; 726-yil atrofida Toharistonni kezgan, Termizga aniq tashrifi hujjatlashtirilmagan.",
+  "summary": {
+   "uz": "Koreyalik buddaviy rohib va sayyoh; Hindiston va Markaziy Osiyo safarnomasi Toharistonda buddaviylikning arab hukmronligi davridagi holatini tasvirlaydi."
+  },
+  "achievements": [
+   "Wang Ocheonchukguk Jeon safarnomasi muallifi"
+  ],
+  "sources": [
+   {
+    "title": "Muslim conquest of Tokharistan — Hui Chao",
+    "url": "https://en.wikipedia.org/wiki/Muslim_conquest_of_Tokharistan"
+   }
+  ],
+  "status": "approved",
+  "collection": "historical",
+  "association_type": "Tarixiy bog'liqlik"
+ },
+ {
+  "id": "dharmananda-tokharistan",
+  "slug": "dharmananda-tokharistan",
+  "name": {
+   "uz": "Dharmananda (Dharmanandin)"
+  },
+  "birth_year": null,
+  "death_year": null,
+  "territory_id": null,
+  "occupation_id": "diniy-ilm",
+  "birthplace_wording": "Toharistondan kelgan rohib deb qayd etilgan; tug'ilgan shahri aniq emas, Termiz deb da'vo qilinmaydi.",
+  "summary": {
+   "uz": "IV asr buddaviy tarjimoni; 384-391-yillarda Xitoyda Ekottarika-agama tarjimasida qatnashgan."
+  },
+  "achievements": [
+   "Ekottarika-agama xitoycha tarjimasi jamoasida"
+  ],
+  "sources": [
+   {
+    "title": "SOAS: Dharmananda from Tokharistan",
+    "url": "https://@soas.ac.uk/sites/default/files/2022-06/03%20Outsiders%20Medieval%20Chinese%20Buddhists%20and%20the%20Borderland%20Complex%20file93899.pdf"
+   }
+  ],
+  "status": "approved",
+  "collection": "historical",
+  "association_type": "Tarixiy bog'liqlik"
+ },
+ {
+  "id": "labibi",
+  "slug": "labibi",
+  "name": {
+   "uz": "Labibiy"
+  },
+  "birth_year": null,
+  "death_year": null,
+  "territory_id": null,
+  "occupation_id": "adabiyot",
+  "birthplace_wording": "Ehtimol Xurosondan; Chag'oniyon Muhtojiylar saroyida faoliyat yuritgani aytiladi.",
+  "summary": {
+   "uz": "X-XI asr fors shoiri; Chag'oniyon va G'aznaviylar saroylarida ijod qilgan, taxminan 200 misrasi saqlangan."
+  },
+  "achievements": [
+   "Saqlangan she'riy parchalar; Farruxiyga marsiyasi"
+  ],
+  "sources": [
+   {
+    "title": "Biographies of the Poets: Labibi",
+    "url": "https://www.inlibra.com/document/download/pdf/uuid/b8a17fbe-6763-3a14-94cc-4f8bbdfa5b52"
+   }
+  ],
+  "status": "approved",
+  "collection": "historical",
+  "association_type": "Yashagan / faoliyat yuritgan"
+ },
+ {
+  "id": "al-shahrastani",
+  "slug": "al-shahrastani",
+  "name": {
+   "uz": "Muhammad ash-Shahristoniy"
+  },
+  "birth_year": 1086,
+  "death_year": 1153,
+  "territory_id": null,
+  "occupation_id": "falsafa",
+  "birthplace_wording": "Shahristonda (Xuroson) tug'ilgan; 1132-yildan keyin Termizga kelib naqib Majdiddin Ali ibn Ja'far xizmatida bo'lgan.",
+  "summary": {
+   "uz": "Dinlar tarixchisi va faylasuf; Kitob al-Milal va-n-Nihal muallifi, asarini Termiz naqibiga taqdim etgan."
+  },
+  "achievements": [
+   "Kitob al-Milal va-n-Nihal",
+   "Musara'at al-falasifa"
+  ],
+  "sources": [
+   {
+    "title": "EI2 Shahrastani",
+    "url": "https://www.muslimphilosophy.com/ei2/Shahrastani.htm"
+   }
+  ],
+  "status": "approved",
+  "collection": "historical",
+  "association_type": "Yashagan / faoliyat yuritgan"
+ },
+ {
+  "id": "hasan-abu-muhammad",
+  "slug": "hasan-abu-muhammad",
+  "name": {
+   "uz": "Hasan Abu Muhammad (Hasan al-Amir)"
+  },
+  "birth_year": null,
+  "death_year": null,
+  "territory_id": null,
+  "occupation_id": "davlat",
+  "birthplace_wording": "865-yilda Balxdan Termizga ko'chib kelgan; Termiz sayyidlari sulolasi asoschisi deb hisoblanadi.",
+  "summary": {
+   "uz": "IX asr Termiz sayyidlari sulolasi asoschisi; avlodlari asrlar davomida shahar naqiblari bo'lgan."
+  },
+  "achievements": [
+   "Termiz sayyidlari (Sulton Saodat) sulolasiga asos solgan"
+  ],
+  "sources": [
+   {
+    "title": "Mirzaev, The Sayyids of Termez (2021)",
+    "url": "https://isamveri.org/pdfdrg/G01112/2021/2021_MIRZAEVD.pdf"
+   }
+  ],
+  "status": "approved",
+  "collection": "historical",
+  "association_type": "Yashagan / faoliyat yuritgan"
+ },
+ {
+  "id": "maseho-boysuniy",
+  "slug": "maseho-boysuniy",
+  "name": {
+   "uz": "Mirzo Maseho Boysuniy"
+  },
+  "birth_year": null,
+  "death_year": null,
+  "territory_id": "boysun",
+  "occupation_id": "adabiyot",
+  "birthplace_wording": "XIX asrda Boysun tog'laridagi Nazariy qishlog'ida tug'ilgan deb qayd etiladi.",
+  "summary": {
+   "uz": "Boysunlik shoir va xattot; Buxoro madrasalarida o'qigan, Ra'no va Zebo dostoni muallifi."
+  },
+  "achievements": [
+   "Ra'no va Zebo dostoni"
+  ],
+  "sources": [
+   {
+    "title": "Masehoi Boysuni — tg.wikipedia",
+    "url": "https://tg.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D0%B5%D2%B3%D0%BE%D0%B8_%D0%91%D0%BE%D0%B9%D1%81%D1%83%D0%BD%D3%A3"
+   }
+  ],
+  "status": "approved",
+  "collection": "historical",
+  "association_type": "Tug'ilgan joyi ehtimoliy"
  }
 ]
