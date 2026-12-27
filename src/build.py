@@ -413,36 +413,18 @@ class Site:
 mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi, hudud salohiyatini emas.</p>"""
         self.page(lang, "xarita/", L[0], body)
 
-    INDICATORS = [
-        ("socio", "population", "Aholi", "kishi", "{:,.0f}"),
-        ("socio", "births_rate", "Tug'ilish darajasi", "‰", "{:.1f}"),
-        ("socio", "unemployment", "Ishsizlik", "%", "{:.1f}"),
-        ("socio", "wage", "O'rtacha oylik ish haqi", "so'm", "{:,.0f}"),
-        ("socio", "water_share", "Ichimlik suvi bilan ta'minlanish", "%", "{:.1f}"),
-        ("socio", "doctors_rate", "Shifokorlar", "10 ming aholiga", "{:.1f}"),
-        ("eco", "pm25", "PM2.5 (aholi vaznli, sun'iy yo'ldosh)", "µg/m³", "{:.1f}"),
-        ("eco", "vegetation_fraction_sentinel", "Yashil qoplama (Sentinel-2)", "%", "{:.1f}"),
-        ("eco", "summer_lst_population_weighted", "Yozgi yer sirti harorati", "°C", "{:.1f}"),
-        ("eco", "climatic_water_deficit", "Iqlimiy suv tanqisligi", "mm/yil", "{:,.0f}"),
-        ("eco", "built_up_share_ghsl", "Qurilgan hudud ulushi", "%", "{:.1f}"),
-    ]
-
     def info_cards(self, lang, tid):
-        info = self.territory_info.get(tid, {})
-        cards = []
-        for group, key, label, unit, fmt in self.INDICATORS:
-            rec = info.get(group, {}).get(key)
-            if not rec: continue
-            period = rec.get("year") or str(rec.get("period") or "").replace("summer", "yoz").replace("baseline", "bazaviy davr")
-            cards.append(f'<li class="card stat"><span class="stat-label">{esc(label)}</span>'
-                         f'<strong>{fmt.format(rec["value"]).replace(",", " ")}</strong>'
-                         f'<span class="small">{esc(unit)} · {esc(period)} · tuman darajasida</span></li>')
-        if not cards: return ""
-        return (f'<h2 class="centre">{self.L(lang, "Hudud haqida", "Ҳудуд ҳақида", "О территории", "About the area")}</h2><ul class="cards">{"".join(cards)}</ul>'
-                f'<p class="small centre">Ijtimoiy-iqtisodiy: SIAT, Ochiq Tuman orqali · '
-                f'Ekologiya/iqlim: ACAG, Sentinel-2, Landsat, TerraClimate, GHSL — '
-                f'<a href="https://sobirbe.github.io/ochiq-tuman/">Ochiq Tuman</a> · '
-                f'<a href="https://sobirbe.github.io/ochiq-ecoatlas/">Ochiq EcoAtlas</a></p>')
+        # Owner decision 2026-12-27: district population only.
+        rec = self.territory_info.get(tid, {}).get("socio", {}).get("population")
+        if not rec:
+            return ""
+        label = self.L(lang, "Aholi", "Аҳоли", "Население", "Population")
+        unit = self.L(lang, "kishi", "киши", "человек", "people")
+        area = self.tmap.get(tid, {}).get("area_km2")
+        area_label = self.L(lang, "Hududi", "Ҳудуди", "Площадь", "Area")
+        area_html = f' · {area_label}: <strong>{area:,.0f} km²</strong>'.replace(",", " ") if area else ""
+        return (f'<p class="centre lede">{label}: <strong>{rec["value"]:,.0f}</strong> {unit} · {esc(rec.get("year",""))}{area_html}</p>'
+                .replace(",", " "))
 
     def mahalla_page(self, lang, m):
         t = self.tmap[m["district_id"]]
