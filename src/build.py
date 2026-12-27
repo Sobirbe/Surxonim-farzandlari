@@ -727,14 +727,14 @@ map.fitBounds(layer.getBounds());}});}})();</script></section>
                 terr = self.tmap.get(st.get("district_id"), {})
                 ph = st.get("photo") or {}
                 img = f'<img class="story-img" src="{esc(ph["url"])}" alt="" loading="lazy">' if ph.get("url") else ""
-                cards += (f'<article class="story-card">{img}<h2><a href="{self.url(lang, "hikoyalar/" + st["slug"] + "/")}">{esc(st.get("title_"+lang) or st["title"])}</a></h2>'
+                cards += (f'<article class="story-card" data-cat="{st.get("category","")}">{img}<h2><a href="{self.url(lang, "hikoyalar/" + st["slug"] + "/")}">{esc(st.get("title_"+lang) or st["title"])}</a></h2>'
                           f'<p>{esc(st.get("dek_"+lang) or st["dek"])}</p><p class="small">{esc(st.get("place") or "")}'
                           f'{" · " + esc(terr["name"][lang]) if terr else ""}</p></article>')
                 self.place_story_page(lang, st)
                 continue
             terr = self.tmap.get(p.get("territory_id"), {})
             img = self.photo_img(p, "story-img") or ""
-            cards += (f'<article class="story-card">{img}<h2><a href="{self.url(lang, "hikoyalar/" + st["slug"] + "/")}">{esc(st.get("title_"+lang) or st["title"])}</a></h2>'
+            cards += (f'<article class="story-card" data-cat="{st.get("category","")}">{img}<h2><a href="{self.url(lang, "hikoyalar/" + st["slug"] + "/")}">{esc(st.get("title_"+lang) or st["title"])}</a></h2>'
                       f'<p>{esc(st.get("dek_"+lang) or st["dek"])}</p><p class="small">{esc(name_of(p, lang))}'
                       f'{" · " + esc(terr["name"][lang]) if terr else ""}</p></article>')
             self.story_page(lang, st, p)
@@ -744,7 +744,7 @@ map.fitBounds(layer.getBounds());}});}})();</script></section>
 <p>Har bir hikoya tekshirilgan manbalarga tayanadi: da'volar katalogdagi tarjimai hol
 va uning manbalari bilan bog'langan. Og'zaki an'ana sifatida yetib kelgan ma'lumot
 shunday deb belgilanadi.</p>
-<div class="story-grid">{cards}</div>"""
+<p class="centre"><button class="chip" data-storycat="all">Barchasi</button> <button class="chip" data-storycat="yutuqlar">Vohaning buyuk yutuqlari</button> <button class="chip" data-storycat="tarix">Tarix sahifalari</button> <button class="chip" data-storycat="qahramonlar">Unutilgan qahramonlar</button> <button class="chip" id="random-story">Tasodifiy hikoya</button></p><div class="story-grid">{cards}</div>"""
         self.page(lang, "hikoyalar/", "Surxon hikoyalari", body, current="hikoyalar/")
 
     def story_page(self, lang, st, p):
@@ -817,7 +817,7 @@ shunday deb belgilanadi.</p>
 <h1 class="centre">{self.L(lang, "Tarixiy yodgorliklar", "Тарихий ёдгорликлар", "Исторические памятники", "Historical Monuments")}</h1>
 <p class="centre lede">Surxon vohasining moddiy merosi — buddaviy Termizdan Sulton Saodatgacha</p>
 {self.md_lite(self.monuments_intro.get(lang) or self.monuments_intro.get("uz",""))}
-<div class="story-grid">{cards}</div>"""
+<p class="centre"><button class="chip" data-storycat="all">Barchasi</button> <button class="chip" data-storycat="yutuqlar">Vohaning buyuk yutuqlari</button> <button class="chip" data-storycat="tarix">Tarix sahifalari</button> <button class="chip" data-storycat="qahramonlar">Unutilgan qahramonlar</button> <button class="chip" id="random-story">Tasodifiy hikoya</button></p><div class="story-grid">{cards}</div>"""
         self.page(lang, "yodgorliklar/", "Tarixiy yodgorliklar", body, current="yodgorliklar/")
 
 
