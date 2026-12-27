@@ -74,8 +74,6 @@ def normalize(s):
     s = str(s).lower()
     for k, v in {"ў": "o", "ғ": "g", "қ": "q", "ҳ": "h", "ё": "yo"}.items():
         s = s.replace(k, v)
-    s = unicodedata.normalize("NFKD", s)
-    s = "".join(c for c in s if not unicodedata.combining(c))
     repl = {"ş": "sh", "ç": "ch", "ğ": "g", "ö": "o", "ü": "u", "‘": "", "’": "", "`": "", "'": "",
             "қ": "q", "ғ": "g", "ҳ": "h", "ў": "o", "ж": "j", "ш": "sh", "ч": "ch", "х": "x",
             "а": "a", "б": "b", "в": "v", "г": "g", "д": "d", "е": "e", "ё": "yo", "з": "z",
