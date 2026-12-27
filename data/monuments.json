@@ -860,5 +860,940 @@
    }
   ],
   "uncertainty_notes": "Tuman mansubligi: uz.wikipedia va UzA Uzun tumani deydi (Telpakchinor Uzun tumanidagi qishloq fuqarolar yiğini), en.wikipedia va eski UNESCO tavsiflari Sariosiyo tumani deb beradi — bu Uzun tumani 1991-yilda qayta tuzilishidan oldingi holat bölishi mumkin; saytda Uzun deb olib, eski manbalardagi Sariosiyo yozuvini izohda qoldirish tavsiya etiladi. Koordinata uz.wikipedia infoboksidan olindi."
+ },
+ {
+  "slug": "sangardak-sharsharasi",
+  "name_uz": "Sangardak şarşarasi",
+  "name_ru": "Водопад Сангардак",
+  "district_id": "sariosiyo",
+  "era": "Tabiiy yodgorlik",
+  "centuries": "Tabiiy şakllaniş; rivoyatda XVI–XVII asrlar",
+  "type": "Şarşara (tabiiy yodgorlik)",
+  "description_uz": "Sariosiyo tumanidagi Sangardak qişloği yaqinida, Hisor tizması etagida joylaşgan şarşara toğ daryosidan emas, qoyalar içidagi karst suvlari va buloqlardan hosil böladi. U tik qoyadan köplab oqimlar bilan pastga quyilib, Özbekistonning eng baland şarşaralaridan biri hisoblanadi.",
+  "tradition_uz": "Mahalliy aholi uni Şarşaramozor yoki Şarrakmozor deb ham ataydi; yaqinida Xöjayilğor va Şarşaramozor ziyoratgohlari borligi aytiladi.",
+  "lat": null,
+  "lon": null,
+  "photo": {
+   "commons_title": "File:Sangardak sharsharasi - 17.jpg",
+   "author": "Jonibek Qo'zimurodov",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sangardak_sharsharasi_-_17.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sangardak%20sharsharasi%20-%2017.jpg?width=800"
+  },
+  "uncertainty_notes": "Balandlik va dengiz sathidan balandlik manbalarda turliça beriladi (taxminan 20–150 m tuşiş); aniq raqam yozilmadi.",
+  "sources": [
+   {
+    "title": "Sangardak sharsharasi — Vikipediya (UZ)",
+    "url": "https://uz.wikipedia.org/wiki/Sangardak_sharsharasi"
+   },
+   {
+    "title": "Sangardak sharsharasi — TRIDM",
+    "url": "https://tridm.uz/uz/gidlar-uchun/yagona-matnlar/?r=surxondaryo&o=11"
+   },
+   {
+    "title": "ÖzA — Sangardak turizm markazi, 150 metrli şarşara",
+    "url": "https://uza.uz/oz/posts/oza-ijodkorlari-surxondaryoning-turistik-salohiyatidan-ozgacha-ilhom-oldi-video_914383"
+   }
+  ]
+ },
+ {
+  "slug": "xojaikon-tuz-gori",
+  "name_uz": "Xöjaikon tuz ğori",
+  "name_ru": "Соляная пещера Ходжаикон",
+  "district_id": "sherobod",
+  "era": "Tabiiy, zamonaviy soğlomlaştiş",
+  "centuries": "1989-yilda oçilgan (foydalanişga kiritilgan)",
+  "type": "Tuz ğori / speleoterapiya maskani",
+  "description_uz": "Şerobod tumanida, Köhitang tizması etaklarining janubi-şarqiy yonbağrida, dengiz sathidan taxminan 1200 metr balandda joylaşgan tabiiy tuz ğori katta tuz monolitidagi galereyalar tizimidan iborat. Devorlari yupqa tuz qatlami bilan qoplangan, içida şör suvli buloq bor va u nafas yöli kasalliklarida speleoterapiya uçun qöllaniladi.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Uzunligi taxminan 155 m deb beriladi; davolaş samarasi haqidagi da'volar rasmiy turizm matnidan, tibbiy xulosa sifatida yozilmadi.",
+  "sources": [
+   {
+    "title": "Естественная солевая пещера «Ходжаикон» — Uzbekistan Travel",
+    "url": "https://uzbekistan.travel/ru/o/estestvennaya-solevaya-peshchera-hodzhaikon/"
+   },
+   {
+    "title": "Khojaikon Salt Cave — Sayohat.uz",
+    "url": "https://sayohat.uz/en/discover-uzbekistan/khojaikon-salt-cave-surkhandarya-region-350/"
+   }
+  ]
+ },
+ {
+  "slug": "topalang-suv-ombori",
+  "name_uz": "Töpalang suv ombori",
+  "name_ru": "Тупалангское водохранилище",
+  "district_id": "sariosiyo",
+  "era": "Zamonaviy gidrotexnika",
+  "centuries": "XX–XXI asrlar (quriliş 1980-yildan)",
+  "type": "Suv ombori / toğ köli manzarasi",
+  "description_uz": "Sariosiyo tumanida Töpalangdaryo özanida, Surxontov va Hisor tizmasının janubiy tarmoqlari orasida joylaşgan suv ombori suğoriş, gidroenergetika va içimlik suvi ta'minoti uçun xizmat qiladi. Uzunligi taxminan 25 kilometr, hajmi 500 million kub metr atrofida bölgan bu tor toğ suv havzasi atrofdagi qoyali yonbağirlar bilan ajralib turadi.",
+  "tradition_uz": null,
+  "lat": 38.578611,
+  "lon": 67.800833,
+  "photo": null,
+  "uncertainty_notes": "Yaqinida 2022-yilda taşkil etilgan Yuqori Töpalang milliy tabiat boği ham bor; u alohida yozuv sifatida qöşilişi mumkin. Koordinata RU Vikipediyadagi 38°34′43″N 67°48′03″E dan ögirilgan.",
+  "sources": [
+   {
+    "title": "Тупалангское водохранилище — Википедия (RU)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D0%BF%D0%B0%D0%BB%D0%B0%D0%BD%D0%B3%D1%81%D0%BA%D0%BE%D0%B5_%D0%B2%D0%BE%D0%B4%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D0%BB%D0%B8%D1%89%D0%B5"
+   },
+   {
+    "title": "Islohotlar samara bermoqda — UzA",
+    "url": "https://uza.uz/oz/posts/islohotlar-samara-bermoqda_802549"
+   }
+  ]
+ },
+ {
+  "slug": "surxon-suv-ombori",
+  "name_uz": "Surxon suv ombori",
+  "name_ru": "Сурханское (Южно-Сурханское) водохранилище",
+  "district_id": "qumqorgon",
+  "era": "Zamonaviy gidrotexnika",
+  "centuries": "XX asr (1958–1967-yillarda qurilgan)",
+  "type": "Suv ombori",
+  "description_uz": "Qumqörğon tumanida Surxondaryoning örta oqimida joylaşgan yirik suv ombori janubiy hududlardagi ekin maydonlarini suğoriş uçun mavsumiy suv tartibga soliş maqsadida barpo etilgan. Ilgari Janubiy Surxon deb atalgan bu havza 2025-yilda Surxon deb qayta nomlangan va hozir uning sohilida ekoturizm imkoniyatlari muhokama qilinmoqda.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Siğim raqamlari manbalarda farq qiladi; aniq siğim yozilmadi.",
+  "sources": [
+   {
+    "title": "Janubiy Surxon suv omborining rekreatsiya va ekoturizm salohiyati (maqola)",
+    "url": "https://globalsciences.uz/index.php/renessans/article/download/4971/4186/7776"
+   },
+   {
+    "title": "Geografik nomlar nega özgartirilmoqda? — UzA",
+    "url": "https://uza.uz/oz/posts/geografik-nomlar-nega-lingvistik-meyorlar-asosida-ozgartirilmoqda-mutaxassis-javob-berdi_854367"
+   }
+  ]
+ },
+ {
+  "slug": "machay-gori",
+  "name_uz": "Maçay ğori",
+  "name_ru": "Мачайская пещера",
+  "district_id": "boysun",
+  "era": "Mezolit / ilk neolit",
+  "centuries": "Miloddan avvalgi XII–VI ming yilliklar (manba bahosi)",
+  "type": "Ğor (tabiiy va arxeologik yodgorlik)",
+  "description_uz": "Boysun tumanida, Pas-Maçay qişloği yaqinida Maçaydaryoning öng sohilida joylaşgan kiçik ğor qadimgi odamlarning makoni bölgan. Unda mezolit va sönggi mezolit–ilk neolitga oid ikki madaniy qatlam, toş qurollar hamda yovvoyi hayvon suyaklari topilgan.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Qatlamlarning qaysi biri yuqori/pastligi manbalarda qarama-qarşi yozilgan; umumiy ta'rif berildi. Ölçamlari taxminan 3,5–4 m baland, 8 m uzun, 10 m gaça keng.",
+  "sources": [
+   {
+    "title": "Machay Cave — TRIDM",
+    "url": "https://tridm.uz/en/guides/unified-texts/?r=surxondaryo&o=13"
+   },
+   {
+    "title": "Surkhandarya — cradle of ancient civilizations — Uzbekistan Travel",
+    "url": "https://uzbekistan.travel/en/o/surkhandarya-cradle-ancient-civilizations/"
+   }
+  ]
+ },
+ {
+  "slug": "boybuloq-gori",
+  "name_uz": "Boybuloq ğori",
+  "name_ru": "Пещера Бой-Булок",
+  "district_id": "boysun",
+  "era": "Tabiiy karst, zamonaviy tadqiqot",
+  "centuries": "Tabiiy şakllaniş; 1985-yildan ilmiy örganilgan",
+  "type": "Karst ğori",
+  "description_uz": "Boysun tumanida, Dehibolo qişloği yaqinida Surxontov tizması platosida oçiladigan Boybuloq Markaziy Osiyoning eng çuqur ğori hisoblanadi. Kiriş qismi dengiz sathidan 2647 metr balandda joylaşgan bu murakkab karst tizimi faqat tajribali speleologlar uçun möljallangan.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Çuqurlik baholari ekspeditsiyalar sayin yangilangan: RU Vikipediya 1517 m, ayrim yangi hisobotlar 1523 m beradi; şuning uçun aniq raqam asosiy matnga kiritilmadi.",
+  "sources": [
+   {
+    "title": "Бой-Булок — Википедия (RU)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%B9-%D0%91%D1%83%D0%BB%D0%BE%D0%BA"
+   },
+   {
+    "title": "Surkhandarya — cradle of ancient civilizations — Uzbekistan Travel",
+    "url": "https://uzbekistan.travel/en/o/surkhandarya-cradle-ancient-civilizations/"
+   }
+  ]
+ },
+ {
+  "slug": "qizil-kanon",
+  "name_uz": "Qizil kanoni",
+  "name_ru": "Каньон Кызыл (Красный каньон)",
+  "district_id": "boysun",
+  "era": "Tabiiy landşaft",
+  "centuries": "Tabiiy şakllaniş",
+  "type": "Kanon / daralar tizimi",
+  "description_uz": "Boysun yaqinida joylaşgan Qizil kanon taxminan 30 kilometrga çözilgan qizğiş qoyalar, daralar va toş labirintlaridan iborat. Bahorda uning yuzasi ötlar va dorivor ösimliklar bilan qoplanadi, eng baland nuqtasi esa 1218 metrli Böritaxt toği deb körsatiladi.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Öçirilgan avtomobilning yuqoriga harakatlanişi haqidagi 'anomaliya' da'volari ilmiy tasdiqlanmaganligi uçun kiritilmadi; Böritaxt balandligi ayrim manbalarda 1300 m deb ham beriladi.",
+  "sources": [
+   {
+    "title": "Каньон Кызыл и аномальная зона — Uzbekistan Travel",
+    "url": "https://uzbekistan.travel/ru/o/kanon-kyzyl-i-anomalnaya-zona/"
+   },
+   {
+    "title": "Surkhandarya — cradle of ancient civilizations — Uzbekistan Travel",
+    "url": "https://uzbekistan.travel/en/o/surkhandarya-cradle-ancient-civilizations/"
+   }
+  ]
+ },
+ {
+  "slug": "xoja-gur-gur-ota",
+  "name_uz": "Xöja Ğur-Ğur ota massivi",
+  "name_ru": "Массив Ходжа Гур-Гур-ота",
+  "district_id": "boysun",
+  "era": "Tabiiy landşaft, ziyorat an'anasi",
+  "centuries": "Tabiiy şakllaniş",
+  "type": "Toğ massivi / qoya devori",
+  "description_uz": "Boysun toğlaridagi Xöja Ğur-Ğur ota massivi taxminan 500 metrli tik qoya devori, çuqur kanonlar va köplab ğor oğizlari bilan maşhur. Rasmiy turizm tavsifida bu yerda qadimgi hayvon izlari va Xumajoy ota dafn etilgan joy tilga olinadi.",
+  "tradition_uz": "Rivoyatga köra, solih Xumajoy ota tuşida körgan joyga hassasini urganida buloq otilib çiqqan va u umrining oxirigaça şu buloqni qöriqlagan.",
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Balandlik (3700 m) va dinozavr izlari haqidagi ma'lumot faqat turizm tavsifiga tayanadi; mustaqil ilmiy tasdiq topilmadi.",
+  "sources": [
+   {
+    "title": "Surkhandarya — cradle of ancient civilizations — Uzbekistan Travel",
+    "url": "https://uzbekistan.travel/en/o/surkhandarya-cradle-ancient-civilizations/"
+   },
+   {
+    "title": "Hodja Gur Gur Ata Mountains and Caves in Boysun — Bookatour",
+    "url": "https://bookatour.me/uzbekistan/attraction/hodja-gur-gur-ata-mountains-and-caves-boysun.html"
+   }
+  ]
+ },
+ {
+  "slug": "surxon-davlat-qoriqxonasi",
+  "name_uz": "Surxon davlat qöriqxonasi",
+  "name_ru": "Сурханский государственный заповедник",
+  "district_id": "sherobod",
+  "era": "Muhofaza etiladigan tabiiy hudud",
+  "centuries": "1986-yilda taşkil etilgan",
+  "type": "Davlat qöriqxonasi (Köhitang)",
+  "description_uz": "Şerobod tumanida, Köhitang tizmasının şarqiy yonbağirlarida joylaşgan qöriqxona 1986-yilda toğ ekotizimlari, örmonlar va kamyob ösimlik hamda hayvon turlarini saqlaş uçun taşkil etilgan. U qat'iy muhofaza rejimidagi hudud bölib, erkin sayyohlik uçun oçiq emas va Köhitangning Turkmaniston tomondagi tabiiy majmuasi bilan yaxlit landşaftni taşkil etadi.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Maydon raqamlari yillar va kengayişlarga köra farq qiladi (taxminan 23,4–24,6 ming ga); aniq raqam yozilmadi. Zarautsoy şu hudud bilan boğliq, lekin alohida yozuvda bor.",
+  "sources": [
+   {
+    "title": "Сурханский государственный горно-лесной заповедник — Википедия (RU)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D1%80%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%BE%D1%80%D0%BD%D0%BE-%D0%BB%D0%B5%D1%81%D0%BD%D0%BE%D0%B9_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA"
+   },
+   {
+    "title": "Surkhandarya — cradle of ancient civilizations — Sayohat.uz",
+    "url": "https://sayohat.uz/ru/discover-uzbekistan/surkhandarya-the-cradle-of-ancient-civilizations-305/"
+   }
+  ]
+ },
+ {
+  "slug": "paygambar-oroli",
+  "name_uz": "Payğambar oroli",
+  "name_ru": "Арал-Пайгамбар",
+  "district_id": "termiz-tumani",
+  "era": "Tabiiy töqay, ziyorat an'anasi",
+  "centuries": "Qöriqxona 1960-yildan; maqbara an'anasi örta asrlar",
+  "type": "Amudaryo oroli / töqay qöriqxonasi",
+  "description_uz": "Termiz tumani hududida Amudaryo özanidagi Payğambar oroli qamişzor, qumlik va turanğa hamda jiyda ösadigan töqay örmonlari bilan qoplangan. U Buxoro buğusining noyob populyatsiyasini va qayir töqay ekotizimini muhofaza qiliş uçun qöriqxona sifatida ajratilgan, kiriş esa çegara hududi sababli çeklangan.",
+  "tradition_uz": "Rivoyatga köra, Zul-Kiflning jasadi solingan qayiq Amudaryo örtasida töxtagan va orol şu yerda paydo bölgan; oroldagi maqbara şu an'ana bilan boğlanadi.",
+  "lat": 37.2904,
+  "lon": 67.1526,
+  "photo": null,
+  "uncertainty_notes": "Maydon taxminan 3,1 ming ga (ayrim ommabop matnlarda 4 ming ga); qöriqxona yili 1960/1971 deb turliça beriladi. Koordinata EN Vikipediyadan.",
+  "sources": [
+   {
+    "title": "Aral-Paygambar — Wikipedia (EN)",
+    "url": "https://en.wikipedia.org/wiki/Aral-Paygambar"
+   },
+   {
+    "title": "Арал-Пайгамбар — Википедия (RU)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%80%D0%B0%D0%BB-%D0%9F%D0%B0%D0%B9%D0%B3%D0%B0%D0%BC%D0%B1%D0%B0%D1%80"
+   },
+   {
+    "title": "Payğambar oroli haqida — Aniq.uz (ÖzA asosida)",
+    "url": "https://aniq.uz/uz/yangiliklar/uzbekistondagi-paygambar-oroli-haqida-bilasizmi-fotogalereya"
+   }
+  ]
+ },
+ {
+  "slug": "bobotog",
+  "name_uz": "Bobotoğ",
+  "name_ru": "Бабатаг (хребет)",
+  "district_id": "uzun",
+  "era": "Tabiiy landşaft, milliy tabiat boği",
+  "centuries": "Tabiiy şakllaniş; milliy boğ 2022-yildan",
+  "type": "Toğ tizması",
+  "description_uz": "Surxondaryo viloyatining şarqida, Özbekiston–Tojikiston çegarasi böylab Surxondaryo va Kofarnihon daryolari orasida çözilgan Bobotoğ taxminan 125 kilometr uzunlikdagi quruq toğ tizmasıdir. Eng baland çöqqisi 2290 metrli Zarkosa bölib, yonbağirlarida quruq soylar, pistazorlar va yovvoyi toğ eçkilari uçraydi.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Tizma bir neça tumanni qamraydi; district_id sifatida 2022-yilda Uzun tumanida taşkil etilgan Bobotoğ milliy tabiat boği joylaşgan Uzun tanlandi.",
+  "sources": [
+   {
+    "title": "Bobotoğ — Vikipediya (UZ)",
+    "url": "https://uz.wikipedia.org/wiki/Bobotog%CA%BB"
+   },
+   {
+    "title": "Surxondaryodagi Bobotoğ haqida eshitganmisiz? — UzA",
+    "url": "https://uza.uz/oz/posts/surxondaryodagi-bobotog-haqida-eshitganmisiz_364334"
+   }
+  ]
+ },
+ {
+  "slug": "kattaqum",
+  "name_uz": "Kattaqum massivi",
+  "name_ru": "Каттакум (песчаный массив)",
+  "district_id": "angor",
+  "era": "Tabiiy çöl landşafti",
+  "centuries": "Tabiiy şakllaniş",
+  "type": "Qumli çöl massivi",
+  "description_uz": "Quyi Surxon tekisligidagi Kattaqum barxan qumliklari va qumli yonbağirlaridan iborat çöl massivi bölib, Şerobod çölini Surxondaryo vodiysidan ajratib turadigan balandliklar tizimiga kiradi. Bu yerda saksovulzorlar qum köçişi va 'afğon şamoli' ta'sirini kamaytiriş uçun kengaytirilmoqda.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Massiv Termiz, Angor va Jarqörğon tumanlari tutaşgan hududda deb körsatiladi; district_id sifatida Angor tanlandi, sayyohlik obyekti sifatida rasmiy maqomi tasdiqlanmadi.",
+  "sources": [
+   {
+    "title": "Çöl ekotizimlarida biologik xilma-xillikni saqlaş (Kattaqum massivi misolida)",
+    "url": "https://universalpublishings.uz/id/eprint/20714/contents"
+   },
+   {
+    "title": "Surxondaryo botiği landşaftlarining öziga xos xususiyatlari — CyberLeninka",
+    "url": "https://cyberleninka.ru/article/n/surxondaryo-botig-i-landshaftlarining-o-ziga-xos-xususiyatlari-va-o-rganilish-tarixi"
+   }
+  ]
+ },
+ {
+  "slug": "eski-termiz",
+  "name_uz": "Eski Termiz xarobalari",
+  "name_ru": "Старый Термез (городище)",
+  "district_id": "termiz-tumani",
+  "era": "Ellinistik – Kuşon – örta asrlar",
+  "centuries": "miloddan avvalgi IV–III asrlarda vujudga kelgan; 1220-yilda moğullar vayron qilgan, XVI–XVII asrlarda qisman qayta jonlangan",
+  "type": "Qadimgi şahar xarobalari (arxeologik yodgorlik)",
+  "description_uz": "Hozirgi Termizdan taxminan 5 km şimoli-ğarbda, Amudaryo böyida joylaşgan, umumiy maydoni taxminan 500 gektar bölgan qadimgi şahar xarobalari bölib, ark (qal'a), ikki şahriston va raboddan iborat. Kuşon davrida Şimoliy Baqtriyaning yirik ma'muriy va mafkuraviy markazi bölgan şahar 1220-yilda moğullar tomonidan vayron qilingan va keyinçalik faqat qisman qayta jonlangan.",
+  "tradition_uz": "UNESCO hujjatida şaharning ellinistik davrda Demetriya, Kuşon davrida Tarmit deb atalgani aytiladi; bu identifikatsiyalar ilmiy taxmin sifatida qaralişi kerak, aniq isbotlangan nom emas.",
+  "lat": 37.263889,
+  "lon": 67.193056,
+  "photo": null,
+  "uncertainty_notes": "Coordinates are the UNESCO Tentative List centre point for the 500 ha property, not a single building. The site overlaps in space with already-listed Fayoztepa, Qoratepa, Sulton Saodat and Hakim at-Termiziy; it is included as the city ruins themselves, distinct from those components.",
+  "sources": [
+   {
+    "title": "UNESCO Tentative List — Ancient Termiz (5298)",
+    "url": "https://whc.unesco.org/en/tentativelists/5298"
+   },
+   {
+    "title": "UNESCO — Silk Roads Sites in Uzbekistan (Ancient Termiz component)",
+    "url": "https://whc.unesco.org/en/tentativelists/5500"
+   }
+  ]
+ },
+ {
+  "slug": "ayritom",
+  "name_uz": "Ayritom",
+  "name_ru": "Айртам (Айритам)",
+  "district_id": "termiz-tumani",
+  "era": "Yunon-Baqtriya – Kuşon, buddaviy",
+  "centuries": "miloddan avvalgi II asr oxiri – milodiy III–IV asrlar (III asr oxirida tanazzul)",
+  "type": "Qadimgi şahar xarobalari, keçuv va buddaviy majmua (arxeologik yodgorlik)",
+  "description_uz": "Termizdan 18 km şarqda, Amudaryoning tik böyida, qadimgi keçuv yonida joylaşgan, maydoni taxminan 90 gektar bölgan köhna şahar xarobalari. Yunon-Baqtriya davri istehkomi ustida Kuşon davrida buddaviy ibodatxona majmuasi qurilgan bölib, 1932–1933-yillarda topilgan sozandalar tasvirli maşhur Ayritom frizi hozir Sankt-Peterburgdagi Davlat Ermitajida saqlanadi.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "District and border-zone address from the national heritage register entry (uz.wikipedia summary); period there is given as I-IV centuries, while Russian/academic sources give late II c. BC to III-IV c. AD - the wider range is used. Coordinates withheld: ru.wikipedia infobox coordinates (67°06'E) contradict the 18 km east of Termez location in every textual source.",
+  "sources": [
+   {
+    "title": "Ayritom — Özbekiston milliy ensiklopediyasi (uz.wikipedia)",
+    "url": "https://uz.wikipedia.org/wiki/Ayritom"
+   },
+   {
+    "title": "Ayritom (Termiz tumani) — madaniy meros röyxati (uz.wikipedia)",
+    "url": "https://uz.wikipedia.org/wiki/Ayritom_(Surxondaryo_viloyati,_Termiz_tumani)"
+   },
+   {
+    "title": "Айртам — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B9%D1%80%D1%82%D0%B0%D0%BC"
+   },
+   {
+    "title": "Ayritom settlement — Uzbekistan Travel",
+    "url": "https://uzbekistan.travel/en/o/ayritam-settlement/"
+   }
+  ]
+ },
+ {
+  "slug": "jarqoton",
+  "name_uz": "Jarqöton",
+  "name_ru": "Джаркутан",
+  "district_id": "sherobod",
+  "era": "Bronza davri (Sopolli madaniyati, Oks sivilizatsiyasi)",
+  "centuries": "miloddan avvalgi II mingyillik (asosiy bosqiçlar taxminan XVIII–X asrlar; aniq xronologiya bahsli)",
+  "type": "Protoşahar manzilgohi va nekropol (arxeologik yodgorlik)",
+  "description_uz": "Şeroboddan janubi-ğarbda, Böstansoy eski özanida joylaşgan, maydoni 100 gektardan oşadigan bronza davri protoşahari bölib, ark, saroy va ibodatxona majmuasi, kulollar mahallasi hamda katta nekropoldan iborat. 1973-yilda Pidayev va Pilipko tomonidan topilgan yodgorlikda 2000 dan ortiq bronza davri qabrlari örganilgan va u Sopolli madaniyatining eng yirik markazlaridan biri hisoblanadi.",
+  "tradition_uz": "Ba'zi tadqiqotçilar Jarqötonni zarduştiylikning ilk şakllari bilan boğlaydi; bu ilmiy gipoteza bölib, isbotlangan fakt sifatida berilmasligi kerak.",
+  "lat": 37.62889,
+  "lon": 66.95917,
+  "photo": null,
+  "uncertainty_notes": "Area figures differ by definition (ca. 50 ha city+necropolis core vs 100+ ha whole complex); distance from Sherobod given as 5 km (en.wikipedia) and 15 km (ru.wikipedia). Phase dating of Sapalli culture stages is not settled.",
+  "sources": [
+   {
+    "title": "Djarkutan — Wikipedia (EN)",
+    "url": "https://en.wikipedia.org/wiki/Djarkutan"
+   },
+   {
+    "title": "Джаркутан — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%B0%D1%80%D0%BA%D1%83%D1%82%D0%B0%D0%BD"
+   }
+  ]
+ },
+ {
+  "slug": "qiziltepa-shorchi",
+  "name_uz": "Qiziltepa",
+  "name_ru": "Кызылтепа",
+  "district_id": "shorchi",
+  "era": "Ilk temir davri – Ahamoniylar davri (Qadimgi Baqtriya)",
+  "centuries": "miloddan avvalgi IX–IV asrlar deb beriladi; yangi qazișmalar asosan VI–IV asrlarni körsatadi (sanasi bahsli)",
+  "type": "Istehkomli şahar xarobalari (arxeologik yodgorlik)",
+  "description_uz": "Şörçi tumanida, Qizilsuv daryosining öng böyida joylaşgan, rejasi törtburçak (420×360 m) va maydoni taxminan 16 gektar bölgan qadimgi şahar xarobalari. Qalin paxsa va xom ğişt devorlar, minoralar, öq otiş şinaklari va xandak bilan öralgan şahar Mirşodi vohasining markazi bölgan deb hisoblanadi.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Not to be confused with the IX-XII c. Qiziltepa in Oltinsoy district. Older encyclopedia dating IX-IV c. BC and destruction under Alexander vs recent excavation focus on VI-IV c. BC (Achaemenid, fire temple) - chronology explicitly debated in literature.",
+  "sources": [
+   {
+    "title": "Qiziltepa (şahar xarobasi) — Özbekiston milliy ensiklopediyasi (uz.wikipedia)",
+    "url": "https://uz.wikipedia.org/wiki/Qiziltepa_(shahar_xarobasi)"
+   },
+   {
+    "title": "KYZYLTEPA — Encyclopaedia Iranica",
+    "url": "https://www.iranicaonline.org/articles/kyzyltepa/"
+   }
+  ]
+ },
+ {
+  "slug": "hayitobodtepa",
+  "name_uz": "Hayitobodtepa",
+  "name_ru": "Хайтабадтепа",
+  "district_id": "jarqorgon",
+  "era": "Ahamoniylar davridan örta asrlargaça",
+  "centuries": "Ahamoniylar davridan (miloddan avvalgi VI–IV asrlar) yuqori örta asrlargaça yaşalgan; milliy röyxatda X–XIII asrlar deb körsatilgan",
+  "type": "Devor bilan öralgan manzilgoh / şahar xarobalari (arxeologik yodgorlik)",
+  "description_uz": "Jarqörğondan taxminan 7 km şimolda joylaşgan, Surxondaryoning örta oqimidagi devor bilan öralgan qadimgi manzilgoh bölib, ilk temir davrida Surxon vohasining siyosiy markazlaridan biri bölgan deb hisoblanadi. Çex-özbek arxeologik missiyasi 2021-yildan uning atrofidagi qişloq xöjaligi hududini tizimli örganmoqda va topilmalar Ahamoniylar davridan örta asrlargaça davom etgan hayotni körsatadi.",
+  "tradition_uz": "Mahalliy rivoyatlarda devor içidagi 12 ta qörğon «Oqqörğonlar» deb atalgani va joy Hayitbek ismli kişiga qaragan deb aytiladi; bu xalq rivoyati, tarixiy sana emas.",
+  "lat": 37.56408,
+  "lon": 67.44752,
+  "photo": null,
+  "uncertainty_notes": "National register period (X-XIII c.) reflects the upper layers only; academic survey reports occupation from Achaemenid period to High Middle Ages. Coordinates converted from Havlik et al. 2022 (37°33'50.69\"N, 67°26'51.06\"E).",
+  "sources": [
+   {
+    "title": "Havlik et al. — Survey in the environs of Khaytabad Tepa, Studia Hercynia 2022",
+    "url": "https://ms.scieee.com/paper/239807768/text"
+   },
+   {
+    "title": "Xayitobod tepa — madaniy meros röyxati (uz.wikipedia)",
+    "url": "https://uz.wikipedia.org/wiki/Xayitobod_tepa"
+   }
+  ]
+ },
+ {
+  "slug": "hayrabodtepa",
+  "name_uz": "Hayrabodtepa",
+  "name_ru": "Хайрабад-тепе",
+  "district_id": "angor",
+  "era": "Antik davr – ilk örta asrlar (Çağoniyon)",
+  "centuries": "miloddan avvalgi III–I asrlardan milodiy V–VII asrlargaça qatlamlar; asosiy qal'a V asr deb beriladi",
+  "type": "Şahar-qal'a xarobalari (arxeologik yodgorlik)",
+  "description_uz": "Angor tumanida, Termizning şimolida joylaşgan, maydoni taxminan 1,5 gektar va rejasi 150×100 m bölgan qadimgi Çağoniyon şahar-qal'asi xarobalari. Qazișmalarda miloddan avvalgi III–I asrlardan milodiy V–VII asrlargaça bölgan inşootlar, jumladan Rim imperatori Neron tangasi topilgan.",
+  "tradition_uz": null,
+  "lat": 37.27667,
+  "lon": 67.28556,
+  "photo": null,
+  "uncertainty_notes": "Dating of the standing castle phase (V c.) vs the full stratigraphic range (III c. BC - VII c. AD) differs between ru.wikipedia/Khmelnitsky and the Uzbek article; both are stated.",
+  "sources": [
+   {
+    "title": "Hayrabodtepa — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Hayrabodtepa"
+   },
+   {
+    "title": "Хайрабад-тепе — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%B9%D1%80%D0%B0%D0%B1%D0%B0%D0%B4-%D1%82%D0%B5%D0%BF%D0%B5"
+   },
+   {
+    "title": "Geophysical surveying at Khayrabadtepa settlement (Acta IMEKO 2024)",
+    "url": "https://acta.imeko.org/index.php/acta-imeko/article/view/1776"
+   }
+  ]
+ },
+ {
+  "slug": "kuchuktepa",
+  "name_uz": "Kuçuktepa",
+  "name_ru": "Кучуктепа",
+  "district_id": "muzrabot",
+  "era": "Sönggi bronza – ilk temir davri (Kuçuk madaniyati)",
+  "centuries": "miloddan avvalgi X–V asrlar (milliy röyxat); radiokarbon asosida qayta körilgan xronologiyada Kuçuk I–II taxminan 1400–1000, Kuçuk III 1000–800 yillar",
+  "type": "Istehkomli qişloq manzilgohi (arxeologik yodgorlik)",
+  "description_uz": "Muzrabot tumanida, Köhitang toği janubiy yonbağrida, Ulanbuloqsoy böyida joylaşgan, aylana şakldagi va balandligi taxminan 8 m bölgan sönggi bronza hamda ilk temir davri qörğon xarobalari. 1962-yilda Albaum tomonidan aniqlangan yodgorlik Kuçuk madaniyatining tayanç manzilgohi bölib, uning qatlamlari Surxon-Şerobod vodiysi ilk temir davri xronologiyasini belgilaşda asosiy örin tutadi.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Chronology actively revised: traditional X-V c. BC vs new radiocarbon-based Kuchuk I-III ranges. Coordinates withheld (only coarse 37.5/66.8 in sampled-site tables).",
+  "sources": [
+   {
+    "title": "Kuçuktepa — Özbekiston milliy ensiklopediyasi (uz.wikipedia)",
+    "url": "https://uz.wikipedia.org/wiki/Kuchuktepa"
+   },
+   {
+    "title": "Kuchuktepa (Muzrabod tumani) — madaniy meros röyxati (uz.wikipedia)",
+    "url": "https://uz.wikipedia.org/wiki/Kuchuktepa_(Surxondaryo_viloyati,_Muzrabod_tumani)"
+   },
+   {
+    "title": "Chronological Study of Early Iron Age Cultures in the Surkhan-Sherabad Valley (Silk Roads Archaeology and Heritage)",
+    "url": "https://silkroadsarchaeoheritage.org/articles/10.5334/srah.22"
+   }
+  ]
+ },
+ {
+  "slug": "jondavlattepa",
+  "name_uz": "Jondavlattepa",
+  "name_ru": "Джандавлаттепа",
+  "district_id": "sherobod",
+  "era": "Ilk temir davri – Kuşon – ilk örta asrlar",
+  "centuries": "miloddan avvalgi I mingyillik örtalaridan milodiy I mingyillik örtalarigaça (milliy röyxatda mil. avv. VII–V asrlar deb körsatilgan)",
+  "type": "Istehkomli şahar xarobalari (arxeologik yodgorlik)",
+  "description_uz": "Şerobodning şimoli-şarqida joylaşgan, maydoni taxminan 8 gektar bölgan köp burçakli şahar xarobalari bölib, ikki darvozasi minoralar bilan mustahkamlangan va şimoli-ğarbiy burçagida baland ark bölgan. Şerobod vohasining eng yirik istehkomli manzilgohi hisoblanadi, Kuşon davrida gullab-yaşnagan va 2002–2006-yillarda çex-özbek ekspeditsiyasi tomonidan qazilgan.",
+  "tradition_uz": null,
+  "lat": 37.619396,
+  "lon": 67.088516,
+  "photo": null,
+  "uncertainty_notes": "Area given as 7.5-8 ha in Uzbek/Czech sources and 12.3 ha in Vici; identification with ancient Branchides is a hypothesis and is not stated as fact. Coordinates from Vici (sourced to Stanco 2020).",
+  "sources": [
+   {
+    "title": "Jondavlattepa — Özbekiston milliy ensiklopediyasi (uz.wikipedia)",
+    "url": "https://uz.wikipedia.org/wiki/Jondavlattepa"
+   },
+   {
+    "title": "Jondavlat tepa — madaniy meros röyxati (uz.wikipedia)",
+    "url": "https://uz.wikipedia.org/wiki/Jondavlat_tepa"
+   },
+   {
+    "title": "Jandavlattepa — Vici.org (koordinatalar)",
+    "url": "https://vici.org/vici/31795/?lang=de"
+   }
+  ]
+ },
+ {
+  "slug": "budrach",
+  "name_uz": "Budraçtepa (Çağoniyon)",
+  "name_ru": "Будрач (городище)",
+  "district_id": "denov",
+  "era": "Antik davr – örta asrlar (Çağoniyon poytaxti)",
+  "centuries": "miloddan avvalgi ilk asrlardan XVI asr başigaça deb beriladi; gullagan davri ilk örta asrlar va Somoniylar davri",
+  "type": "Şahar xarobalari (arxeologik yodgorlik)",
+  "description_uz": "Denovdan 6 km janubi-şarqda, Qizilsuvning Surxondaryoga quyiliş joyida joylaşgan şahar xarobalari bölib, örta asr Çağoniyon (Sağoniyon) poytaxti bilan aynanlaştiriladi. Ark va taxminan 50 gektarlik şahriston devor hamda xandak bilan öralgan bölib, Dunyotepa qismida X–XI asrlarga oid xonalar qazilgan.",
+  "tradition_uz": "«Budraç» nomi ba'zan buddaviylik bilan boğlab izohlanadi; ilmiy adabiyotda u kişi ismi (yaboqu qabilasi başliği) sifatida ham keltiriladi, şuning uçun etimologiya aniq emas.",
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Identification with medieval Chaghaniyan is the Pugachenkova/Rtveladze consensus ('in all probability'), not epigraphically proven. Ark/shahristan hill names (Amozortepa/Dunyotepa) are swapped between some sources.",
+  "sources": [
+   {
+    "title": "Ilyasov — Central Asian Ceramics / Budrach site (San'at)",
+    "url": "https://sanat.orexca.com/2008/2008-3/jangar_ilyasov-2/"
+   },
+   {
+    "title": "Среднеазиатская керамика — городище Будрач (San'at, RU)",
+    "url": "https://sanat.orexca.com/2008-rus/2008-3-2/jangar_ilyasov/"
+   },
+   {
+    "title": "The Budrach hoard (World Society for the Study of Cultural Heritage of Uzbekistan)",
+    "url": "https://woscu.org/news/detail/news/1450"
+   }
+  ]
+ },
+ {
+  "slug": "bandixontepa-2",
+  "name_uz": "Bandixontepa II",
+  "name_ru": "Бандихантепа II (Бандихан II)",
+  "district_id": "bandixon",
+  "era": "Ilk temir davri (Yaz madaniyati)",
+  "centuries": "miloddan avvalgi X–VIII asrlar (2023-yildan keyingi qazișmalar xulosasi); eski ensiklopediyada topilmalar mil. avv. 650–450 yillarga mansub deb berilgan",
+  "type": "Istehkomli şahar xarobalari (arxeologik yodgorlik)",
+  "description_uz": "Bandixon vohasidagi ilk temir davri şahar xarobalari bölib, 1969-yilda aniqlangan va 2023-yildan Xitoy-özbek qöşma ekspeditsiyasi tomonidan qazilmoqda. Şarqiy mudofaa devori va bir-biriga tutaş xonalar, Yaz madaniyatiga xos sopol idişlar hamda don maydalaş toş qurollari topilgan.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Significant source conflict: Uzbek encyclopedia gives 10-12 ha and material of 650-450 BC; 2026 reporting of the joint excavation gives ca. 1 ha (10,000 m2) and X-VIII c. BC radiocarbon dating. Both are stated; verify against the expedition's academic publication before publishing a single figure. District from Bandixon village article (Bandixontepa I and II at the district centre).",
+  "sources": [
+   {
+    "title": "Bandixon (qishloq) — Özbekiston milliy ensiklopediyasi (uz.wikipedia)",
+    "url": "https://uz.wikipedia.org/wiki/Bandixon_(qishloq)"
+   },
+   {
+    "title": "Early Iron Age city found in Uzbekistan's Bandikhan Oasis — HeritageDaily",
+    "url": "https://www.heritagedaily.com/2026/03/early-iron-age-city-found-in-uzbekistans-bandikhan-oasis/157639"
+   }
+  ]
+ },
+ {
+  "slug": "uzundara",
+  "name_uz": "Uzundara qal'asi",
+  "name_ru": "Узундара (крепость)",
+  "district_id": "boysun",
+  "era": "Ellinistik davr (Salavkiylar – Yunon-Baqtriya)",
+  "centuries": "miloddan avvalgi III asr başida qurilgan, taxminan 150 yil işlatilgan va II asrda (Yevkratid davrida) vayron bölgan",
+  "type": "Toğ qal'asi xarobalari (arxeologik yodgorlik)",
+  "description_uz": "Boysun toğlarida, Susiztoğ tepasida joylaşgan, maydoni taxminan 2 gektar bölgan ellinistik davr qal'asi bölib, uzunligi bir kilometrga yaqin toş devorlari va 13 ta törtburçak minorasi bölgan. Qal'a Baqtriyaning şimoliy çegaralarini köçmançilar hujumidan himoya qiluvçi istehkomlar tizimining bir böğini bölgan va 1991-yilda Rtveladze tomonidan aniqlangan.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Near the already-listed Darband/Temir Darvoza pass but a distinct fortress; do not merge the two entries. Some tourism sources misdate it to III-IV c. BC; academic sources give early III to mid-II c. BC.",
+  "sources": [
+   {
+    "title": "Узундара (крепость) — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%B7%D1%83%D0%BD%D0%B4%D0%B0%D1%80%D0%B0_(%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D1%8C)"
+   },
+   {
+    "title": "Institute of Archaeology RAS — Uzundara fortress press release 2021",
+    "url": "https://archaeolog.ru/media/2021/Пресс-релизы/пресс-релиз%20узундара%202021.pdf"
+   },
+   {
+    "title": "Ceramic collections from the citadel of the Uzundara fortress (Journal of Archaeological Science: Reports)",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352226722000459"
+   }
+  ]
+ },
+ {
+  "slug": "molalitepa",
+  "name_uz": "Molalitepa",
+  "name_ru": "Молалитепа",
+  "district_id": "oltinsoy",
+  "era": "Sönggi bronza davri (Sopolli madaniyati, Molali bosqiçi)",
+  "centuries": "miloddan avvalgi II mingyillikning ikkinçi yarmi (taxminan XVI–XIV asrlar deb ham beriladi)",
+  "type": "Manzilgoh va nekropol (arxeologik yodgorlik)",
+  "description_uz": "Oltinsoy tumanidagi «Karsagen» mahallasida joylaşgan sönggi bronza davri manzilgohi bölib, Sopolli madaniyatining Molali bosqiçi şu yodgorlik nomi bilan atalgan. Qazișmalarda aylana şakldagi yirik inşoot, kulolçilik peçi va işlab çiqariş çiqindilari topilgan, yodgorlikning katta qismi hozirgi qişloq ostida qolgan va qisman vayron bölgan.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "District (Oltinsoy, Karsagen MFY) from national register entry; academic sources say 'Altyn district'. Coordinates withheld: published values are coarse (38.1/67.7) or garbled. Site heavily damaged/overbuilt per DAI 2012-2013 report.",
+  "sources": [
+   {
+    "title": "Molalitepa — madaniy meros röyxati (uz.wikipedia)",
+    "url": "https://uz.wikipedia.org/wiki/Molalitepa"
+   },
+   {
+    "title": "Boroffka — Molali, Surchandarja: Arbeiten 2012 und 2013 (DAI e-Forschungsberichte)",
+    "url": "https://publications.dainst.org/journals/efb/article/download/1679/4565"
+   },
+   {
+    "title": "Archaeometric investigations of the Molali pottery complex (Journal of Archaeological Science: Reports)",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352226722000435"
+   }
+  ]
+ },
+ {
+  "slug": "takiya-ota-ziyoratgohi",
+  "name_uz": "Takiya ota ziyoratgohi",
+  "name_ru": "Святыня Такия-ота",
+  "district_id": "qiziriq",
+  "era": "Örta asrlar (Saljuqiylar davri deb taxmin qilinadi)",
+  "centuries": "XII asr deb aytiladi; hozirgi bino qisman qayta qurilgan",
+  "type": "Ziyoratgoh / maqbara-xonaqoh",
+  "description_uz": "Qiziriq tumani Takiya mahallasidagi beş gumbazli maqbara bölib, ikki xona va oçiq ayvondan iborat, içida tört qabr bor. U 2003-yilda Vazirlar Mahkamasi qarori bilan Özbekiston musulmonlari idorasi tasarrufiga berilgan ziyoratgohlar röyxatiga kiritilgan.",
+  "tradition_uz": "Rivoyatga köra bu yerda söfiy avliyo Hazrati Xöja Qutbiddin dafn etilgan va xonaqoh yonidagi çillaxonada söfiylar qirq kun çilla ötirgan; dafn etilgan şaxsning nomi hujjat bilan tasdiqlanmagan.",
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "XII-century dating is 'taxminan/aytiladi' in ÖzA, not established. One secondary site claims the mausoleum was rebuilt in baked brick in 1998 — if true, present fabric is largely modern; verify before calling it a XII-century building.",
+  "sources": [
+   {
+    "title": "Vazirlar Mahkamasi 364-son qarori (2003) — Takiya ota, Qiziriq",
+    "url": "https://lex.uz/docs/-866710"
+   },
+   {
+    "title": "ÖzA — Surxondaryo viloyati xabarlari: Takiya ota maqbarasi",
+    "url": "https://uza.uz/oz/posts/surxondaryo-viloyati-xabarlari-qisqa-satrlarda_490975"
+   },
+   {
+    "title": "Qiziriq tumani ziyoratgohi nomini tasdiqlaş (regulation.gov.uz)",
+    "url": "https://regulation.gov.uz/ru/d/61324"
+   }
+  ]
+ },
+ {
+  "slug": "sayyid-jamoliddin-kamoliddin-majmuasi",
+  "name_uz": "Sayyid Jamoliddin va Sayyid Kamoliddin at-Termiziy majmuasi",
+  "name_ru": "Комплекс Саййида Джамолиддина и Саййида Камолиддина ат-Термизи",
+  "district_id": "qumqorgon",
+  "era": "Buxoro amirligi davri",
+  "centuries": "XIX asr",
+  "type": "Maqbara majmuasi / ziyoratgoh",
+  "description_uz": "Qumqörğon tumanidagi üç gumbazli pişgan ğışt maqbara majmuasi bölib, davlat muhofazasidagi XIX asr me'moriy yodgorligi sifatida belgilangan. U 2021-yilgi ziyorat turizmi qarorida tumanning Kakaydi qişloğida joylaşgan obyekt sifatida röyxatga olingan.",
+  "tradition_uz": "Mahalliy ma'lumotga köra majmuada din olimi va kulolçilik maktabi asosçisi Sayyid Kamoliddin hamda diniy ilmlar, astronomiya va tabiiy fanlar bilimdoni Sayyid Jamoliddin dafn etilgan; bu tarjimai hol tafsilotlari mustaqil manba bilan tasdiqlanmadi.",
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Location discrepancy: 2021 decree says Kakaydi village, district hokimlik post says Xöjaqişloq mahalla — possibly same area under different names; check before mapping. Do not confuse with Seyit Jemaleddin mosque in Anau, Turkmenistan.",
+  "sources": [
+   {
+    "title": "Vazirlar Mahkamasi 100-son qarori (2021) — Sayyid Jamoliddin/Kamoliddin majmuasi, XIX asr, Kakaydi",
+    "url": "https://buxgalter.uz/oz/doc?id=652430_o%E2%80%98zbekiston_respublikasi_vazirlar_mahkamasining_24_02_2021_y_100-son_ichki_va_zierat_turizmini_rivojlantirish_bo%E2%80%98yicha_qo%E2%80%98shimcha_chora-tadbirlar_to%E2%80%98g%E2%80%98risidagi_qarori"
+   },
+   {
+    "title": "Qumqörğon tumani hokimligi — majmua haqida (Xöjaqişloq)",
+    "url": "https://www.instagram.com/p/DbLR5lkDL_Z/"
+   }
+  ]
+ },
+ {
+  "slug": "said-otaliq-madrasasi",
+  "name_uz": "Said otaliq madrasasi",
+  "name_ru": "Медресе Саид аталык",
+  "district_id": "denov",
+  "era": "Şayboniylar yoki Mangitlar davri (bahsli)",
+  "centuries": "XVI asr deb taxmin qilingan; XIX asr boshida qurilgan degan manba ham bor",
+  "type": "Madrasa",
+  "description_uz": "Denov şahri markazida, Mustaqillik köçasida joylaşgan ikki qavatli madrasa bölib, Surxondaryodagi Buxoro uslubidagi yirik madrasa sifatida ajralib turadi. Bino 2019-yilda respublika ahamiyatidagi madaniy meros röyxatiga kiritilgan, ammo 2018–2020-yillardagi xabarlarda uning ayançli ahvolda ekani aytilgan.",
+  "tradition_uz": null,
+  "lat": 38.276342,
+  "lon": 67.891122,
+  "photo": {
+   "author": "Betta27",
+   "commons_title": "File:Denov_madrasa_Sayid_Atalik.JPG",
+   "license": "Public domain",
+   "license_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/Category:Said_Otaliq_Madrasa",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Denov_madrasa_Sayid_Atalik.JPG?width=800"
+  },
+  "uncertainty_notes": "DATING TRAP: official heritage list/Wikidata say XVI century; 'Fathnomai sultoniy' tradition says built early XIX century by Sayyid otaliq, father-in-law of Amir Haydar, architect Ahmad Mamat Buxoriy. Present both, do not pick one. Recent (2024+) restoration/museum-reserve plans ('Çag'oniyon' tarixi muzey-qöriqxonasi) may have changed its condition — recheck before publishing condition.",
+  "sources": [
+   {
+    "title": "Said otaliq madrasasi — Wikipedia (UZ)",
+    "url": "https://uz.wikipedia.org/wiki/Said_otaliq_madrasasi"
+   },
+   {
+    "title": "Медресе Саид аталык — Wikipedia (RU)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B4%D1%80%D0%B5%D1%81%D0%B5_%D0%A1%D0%B0%D0%B8%D0%B4_%D0%B0%D1%82%D0%B0%D0%BB%D1%8B%D0%BA"
+   },
+   {
+    "title": "Category:Said Otaliq Madrasa — Wikimedia Commons (coordinates)",
+    "url": "https://commons.wikimedia.org/wiki/Category:Said_Otaliq_Madrasa"
+   }
+  ]
+ },
+ {
+  "slug": "xoja-alouddin-attor-valiy-ziyoratgohi",
+  "name_uz": "Xöja Alouddin Attor Valiy ziyoratgohi",
+  "name_ru": "Святыня Ходжи Алауддина Аттара Вали",
+  "district_id": "denov",
+  "era": "Temuriylar davri başlanğiçi; hozirgi maqbara zamonaviy",
+  "centuries": "XIV asr oxiri (vafot 1399/1400); maqbara 2019–2020-yillarda qayta qurilgan",
+  "type": "Ziyoratgoh / maqbara",
+  "description_uz": "Denov tumani Namozgoh mahallasidagi Sarmozorota qabristonida joylaşgan ziyoratgoh bölib, naqşbandiya şayxi Xöja Alouddin Attorning dafn joyi hisoblanadi. Eski maqbara örnida 2019–2020-yillarda yangi maqbara qurilgan va obyekt 2019-yilda milliy meros röyxatiga kiritilgan.",
+  "tradition_uz": "Manbalarda Alouddin Attor Bahouddin Naqşbandning muridi, kuyovi va ikki halifasidan biri sifatida tilga olinadi; maskan xalq orasida Şayx Attor Valiy yoki Ostona buva deb ham ataladi.",
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Death date given as 18 March 1400 in some sources, Rajab 802/1399 in ÖzA — write 1399/1400. Heritage list dates the object to XIV century, but standing mausoleum is 2019–2020; do not describe current building as medieval. Distinct from Said otaliq madrasa, though linked by Attor's descendants.",
+  "sources": [
+   {
+    "title": "ÖzA — Khodja Alouddin Attor worship place in Surkhandarya",
+    "url": "https://uza.uz/en/posts/khodja-alouddin-attor-worship-place-in-surkhandarya_475853"
+   },
+   {
+    "title": "Xöja Alouddin Attor Valiy ziyoratgohi — Wikipedia (UZ)",
+    "url": "https://uz.wikipedia.org/wiki/Xo%CA%BBja_Alouddin_Attor_Valiy_ziyoratgohi"
+   },
+   {
+    "title": "Said otaliq madrasasi — Wikipedia (UZ) (Attor hayoti)",
+    "url": "https://uz.wikipedia.org/wiki/Said_otaliq_madrasasi"
+   }
+  ]
+ },
+ {
+  "slug": "sofi-olloyor-majmuasi",
+  "name_uz": "Söfi Olloyor majmuasi",
+  "name_ru": "Комплекс Суфи Аллаярa",
+  "district_id": "oltinsoy",
+  "era": "Aştarxoniylar davri",
+  "centuries": "XVII–XVIII asrlar; masjid 1713-yil deb belgilangan",
+  "type": "Masjid-maqbara majmuasi / ziyoratgoh",
+  "description_uz": "Oltinsoy tumani Katta Vaxşivor qişloğida, Vaxşivor soyi böyida joylaşgan majmua masjid va maqbarani birlaştiradi. Şoir va tariqat arbobi Söfi Olloyor umrining songgi yillarini şu qişloqda ötkazib, şu yerda vafot etgan va dafn qilingan.",
+  "tradition_uz": "Mahalliy rivoyatlarda Olloyorning qişloqqa suv keltirib obodonlaştiŗgani va ilonlar podşohiga xat yozgani hikoya qilinadi; bular an'ana sifatida beriladi.",
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "DISTRICT TRAP: older sources say Denov (village was in Denov district, now Oltinsoy; TRIDM itself is inconsistent), and one necronym list puts a 'Söfi Allayor' in Qumqörğon — that is a different/local name, not this complex. Mosque date: Rempel read 1713 on a column; a chronogram reading gives 958/1551–52, before Olloyor — name may be later. Life dates also vary (1644–1721 vs 1724).",
+  "sources": [
+   {
+    "title": "TRIDM — Sufi Allayar Complex, Katta Vakhshivor, Oltinsoy",
+    "url": "https://tridm.uz/en/guides/unified-texts/?r=surxondaryo&o=16"
+   },
+   {
+    "title": "Söfi Olloyor masjidi — Wikipedia (UZ)",
+    "url": "https://uz.wikipedia.org/wiki/So%CA%BBfi_Olloyor_Masjidi"
+   },
+   {
+    "title": "Суфи Аллаяр — Wikipedia (RU)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D1%84%D0%B8_%D0%90%D0%BB%D0%BB%D0%B0%D1%8F%D1%80"
+   }
+  ]
+ },
+ {
+  "slug": "otoulla-said-vaqqos-maqbarasi",
+  "name_uz": "Otoulla Said Vaqqos maqbarasi",
+  "name_ru": "Мавзолей Отоулла Саид Ваккос",
+  "district_id": "sherobod",
+  "era": "Örta asrlar",
+  "centuries": "XI asr",
+  "type": "Maqbara",
+  "description_uz": "Şerobod tumanidagi bir xonali, kulohiy gumbazli va bezaksiz maqbara bölib, xom ğıştdan qurilgan. Uning umumiy tarhi 6,80x6,40 metr, içki xonasi 5,25x4,75 metr deb qayd etilgan.",
+  "tradition_uz": "Maqbara laşkarboşi Otoulla eşon Mir Haydar nomi bilan boğlangan; bu nisbatning hujjatli asosi aniqlaştiŗilmadi.",
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Name spelling varies (Atoulla/Otoulla, Sayid/Said Vaqqos). Do not confuse with Said ibn Abu Vaqqos complex in Jizzax region or Atoullo Xöja mausoleum in Buxoro. Village-level location (Seplon in one photo archive) not confirmed in encyclopedia entry.",
+  "sources": [
+   {
+    "title": "Otoulla said vaqqos maqbarasi — Wikipedia (UZ), Özbekiston milliy ensiklopediyasi asosida",
+    "url": "https://uz.wikipedia.org/wiki/Otoulla_said_vaqqos_maqbarasi"
+   },
+   {
+    "title": "Örta asrlarda Surxondaryo vohasida maqbaralar (Tadqiqotlar, 2024)",
+    "url": "https://tadqiqotlar.uz/new/article/download/3846/3660/7304"
+   }
+  ]
+ },
+ {
+  "slug": "zulkifl-maqbarasi",
+  "name_uz": "Zulkifl maqbarasi",
+  "name_ru": "Мавзолей Зу-ль-кифль",
+  "district_id": "termiz-tumani",
+  "era": "Ğaznaviylar davri",
+  "centuries": "XI–XII asrlar",
+  "type": "Maqbara-masjid majmuasi / ziyoratgoh (yopiq hudud)",
+  "description_uz": "Amudaryodagi Payğambar orolining janubiy qismida joylaşgan majmua gumbazli masjid, görxona va ikki qöşimça xonadan iborat. Orol Surxon davlat qöriqxonasi va davlat çegarasi hududida bölğani uçun oddiy ziyorat uçun oçiq emas.",
+  "tradition_uz": "Rivoyatga köra bu yerda payğambar Zulkifl dafn etilgan va tobuti Amudaryoga qöyib yuborilib, töxtagan joyida kömilgani aytiladi; bu dafn tarixiy fakt sifatida tasdiqlanmagan.",
+  "lat": 37.294147,
+  "lon": 67.155626,
+  "photo": null,
+  "uncertainty_notes": "Tourism pages state the prophet's burial and even his lifespan as fact, with contradictory centuries (VI–VII BC vs AD) — reject that framing. Historical sources also mention Ishoq ibn Kunaja (d. 992/993) buried here. Restored 2018; access closed — must not be presented as visitable. Commons photos by Jonibek Qo'zimurodov exist; licence/filename not verified here, photo=null.",
+  "sources": [
+   {
+    "title": "Zulkifl maqbarasi — Wikipedia (UZ)",
+    "url": "https://uz.wikipedia.org/wiki/Zulkifl_maqbarasi"
+   },
+   {
+    "title": "Мавзолей Зу-ль-кифль — Wikipedia (RU) (Termiz tumani, koordinatalar)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B2%D0%B7%D0%BE%D0%BB%D0%B5%D0%B9_%D0%97%D1%83-%D0%BB%D1%8C-%D0%BA%D0%B8%D1%84%D0%BB%D1%8C"
+   },
+   {
+    "title": "ÖzA — The Island of the Prophet",
+    "url": "https://uza.uz/en/posts/the-island-of-the-prophet-charming-place-you-have-not-seen-05-02-2020"
+   }
+  ]
+ },
+ {
+  "slug": "dostlik-koprigi-hayraton",
+  "name_uz": "Döstlik köprigi (Termiz–Hayraton)",
+  "name_ru": "Мост Дружбы (Термез–Хайратон)",
+  "district_id": "termiz-tumani",
+  "era": "Sovet davri / zamonaviy",
+  "centuries": "XX asr (1982-yilda oçilgan)",
+  "type": "Avtomobil-temir yöl köprigi (zamonaviy landmark)",
+  "description_uz": "Amudaryo ustidan Özbekistonni Afğonistonning Hayraton şaharchasi bilan boğlaydigan pölat fermali köprik bölib, uzunligi taxminan 816 metr va bir polosada ham avtomobil, ham temir yöl harakatini ötkazadi. U 1982-yil 12-mayda oçilgan, 1997-yilda yopilib, 2001-yil dekabrda qayta oçilgan.",
+  "tradition_uz": null,
+  "lat": 37.229139,
+  "lon": 67.427667,
+  "photo": {
+   "author": "Bradley Lail via ISAF Headquarters Public Affairs Office",
+   "commons_title": "File:The friendship bridge connects Mangusar, Uzbekistan and Hariatan, Afghanistan.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source_url": "https://en.wikivoyage.org/wiki/File:The_friendship_bridge_connects_Mangusar,_Uzbekistan_and_Hariatan,_Afghanistan.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20friendship%20bridge%20connects%20Mangusar%2C%20Uzbekistan%20and%20Hariatan%2C%20Afghanistan.jpg?width=800"
+  },
+  "uncertainty_notes": "DISTRICT: sources say 'Termez', bridge is ~12 km east of the city; assigned termiz-tumani — confirm against district boundary before mapping, otherwise use termiz-shahri. Built as Soviet military supply route during the Afghan war; 'Friendship' is the official Soviet-era name. Border crossing, not a tourist walk-on site.",
+  "sources": [
+   {
+    "title": "Afghanistan–Uzbekistan Friendship Bridge — Wikipedia (EN)",
+    "url": "https://en.wikipedia.org/wiki/Afghanistan%E2%80%93Uzbekistan_Friendship_Bridge"
+   },
+   {
+    "title": "Railways of Afghanistan — Hairatan and the Friendship Bridge",
+    "url": "https://www.andrewgrantham.co.uk/afghanistan/railways/hairatan-and-the-friendship-bridge/"
+   }
+  ]
+ },
+ {
+  "slug": "alpomish-haykali-termiz",
+  "name_uz": "Alpomiş haykali",
+  "name_ru": "Памятник Алпамышу",
+  "district_id": "termiz-shahri",
+  "era": "Mustaqillik davri",
+  "centuries": "XX asr oxiri (1999-yilda oçilgan)",
+  "type": "Monumental haykal (zamonaviy landmark)",
+  "description_uz": "Termiz şahri markazidagi boğda joylaşgan monumental haykal bölib, 'Alpomiş' dostonining ming yilligi tantanalarida 1999-yil 6-noyabrda oçilgan. Haykal atrofidagi majmua keyingi yillarda San'at saroyi va Xotira maydoni bilan birga qayta obodonlaştirilgan.",
+  "tradition_uz": "Alpomiş doston qahramoni bölib, tarixiy şaxs emas; haykal doston an'anasiga qöyilgan ramziy yodgorlikdir.",
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "DATE TRAP: heritage-list entry gives object period as 2019 — that is the listing year (4 Oct 2019), not construction; statue opened 1999. Whether current statue is the 1999 original or a replacement from the 2015–2017 complex rebuild was not established.",
+  "sources": [
+   {
+    "title": "ÖzA — Ölib, qayta tirilgan doston (1999-yil oçiliş)",
+    "url": "https://uza.uz/oz/posts/o-lib-qayta-tirilgan-doston-06-11-2019"
+   },
+   {
+    "title": "Alpomiş haykali (Termiz) — Wikipedia (UZ) (2019 meros röyxati)",
+    "url": "https://uz.wikipedia.org/wiki/Alpomiş_haykali_(Surxondaryo_viloyati,_Termiz_shahar)"
+   },
+   {
+    "title": "Vazirlar Mahkamasi 204-son qarori (2018) — San'at saroyi majmuasi",
+    "url": "https://lex.uz/docs/-3591583"
+   }
+  ]
+ },
+ {
+  "slug": "termiz-hayvonot-bogi",
+  "name_uz": "Termiz hayvonot boği",
+  "name_ru": "Термезский зоопарк",
+  "district_id": "termiz-shahri",
+  "era": "Sovet davrida asos solingan, zamonaviy muassasa",
+  "centuries": "XX asr (1938-yilda oçilgan)",
+  "type": "Hayvonot boği (zamonaviy landmark)",
+  "description_uz": "Termiz şahridagi ilmiy-ma'rifiy muassasa bölib, Özbekistondagi ikkinçi hayvonot boği hisoblanadi va 1938-yil 1-sentabrda oçilgan. U uruş yillarida yopilib, 1947-yilda qayta iş boşlagan, 2001-yilda xalqaro talablar asosida qayta qurilgan.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Animal/species counts in sources are dated (2003 encyclopedia vs undated registry claims) — do not publish current counts without a fresh official figure. Area figures also vary (35 ha at founding, 22/32 ha later).",
+  "sources": [
+   {
+    "title": "Termiz hayvonot boği — Wikipedia (UZ), milliy ensiklopediya asosida",
+    "url": "https://uz.wikipedia.org/wiki/Termiz_hayvonot_bog%CA%BBi"
+   },
+   {
+    "title": "ÖzA — Kun tarixi: 1-sentabr (1938-yil, ikkinçi hayvonot boği)",
+    "url": "https://uza.uz/oz/posts/kun-tarixi-1-sentyabr-sanasi-bilan-bogliq-ayrim-voqealar-bayoni_298362"
+   }
+  ]
  }
 ]
