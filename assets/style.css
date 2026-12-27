@@ -100,9 +100,9 @@ img.photo{object-fit:cover;filter:grayscale(100%)}
 .fact{background:var(--surface,#f6f2ea);border-left:3px solid #111;padding:10px 14px;border-radius:6px}
 :root{--bg:#FAF9F6;--ink:#202522;--accent:#164E43;--accent2:#B08D57;--rule:#DCDDD8}
 .bw-label{font-size:13px;font-weight:600;fill:#111;text-anchor:middle;paint-order:stroke;stroke:#fff;stroke-width:3px}
-.bw-label.light{fill:#111;stroke:#fff}
+.bw-label.light{fill:#fff;stroke:#164E43}
 .bw-count{font-size:12px;fill:#555;text-anchor:middle;paint-order:stroke;stroke:#FAF9F6;stroke-width:3px;font-variant-numeric:tabular-nums}
-.bw-count.light{fill:#555;stroke:#fff}
+.bw-count.light{fill:#e8f3ee;stroke:#164E43}
 .bw-district{stroke:#fff;stroke-width:1.2;transition:filter .15s}
 .bw-district:hover{filter:brightness(1.08)}
 .bw-district.hl{stroke:#164E43;stroke-width:2.5}
@@ -141,5 +141,5 @@ body.show-mahalla .mahalla-layer{display:block}
 .mahalla-layer .mahalla{fill:rgba(255,255,255,.25);stroke:#5a6b63;stroke-width:.5;pointer-events:all}
 .mahalla-layer a:hover .mahalla{fill:rgba(176,141,87,.55);stroke:#164E43;stroke-width:1.2}
 
-.bw-district{stroke:#111;stroke-width:1.6}
+.bw-district{stroke:#fff;stroke-width:1.2}
 .mahalla{fill:none;stroke:#bbb;stroke-width:.5}

@@ -253,7 +253,7 @@ class Site:
             if not d: continue
             cls = "district" + (" hl" if t["id"] == highlight else "") + (" has" if counts.get(t["id"]) else "")
             n = counts.get(t["id"], 0)
-            fill = "#F2F2F0"
+            fill = ("#ECEEEB" if n == 0 else "#DCEFE8" if n <= 4 else "#B4DCCE" if n <= 9 else "#6FB59B" if n <= 14 else "#2E7D64" if n <= 19 else "#164E43")
             title = f'{t["name"][lang]} — {n}'
             path = f'<path class="{cls}" fill="{fill}" data-district="{t["id"]}" data-count="{n}" d="{d}"><title>{esc(title)}</title></path>'
             if link:
@@ -346,7 +346,7 @@ class Site:
             d = self.geometry["paths"].get(t["id"], "")
             if not d: continue
             n = counts.get(t["id"], 0)
-            fill = "#F2F2F0"
+            fill = ("#ECEEEB" if n == 0 else "#DCEFE8" if n <= 4 else "#B4DCCE" if n <= 9 else "#6FB59B" if n <= 14 else "#2E7D64" if n <= 19 else "#164E43")
             cls = "bw-district" + (" hl" if t["id"] == highlight else "") + (" has" if n else "")
             title = f'{t["name"][lang]} — {counts.get(t["id"], 0)}'
             path = f'<path class="{cls}" fill="{fill}" data-district="{t["id"]}" data-count="{n}" d="{d}"><title>{esc(title)}</title></path>'
