@@ -19,7 +19,8 @@
     function apply(push) {
       var query = norm(q ? q.value : ""), shown = 0;
       items.forEach(function (li) {
-        var ok = (!query || norm(li.dataset.search).indexOf(query) !== -1) &&
+        var hay = norm(li.dataset.search);
+        var ok = (!query || query.split(" ").every(function (w) { return hay.indexOf(w) !== -1; })) &&
                  (!ft || !ft.value || li.dataset.territory === ft.value) &&
                  (!fo || !fo.value || li.dataset.occupation === fo.value);
         li.hidden = !ok; if (ok) shown++;
