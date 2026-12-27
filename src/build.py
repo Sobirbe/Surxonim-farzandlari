@@ -157,6 +157,9 @@ class Site:
     def url(self, lang, path=""):
         return BASE + "/" + LANG_PREFIX[lang] + path
 
+    def L(self, lang, uz, cyrl, ru, en):
+        return {"uz": uz, "uz_cyrl": cyrl, "ru": ru, "en": en}[lang]
+
     def person_url(self, lang, p):
         if p.get("collection") == "historical":
             return self.url(lang, f"tarixiy-siymolar/{p['slug']}/")
@@ -170,7 +173,7 @@ class Site:
         items = [("xarita/", {"uz": "Xarita", "uz_cyrl": "Харита", "ru": "Карта", "en": "Map"}[lang]),
                  ("katalog/", UI["directory"][lang]),                  ("tarixiy-siymolar/", UI["historical"][lang]),
                  ("yodgorliklar/", {"uz": "Tarixiy yodgorliklar", "uz_cyrl": "Тарихий ёдгорликлар", "ru": "Памятники", "en": "Monuments"}[lang]),
-                 ("hikoyalar/", {"uz": "Surxon hikoyalari", "uz_cyrl": "Сурхон ҳикоялари", "ru": "Истории Сурхана", "en": "Surxon Stories"}[lang]),
+                 ("hikoyalar/", {"uz": "Surxon hikoyalari", "uz_cyrl": "Сурхон ҳикоялари", "ru": "Истории Сурхана", "en": "Surkhan Stories"}[lang]),
                  ("sayyohlik/", {"uz": "Sayyohlik", "uz_cyrl": "Сайёҳлик", "ru": "Туризм", "en": "Sightseeing"}[lang]),
                  ("hissa/", {"uz": "Hissa qo'shish", "uz_cyrl": "Ҳисса қўшиш", "ru": "Предложить", "en": "Contribute"}[lang])]
         links = "".join(
@@ -196,8 +199,8 @@ class Site:
 <main class="wrap">{body}</main>
 <footer><div class="wrap">
 <p>{esc(UI['published'][lang])}: {len(self.atlas)} · {esc(UI['historical'][lang])}: {len(self.historical)}</p>
-<p class="small">Xarita chegaralari: OpenStreetMap (ODbL), HDX COD-AB (CC BY-IGO), pdlpad/SOATO (CC BY 4.0) — tadqiqot chegaralari, rasmiy emas.</p>
-<p class="small"><a href="{self.url(lang, 'hissa/')}">Hissa qo'shish</a> ·
+<p class="small">{self.L(lang, "Xarita chegaralari: OpenStreetMap (ODbL), HDX COD-AB (CC BY-IGO), pdlpad/SOATO (CC BY 4.0) — tadqiqot chegaralari, rasmiy emas.", "Харита чегаралари: OpenStreetMap (ODbL), HDX COD-AB (CC BY-IGO), pdlpad/SOATO (CC BY 4.0) — тадқиқот чегаралари, расмий эмас.", "Границы карты: OpenStreetMap (ODbL), HDX COD-AB (CC BY-IGO), pdlpad/SOATO (CC BY 4.0) — исследовательские границы, не официальные.", "Map boundaries: OpenStreetMap (ODbL), HDX COD-AB (CC BY-IGO), pdlpad/SOATO (CC BY 4.0) — research boundaries, not official.")}</p>
+<p class="small"><a href="{self.url(lang, 'hissa/')}">{self.L(lang, "Hissa qo'shish", "Ҳисса қўшиш", "Предложить", "Contribute")}</a> ·
 <a href="{self.url(lang, 'metodologiya/')}">{esc(UI['method'][lang])}</a> ·
 <a href="{self.url(lang, 'nomzod/')}">{esc(UI['nominate'][lang])}</a> ·
 <a href="{self.url(lang, 'nomzod/')}">{esc(UI['report_error'][lang])}</a></p>
@@ -252,8 +255,10 @@ class Site:
             if not d: continue
             cls = "district" + (" hl" if t["id"] == highlight else "") + (" has" if counts.get(t["id"]) else "")
             n = counts.get(t["id"], 0)
+            fill = ("#ECEEEB" if n == 0 else "#DCEFE8" if n <= 4 else "#B4DCCE" if n <= 9
+                    else "#7EBDAA" if n <= 14 else "#429580" if n <= 19 else "#17634F")
             title = f'{t["name"][lang]} — {n}'
-            path = f'<path class="{cls}" d="{d}"><title>{esc(title)}</title></path>'
+            path = f'<path class="{cls}" fill="{fill}" data-district="{t["id"]}" data-count="{n}" d="{d}"><title>{esc(title)}</title></path>'
             if link:
                 parts.append(f'<a href="{self.url(lang, "hudud/" + t["id"] + "/")}" aria-label="{esc(title)}">{path}</a>')
             else:
@@ -293,13 +298,21 @@ class Site:
         rows = "".join(
             f'<li><a href="{self.url(lang, "hudud/" + t["id"] + "/")}">{esc(t["name"][lang])}</a>'
             f'<span class="count">{counts.get(t["id"], 0)}</span></li>' for t in self.territories)
+        import datetime as _dt
+        pool = sorted(self.atlas, key=lambda p: p["slug"])
+        today = pool[_dt.date.today().toordinal() % len(pool)] if pool else None
         featured = "".join(self.person_row(lang, p) for p in
                            sorted(self.atlas, key=lambda p: name_of(p, lang))[:8])
         hist = "".join(self.person_row(lang, p) for p in
                        sorted(self.historical, key=lambda p: p.get("birth_year") or ((p.get("death_year") or 9999) - 60))[:6])
         body = f"""
 <h1 class="centre">{esc(UI['tagline'][lang])}</h1>
+<p class="centre lede">Surxon vohasida tug'ilib, ilm-fan, adabiyot, san'at, sport va boshqa sohalarda iz qoldirgan insonlarni kashf eting. Ular ham shu yerdan boshlagan.</p>
 <p class="centre lede">{esc(UI['published'][lang])}: <strong>{len(self.atlas)}</strong></p>
+<form class="home-search" action="{self.url(lang, 'katalog/')}" method="get">
+<input type="search" name="q" placeholder="Ism, tuman yoki kasb bo'yicha qidiring" aria-label="Qidiruv">
+<button type="submit">Qidirish</button></form>
+{f'<section><h2 class="centre">Bugungi siymo</h2><ul class="people">{self.person_row(lang, today)}</ul></section>' if today else ""}
 <div class="home-grid">
  <section>{self.bw_map(lang)}</section>
  <section><h2 class="centre">{esc(UI['territories'][lang])}</h2>
@@ -326,9 +339,12 @@ class Site:
         for t in self.territories:
             d = self.geometry["paths"].get(t["id"], "")
             if not d: continue
-            cls = "bw-district" + (" hl" if t["id"] == highlight else "") + (" has" if counts.get(t["id"]) else "")
+            n = counts.get(t["id"], 0)
+            fill = ("#ECEEEB" if n == 0 else "#DCEFE8" if n <= 4 else "#B4DCCE" if n <= 9
+                    else "#7EBDAA" if n <= 14 else "#429580" if n <= 19 else "#17634F")
+            cls = "bw-district" + (" hl" if t["id"] == highlight else "") + (" has" if n else "")
             title = f'{t["name"][lang]} — {counts.get(t["id"], 0)}'
-            path = f'<path class="{cls}" d="{d}"><title>{esc(title)}</title></path>'
+            path = f'<path class="{cls}" fill="{fill}" data-district="{t["id"]}" data-count="{n}" d="{d}"><title>{esc(title)}</title></path>'
             if link:
                 parts.append(f'<a href="{self.url(lang, "hudud/" + t["id"] + "/")}" aria-label="{esc(title)}">{path}</a>')
             else:
@@ -340,19 +356,52 @@ class Site:
                 cx = sum((m["bbox"][0] + m["bbox"][2]) / 2 for m in ms) / len(ms)
                 cy = sum((m["bbox"][1] + m["bbox"][3]) / 2 for m in ms) / len(ms)
                 dy = -10 if t["id"] == "termiz-tumani" else (16 if t["id"] == "termiz-shahri" else 0)
-                parts.append(f'<text class="bw-label" x="{cx:.0f}" y="{cy+dy:.0f}">{esc(t["short_uz"])}</text>')
+                dark = counts.get(t["id"], 0) >= 15
+                parts.append(f'<text class="bw-label{" light" if dark else ""}" x="{cx:.0f}" y="{cy+dy:.0f}">{esc(t["short_uz"])}</text>')
+                parts.append(f'<text class="bw-count{" light" if dark else ""}" x="{cx:.0f}" y="{cy+dy+15:.0f}">{counts.get(t["id"], 0)}</text>')
         parts.append("</svg>")
         return "".join(parts)
 
     def map_page(self, lang):
+        counts = self.counts_by_territory()
+        L = {"uz": ("Surxondaryo xaritasi", "hudud", "Mahalla chegaralarini ko'rsatish", "E'lon qilingan tarjimayi hollar soni", "Barcha siymolarni ko'rish"),
+             "uz_cyrl": ("Сурхондарё харитаси", "ҳудуд", "Маҳалла чегараларини кўрсатиш", "Эълон қилинган таржимайи ҳоллар сони", "Барча сиймоларни кўриш"),
+             "ru": ("Карта Сурхандарьи", "территорий", "Показать границы махаллей", "Число опубликованных биографий", "Смотреть всех"),
+             "en": ("Map of Surkhandarya", "administrative areas", "Show mahalla boundaries", "Number of published biographies", "View all personalities")}[lang]
+        rows = "".join(
+            f'<li><button type="button" class="dist-btn" data-district="{t["id"]}">{esc(t["name"][lang])}'
+            f'<span class="count">{counts.get(t["id"], 0)}</span></button></li>'
+            for t in sorted(self.territories, key=lambda t: -counts.get(t["id"], 0)))
+        legend = "".join(f'<span class="lg"><i style="background:{c}"></i>{lab}</span>' for c, lab in
+                         [("#ECEEEB", "0"), ("#DCEFE8", "1–4"), ("#B4DCCE", "5–9"), ("#7EBDAA", "10–14"), ("#429580", "15–19"), ("#17634F", "20+")])
+        import json as _json
+        panel_data = {}
+        for t in self.territories:
+            people = [p for p in self.atlas if p.get("territory_id") == t["id"]]
+            occ_counts = {}
+            for p in people:
+                o = self.omap.get(p.get("occupation_id"), {}).get("name", {}).get(lang, "")
+                if o: occ_counts[o] = occ_counts.get(o, 0) + 1
+            panel_data[t["id"]] = {
+                "name": t["name"][lang], "count": len(people),
+                "url": self.url(lang, "hudud/" + t["id"] + "/"),
+                "occ": sorted(occ_counts.items(), key=lambda x: -x[1])[:5],
+                "people": [{"name": name_of(p, lang), "url": self.person_url(lang, p),
+                            "meta": years(p)} for p in people[:6]]}
         body = f"""
-<h1 class="centre">Surxondaryo xaritasi</h1>
-<p class="centre lede">{len(self.territories)} hudud · {len(self.mahallas)} mahalla</p>
-<p class="centre"><label><input type="checkbox" id="toggle-mahalla" checked> Mahallalar</label></p>
-{self.bw_map(lang)}
+<h1 class="centre">{L[0]}</h1>
+<p class="centre lede">{len(self.territories)} {L[1]} · {len(self.mahallas)} mahalla</p>
+<div class="map-layout">
+ <aside class="map-left"><ul class="terr-list">{rows}</ul>
+ <p><label><input type="checkbox" id="toggle-mahalla"> {L[2]}</label></p></aside>
+ <section class="map-centre">{self.bw_map(lang)}
+ <p class="legend"><strong>{L[3]}:</strong> {legend}</p></section>
+ <aside class="map-right" id="district-panel" aria-live="polite"></aside>
+</div>
+<script>window.DISTRICT_DATA={_json.dumps(panel_data, ensure_ascii=False)};window.VIEW_ALL="{L[4]}";</script>
 <p class="small centre">Tuman chegaralari: OpenStreetMap (ODbL) + HDX COD-AB (CC BY-IGO);
-mahalla chegaralari: pdlpad/SOATO (CC BY 4.0), Ochiq Mahalla orqali. Tadqiqot chegaralari, rasmiy kadastr emas.</p>"""
-        self.page(lang, "xarita/", "Surxondaryo xaritasi", body)
+mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi, hudud salohiyatini emas.</p>"""
+        self.page(lang, "xarita/", L[0], body)
 
     INDICATORS = [
         ("socio", "population", "Aholi", "kishi", "{:,.0f}"),
@@ -379,7 +428,7 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0), Ochiq Mahalla orqali. Tadqiqot ch
                          f'<strong>{fmt.format(rec["value"]).replace(",", " ")}</strong>'
                          f'<span class="small">{esc(unit)} · {esc(period)} · tuman darajasida</span></li>')
         if not cards: return ""
-        return (f'<h2 class="centre">Hudud haqida</h2><ul class="cards">{"".join(cards)}</ul>'
+        return (f'<h2 class="centre">{self.L(lang, "Hudud haqida", "Ҳудуд ҳақида", "О территории", "About the area")}</h2><ul class="cards">{"".join(cards)}</ul>'
                 f'<p class="small centre">Ijtimoiy-iqtisodiy: SIAT, Ochiq Tuman orqali · '
                 f'Ekologiya/iqlim: ACAG, Sentinel-2, Landsat, TerraClimate, GHSL — '
                 f'<a href="https://sobirbe.github.io/ochiq-tuman/">Ochiq Tuman</a> · '
@@ -422,8 +471,10 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0), Ochiq Mahalla orqali. Tadqiqot ch
     def territory_page(self, lang, t):
         people = [p for p in self.atlas if p.get("territory_id") == t["id"]]
         occ_counts = Counter(p.get("occupation_id") for p in people)
+        maxn = max(occ_counts.values()) if occ_counts else 1
         chips = "".join(
-            f'<a class="chip" href="{self.url(lang, "soha/" + oid + "/")}">{esc(self.omap[oid]["name"][lang])} · {n}</a>'
+            f'<a class="occ-bar" href="{self.url(lang, "soha/" + oid + "/")}"><span>{esc(self.omap[oid]["name"][lang])}</span>'
+            f'<span class="bar"><i style="width:{round(100*n/maxn)}%"></i></span><span class="count">{n}</span></a>'
             for oid, n in occ_counts.most_common() if oid in self.omap)
         heading = t["heading_uz"] if lang == "uz" else t["name"][lang]
         rows = "".join(self.person_row(lang, p) for p in sorted(people, key=lambda p: name_of(p, lang)))
@@ -515,6 +566,8 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0), Ochiq Mahalla orqali. Tadqiqot ch
  {f'<h2 class="centre">{esc(UI["life"][lang])}</h2><ul class="timeline">{tl}</ul>' if tl else ''}
  {f'<h2 class="centre">{esc(UI["works"][lang])}</h2><ul>{works}</ul>' if works else ''}
  {self.sources_html(lang, p)}
+ <p class="share"><a href="https://t.me/share/url?url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Telegram</a>
+ <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href)">Havolani nusxalash</button></p>
  </section>
 </div>
 {f'<h2 class="centre">{esc(UI["same_place"][lang])}</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in same_place[:6]) + '</ul>' if same_place else ''}
@@ -585,6 +638,8 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0), Ochiq Mahalla orqali. Tadqiqot ch
  {f'<h2 class="centre">{esc(UI["works"][lang])}</h2><ul>{works}</ul>' if works else ''}
  {f'<h2 class="centre">Merosi</h2><p>{esc(p["legacy"])}</p>' if p.get('legacy') else ''}
  {self.sources_html(lang, p)}
+ <p class="share"><a href="https://t.me/share/url?url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Telegram</a>
+ <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href)">Havolani nusxalash</button></p>
  </section>
 </div>
 {f'<h2 class="centre">Bog‘liq siymolar</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in related[:6]) + '</ul>' if related else ''}"""
@@ -646,7 +701,7 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0), Ochiq Mahalla orqali. Tadqiqot ch
                       f'{" · " + esc(terr["name"][lang]) if terr else ""}</p></article>')
             self.story_page(lang, st, p)
         body = f"""
-<h1 class="centre">Surxon hikoyalari</h1>
+<h1 class="centre">{self.L(lang, "Surxon hikoyalari", "Сурхон ҳикоялари", "Истории Сурхана", "Surkhan Stories")}</h1>
 <p class="centre lede">Surxon odamlarining hujjatlashtirilgan hayot yo'llari</p>
 <p>Har bir hikoya tekshirilgan manbalarga tayanadi: da'volar katalogdagi tarjimayi hol
 va uning manbalari bilan bog'langan. Og'zaki an'ana sifatida yetib kelgan ma'lumot
@@ -705,7 +760,7 @@ shunday deb belgilanadi.</p>
                       f'<p class="small">{esc(terr["name"][lang]) if terr else ""}</p></article>')
             self.monument_page(lang, m)
         body = f"""
-<h1 class="centre">Tarixiy yodgorliklar</h1>
+<h1 class="centre">{self.L(lang, "Tarixiy yodgorliklar", "Тарихий ёдгорликлар", "Исторические памятники", "Historical Monuments")}</h1>
 <p class="centre lede">Surxon vohasining moddiy merosi — buddaviy Termizdan Sulton Saodatgacha</p>
 {self.md_lite(self.monuments_intro.get(lang) or self.monuments_intro.get("uz",""))}
 <div class="story-grid">{cards}</div>"""
@@ -726,7 +781,7 @@ shunday deb belgilanadi.</p>
 <h1 class="centre">{esc(m["name_uz"])}</h1>
 <p class="centre lede">{esc(m.get("era",""))} · {esc(m.get("centuries",""))}</p>
 <div class="centre">{self.monument_img(m, "story-hero")}
-<p class="small centre"><strong>Manzil:</strong> {esc(terr["name"][lang]) if terr else ""}, Surxondaryo viloyati{coords}</p>{credit}</div>
+<p class="small centre"><strong>{self.L(lang, "Manzil", "Манзил", "Адрес", "Address")}:</strong> {esc(terr["name"][lang]) if terr else ""}, {self.L(lang, "Surxondaryo viloyati", "Сурхондарё вилояти", "Сурхандарьинская область", "Surkhandarya region")}{coords}</p>{credit}</div>
 <p class="intro">{esc(m.get("description_en","") if lang=="en" and m.get("description_en") else m.get("description_uz",""))}</p>
 {f'<p class="fact"><strong>{"Interesting fact" if lang=="en" else "Qiziqarli fakt"}:</strong> {esc(m.get("fact_en") if lang=="en" else m.get("fact_uz"))}</p>' if m.get("fact_uz") else ""}
 {f'<h2 class="centre">Rivoyat</h2><p>{esc(m["tradition_uz"])}</p>' if m.get("tradition_uz") else ""}
@@ -741,9 +796,9 @@ shunday deb belgilanadi.</p>
             cards += (f'<article class="story-card">{self.monument_img(m)}'
                       f'<h2><a href="{self.url(lang, "yodgorliklar/" + m["slug"] + "/")}">{esc(m["name_uz"])}</a></h2>'
                       f'<p class="small">{esc(m.get("era",""))} · {esc(m.get("centuries",""))}</p>'
-                      f'<p class="small"><strong>Manzil:</strong> {esc(terr["name"][lang]) if terr else ""}, Surxondaryo viloyati</p></article>')
+                      f'<p class="small"><strong>{self.L(lang, "Manzil", "Манзил", "Адрес", "Address")}:</strong> {esc(terr["name"][lang]) if terr else ""}, {self.L(lang, "Surxondaryo viloyati", "Сурхондарё вилояти", "Сурхандарьинская область", "Surkhandarya region")}</p></article>')
         body = f"""
-<h1 class="centre">Sayyohlik</h1>
+<h1 class="centre">{self.L(lang, "Sayyohlik", "Сайёҳлик", "Туризм", "Sightseeing")}</h1>
 <p class="centre lede">Surxon vohasining diqqatga sazovor joylari</p>
 <div class="story-grid">{cards}</div>"""
         self.page(lang, "sayyohlik/", "Sayyohlik", body, current="sayyohlik/")

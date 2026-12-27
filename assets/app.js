@@ -94,3 +94,25 @@
    g("suggester")?"\nTaklif qiluvchi: "+g("suggester"):""].join("\n");
   location.href="mailto:sobirbek@gmail.com?subject="+encodeURIComponent("Taklif: "+g("name"))+
    "&body="+encodeURIComponent(body);});})();
+// Map: district panel + mahalla toggle
+(function(){
+ var panel=document.getElementById("district-panel");
+ var toggle=document.getElementById("toggle-mahalla");
+ if(toggle) toggle.addEventListener("change",function(){document.body.classList.toggle("show-mahalla",toggle.checked);});
+ if(!panel||!window.DISTRICT_DATA) return;
+ function show(id){
+  var d=window.DISTRICT_DATA[id]; if(!d) return;
+  document.querySelectorAll(".dist-btn").forEach(function(b){b.classList.toggle("sel",b.dataset.district===id);});
+  var occ=d.occ.map(function(o){return "<li>"+o[0]+" <span class='count'>"+o[1]+"</span></li>";}).join("");
+  var ppl=d.people.map(function(p){return "<li><a href='"+p.url+"'>"+p.name+"</a> <span class='small'>"+p.meta+"</span></li>";}).join("");
+  panel.innerHTML="<h2>"+d.name+"</h2><p class='lede'>"+d.count+"</p><ul class='terr-list'>"+occ+"</ul><ul class='terr-list'>"+ppl+"</ul><p><a href='"+d.url+"'>"+window.VIEW_ALL+" →</a></p>";
+  history.replaceState(null,"","#"+id);
+ }
+ document.querySelectorAll(".dist-btn").forEach(function(b){b.addEventListener("click",function(){show(b.dataset.district);});});
+ document.querySelectorAll(".bw-district").forEach(function(p){
+  p.addEventListener("mouseenter",function(){show(p.dataset.district);});
+  p.addEventListener("click",function(e){e.preventDefault();show(p.dataset.district);});
+ });
+ var first=location.hash.slice(1);
+ show(window.DISTRICT_DATA[first]?first:Object.keys(window.DISTRICT_DATA).sort(function(a,b){return window.DISTRICT_DATA[b].count-window.DISTRICT_DATA[a].count;})[0]);
+})();
