@@ -9485,5 +9485,564 @@
     "url": "https://ziyouz.uz/yangiliklar/2022-yili-yoqotganlarimiz/?lng=lat"
    }
   ]
+ },
+ {
+  "id": "abdushukur-xamzayev",
+  "name_uz": "Abdushukur Xamzayev",
+  "birth_year": 1973,
+  "death_year": null,
+  "territory_id": "uzun",
+  "occupation_id": "fan",
+  "birthplace_wording": "Abdushukur Xamzayev 1973-yil 10-dekabrda Surxondaryo viloyatining Uzun tumanida ziyoli oilasida tug‘ilgan.",
+  "summary_uz": "Uzun tumanida tuğilgan qishloq xöjaligi olimi, fan doktori va professor; 20 ga yaqin ekin navi hamda 16 ixtiro muallifi, Ekologik partiya yetakçisi.",
+  "achievements": [
+   "Qishloq xoʻjalik fanlari doktori, professor",
+   "20 ga yaqin qishloq xoʻjaligi ekin navlari va 16 ta ixtiro muallifi",
+   "Oʻrmon xoʻjaligi ilmiy-tadqiqot instituti direktori, Oʻrmon xoʻjaligi davlat qoʻmitasi raisi oʻrinbosari (2017–2021)",
+   "Oʻzbekiston Ekologik partiyasi Markaziy Kengashi Ijroiya qoʻmitasi raisi (2022-yil 19-dekabrdan)"
+  ],
+  "sources": [
+   {
+    "title": "Abdushukur Xamzayev — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/%D0%90bdushukur_Xamzayev"
+   }
+  ],
+  "status": "approved",
+  "notes": "Page title begins with a Cyrillic А. Occupation set to fan (doctorate, varieties/inventions) rather than davlat. Not in data/people.json (640). No Commons photo found.",
+  "slug": "abdushukur-xamzayev",
+  "name": {
+   "uz": "Abdushukur Xamzayev"
+  },
+  "summary": {
+   "uz": "Uzun tumanida tuğilgan qishloq xöjaligi olimi, fan doktori va professor; 20 ga yaqin ekin navi hamda 16 ixtiro muallifi, Ekologik partiya yetakçisi."
+  }
+ },
+ {
+  "id": "aleksey-pervushin",
+  "name_uz": "Aleksey Pervushin",
+  "birth_year": 1905,
+  "death_year": 1975,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "davlat",
+  "birthplace_wording": "Алексей Николаевич Первушин родился 20 сентября 1905 года в Термезе.",
+  "summary_uz": "Termiz şahrida tuğilgan sovet harbiy arbobi; general-mayor darajasiga yetgan, Ikkinçi jahon uruşida diviziya va armiyaga qömondonlik qilgan, keyingi yillarda harbiy okruglarni boşqargan.",
+  "achievements": [
+   "General-mayor (1942-yil 1-yanvar)",
+   "106-strelka diviziyasi va 44-armiya qömondoni; Kerç–Feodosiya desant operatsiyasi",
+   "Örta Osiyo va Odessa harbiy okruglari qömondoni vazifasini bajargan",
+   "Lenin ordeni, tört marta Qizil Bayroq ordeni, Kutuzov ordeni II daraja"
+  ],
+  "sources": [
+   {
+    "title": "Первушин, Алексей Николаевич — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B2%D1%83%D1%88%D0%B8%D0%BD,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87"
+   }
+  ],
+  "status": "approved",
+  "notes": "Not in the 640. Source: «Velikaya Otechestvennaya: Komdivy» biographical dictionary, vol.4, pp.1150–1152. Commons category/grave image hinted in article but no verified free-licence portrait confirmed, photo null.",
+  "slug": "aleksey-pervushin",
+  "name": {
+   "uz": "Aleksey Pervushin"
+  },
+  "summary": {
+   "uz": "Termiz şahrida tuğilgan sovet harbiy arbobi; general-mayor darajasiga yetgan, Ikkinçi jahon uruşida diviziya va armiyaga qömondonlik qilgan, keyingi yillarda harbiy okruglarni boşqargan."
+  }
+ },
+ {
+  "id": "gayrat-safarov",
+  "name_uz": "G'ayrat Safarov",
+  "birth_year": 1974,
+  "death_year": null,
+  "territory_id": "termiz-tumani",
+  "occupation_id": "davlat",
+  "birthplace_wording": "Место рождения | Термезский район, Сурхандарьинская область",
+  "summary_uz": "Termiz tumanida tuğilgan muhandis va davlat arbobi; Oliy Majlis Qonunçilik palatasining ikki çaqiriğida deputat bölgan.",
+  "achievements": [
+   "Oliy Majlis Qonunçilik palatasi deputati, III va IV çaqiriq",
+   "Muhandis-gidrotexnik; Surxondaryoda irrigatsiya va kommunal xo'jalik sohasida rahbarlik lavozimlari",
+   "Ekologiya va atrof-muhitni muhofaza qiliş qömitasi a'zosi"
+  ],
+  "sources": [
+   {
+    "title": "Сафаров, Гайрат Шавкатович — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D1%84%D0%B0%D1%80%D0%BE%D0%B2,_%D0%93%D0%B0%D0%B9%D1%80%D0%B0%D1%82_%D0%A8%D0%B0%D0%B2%D0%BA%D0%B0%D1%82%D0%BE%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "title": "Gʻayrat Safarov — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/G%CA%BBayrat_Safarov"
+   }
+  ],
+  "status": "approved",
+  "notes": "Not in the 640. Birthplace district from infobox/lead (body says only region). Trap noted: nominated from Angor constituency No.77 — constituency is not birthplace; territory is termiz-tumani. Commons: none verified. Merged duplicate from another language sweep.",
+  "slug": "gayrat-safarov",
+  "name": {
+   "uz": "G'ayrat Safarov"
+  },
+  "summary": {
+   "uz": "Termiz tumanida tuğilgan muhandis va davlat arbobi; Oliy Majlis Qonunçilik palatasining ikki çaqiriğida deputat bölgan."
+  }
+ },
+ {
+  "id": "iskandar-shayqulov",
+  "name_uz": "Iskandar Shayqulov",
+  "birth_year": 1993,
+  "death_year": null,
+  "territory_id": "uzun",
+  "occupation_id": "sport",
+  "birthplace_wording": "Iskandar Shayqulov (1993-yil 26-aprelda, Uzun tumanida tugʻilgan) – oʻzbekistonlik professional futbolchi",
+  "summary_uz": "Uzun tumanida tuğilgan futbolçi, himoyaçi; Özbekiston milliy terma jamoasida 6 ta öyin ötkazgan (2020).",
+  "achievements": [
+   "Himoyachi; Oʻzbekiston milliy terma jamoasida 6 ta oʻyin (2020), debyuti Tojikistonga qarshi (2020-yil 3-sentabr)",
+   "«Soʻgʻdiyona» tarkibida 106 ta liga oʻyini; «Mashʼal», «Metallurg», «Andijon», «Xorazm», «Shoʻrtan» klublarida oʻynagan"
+  ],
+  "sources": [
+   {
+    "title": "Iskandar Shayqulov — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Iskandar_Shayqulov"
+   }
+  ],
+  "status": "approved",
+  "notes": "Borderline: no trophies listed, but senior national-team caps are a documented achievement beyond a job title. Not in data/people.json (640). No Commons photo found.",
+  "slug": "iskandar-shayqulov",
+  "name": {
+   "uz": "Iskandar Shayqulov"
+  },
+  "summary": {
+   "uz": "Uzun tumanida tuğilgan futbolçi, himoyaçi; Özbekiston milliy terma jamoasida 6 ta öyin ötkazgan (2020)."
+  }
+ },
+ {
+  "id": "mahmud-gaipov",
+  "name_uz": "Mahmud Gaipov",
+  "birth_year": 1996,
+  "death_year": null,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "sport",
+  "birthplace_wording": "Mahmud 1996-yil 21-oktyabrda Oʻzbekistonning Termiz shahrida tugʻilgan.",
+  "summary_uz": "Termiz şahrida tuğilgan bokşçi, ikki karra Özbekiston çempioni; Osiyo yoşlar çempionati kumuş medali sovrindori.",
+  "achievements": [
+   "69 kg vazn toifasida bokschi, xalqaro toifadagi sport ustasi",
+   "Ikki karra Oʻzbekiston chempioni (2014, 2017); milliy chempionat kumush (2016) va bronza (2015) medallari",
+   "Osiyo yoshlar chempionati kumush medali (Bangkok, 2014)",
+   "Yoshlar oʻrtasida jahon chempionati ishtirokchisi (Sofiya, 2014)",
+   "«Uzbek Tigers» jamoasi tarkibida Butunjahon boks seriyasida qatnashgan (2016–2018)",
+   "2018-yilda professional boksda debyut qilgan"
+  ],
+  "sources": [
+   {
+    "title": "Mahmud Gaipov — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Mahmud_Gaipov"
+   }
+  ],
+  "status": "approved",
+  "notes": "Infobox gives 20-oktyabr, body/lead 21-oktyabr 1996 — discrepancy flagged; year only used here. Not in data/people.json (640). Page image Training_good.jpg appears generic and its licence/subject were not verified; photo left null.",
+  "slug": "mahmud-gaipov",
+  "name": {
+   "uz": "Mahmud Gaipov"
+  },
+  "summary": {
+   "uz": "Termiz şahrida tuğilgan bokşçi, ikki karra Özbekiston çempioni; Osiyo yoşlar çempionati kumuş medali sovrindori."
+  }
+ },
+ {
+  "id": "mavjuda-xasanova",
+  "name_uz": "Mavjuda Xasanova",
+  "birth_year": 1972,
+  "death_year": null,
+  "territory_id": "termiz-tumani",
+  "occupation_id": "davlat",
+  "birthplace_wording": "Место рождения | Термезский район, Сурхандарьинская область, Узбекская ССР, СССР",
+  "summary_uz": "Termiz tumanida tuğilgan pedagog va davlat arbobi; maktab direktori va tuman hokimi örinbosari bölgan, Oliy Majlis Qonunçilik palatasi deputati etib saylangan.",
+  "achievements": [
+   "Oliy Majlis Qonunçilik palatasi deputati",
+   "Pedagog; Şerobod tumanidagi 11-maktab direktori (2006–2011)",
+   "Şerobod tumani hokimi örinbosari va Xotin-qizlar qömitasi raisi (2011–2015)"
+  ],
+  "sources": [
+   {
+    "title": "Хасанова, Мавжуда Ганиевна — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D1%81%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0,_%D0%9C%D0%B0%D0%B2%D0%B6%D1%83%D0%B4%D0%B0_%D0%93%D0%B0%D0%BD%D0%B8%D0%B5%D0%B2%D0%BD%D0%B0"
+   }
+  ],
+  "status": "approved",
+  "notes": "Not in the 640. Birthplace district from infobox only (lead/body say region); workplace was Sherobod — not used as birthplace. Commons: none verified.",
+  "slug": "mavjuda-xasanova",
+  "name": {
+   "uz": "Mavjuda Xasanova"
+  },
+  "summary": {
+   "uz": "Termiz tumanida tuğilgan pedagog va davlat arbobi; maktab direktori va tuman hokimi örinbosari bölgan, Oliy Majlis Qonunçilik palatasi deputati etib saylangan."
+  }
+ },
+ {
+  "id": "muhiddin-boboxojayev",
+  "name_uz": "Muhiddin Boboxoʻjayev",
+  "birth_year": 1929,
+  "death_year": null,
+  "territory_id": "sherobod",
+  "occupation_id": "fan",
+  "birthplace_wording": "Muhiddin Boboxoʻjayev 1929-yil 25-iyunda Oʻzbekiston SSR tarkibidagi Surxondaryo viloyatining Sherobod tumanida tugʻilgan.",
+  "summary_uz": "Şerobod tumanida tuğilgan adabiyotşunos olim; 1920-yillar özbek şeʼriyati böyiça dissertatsiya himoya qilgan, Termiz davlat universitetida dekan va prorektor bölgan.",
+  "achievements": [
+   "Adabiyotshunos olim; 1964-yilda «Yigirmanchi yillar sovet poeziyasida zamonaviylik uchun kurash» mavzusida dissertatsiya himoya qilgan",
+   "«Xalq maorifi aʼlochisi» (1957)",
+   "«Orfografik mashgʻulotlar» (1957) va «Oʻzbek tili grammatikasiga doir» (1958) kitoblari muallifi",
+   "Soʻfizoda, Shokir Sulaymon, Botu, Elbek ijodini oʻrgangan",
+   "Termiz davlat universitetida dekan va prorektor (1965–1971), dotsent (1972-yildan)"
+  ],
+  "sources": [
+   {
+    "title": "Muhiddin Boboxoʻjayev — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Muhiddin_Boboxo%CA%BBjayev"
+   }
+  ],
+  "status": "approved",
+  "notes": "Page cites B. Qodirov, «Surxondaryolik olimlar», Toshkent 1990, 77-bet. Not in data/people.json (640) — distinct from Abdusamad Boboxoʻjayev already in the atlas. Death year unknown on page; left null. No Commons photo found.",
+  "slug": "muhiddin-boboxojayev",
+  "name": {
+   "uz": "Muhiddin Boboxoʻjayev"
+  },
+  "summary": {
+   "uz": "Şerobod tumanida tuğilgan adabiyotşunos olim; 1920-yillar özbek şeʼriyati böyiça dissertatsiya himoya qilgan, Termiz davlat universitetida dekan va prorektor bölgan."
+  }
+ },
+ {
+  "id": "normomin-choriyev",
+  "name_uz": "Normo'min Choriyev",
+  "birth_year": 1959,
+  "death_year": null,
+  "territory_id": "qumqorgon",
+  "occupation_id": "davlat",
+  "birthplace_wording": "Нормумин Аманович Чориев (узб. Normoʻmin Omonovich Choriev род. 26 ноября 1959 года в Кумкурганском районе Сурхандарьинской области)",
+  "summary_uz": "Qumqörğon tumanida tuğilgan davlat arbobi; Oliy Majlis deputati bölgan, 2012–2013-yillarda Surxondaryo viloyati hokimi lavozimida işlagan.",
+  "achievements": [
+   "Surxondaryo viloyati hokimi (2012–2013)",
+   "Oliy Majlis deputati, II çaqiriq (1999, Qumqörğon okrugidan)"
+  ],
+  "sources": [
+   {
+    "title": "Чориев, Нормумин Аманович — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%BE%D1%80%D0%B8%D0%B5%D0%B2,_%D0%9D%D0%BE%D1%80%D0%BC%D1%83%D0%BC%D0%B8%D0%BD_%D0%90%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "title": "Normoʻmin Choriyev — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Normo%CA%BBmin_Choriyev"
+   }
+  ],
+  "status": "approved",
+  "notes": "Not in the 640 (other Choriyevs differ). Commons: none verified. Merged duplicate from another language sweep.",
+  "slug": "normomin-choriyev",
+  "name": {
+   "uz": "Normo'min Choriyev"
+  },
+  "summary": {
+   "uz": "Qumqörğon tumanida tuğilgan davlat arbobi; Oliy Majlis deputati bölgan, 2012–2013-yillarda Surxondaryo viloyati hokimi lavozimida işlagan."
+  }
+ },
+ {
+  "id": "otkir-qurbonov",
+  "name_uz": "Oʻtkir Qurbonov",
+  "birth_year": 1983,
+  "death_year": null,
+  "territory_id": "jarqorgon",
+  "occupation_id": "sport",
+  "birthplace_wording": "O'tkir Qurbonov (1983-yil 3-fevral, Surxondaryo viloyati, Jarqoʻrgʻon tumani, Oʻzbekiston) — oʻzbek dzyudochisi",
+  "summary_uz": "Jarqoʻrğon tumanida tuğilgan dzyudoçi, Pekin 2008 Olimpiadasi iştirökçisi; Osiyo öyinlari va Osiyo çempionatlari bronza medallari sovrindori.",
+  "achievements": [
+   "100 kg vazn toifasida dzyudo boʻyicha xalqaro toifadagi sport ustasi",
+   "Pekin 2008 Olimpiadasi ishtirokchisi",
+   "Osiyo oʻyinlari bronza medali: Doha 2006 va Guanchjou 2010 (mutlaq vazn)",
+   "Osiyo chempionati bronza medali: Quvayt 2007 va Jeju 2008",
+   "Harbiylar oʻrtasida jahon oʻyinlari oltin medali (Haydarobod, 2007)",
+   "Gran-pri va Jahon kubogi medallari: Abu-Dabi kumush, Olmaota kumush (2010) va oltin (2011), Toshkent kumush (2012)"
+  ],
+  "sources": [
+   {
+    "title": "Oʻtkir Qurbonov — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/O%E2%80%98tkir_Qurbonov"
+   },
+   {
+    "title": "Курбанов, Уткир — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D1%80%D0%B1%D0%B0%D0%BD%D0%BE%D0%B2,_%D0%A3%D1%82%D0%BA%D0%B8%D1%80"
+   }
+  ],
+  "status": "approved",
+  "notes": "Birthplace in lead and infobox (Tavallud sanasi: Jarqoʻrgʻon tumani). Not in data/people.json (640). No Commons photo found under Latin/Cyrillic name variants searched.",
+  "slug": "otkir-qurbonov",
+  "name": {
+   "uz": "Oʻtkir Qurbonov"
+  },
+  "summary": {
+   "uz": "Jarqoʻrğon tumanida tuğilgan dzyudoçi, Pekin 2008 Olimpiadasi iştirökçisi; Osiyo öyinlari va Osiyo çempionatlari bronza medallari sovrindori."
+  }
+ },
+ {
+  "id": "qahramon-nuraliyev",
+  "name_uz": "Qahramon Nuraliyev",
+  "birth_year": 1964,
+  "death_year": null,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "sport",
+  "birthplace_wording": "Qahramon Nuraliyev Qulsaxatovich (1964-yil 21-noyabrda Termiz shahrida tugʻilgan) — sovet sambochisi",
+  "summary_uz": "Termiz şahrida tuğilgan samboçi, SSSR xalqaro toifadagi sport ustasi; SSSR çempionatlari va Yevropa çempionatlari sovrindori.",
+  "achievements": [
+   "Sambo boʻyicha SSSR xalqaro toifadagi sport ustasi",
+   "SSSR chempionati kumush (1985, 1988) va bronza (1985) medallari, SSSR kubogi sovrindori (jamoaviy kubok oltin, 1983)",
+   "Yevropa chempionatlari sovrindori",
+   "RSFSR Spartakiadasi chempioni",
+   "Hozirda Tver shahridagi «Olimp» sport maktabi direktori"
+  ],
+  "sources": [
+   {
+    "title": "Qahramon Nuraliyev — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Qahramon_Nuraliyev"
+   }
+  ],
+  "status": "approved",
+  "notes": "Birthplace explicit in lead. Not in data/people.json (640). No Commons photo found.",
+  "slug": "qahramon-nuraliyev",
+  "name": {
+   "uz": "Qahramon Nuraliyev"
+  },
+  "summary": {
+   "uz": "Termiz şahrida tuğilgan samboçi, SSSR xalqaro toifadagi sport ustasi; SSSR çempionatlari va Yevropa çempionatlari sovrindori."
+  }
+ },
+ {
+  "id": "rano-rajabova",
+  "name_uz": "Ra'no Rajabova",
+  "birth_year": 1935,
+  "death_year": 2005,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "fan",
+  "birthplace_wording": "Рано Раджапова родилась 10 января 1935 года в Термезе.",
+  "summary_uz": "Termiz şahrida tuğilgan tarixçi; tarix fanlari doktori va professor bölgan, 1986–1991-yillarda Özbekiston Fanlar akademiyasi Tarix institutini boşqargan, Turkiston va Özbekistonning XX asr tarixi böyiça yirik tadqiqotlar yozgan.",
+  "achievements": [
+   "Tarix fanlari doktori, professor",
+   "Özbekiston Fanlar akademiyasi Tarix instituti direktori (1986–1991)",
+   "«Turkestan v nachale XX veka» monografiyasi ilmiy muharriri (2000); YUNESKO «Markaziy Osiyo sivilizatsiyalari tarixi» VI jildi mualliflaridan",
+   "15 ga yaqin kitob va darslik, 100 dan ortiq ilmiy maqola; «Şuhrat» medali (2003)"
+  ],
+  "sources": [
+   {
+    "title": "Раджапова, Рано Ядгаровна — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D0%B6%D0%B0%D0%BF%D0%BE%D0%B2%D0%B0,_%D0%A0%D0%B0%D0%BD%D0%BE_%D0%AF%D0%B4%D0%B3%D0%B0%D1%80%D0%BE%D0%B2%D0%BD%D0%B0"
+   }
+  ],
+  "status": "approved",
+  "notes": "Not in data/people.json (640); other Rajabovs are different people. Article sources: «Özbekistonning ma'rifatparvar ayollari» (Fan, 2021), pp.174–176. Commons: no verified free-licence photo found.",
+  "slug": "rano-rajabova",
+  "name": {
+   "uz": "Ra'no Rajabova"
+  },
+  "summary": {
+   "uz": "Termiz şahrida tuğilgan tarixçi; tarix fanlari doktori va professor bölgan, 1986–1991-yillarda Özbekiston Fanlar akademiyasi Tarix institutini boşqargan, Turkiston va Özbekistonning XX asr tarixi böyiça yirik tadqiqotlar yozgan."
+  }
+ },
+ {
+  "id": "ramazon-abdullayev",
+  "name_uz": "Ramazon Abdullayev",
+  "birth_year": 1945,
+  "death_year": null,
+  "territory_id": "boysun",
+  "occupation_id": "fan",
+  "birthplace_wording": "Abdullayev Ramazon (1945-yil, 9-noyabr, Boysun tumani) — Oʻzbekiston Respublikasi xalq oʻqituvchisi (2004).",
+  "summary_uz": "Boysun tumanida tuğilgan pedagog, Özbekiston Respublikasi xalq öqituvçisi (2004); öz mablagʻi hisobidan 180 örinli maktab binosi qurdirgan.",
+  "achievements": [
+   "Oʻzbekiston Respublikasi xalq oʻqituvchisi (2004)",
+   "1967-yildan Boysun tumani maktablarida boshlangʻich sinf oʻqituvchisi va maktab direktori",
+   "Oʻz mablagʻi hisobidan 180 oʻrinli maktab binosi qurdirgan"
+  ],
+  "sources": [
+   {
+    "title": "Ramazon Abdullayev — uz.wikipedia (OʻzME)",
+    "url": "http://uz.wikipedia.org/wiki/Ramazon_Abdullayev"
+   }
+  ],
+  "status": "approved",
+  "notes": "OʻzME-style entry; birth date/place in standard parenthetical form. Qarshi pedagogika instituti bitiruvchisi (1973). Not in data/people.json (640). Death year not documented; left null. No Commons photo found.",
+  "slug": "ramazon-abdullayev",
+  "name": {
+   "uz": "Ramazon Abdullayev"
+  },
+  "summary": {
+   "uz": "Boysun tumanida tuğilgan pedagog, Özbekiston Respublikasi xalq öqituvçisi (2004); öz mablagʻi hisobidan 180 örinli maktab binosi qurdirgan."
+  }
+ },
+ {
+  "id": "ruziboy-normaxmatov",
+  "name_uz": "Ruziboy Normaxmatov",
+  "birth_year": 1949,
+  "death_year": null,
+  "territory_id": "boysun",
+  "occupation_id": "fan",
+  "birthplace_wording": "Ruziboy Normaxmatov - 1949 yil, Surxondaryo viloyati, Boysun tumanida tugʻilgan.",
+  "summary_uz": "Boysun tumanida tuğilgan texnika fanlari doktori, professor; 280 dan ortiq ilmiy ish, darslik va ixtiro patentlari muallifi, Samarqand iqtisodiyot va servis institutida professorlik qiladi.",
+  "achievements": [
+   "Texnika fanlari doktori, professor",
+   "Samarqand iqtisodiyot va servis instituti Servis kafedrasi professori (2020-yildan)",
+   "280 dan ortiq ilmiy ish, 2 monografiya, 7 darslik, 6 oʻquv qoʻllanma, 2 ixtiro patenti, 90 dan ortiq maqola muallifi",
+   "Oʻzbekiston mustaqilligining 15 va 30 yilligi koʻkrak nishonlari sohibi",
+   "Xalqaro konferensiyada 1-darajali diplom bilan taqdirlangan"
+  ],
+  "sources": [
+   {
+    "title": "Ruziboy Normaxmatov — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Ruziboy_Normaxmatov"
+   }
+  ],
+  "status": "approved",
+  "notes": "Birthplace stated explicitly in lead. Not in data/people.json (640). Death year not documented; left null. Commons photo search found no free-licence file.",
+  "slug": "ruziboy-normaxmatov",
+  "name": {
+   "uz": "Ruziboy Normaxmatov"
+  },
+  "summary": {
+   "uz": "Boysun tumanida tuğilgan texnika fanlari doktori, professor; 280 dan ortiq ilmiy ish, darslik va ixtiro patentlari muallifi, Samarqand iqtisodiyot va servis institutida professorlik qiladi."
+  }
+ },
+ {
+  "id": "sayyid-rahmatulloh-termiziy",
+  "name_uz": "Sayyid Rahmatulloh Termiziy",
+  "birth_year": 1975,
+  "death_year": null,
+  "territory_id": "muzrabot",
+  "occupation_id": "diniy-ilm",
+  "birthplace_wording": "Rahmatulloh Sayfuddinov 1975-yil 18-mayda Surxondaryo viloyatining Muzrabot tumanida tavallud topgan.",
+  "summary_uz": "Muzrabot tumanida tuğilgan din arbobi, Toşkent şahri boş imom-xatibi bölgan (2021–2023); «Yil imomi» tanlovi mutlaq ğolibi va 8 kitob muallifi.",
+  "achievements": [
+   "Toshkent shahri bosh imom-xatibi (2021–2023); «Minor» masjidi imom-xatibi",
+   "«Yil imomi» respublika tanlovi mutlaq gʻolibi (2011), «Eng faol imom xatibi» (2012)",
+   "«Ummat oldidagi xizmatlari uchun» ordeni (2019), shayx unvoni (2020)",
+   "2011–2018-yillarda 8 ta kitob muallifi",
+   "Mir Arab madrasasi va Toshkent islom institutini qizil diplom bilan tamomlagan"
+  ],
+  "sources": [
+   {
+    "title": "Sayyid Rahmatulloh Termiziy — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Sayyid_Rahmatulloh_Termiziy"
+   }
+  ],
+  "status": "approved",
+  "notes": "Asli ismi Rahmatulloh Sayfuddinov. Infobox birth date is garbled (5-iyun / 1975-18-05); body gives 18-may 1975, used here. Merit documented beyond job title (awards, books). Not in data/people.json (640). No Commons photo found.",
+  "slug": "sayyid-rahmatulloh-termiziy",
+  "name": {
+   "uz": "Sayyid Rahmatulloh Termiziy"
+  },
+  "summary": {
+   "uz": "Muzrabot tumanida tuğilgan din arbobi, Toşkent şahri boş imom-xatibi bölgan (2021–2023); «Yil imomi» tanlovi mutlaq ğolibi va 8 kitob muallifi."
+  }
+ },
+ {
+  "id": "sayyod-mirzomurodov",
+  "name_uz": "Sayyod Mirzomurodov",
+  "birth_year": 1995,
+  "death_year": null,
+  "territory_id": "sariosiyo",
+  "occupation_id": "sanat",
+  "birthplace_wording": "Mirzomurodov Surxondaryo viloyati Sariosiyo tumanidagi Oʻzgarish qishlogʻida musiqachilar oilasida tugʻilgan.",
+  "summary_uz": "Sariosiyo tumanining Özgarish qishlogʻida tuğilgan klarnetçi; Carnegie Hallda çiqiş qilgan, zamonaviy özbek klarnet repertuarining ilk tijoriy albomini çiqargan (2026).",
+  "achievements": [
+   "AQShda faoliyat yurituvchi klarnet ijrochisi va musiqa pedagogi",
+   "Golden Classical Music Awards 2025 birinchi oʻrin; gʻoliblar konsertida Carnegie Hallda ijro etgan",
+   "The American Prize 2026 tanlovida uchinchi oʻrin (boʻlishilgan)",
+   "«Contemporary Uzbek Music for Clarinet and Piano» albomi (Clarinet & Saxophone Classics, Buyuk Britaniya, 2026) — zamonaviy oʻzbek klarnet repertuariga toʻliq bagʻishlangan ilk tijoriy yozuv",
+   "Xalqaro klarnet assotsiatsiyasining (ICA) Oʻzbekiston boʻyicha vakili (International Country Chair)"
+  ],
+  "sources": [
+   {
+    "title": "Sayyod Mirzomurodov — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Sayyod_Mirzomurodov"
+   },
+   {
+    "title": "Мирзомуродов, Сайёд — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%80%D0%B7%D0%BE%D0%BC%D1%83%D1%80%D0%BE%D0%B4%D0%BE%D0%B2,_%D0%A1%D0%B0%D0%B9%D1%91%D0%B4"
+   }
+  ],
+  "status": "approved",
+  "notes": "Birthplace in infobox (Oʻzgarish qishlogʻi, Sariosiyo tumani, 1995-yil 18-yanvar) and body. Not in data/people.json (640). A Commons file Sayyod_Mirzomurodov.jpg is used on the uz.wiki page, but its licence/author could not be verified from the file page in this sweep (search returned no file page); photo left null pending manual Commons check. Photo verified on Commons file page 2026-12-27: own work, CC BY attribution licence (confirm version digit on file page before publishing credit).",
+  "photo": {
+   "commons_title": "File:Sayyod_Mirzomurodov.jpg",
+   "kind": "portrait",
+   "author": "ArtMusicArchivist",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sayyod_Mirzomurodov.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sayyod_Mirzomurodov.jpg?width=800"
+  },
+  "slug": "sayyod-mirzomurodov",
+  "name": {
+   "uz": "Sayyod Mirzomurodov"
+  },
+  "summary": {
+   "uz": "Sariosiyo tumanining Özgarish qishlogʻida tuğilgan klarnetçi; Carnegie Hallda çiqiş qilgan, zamonaviy özbek klarnet repertuarining ilk tijoriy albomini çiqargan (2026)."
+  }
+ },
+ {
+  "id": "vladimir-verxovtsev",
+  "name_uz": "Vladimir Verxovtsev",
+  "birth_year": 1955,
+  "death_year": null,
+  "territory_id": "jarqorgon",
+  "occupation_id": "davlat",
+  "birthplace_wording": "1955-yil 27-yanvarda Oʻzbekiston SSR Surxondaryo viloyati Jarqoʻrgʻon tumanida tavallud topgan.",
+  "summary_uz": "Jarqoʻrğon tumanida tuğilgan harbiy arbob, general-polkovnik; Rossiya Mudofaa vazirligi 12-Boş boşqarmasini boşqargan (2005–2010).",
+  "achievements": [
+   "Sovet va Rossiya harbiy arbobi, general-polkovnik",
+   "Rossiya Mudofaa vazirligi 12-Bosh boshqarmasi boshligʻi (2005–2010)",
+   "Texnika fanlari nomzodi",
+   "«Vatanga xizmatlari uchun» III va IV darajali, Aleksandr Nevskiy va «Harbiy xizmatlari uchun» ordenlari sohibi"
+  ],
+  "sources": [
+   {
+    "title": "Vladimir Verxovtsev — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Vladimir_Verxovtsev"
+   }
+  ],
+  "status": "approved",
+  "notes": "Birthplace explicit. Page erroneously calls him «Aleksandr Verxovtsev» in 2010/2013 lines — not copied. Not in data/people.json (640). No Commons photo found.",
+  "slug": "vladimir-verxovtsev",
+  "name": {
+   "uz": "Vladimir Verxovtsev"
+  },
+  "summary": {
+   "uz": "Jarqoʻrğon tumanida tuğilgan harbiy arbob, general-polkovnik; Rossiya Mudofaa vazirligi 12-Boş boşqarmasini boşqargan (2005–2010)."
+  }
+ },
+ {
+  "id": "viacheslav-belyi",
+  "name_uz": "Vyacheslav Beliy",
+  "birth_year": 1945,
+  "death_year": 2020,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "fan",
+  "birthplace_wording": "Born in Termez, Uzbekistan, a town bordering Afghanistan (en.wikipedia biography); infobox: Born 8 August 1945, Termez, Uzbekistan. Article lead gives 1 August 1945 — day discrepancy, year agreed.",
+  "summary_uz": "Termiz şahrida tuğilgan fizik olim; Moskva davlat universitetida öqigan, 1971–2020-yillarda IZMIRANda işlab, plazma kinetik nazariyasi va termodinamika böyicha tadqiqotlar olib borgan, 1991-yilda Rossiya Federatsiyasi ilmiy mukofotiga sazovor bölgan.",
+  "achievements": [
+   "Fizika va termodinamika böyicha olim; Moskva davlat universiteti fizika fakulteti bitiruvçisi (1969), fan doktori (1988)",
+   "IZMIRANda 1971–2020-yillarda kiçik ilmiy xodimdan baş ilmiy xodimgacha",
+   "Rossiya Federatsiyasi ilmiy mukofoti laureati (1991, Irina Veretennikoff va Yuriy Klimontovich bilan)",
+   "Nobel mukofoti laureati Ilya Prigogine bilan hamkorlik; Brüssel Erkin universiteti huzuridagi Solvay instituti / statistik fizika markazi taklif etilgan tadqiqotçisi",
+   "Plazmadagi kinetik nazariya va fluktuatsiya-dissipatsiya teoremasi böyicha Physical Review Letters, Physical Review E va başqa jurnallarda maqolalar"
+  ],
+  "sources": [
+   {
+    "title": "Viacheslav Belyi — en.wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Viacheslav_Belyi"
+   },
+   {
+    "title": "Vyacheslav Bely — Wikidata Q99305211",
+    "url": "https://www.wikidata.org/wiki/Q99305211"
+   }
+  ],
+  "status": "approved",
+  "notes": "NEW vs 640 records (no Belyi/Beliy slug, name or alias). Explicit born-in-Termez wording plus documented merit (doctor of science, national science prize, IZMIRAN chief scientist). Birth day conflicts in article (infobox/Wikidata 8 Aug vs lead 1 Aug 1945); only year recorded. Left for Moscow at 17 — inclusion rests on documented birthplace, as with other Termiz-born diaspora figures. Commons category exists but no individual file licence/author could be verified from fetched text, so photo is null rather than guessed.",
+  "slug": "viacheslav-belyi",
+  "name": {
+   "uz": "Vyacheslav Beliy"
+  },
+  "summary": {
+   "uz": "Termiz şahrida tuğilgan fizik olim; Moskva davlat universitetida öqigan, 1971–2020-yillarda IZMIRANda işlab, plazma kinetik nazariyasi va termodinamika böyicha tadqiqotlar olib borgan, 1991-yilda Rossiya Federatsiyasi ilmiy mukofotiga sazovor bölgan."
+  }
  }
 ]

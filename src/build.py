@@ -30,9 +30,9 @@ UI = {
  "world": {"uz": "Surxondan dunyoga", "uz_cyrl": "Сурхондан дунёга", "ru": "Из Сурхана в мир", "en": "From Surkhan to the world"},
  "method": {"uz": "Metodologiya", "uz_cyrl": "Методология", "ru": "Методология", "en": "Methodology"},
  "all_territories": {"uz": "Barcha tumanlar", "uz_cyrl": "Барча туманлар", "ru": "Все районы", "en": "All districts"},
- "published": {"uz": "Saytda e'lon qilingan tarjimayi hollar", "uz_cyrl": "Сайтда эълон қилинган таржимаи ҳоллар",
+ "published": {"uz": "Saytda e'lon qilingan tarjimai hollar", "uz_cyrl": "Сайтда эълон қилинган таржимаи ҳоллар",
                "ru": "Опубликованные на сайте биографии", "en": "Biographies published on this site"},
- "none_yet": {"uz": "Bu hudud bo'yicha tarjimayi hollar hali e'lon qilinmagan.",
+ "none_yet": {"uz": "Bu hudud bo'yicha tarjimai hollar hali e'lon qilinmagan.",
               "uz_cyrl": "Бу ҳудуд бўйича таржимаи ҳоллар ҳали эълон қилинмаган.",
               "ru": "Биографии по этой территории пока не опубликованы.",
               "en": "No biographies have been published for this place yet."},
@@ -319,12 +319,12 @@ class Site:
                     f'<script>window.HERO_POOL={_json.dumps(hero_pool, ensure_ascii=False)};</script>')
         body = f"""
 {hero}
-<p class="centre lede">Surxon vohasida tug'ilib, ilm-fan, adabiyot, san'at, sport va boshqa sohalarda iz qoldirgan insonlarni kashf eting. Ular ham shu yerdan boshlagan.</p>
+{'<p class="centre lede">' + self.L(lang, "Surxon vohasida tug'ilib, ilm-fan, adabiyot, san'at, sport va boshqa sohalarda iz qoldirgan insonlarni kashf eting. Ular ham shu yerdan boshlagan.", "Сурхон воҳасида туғилиб, илм-фан, адабиёт, санъат, спорт ва бошқа соҳаларда из қолдирган инсонларни кашф этинг. Улар ҳам шу ердан бошлаган.", "Откройте людей, родившихся в Сурханской долине и оставивших след в науке, литературе, искусстве и спорте. Они тоже начинали отсюда.", "Discover people born in the Surkhan Valley who left their mark on science, literature, art and sport. They started here too.") + '</p>'}
 <p class="centre lede">{esc(UI['published'][lang])}: <strong>{len(self.atlas)}</strong></p>
 <form class="home-search" action="{self.url(lang, 'katalog/')}" method="get">
-<input type="search" name="q" placeholder="Ism, tuman yoki kasb bo'yicha qidiring" aria-label="Qidiruv">
-<button type="submit">Qidirish</button></form>
-{f'<section><h2 class="centre">Bugungi siymo</h2><ul class="people">{self.person_row(lang, today)}</ul></section>' if today else ""}
+<input type="search" name="q" placeholder="{self.L(lang, "Ism, tuman yoki kasb bo'yicha qidiring", "Исм, туман ёки касб бўйича қидиринг", "Поиск по имени, району или профессии", "Search by name, district or profession")}" aria-label="Search">
+<button type="submit">{self.L(lang, "Qidirish", "Қидириш", "Найти", "Search")}</button></form>
+{f'<section><h2 class="centre">{self.L(lang, "Bugungi siymo", "Бугунги сиймо", "Личность дня", "Personality of the day")}</h2><ul class="people">{self.person_row(lang, today)}</ul></section>' if today else ""}
 <div class="home-grid">
  <section>{self.bw_map(lang)}</section>
  <section><h2 class="centre">{esc(UI['territories'][lang])}</h2>
@@ -377,7 +377,7 @@ class Site:
 
     def map_page(self, lang):
         counts = self.counts_by_territory()
-        L = {"uz": ("Surxondaryo xaritasi", "hudud", "Mahalla chegaralarini ko'rsatish", "E'lon qilingan tarjimayi hollar soni", "Barcha siymolarni ko'rish"),
+        L = {"uz": ("Surxondaryo xaritasi", "hudud", "Mahalla chegaralarini ko'rsatish", "E'lon qilingan tarjimai hollar soni", "Barcha siymolarni ko'rish"),
              "uz_cyrl": ("Сурхондарё харитаси", "ҳудуд", "Маҳалла чегараларини кўрсатиш", "Эълон қилинган таржимайи ҳоллар сони", "Барча сиймоларни кўриш"),
              "ru": ("Карта Сурхандарьи", "территорий", "Показать границы махаллей", "Число опубликованных биографий", "Смотреть всех"),
              "en": ("Map of Surkhandarya", "administrative areas", "Show mahalla boundaries", "Number of published biographies", "View all personalities")}[lang]
@@ -685,11 +685,11 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
 
     def methodology(self, lang):
         text = {
-         "uz": """<p>Har bir tarjimayi hol tug'ilgan joy va yutuq bo'yicha tekshiriladigan manbaga tayanadi.
+         "uz": """<p>Har bir tarjimai hol tug'ilgan joy va yutuq bo'yicha tekshiriladigan manbaga tayanadi.
          Familiya, nisba, ish yoki yashash joyidan tug'ilgan joy xulosa qilinmaydi. Tarixiy siymolarda
          tug'ilgan joy tasdiqlangan, ehtimoliy, tarixiy bog'liqlik, yashash/faoliyat yoki dafn/yodgorlik
          sifatida alohida belgilanadi. Aniqlanmagan ma'lumot bo'sh qoldiriladi — taxminiy sana yoki
-         koordinata yozilmaydi. Sonlar saytda e'lon qilingan tarjimayi hollar soni bo'lib, hududlar
+         koordinata yozilmaydi. Sonlar saytda e'lon qilingan tarjimai hollar soni bo'lib, hududlar
          iste'dodi bo'yicha reyting emas. Xatolar tuzatiladi, tortishuvli da'volar manbalar bilan
          birga saqlanadi.</p>""",
          "en": """<p>Every biography rests on checkable evidence for birthplace and achievement.
@@ -719,7 +719,7 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
         body = f"""
 <h1 class="centre">{self.L(lang, "Surxon hikoyalari", "Сурхон ҳикоялари", "Истории Сурхана", "Surkhan Stories")}</h1>
 <p class="centre lede">Surxon odamlarining hujjatlashtirilgan hayot yo'llari</p>
-<p>Har bir hikoya tekshirilgan manbalarga tayanadi: da'volar katalogdagi tarjimayi hol
+<p>Har bir hikoya tekshirilgan manbalarga tayanadi: da'volar katalogdagi tarjimai hol
 va uning manbalari bilan bog'langan. Og'zaki an'ana sifatida yetib kelgan ma'lumot
 shunday deb belgilanadi.</p>
 <div class="story-grid">{cards}</div>"""
@@ -739,7 +739,7 @@ shunday deb belgilanadi.</p>
 <p>{esc(p.get("birthplace_wording") or "")}</p>
 {f'<h2 class="centre">Muhim bosqichlar</h2><ul class="timeline">{tl}</ul>' if tl else ""}
 {f'<h2 class="centre">Yutuqlari</h2><ul>{ach}</ul>' if ach else ""}
-<p class="centre"><a href="{self.person_url(lang, p)}">{esc(name_of(p, lang))} — to'liq tarjimayi hol va manbalar</a></p>
+<p class="centre"><a href="{self.person_url(lang, p)}">{esc(name_of(p, lang))} — to'liq tarjimai hol va manbalar</a></p>
 {self.sources_html(lang, p)}"""
         self.page(lang, f"hikoyalar/{st['slug']}/", st["title"], body, current="hikoyalar/")
 
@@ -898,13 +898,13 @@ shunday deb belgilanadi.</p>
 <h1 class="centre">Hissa qo'shish</h1>
 <p class="centre lede">Ro'yxatda yo'q, lekin o'rinli deb bilgan insoningiz bormi?</p>
 <p>Surxon vohasidan chiqqan, ammo saytda hali yo'q mashhur yoki xizmat ko'rsatgan
-insonni bilsangiz, uning tarjimayi holini yozib yuboring. Takliflar ko'rib chiqiladi:
+insonni bilsangiz, uning tarjimai holini yozib yuboring. Takliflar ko'rib chiqiladi:
 tug'ilgan joyi va yutuqlari manbalar bilan tasdiqlangan shaxslar saytga qo'shiladi.</p>
 <h2 class="centre">Nima kerak?</h2>
 <ul>
 <li><strong>Tug'ilgan joyi</strong> — tuman (va bilsangiz, qishloq/mahalla), buni tasdiqlovchi manba havolasi bilan;</li>
 <li><strong>Yutuqlari</strong> — kitob, mukofot, chempionlik, ilmiy ish kabi tekshiriladigan natija;</li>
-<li><strong>Tarjimayi holi</strong> — o'z so'zingiz bilan qisqa yozing, tayyor matnni ko'chirmang;</li>
+<li><strong>Tarjimai holi</strong> — o'z so'zingiz bilan qisqa yozing, tayyor matnni ko'chirmang;</li>
 <li><strong>Manbalar</strong> — havolalar, kitob yoki gazeta nomi va yili.</li>
 </ul>
 <p>Familiya, ish joyi yoki yashash joyidan tug'ilgan joy xulosa qilinmaydi.
@@ -916,7 +916,7 @@ Har bir taklif e'lon qilinishi kafolatlanmaydi; tekshiruvdan o'tganlari qo'shila
 <label>Tug'ilgan hududi *<select name="territory">{terr_opts}</select></label>
 <label>Qishloq / mahalla<input name="settlement"></label>
 <label>Soha<select name="field">{occ_opts}</select></label>
-<label>Tarjimayi holi *<textarea name="biography" rows="6" required></textarea></label>
+<label>Tarjimai holi *<textarea name="biography" rows="6" required></textarea></label>
 <label>Asosiy yutuqlari *<textarea name="achievements" rows="3" required></textarea></label>
 <label>Manbalar (havolalar) *<textarea name="sources" rows="3" required></textarea></label>
 <label>Ismingiz (ixtiyoriy)<input name="suggester"></label>
