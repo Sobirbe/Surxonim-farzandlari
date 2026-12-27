@@ -817,9 +817,22 @@ shunday deb belgilanadi.</p>
 <h1 class="centre">{self.L(lang, "Tarixiy yodgorliklar", "Тарихий ёдгорликлар", "Исторические памятники", "Historical Monuments")}</h1>
 <p class="centre lede">Surxon vohasining moddiy merosi — buddaviy Termizdan Sulton Saodatgacha</p>
 {self.md_lite(self.monuments_intro.get(lang) or self.monuments_intro.get("uz",""))}
-<p class="centre"><button class="chip" data-storycat="all">Barchasi</button> <button class="chip" data-storycat="yutuqlar">Vohaning buyuk yutuqlari</button> <button class="chip" data-storycat="tarix">Tarix sahifalari</button> <button class="chip" data-storycat="qahramonlar">Unutilgan qahramonlar</button> <button class="chip" id="random-story">Tasodifiy hikoya</button></p><div class="story-grid">{cards}</div>"""
+{self.monuments_map(lang)}
+<div class="story-grid">{cards}</div>"""
         self.page(lang, "yodgorliklar/", "Tarixiy yodgorliklar", body, current="yodgorliklar/")
 
+
+    def monuments_map(self, lang):
+        import json as _j
+        pts=[{"name":m["name_uz"],"lat":m["lat"],"lon":m["lon"],"url":self.url(lang,"yodgorliklar/"+m["slug"]+"/")} for m in self.monuments if m.get("lat")]
+        return f"""<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<div id="mon-map-{lang}" class="district-map"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>(function(){{var map=L.map('mon-map-{lang}').setView([37.9,67.4],8);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{{z}}/{{y}}/{{x}}',{{attribution:'Esri'}}).addTo(map);
+var pts={_j.dumps(pts,ensure_ascii=False)};
+pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43',fillColor:'#B08D57',fillOpacity:.9}}).addTo(map).bindPopup('<a href="'+p.url+'">'+p.name+'</a>');}});
+}})();</script>"""
 
     def monument_category(self, m):
         t = ((m.get("type") or "") + " " + (m.get("era") or "")).lower()
@@ -920,7 +933,7 @@ shunday deb belgilanadi.</p>
 <input type="search" id="sight-q" placeholder="{self.L(lang, "Qayerga sayohat qilmoqchisiz?", "Қаерга саёҳат қилмоқчисиз?", "Куда вы хотите поехать?", "Where would you like to go?")}">
 <select id="sight-district"><option value="">{self.L(lang, "Barcha hududlar", "Барча ҳудудлар", "Все территории", "All areas")}</option>{terr_opts}</select>
 <button type="button" id="sight-random">{self.L(lang, "Tasodifiy maskan", "Тасодифий маскан", "Случайное место", "Random place")}</button></form>
-<div class="cat-tiles">{tiles}</div>
+<div class="cat-tiles">{tiles}</div>{self.monuments_map(lang)}
 {f'<h2 class="centre">{self.L(lang, "Bugungi maskan", "Бугунги маскан", "Место дня", "Place of the day")}</h2><div class="story-grid">{self.monument_cards(lang, [today])}</div>' if today else ""}
 <h2 class="centre">{self.L(lang, "Vohaning betakror maskanlari", "Воҳанинг бетакрор масканлари", "Главные места долины", "Featured destinations")}</h2>
 <div class="story-grid">{self.monument_cards(lang, featured)}</div>
