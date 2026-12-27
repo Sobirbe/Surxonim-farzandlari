@@ -1,26 +1,26 @@
-# Coverage report (updated 2026-12-27, after wave 7 + historical wave 2)
+# Coverage report (updated 2026-12-27, after wave 8 + inclusive + HSL)
 
-Published atlas biographies: 112 (region-only: 1, Mirzo Kenjabek)
+Published atlas biographies: 168 (region-only: 3 — Mirzo Kenjabek, Guljanoy Naimova, Sharafuddin Lutfillaev)
 Published historical figures: 24
-Candidates held: 171 (164 atlas + 7 historical); withdrawn/rejected: 35
+Candidates held: 227 (219 atlas + 8 historical); withdrawn/rejected: 49
 
 | Territory | Published |
 |---|---:|
 | Angor tumani | 5 |
 | Bandixon tumani | 0 |
-| Boysun tumani | 12 |
-| Denov tumani | 18 |
-| Jarqörğon tumani | 9 |
-| Muzrabot tumani | 6 |
-| Oltinsoy tumani | 5 |
+| Boysun tumani | 18 |
+| Denov tumani | 26 |
+| Jarqörğon tumani | 14 |
+| Muzrabot tumani | 8 |
+| Oltinsoy tumani | 6 |
 | Qiziriq tumani | 2 |
-| Qumqörğon tumani | 7 |
-| Sariosiyo tumani | 8 |
-| Şerobod tumani | 8 |
-| Şörçi tumani | 6 |
-| Termiz tumani | 5 |
-| Uzun tumani | 6 |
-| Termiz şahri | 14 |
+| Qumqörğon tumani | 8 |
+| Sariosiyo tumani | 11 |
+| Şerobod tumani | 12 |
+| Şörçi tumani | 14 |
+| Termiz tumani | 7 |
+| Uzun tumani | 10 |
+| Termiz şahri | 24 |
 
 Counts are published biographies, not a measure of a district's talent.
 Wave 4 (thin districts + women + Bandixon) added 45 published: Tog'ay Murod resolved as
@@ -84,3 +84,24 @@ association); So'fi Olloyor (burial/memorial, Katta Vaxshivor). Association
 types, dates and nulls preserved exactly as researched. Five stay candidate:
 Abu Ja'far at-Termiziy, Dharmamitra, Sayyid Ali Akbar Termiziy (tradition),
 Kokildor ota (tradition), Xoja Muhammad Zohid Vaxshiy (place disputed).
+
+Wave 8 + inclusive + HSL (owner policy: maximally inclusive — documented local
+recognition qualifies) added 56 published (112 -> 168): wave-8 evidence-checked
+27 (sambochi Bahodir Xasanov
+with disputed medal year omitted, Prokazin single-source Termiz birthplace noted
+on page, Shokir Mo'minov without the annulled 2010 Asian Games medal, footballer
+Bahriddin Vahobov), inclusive 13 new unique (Mullo Irkayev and Mahmud Nomozov
+deduped against wave 8) + 9 qualifying existing candidates (Shahlo Ahmedova,
+Mamanazar Jumayev, Xoliyor Tohirov, Akmal Xasanov -> Termiz şahri, Marat Kabaev
+-> Uzun, Javmir Mamadiyev, Shaymardon Qudratov revived as Şörçi-born), and 7
+further Heroes of Socialist Labour with bibliographic corroboration
+(encyclopedia/warheroes.ru references noted in summaries; Javmir counted once).
+Guljanoy Naimova (Uzun vs Sariosiyo) and Sharafuddin Lutfillaev (Angor vs Termiz)
+published region-only, territory null, dispute stated in summary, excluded from
+district totals; duplicate Guljanoy candidate merged/withdrawn. Ahmad as-Sag'oniy
+held as historical candidate only (Sag'oniyon/Chag'oniyon association disputed,
+not assigned to Denov). Held candidate: Nurali Baymuradov, Usman Daniyarov,
+Usmon Umarov (no corroboration), plus all insufficient leads; rejected withdrawn.
+Women published: 39 of 168 (32 + 7: Lola Zunnunova, Gulnora Ravshanova,
+Svetlana Kochkurkina, Diana Kan, Saida Mamadalieva, Shahlo Ahmedova,
+Guljanoy Naimova). Bandixon remains zero.

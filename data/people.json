@@ -883,6 +883,43 @@
   ]
  },
  {
+  "id": "sharafuddin-lutfillaev",
+  "slug": "sharafuddin-lutfillaev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Sharafuddin Lutfillaev"
+  },
+  "aliases": [],
+  "territory_id": null,
+  "birthplace_wording": "Conflicting: Olamsport/Russian Wikipedia infobox say Angor; Uzbek Wikipedia body says Termiz",
+  "birth_year": 1990,
+  "death_year": null,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Surxondaryolik dzyudochi, O'zbekiston terma jamoasi a'zosi. Tug'ilgan tumani manbalarda turlicha beriladi: Angor va Termiz — shuning uchun tumanlar soniga kiritilmaydi."
+  },
+  "achievements": [
+   "Terma jamoa dzyudochisi, xalqaro musobaqalar medallari sohibi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Sharofiddin_Lutfillayev"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://ijf.org/news/brave-son-of-the-motherland"
+   },
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://olamsport.com/oz/news/shiddatinga-havasim-bor-surxonlik-ukam"
+   }
+  ]
+ },
+ {
   "id": "erkin-norsafar-erkin-mamadaliyev",
   "slug": "erkin-norsafar-erkin-mamadaliyev",
   "collection": "atlas",
@@ -2418,6 +2455,36 @@
   }
  },
  {
+  "id": "shahlo-ahmedova",
+  "slug": "shahlo-ahmedova",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Shahlo Ahmedova"
+  },
+  "aliases": [],
+  "territory_id": "denov",
+  "birthplace_wording": "1994-yilda Surxondaryo viloyatining Denov tumanida tug'ilgan",
+  "birth_year": 1994,
+  "death_year": null,
+  "occupation_id": "sanat",
+  "summary": {
+   "uz": "Denovdan chiqqan estrada xonandasi."
+  },
+  "achievements": [
+   "«Zo'r-zo'r Star» milliy teleloyihasida 2-o'rin (2013)",
+   "Qozog'iston «Golos» loyihasi ishtirokchisi (2014)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://shaxs.uz/uz/persons/shahlo-ahmedova"
+   }
+  ]
+ },
+ {
   "id": "jamila-ergasheva",
   "slug": "jamila-ergasheva",
   "collection": "atlas",
@@ -2871,6 +2938,46 @@
   ]
  },
  {
+  "id": "guljanoy-naimova",
+  "slug": "guljanoy-naimova",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Guljanoy Naimova"
+  },
+  "aliases": [
+   "Guljanoy Abdullo qizi Naimova"
+  ],
+  "territory_id": null,
+  "birthplace_wording": "Conflicting: UzA says born in Uzun district; Uzbek Wikipedia says Sariosiyo district",
+  "birth_year": 2001,
+  "death_year": null,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Surxondaryolik para-taekvondochi, Tokio-2020 Paralimpiya chempioni. Tug'ilgan tumani manbalarda turlicha beriladi: Uzun va Sariosiyo — shuning uchun tumanlar soniga kiritilmaydi."
+  },
+  "achievements": [
+   "Paralimpiya oltin medali (Tokio, 2021)",
+   "«O'zbekiston iftixori» faxriy unvoni"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Guljanoy_Naimova"
+   },
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uza.uz/uz/posts/zamonamiz-barchinoyi-chegarachilar-huzurida_391973"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://uza.uz/oz/posts/natijalariga-dunyo-havas-qilayotgan-ozbek-qizi_533722"
+   }
+  ]
+ },
+ {
   "id": "toshtemir-muhammadiyev",
   "slug": "toshtemir-muhammadiyev",
   "collection": "atlas",
@@ -3043,6 +3150,36 @@
    {
     "title": "Yutuq manbasi",
     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D1%80%D1%82%D0%BE%D0%B6%D0%B8%D0%B5%D0%B2,_%D0%A5%D1%83%D0%B6%D0%B0%D0%BD%D0%B0%D0%B7%D0%B0%D1%80_%D0%A8%D0%B5%D1%80%D0%B0%D0%BB%D0%B8_%D1%83%D0%B3%D0%BB%D0%B8"
+   }
+  ]
+ },
+ {
+  "id": "akmal-xasanov",
+  "slug": "akmal-xasanov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Akmal Xasanov"
+  },
+  "aliases": [],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Akmal Yo'ldoshevich Xasanov (1994-yil 28-noyabr tug'ilgan, Termiz, Surxondaryo viloyati)",
+  "birth_year": 1994,
+  "death_year": null,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Termiz şahridan chiqqan bokschi va murabbiy."
+  },
+  "achievements": [
+   "Yosh toifalarida ko'p karra O'zbekiston chempioni, kattalar o'rtasida kumush medal (2014)",
+   "«Shuhrat» medali (2023)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Akmal_Xasanov"
    }
   ]
  },
@@ -3318,6 +3455,47 @@
   }
  },
  {
+  "id": "marat-kabaev",
+  "slug": "marat-kabaev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Marat Kabaev"
+  },
+  "aliases": [
+   "Marat Kabayev"
+  ],
+  "territory_id": "uzun",
+  "birthplace_wording": "1961-yil 27-mayda Surxondaryo viloyatining Uzun tumanida tug'ilgan",
+  "birth_year": 1961,
+  "death_year": null,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Uzundan chiqqan futbolchi, «Paxtakor» hujumchisi bo'lgan."
+  },
+  "achievements": [
+   "SSSR sport ustasi",
+   "«Paxtakor»da 48 gol; «Dnepr» bilan SSSR chempionati kumushi va Federatsiya kubogi",
+   "O'zbekiston Kubogi sohibi (1995, «Navbahor»)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://shaxs.uz/en/persons/marat-kabayev"
+   },
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Marat_Kabayev"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://en.wikipedia.org/wiki/Marat_Kabayev"
+   }
+  ]
+ },
+ {
   "id": "shoberdi-boltayev",
   "slug": "shoberdi-boltayev",
   "collection": "atlas",
@@ -3415,6 +3593,35 @@
   ]
  },
  {
+  "id": "xoliyor-tohirov",
+  "slug": "xoliyor-tohirov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Xoliyor Tohirov"
+  },
+  "aliases": [],
+  "territory_id": "termiz-tumani",
+  "birthplace_wording": "Tohirov Xoliyor Jumaevich (1944.20.09, Termiz tumani)",
+  "birth_year": 1944,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Termiz tumanidan chiqqan o'qituvchi, O'zbekiston xalq o'qituvchisi."
+  },
+  "achievements": [
+   "O'zbekiston Respublikasi xalq o'qituvchisi (1995)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://buxdu.uz/3-bitiruvchilar-klubi/60/60-tohirov-xoliyor-jumaevich/"
+   }
+  ]
+ },
+ {
   "id": "sayfulla-tursunov",
   "slug": "sayfulla-tursunov",
   "collection": "atlas",
@@ -3476,6 +3683,36 @@
    {
     "title": "Tug'ilgan joy manbasi",
     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%B7%D0%B8%D0%B5%D0%B2,_%D0%A2%D1%83%D1%80%D1%81%D1%83%D0%BD%D0%B0%D0%BB%D0%B8_%D0%9A%D0%B0%D1%80%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D1%87"
+   }
+  ]
+ },
+ {
+  "id": "mamanazar-jumayev",
+  "slug": "mamanazar-jumayev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Mamanazar Jumayev"
+  },
+  "aliases": [],
+  "territory_id": "sherobod",
+  "birthplace_wording": "Mamanazar Jumayev 1960-yil 29-dekabr Sherobod tumanidagi Poshxurt qishlog'ida o'qituvchi oilasida tug'ilgan",
+  "birth_year": 1960,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Şerobodning Poshxurt qishlog'idan chiqqan matematika professori; 1-sinf «Matematika» darsligi mualliflaridan."
+  },
+  "achievements": [
+   "Professor, pedagogika fanlari nomzodi",
+   "300 dan ortiq maqola, 2 monografiya, 10 dan ortiq darslik"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Mamanazar_Jumayev"
    }
   ]
  },
@@ -3613,6 +3850,314 @@
    {
     "title": "Yutuq manbasi",
     "url": "https://psyuzbekistan.uz/en/founders/"
+   }
+  ]
+ },
+ {
+  "id": "shoymardon-qudratov",
+  "slug": "shoymardon-qudratov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Shaymardon Qudratov"
+  },
+  "aliases": [
+   "Shoymardon Qudratov"
+  ],
+  "territory_id": "shorchi",
+  "birthplace_wording": "Родился в кишлаке Янгибазар Шурчинского района Сурхандарьинской области",
+  "birth_year": 1933,
+  "death_year": 2006,
+  "occupation_id": "mehnat",
+  "summary": {
+   "uz": "Şörçining Yangibozor qishlog'idan chiqqan paxtakor, Sotsialistik Mehnat Qahramoni."
+  },
+  "achievements": [
+   "Sotsialistik Mehnat Qahramoni (1966)",
+   "O'zbekiston SSRda xizmat ko'rsatgan paxtakor (1964)",
+   "Lenin, Oktyabr inqilobi va Xalqlar do'stligi ordenlari"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Shoymardon_Qudratov"
+   },
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%B4%D1%80%D0%B0%D1%82%D0%BE%D0%B2,_%D0%A8%D0%B0%D0%B9%D0%BC%D0%B0%D1%80%D0%B4%D0%BE%D0%BD_%D0%9A%D1%83%D0%B4%D1%80%D0%B0%D1%82%D0%BE%D0%B2%D0%B8%D1%87"
+   }
+  ]
+ },
+ {
+  "id": "chori-olmatov",
+  "slug": "chori-olmatov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Chori Olmatov"
+  },
+  "aliases": [],
+  "territory_id": "denov",
+  "birthplace_wording": "1919-yil 23-mayda Oʻzbekiston Respublikasi Surxondaryo viloyati Denov tumanidagi Ol-Yanql qishlogʻida tugʻilgan",
+  "birth_year": 1919,
+  "death_year": 1995,
+  "occupation_id": "mehnat",
+  "summary": {
+   "uz": "Denovning Ol-Yanql qishlog'idan chiqqan davlat va xo'jalik arbobi, Sotsialistik Mehnat Qahramoni. Yozuv ensiklopediya/warheroes.ru havolasi bilan tasdiqlangan."
+  },
+  "achievements": [
+   "Sotsialistik Mehnat Qahramoni (1971)",
+   "Ikkinchi jahon urushida pulemyot vzvodi komandiri, Qizil Yulduz ordeni"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Chori_Olmatov"
+   },
+   {
+    "title": "Bibliografik havola: Чары Алматов — Сайт «Герои страны» (warheroes.ru), linked from ru-Wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Chori_Olmatov"
+   }
+  ]
+ },
+ {
+  "id": "babamurat-turdimuratov",
+  "slug": "babamurat-turdimuratov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Babamurat Turdimuratov"
+  },
+  "aliases": [
+   "Babamurat Turdimuratov (Bobomurod Turdimurodov)",
+   "Bobomurod Turdimurodov"
+  ],
+  "territory_id": "jarqorgon",
+  "birthplace_wording": "Родился в 1909 году на территории нынешнего Джаркурганского района Сурхандарьинской области Узбекистана",
+  "birth_year": 1909,
+  "death_year": 1993,
+  "occupation_id": "mehnat",
+  "summary": {
+   "uz": "Hozirgi Jarqörğon tumani hududida tug'ilgan kolxoz raisi, Sotsialistik Mehnat Qahramoni. Faoliyati Tojikistonda kechgan; yozuv Tojik sovet ensiklopediyasi havolasi bilan tasdiqlangan."
+  },
+  "achievements": [
+   "Sotsialistik Mehnat Qahramoni (1965), Lenin ordeni"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%80%D0%B4%D0%B8%D0%BC%D1%83%D1%80%D0%B0%D1%82%D0%BE%D0%B2,_%D0%91%D0%B0%D0%B1%D0%B0%D0%BC%D1%83%D1%80%D0%B0%D1%82"
+   },
+   {
+    "title": "Bibliografik havola: Турдимуродов Бобомурод // Энциклопедияи советии тоҷик, vol VII, Dushanbe 1987, p.447",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%80%D0%B4%D0%B8%D0%BC%D1%83%D1%80%D0%B0%D1%82%D0%BE%D0%B2,_%D0%91%D0%B0%D0%B1%D0%B0%D0%BC%D1%83%D1%80%D0%B0%D1%82"
+   }
+  ]
+ },
+ {
+  "id": "uta",
+  "slug": "uta",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Uta Kurbanov"
+  },
+  "aliases": [
+   "Uta (Utty) Kurbanov",
+   "Utty Kurbanov"
+  ],
+  "territory_id": "shorchi",
+  "birthplace_wording": "Родился в 1912 году в кишлаке Толли [infobox: Шурчинский район Сурхандарьинской области]",
+  "birth_year": 1912,
+  "death_year": null,
+  "occupation_id": "mehnat",
+  "summary": {
+   "uz": "Şörçining Tolli qishlog'idan chiqqan paxtakor brigadir, Sotsialistik Mehnat Qahramoni. Yozuv O'zbek sovet ensiklopediyasi havolasi bilan tasdiqlangan."
+  },
+  "achievements": [
+   "Sotsialistik Mehnat Qahramoni (1948)",
+   "Lenin ordeni (1949), II darajali Vatan urushi ordeni (1985)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D1%80%D0%B1%D0%B0%D0%BD%D0%BE%D0%B2,_%D0%A3%D1%82%D0%B0"
+   },
+   {
+    "title": "Bibliografik havola: Курбонов Ута // Ўзбек совет энциклопедияси, vol 14, Tashkent 1980, p.249",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D1%80%D0%B1%D0%B0%D0%BD%D0%BE%D0%B2,_%D0%A3%D1%82%D0%B0"
+   }
+  ]
+ },
+ {
+  "id": "javmir-mamadiyev",
+  "slug": "javmir-mamadiyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Javmir Mamadiyev"
+  },
+  "aliases": [
+   "Javmir Mamadiev"
+  ],
+  "territory_id": "termiz-tumani",
+  "birthplace_wording": "Родился в 1930 году на территории современного Термезского района Сурхандарьинской области",
+  "birth_year": 1930,
+  "death_year": null,
+  "occupation_id": "mehnat",
+  "summary": {
+   "uz": "Hozirgi Termiz tumani hududida tug'ilgan qishloq xo'jaligi brigadiri, Sotsialistik Mehnat Qahramoni."
+  },
+  "achievements": [
+   "Sotsialistik Mehnat Qahramoni (1978), Lenin ordeni",
+   "Mehnat Qizil Bayroq ordeni"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BC%D0%B0%D0%B4%D0%B8%D0%B5%D0%B2,_%D0%94%D0%B6%D0%B0%D0%B2%D0%BC%D0%B8%D1%80"
+   }
+  ]
+ },
+ {
+  "id": "rustam-berdymuratov",
+  "slug": "rustam-berdymuratov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Rustam Berdymuratov"
+  },
+  "aliases": [],
+  "territory_id": "sherobod",
+  "birthplace_wording": "Родился в 1927 году на территории современного Шерабадского района Сурхандарьинской области",
+  "birth_year": 1927,
+  "death_year": null,
+  "occupation_id": "mehnat",
+  "summary": {
+   "uz": "Hozirgi Şerobod tumani hududida tug'ilgan qorako'lchilik mutaxassisi, Sotsialistik Mehnat Qahramoni. Yozuv O'zbek sovet ensiklopediyasi va warheroes.ru havolalari bilan tasdiqlangan."
+  },
+  "achievements": [
+   "Sotsialistik Mehnat Qahramoni (1958)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D0%B4%D1%8B%D0%BC%D1%83%D1%80%D0%B0%D1%82%D0%BE%D0%B2,_%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%BC"
+   },
+   {
+    "title": "Bibliografik havola: Бердимуродов Рустам // Ўзбек совет энциклопедияси, vol 1, Tashkent 1974; also warheroes.ru page linked",
+    "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D0%B4%D1%8B%D0%BC%D1%83%D1%80%D0%B0%D1%82%D0%BE%D0%B2,_%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%BC"
+   }
+  ]
+ },
+ {
+  "id": "gulmirza-niyazov",
+  "slug": "gulmirza-niyazov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Gulmirza Niyazov"
+  },
+  "aliases": [],
+  "territory_id": "shorchi",
+  "birthplace_wording": "Родился в 1924 году на территории современного Шурчинского района Сурхандарьинской области",
+  "birth_year": 1924,
+  "death_year": null,
+  "occupation_id": "mehnat",
+  "summary": {
+   "uz": "Hozirgi Şörçi tumani hududida tug'ilgan paxtakor va kolxoz raisi, Sotsialistik Mehnat Qahramoni. Yozuv warheroes.ru havolasi bilan tasdiqlangan."
+  },
+  "achievements": [
+   "Sotsialistik Mehnat Qahramoni (1973)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D1%8F%D0%B7%D0%BE%D0%B2,_%D0%93%D1%83%D0%BB%D0%BC%D0%B8%D1%80%D0%B7%D0%B0"
+   },
+   {
+    "title": "Bibliografik havola: Гулмирза Ниязов — Сайт «Герои страны» (warheroes.ru), linked from ru-Wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D1%8F%D0%B7%D0%BE%D0%B2,_%D0%93%D1%83%D0%BB%D0%BC%D0%B8%D1%80%D0%B7%D0%B0"
+   }
+  ]
+ },
+ {
+  "id": "nasir-kasimov",
+  "slug": "nasir-kasimov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Nasir Kasimov"
+  },
+  "aliases": [],
+  "territory_id": "sariosiyo",
+  "birthplace_wording": "Родился в 1927 году на территории современного Сариассийского района Сурхандарьинской области",
+  "birth_year": 1927,
+  "death_year": null,
+  "occupation_id": "mehnat",
+  "summary": {
+   "uz": "Hozirgi Sariosiyo tumani hududida tug'ilgan mexanizator, Sotsialistik Mehnat Qahramoni. Yozuv O'zbek sovet ensiklopediyasi havolasi bilan tasdiqlangan."
+  },
+  "achievements": [
+   "Sotsialistik Mehnat Qahramoni (1957)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%81%D1%8B%D0%BC%D0%BE%D0%B2,_%D0%9D%D0%B0%D1%81%D1%8B%D1%80"
+   },
+   {
+    "title": "Bibliografik havola: Косимов Носир // Ўзбек совет энциклопедияси, vol 14, Tashkent 1980",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%81%D1%8B%D0%BC%D0%BE%D0%B2,_%D0%9D%D0%B0%D1%81%D1%8B%D1%80"
+   }
+  ]
+ },
+ {
+  "id": "mamat",
+  "slug": "mamat",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Mamat Abdumuratov"
+  },
+  "aliases": [
+   "Mamat (Shamar) Abdumuratov",
+   "Shamar Abdumuratov"
+  ],
+  "territory_id": "uzun",
+  "birthplace_wording": "родился в 1928 году в ауле Акмачит Сурхан-Дарьинского округа Узбекской ССР, ныне Узунского района Сурхандарьинской области Узбекистана",
+  "birth_year": 1928,
+  "death_year": null,
+  "occupation_id": "mehnat",
+  "summary": {
+   "uz": "Hozirgi Uzun tumanidagi Aqmachit qishlog'ida tug'ilgan cho'pon, Sotsialistik Mehnat Qahramoni. Faoliyati Tojikistonda kechgan; yozuv biografik lug'at va ensiklopediya havolalari bilan tasdiqlangan."
+  },
+  "achievements": [
+   "Sotsialistik Mehnat Qahramoni (1973)",
+   "Lenin ordeni (1971)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B1%D0%B4%D1%83%D0%BC%D1%83%D1%80%D0%B0%D0%B4%D0%BE%D0%B2,_%D0%9C%D0%B0%D0%BC%D0%B0%D1%82"
    }
   ]
  },
@@ -3875,6 +4420,1284 @@
    {
     "title": "Tug'ilgan joy manbasi",
     "url": "https://uz.wikipedia.org/wiki/Ravshan_Namozov"
+   }
+  ]
+ },
+ {
+  "id": "dostnazar-normurodov",
+  "slug": "dostnazar-normurodov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Do'stnazar Normurodov"
+  },
+  "aliases": [],
+  "territory_id": "shorchi",
+  "birthplace_wording": "1942 yilning 15 oktyabrida Sho‘rchi tumanida tug‘ilgan Do‘stnazar Normurodov",
+  "birth_year": 1942,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Şörçidan chiqqan tarix o'qituvchisi va o'lkashunoslik mualliflaridan."
+  },
+  "achievements": [
+   "Xalq maorifi a'lochisi",
+   "«Tabiat, inson, tafakkur» (2020, 290 bet) hammuallifi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uza.uz/oz/posts/dostnazar-boboning-vatani-yoxud-tollida-karvon-izi-bor_255044"
+   }
+  ]
+ },
+ {
+  "id": "olloqul-xudoyberdiyev",
+  "slug": "olloqul-xudoyberdiyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Olloqul Xudoyberdiyev"
+  },
+  "aliases": [],
+  "territory_id": "oltinsoy",
+  "birthplace_wording": "Khudoyberdiyev Ollokul Isoqovich was born in 1977 in Oltinsoy district, Surxondaryo region",
+  "birth_year": 1977,
+  "death_year": null,
+  "occupation_id": "tibbiyot",
+  "summary": {
+   "uz": "Oltinsoydan chiqqan farmatsevt olim, farmatsevtika fanlari doktori (PhD)."
+  },
+  "achievements": [
+   "«Do'stlik» ordeni sohibi",
+   "Sog'liqni saqlash a'lochisi va «O'zbekiston belgisi» ko'krak nishonlari"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://www.afu.uz/en/yangiliklar-detail/tayinlov-Xudoyberdiyev-Olloqul-Isoqovich"
+   }
+  ]
+ },
+ {
+  "id": "manuchehr-mirzayev",
+  "slug": "manuchehr-mirzayev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Manuchehr Mirzayev"
+  },
+  "aliases": [],
+  "territory_id": "uzun",
+  "birthplace_wording": "Manuchehr Mirzayev 1983-yilda Surxondaryo viloyatining Uzun tumanida tug‘ilgan",
+  "birth_year": 1983,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Uzundan chiqqan matematika va informatika o'qituvchisi, metodist."
+  },
+  "achievements": [
+   "«Xalq ta'limi a'lochisi» ko'krak nishoni sohibi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://talimxabarlari.uz/80967/"
+   }
+  ]
+ },
+ {
+  "id": "erkin-azam",
+  "slug": "erkin-azam",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Erkin A'zam"
+  },
+  "aliases": [],
+  "territory_id": "boysun",
+  "birthplace_wording": "Erkin A'zam 1950-yil 10-avgustda Surxondaryo viloyatining Boysun tumanida tug'ilgan (infobox: Boysun shaharchasi, Boysun tumani).",
+  "birth_year": 1950,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Boysundan chiqqan yozuvchi va jurnalist, O'zbekiston xalq yozuvchisi, «Tafakkur» jurnali bosh muharriri."
+  },
+  "achievements": [
+   "O'zbekiston xalq yozuvchisi",
+   "O'zbekistonda xizmat ko'rsatgan jurnalist",
+   "«El-yurt hurmati» ordeni sohibi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Erkin_A%CA%BCzam"
+   }
+  ]
+ },
+ {
+  "id": "olim-toshboyev",
+  "slug": "olim-toshboyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Olim Toshboyev"
+  },
+  "aliases": [],
+  "territory_id": "boysun",
+  "birthplace_wording": "Olim Shoyimovich 1971-yilda Surxondaryo viloyatining Boysun tumanida tug'ilgan.",
+  "birth_year": 1971,
+  "death_year": null,
+  "occupation_id": "sanat",
+  "summary": {
+   "uz": "Boysundan chiqqan jurnalist, O'zbekistonda xizmat ko'rsatgan jurnalist."
+  },
+  "achievements": [
+   "O'zbekistonda xizmat ko'rsatgan jurnalist",
+   "Filologiya fanlari nomzodi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://daryo.uz/ru/2019/07/02/mudofaa-vazirligi-axborot-va-ommaviy-kommunikatsiyalar-departamentiga-yangi-boshliq-tayinlandi/"
+   }
+  ]
+ },
+ {
+  "id": "mahmud-nomozov",
+  "slug": "mahmud-nomozov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Mahmud Nomozov"
+  },
+  "aliases": [
+   "Mahmud Namozov"
+  ],
+  "territory_id": "uzun",
+  "birthplace_wording": "Mahmud Nomozov 1960-yilning 8-mayida Surxondaryo viloyati Uzun tumanida dunyoga kelgan.",
+  "birth_year": 1960,
+  "death_year": null,
+  "occupation_id": "sanat",
+  "summary": {
+   "uz": "Uzundan chiqqan xonanda va bastakor, O'zbekiston xalq artisti; Surxon qo'shiqchilik an'anasining mashhur ijrochisi."
+  },
+  "achievements": [
+   "O'zbekistonda xizmat ko'rsatgan artist (2000)",
+   "O'zbekiston xalq artisti",
+   "Qoraqalpog'iston xalq artisti (2010)",
+   "«Surxon» guruhi asoschilaridan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uzpedia.uz/pedia/mahmud_nomozov"
+   }
+  ]
+ },
+ {
+  "id": "tolqin-fayziyev",
+  "slug": "tolqin-fayziyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "To'lqin Fayziyev"
+  },
+  "aliases": [
+   "To'lqin Fayziev",
+   "To'lqin Fayz"
+  ],
+  "territory_id": "muzrabot",
+  "birthplace_wording": "U Surxondaryo viloyati Muzrabod tumanida tavallud topgan.",
+  "birth_year": null,
+  "death_year": null,
+  "occupation_id": "sanat",
+  "summary": {
+   "uz": "Muzrabotdan chiqqan xonanda va sozanda, «Surxon» guruhi asoschilaridan."
+  },
+  "achievements": [
+   "«Surxon» guruhining olti asoschisidan biri (1999)",
+   "Guruh «Tarona» mukofotida eng yaxshi milliy estrada guruhi deb topilgan (2005)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://bazm.uz/catalog/gruppy/surxon-guruhi"
+   }
+  ]
+ },
+ {
+  "id": "odiljon-karimov",
+  "slug": "odiljon-karimov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Odiljon Karimov"
+  },
+  "aliases": [
+   "Odil Karim"
+  ],
+  "territory_id": "shorchi",
+  "birthplace_wording": "U Surxondaryo viloyati Sho'rchi tumanida tavallud topgan.",
+  "birth_year": null,
+  "death_year": null,
+  "occupation_id": "sanat",
+  "summary": {
+   "uz": "Şörçidan chiqqan xonanda va xalq cholg'ulari ijrochisi, «Surxon» guruhi asoschilaridan."
+  },
+  "achievements": [
+   "«Surxon» guruhining olti asoschisidan biri (1999)",
+   "Do'mbira, chanqovuz, sibiziq, sopol nay ijrochisi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://bazm.uz/catalog/gruppy/surxon-guruhi"
+   }
+  ]
+ },
+ {
+  "id": "shokir-xoliqov",
+  "slug": "shokir-xoliqov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Shokir Xoliqov"
+  },
+  "aliases": [],
+  "territory_id": "shorchi",
+  "birthplace_wording": "Shokir Xoliqov 1992-yil 30-noyabr Surxondaryo viloyating Sho'rchi tumanida tug'ilgan.",
+  "birth_year": 1992,
+  "death_year": null,
+  "occupation_id": "sanat",
+  "summary": {
+   "uz": "Şörçidan chiqqan kinorejissyor va ssenariynavis."
+  },
+  "achievements": [
+   "«Choy» qisqa metrajli filmi — Kann-2019 doirasidagi Entr'2 Marches Gran-prisi",
+   "«Yakshanba» filmi — Shanxay xalqaro kinofestivali «Oltin qadah» mukofoti (Osiyo yangi iste'dodi)",
+   "«Shuhrat» medali sohibi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Shokir_Xoliqov"
+   }
+  ]
+ },
+ {
+  "id": "shafoat-rahmatullayev",
+  "slug": "shafoat-rahmatullayev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Shafoat Rahmatullayev"
+  },
+  "aliases": [
+   "Shafoat Rahmatullo Termiziy"
+  ],
+  "territory_id": "sherobod",
+  "birthplace_wording": "Shafoat Rahmatullayev 1942 yil 10 mayda Surxondaryo viloyatining Sherobod tumanidagi Okko'rg'on qishlog'ida tug'ilgan.",
+  "birth_year": 1942,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Şerobodning Oqqo'rg'on qishlog'idan chiqqan shoir va musiqa pedagogi."
+  },
+  "achievements": [
+   "She'riy to'plamlar va musiqa ta'limi bo'yicha asarlar",
+   "«Shuhrat» medali (1998), «El-yurt hurmati» ordeni (2003)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://n.ziyouz.com/portal-haqida/xarita/uzbek-sheriyati/zamonaviy-o-zbek-she-riyati/shafoat-rahmatullayev-1942"
+   }
+  ]
+ },
+ {
+  "id": "xojam-imomqulov",
+  "slug": "xojam-imomqulov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Xo'jam Imomqulov"
+  },
+  "aliases": [],
+  "territory_id": "jarqorgon",
+  "birthplace_wording": "Имомқулов Хӯҷам (1903, Ҷарқӯрғони Ҷумҳурии Ӯзбекистон – 23.4.1976, ноҳияи Вахш), пахтакор",
+  "birth_year": 1903,
+  "death_year": 1976,
+  "occupation_id": "mehnat",
+  "summary": {
+   "uz": "Jarqörğondan chiqqan paxtakor, Sotsialistik Mehnat Qahramoni. Keyingi faoliyati Tojikistonda kechgan."
+  },
+  "achievements": [
+   "Sotsialistik Mehnat Qahramoni (1948), Lenin ordeni"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://tg.wikipedia.org/wiki/%D0%98%D0%BC%D0%BE%D0%BC%D2%9B%D1%83%D0%BB%D0%BE%D0%B2_%D0%A5%D3%AF%D2%B7%D0%B0%D0%BC"
+   }
+  ]
+ },
+ {
+  "id": "quvondiq-roziyev",
+  "slug": "quvondiq-roziyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Quvondiq Ro'ziyev"
+  },
+  "aliases": [],
+  "territory_id": "jarqorgon",
+  "birthplace_wording": "Quvondiq Ro'ziyev – 1994 yil, 6 oktyabrda Surxondaryo viloyatining Jarqo'rg'on tumanida tug'ilgan",
+  "birth_year": 1994,
+  "death_year": null,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Jarqörğondan chiqqan futbolchi, O'zbekiston terma jamoasi o'yinchisi."
+  },
+  "achievements": [
+   "O'zbekiston chempioni (2016, 2025), kumush medal (2014)",
+   "O'zbekiston Kubogi sohibi (2014, 2016)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://m.futboll.tv/newspages.php?id=40469"
+   }
+  ]
+ },
+ {
+  "id": "alisher-qurbonov",
+  "slug": "alisher-qurbonov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Alisher Qurbonov"
+  },
+  "aliases": [],
+  "territory_id": "muzrabot",
+  "birthplace_wording": "Alisher Qurbonov 1973-yilda Muzrabot tumanida tug'ilgan",
+  "birth_year": 1973,
+  "death_year": null,
+  "occupation_id": "mehnat",
+  "summary": {
+   "uz": "Muzrabotdan chiqqan fermer, «Shuhrat» medali sohibi."
+  },
+  "achievements": [
+   "«Shuhrat» medali (2023) — «Amirqul bobo» fermer xo'jaligi rahbari sifatida"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz24.uz/uz/articles/hokimlar-9-25"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://aniq.uz/uz/yangiliklar/tadbirkorlar-kuni-munosabati-bilan-soha-vakillaridan-bir-guruhini-mukofotlash-tugrisida-uzbekiston-respublikasi-prezidentining-farmoni-elon-qilindi"
+   }
+  ]
+ },
+ {
+  "id": "shohimardon-hamroyev",
+  "slug": "shohimardon-hamroyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Shohimardon Hamroyev"
+  },
+  "aliases": [],
+  "territory_id": "boysun",
+  "birthplace_wording": "Shohimardon Hamroyev — 1922-yili Boysun tumanida tug'ilgan",
+  "birth_year": 1922,
+  "death_year": 2026,
+  "occupation_id": "mehnat",
+  "summary": {
+   "uz": "Boysundan chiqqan Ikkinchi jahon urushi faxriysi va o'qituvchi; Surxondaryodagi so'nggi urush faxriylaridan biri sifatida qayd etilgan. Tug'ilgan yili manbalarda turlicha beriladi."
+  },
+  "achievements": [
+   "Frontda artilleriyachi; jasorat uchun orden va medallar",
+   "«Jasorat» medali, «Xalq maorifi a'lochisi» ko'krak nishoni"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "http://nhrc.uz/oz/news/royxat-ozbekistonda-yashayotgan-ikkinchi-jahon-urushi-qatnashchilari"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://uza.uz/oz/posts/viloyat-hokimi-urush-faxriylariga-prezident-sovgasi-va-pul-mukofotini-topshirdi_263386"
+   }
+  ]
+ },
+ {
+  "id": "xol-xudoyqulov",
+  "slug": "xol-xudoyqulov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Xol Xudoyqulov"
+  },
+  "aliases": [],
+  "territory_id": "boysun",
+  "birthplace_wording": "Xol Xudoyqulov 1951-yil 3-oktyabr Boysun tumanidagi Pasurxi qishlogʻida dehqon oilasida tugʻilgan",
+  "birth_year": 1951,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Boysunning Pasurxi qishlog'idan chiqqan pedagogika olimi, professor."
+  },
+  "achievements": [
+   "Pedagogika fanlari doktori (2008), professor",
+   "10 dan ortiq darslik, 10 monografiya, 130 dan ortiq maqola",
+   "Turon akademiyasi akademigi (2018)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Xol_Xudoyqulov"
+   }
+  ]
+ },
+ {
+  "id": "bahodir-xasanov",
+  "slug": "bahodir-xasanov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Bahodir Xasanov"
+  },
+  "aliases": [],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Bahodir Abdujabborovich Xasanov (1970-yil 26-aprelda Termizda tugʻilgan)",
+  "birth_year": 1970,
+  "death_year": null,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Termiz şahridan chiqqan sambochi, SSSR xalqaro toifadagi sport ustasi."
+  },
+  "achievements": [
+   "Butunittifoq yoshlar o'yinlari chempioni (1988)",
+   "SSSR yoshlar chempionati bronza medali (1989)",
+   "Xarlampiyev memoriali kumush medali (1989, 1990)",
+   "Jahon chempionati bronza medali (yili manbalarda turlicha beriladi)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Bahodir_Xasanov"
+   }
+  ]
+ },
+ {
+  "id": "lola-zunnunova",
+  "slug": "lola-zunnunova",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Lola Zunnunova"
+  },
+  "aliases": [],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "1984-yil 29-iyunda Termiz shahrida tugʻilgan",
+  "birth_year": 1984,
+  "death_year": null,
+  "occupation_id": "sanat",
+  "summary": {
+   "uz": "Termiz şahridan chiqqan jurnalist, teleboshlovchi, kinotanqidchi va prodyuser."
+  },
+  "achievements": [
+   "M&TVA «Yilning eng yaxshi teleboshlovchisi» (2007)",
+   "«Eng ulug', eng aziz» respublika tanlovi g'olibi (2019)",
+   "«Kinomaniya» va boshqa milliy dasturlar boshlovchisi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Lola_Zunnunova"
+   }
+  ]
+ },
+ {
+  "id": "toshtemir-turdiyev",
+  "slug": "toshtemir-turdiyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Toshtemir Turdiyev"
+  },
+  "aliases": [],
+  "territory_id": "denov",
+  "birthplace_wording": "1942-yilda Surxondaryo viloyati, Denov tumanidagi K.Marks kolxoziga qarashli boʻlgan Toʻxtamish qishlogʻida tavallud topgan",
+  "birth_year": 1942,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Denovning To'xtamish qishlog'idan chiqqan filolog va madaniyat arbobi."
+  },
+  "achievements": [
+   "O'zbekistonda xizmat ko'rsatgan madaniyat xodimi",
+   "«Do'stlik» ordeni sohibi",
+   "Filologiya fanlari nomzodi, Yozuvchilar uyushmasi a'zosi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Toshtemir_Turdiyev"
+   }
+  ]
+ },
+ {
+  "id": "rozimurod-choriyev",
+  "slug": "rozimurod-choriyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Ro'zimurod Choriyev"
+  },
+  "aliases": [],
+  "territory_id": "sherobod",
+  "birthplace_wording": "Ro‘zimurod Choriyev 1963-yil 5-fevral Surxondaryo viloyati Sherobod tumanida tugʻilgan",
+  "birth_year": 1963,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Şeroboddan chiqqan pedagogika olimi, professor. Rassom Ro'zi Choriyevdan alohida shaxs."
+  },
+  "achievements": [
+   "Pedagogika fanlari doktori (2020), professor",
+   "5 monografiya, 100 dan ortiq maqola",
+   "«Shuhrat» medali sohibi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Ro%E2%80%98zimurod_Choriyev"
+   }
+  ]
+ },
+ {
+  "id": "safar-jumayev",
+  "slug": "safar-jumayev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Safar Jumayev"
+  },
+  "aliases": [],
+  "territory_id": "shorchi",
+  "birthplace_wording": "U 1918-yil 14-dekabrda Surxondaryo viloyati Shoʻrchi tumanidagi Ayalma qishlogʻida tugʻilgan",
+  "birth_year": 1918,
+  "death_year": 1991,
+  "occupation_id": "mehnat",
+  "summary": {
+   "uz": "Şörçining Ayalma qishlog'ida tug'ilgan qishloq xo'jaligi tashkilotchisi, Sotsialistik Mehnat Qahramoni. Faoliyati asosan Tojikistonda kechgan."
+  },
+  "achievements": [
+   "Sotsialistik Mehnat Qahramoni (1973), Lenin ordeni va «O'roq va bolg'a» oltin medali"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Safar_Jumayev"
+   }
+  ]
+ },
+ {
+  "id": "abdugani-sanginov",
+  "slug": "abdugani-sanginov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Abdug'ani Sanginov"
+  },
+  "aliases": [],
+  "territory_id": "sariosiyo",
+  "birthplace_wording": "Abdugʻani Sanginov 1959-yil 2-iyun kuni Surxondaryo viloyati Sariosiyo tumanida tavallud topgan",
+  "birth_year": 1959,
+  "death_year": null,
+  "occupation_id": "texnologiya",
+  "summary": {
+   "uz": "Sariosiyodan chiqqan gidroqurilish muhandisi, O'zbekistonda xizmat ko'rsatgan quruvchi."
+  },
+  "achievements": [
+   "O'zbekistonda xizmat ko'rsatgan quruvchi (2018)",
+   "«Do'stlik» (2000) va «Mehnat shuhrati» (2005) ordenlari",
+   "To'polon va Rezaksoy suv omborlari hamda kanal tizimlari qurilishida qatnashgan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Abdug%CA%BBani_Sanginov"
+   }
+  ]
+ },
+ {
+  "id": "xurram-rayimov",
+  "slug": "xurram-rayimov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Xurram Rayimov"
+  },
+  "aliases": [],
+  "territory_id": "denov",
+  "birthplace_wording": "Xurram Rayimov 1950-yil Surxondaryo viloyati Denov tumanida tugʻilgan",
+  "birth_year": 1950,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Denovdan chiqqan shoir va jurnalist."
+  },
+  "achievements": [
+   "O'nlab she'riy to'plamlar muallifi («Mohitabonim», «Qo'sh qanot», «Sabr daraxti» va boshqalar)",
+   "Adib Sobir Termiziy mukofoti laureati",
+   "Yozuvchilar uyushmasi a'zosi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Xurram_Rayimov"
+   }
+  ]
+ },
+ {
+  "id": "chori-normurodov",
+  "slug": "chori-normurodov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Chori Normurodov"
+  },
+  "aliases": [],
+  "territory_id": "jarqorgon",
+  "birthplace_wording": "Chori Normurodov 1953-yil 4-yanvarda Jarqoʻrgʻon tumanida ishchi oilasida tugʻilgan",
+  "birth_year": 1953,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Jarqörğondan chiqqan matematik, professor."
+  },
+  "achievements": [
+   "Fizika-matematika fanlari doktori (2008), professor (2021)",
+   "Hisoblash matematikasi va modellashtirish bo'yicha 250 dan ortiq ish"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Chori_Normurodov"
+   }
+  ]
+ },
+ {
+  "id": "eshniyoz-rustamov",
+  "slug": "eshniyoz-rustamov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Eshniyoz Rustamov"
+  },
+  "aliases": [],
+  "territory_id": "shorchi",
+  "birthplace_wording": "1927-yilda Oʻzbekiston SSR Surxondaryo viloyati Shoʻrchi tumani hududida tugʻilgan",
+  "birth_year": 1927,
+  "death_year": 1985,
+  "occupation_id": "mehnat",
+  "summary": {
+   "uz": "Şörçida tug'ilgan qishloq xo'jaligi rahbari, Sotsialistik Mehnat Qahramoni."
+  },
+  "achievements": [
+   "Sotsialistik Mehnat Qahramoni (1982), Lenin ordeni va «O'roq va bolg'a» oltin medali",
+   "Lenin ordeni (1973)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Eshniyoz_Rustamov"
+   }
+  ]
+ },
+ {
+  "id": "aziz-said",
+  "slug": "aziz-said",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Aziz Said"
+  },
+  "aliases": [],
+  "territory_id": "denov",
+  "birthplace_wording": "Aziz Said (Saidov) (asli Buxorolik) 1961-yil 25-sentyabrda Denov shahrida tugʻilgan",
+  "birth_year": 1961,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Denov şahridan chiqqan shoir va tarjimon (oilasi asli buxorolik)."
+  },
+  "achievements": [
+   "«Chiltor» (1987), «Dili qani Bedilning» (1994), «Fursat darvozasi» (2011), «Vaqt manzili» (2021) to'plamlari",
+   "Paulo Koelyoning «Alkimyogar»i tarjimoni",
+   "«Do'stlik» ordeni (2021)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Aziz_Said"
+   }
+  ]
+ },
+ {
+  "id": "gulnora-ravshanova",
+  "slug": "gulnora-ravshanova",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Gulnora Ravshanova"
+  },
+  "aliases": [],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Gulnora Hasanovna Ravshanova (1946.26.5, Termiz shahri)",
+  "birth_year": 1946,
+  "death_year": null,
+  "occupation_id": "sanat",
+  "summary": {
+   "uz": "Termiz şahridan chiqqan teatr aktrisasi, O'zbekiston xalq artisti."
+  },
+  "achievements": [
+   "O'zbekiston xalq artisti (2004)",
+   "1963-yildan Surxondaryo musiqali drama teatri aktrisasi",
+   "Nurxon, Ledi Milford, To'lg'anoy kabi rollar ijrochisi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Gulnora_Ravshanova"
+   }
+  ]
+ },
+ {
+  "id": "mullo-irkayev",
+  "slug": "mullo-irkayev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Mullo Irkayev"
+  },
+  "aliases": [
+   "Mullo Irkaev"
+  ],
+  "territory_id": "boysun",
+  "birthplace_wording": "Родился 9 мая 1910 года в кишлаке Сайраб Бойсунского района Узбекистана; infobox: с. Сайраб, Байсунский район, Сурхандарьинская область, Российская империя",
+  "birth_year": 1910,
+  "death_year": 1996,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Boysunning Sayrob qishlog'idan chiqqan tarixchi va pedagog, SSSR Pedagogika fanlari akademiyasi akademigi."
+  },
+  "achievements": [
+   "Tarix fanlari doktori (1964), professor (1963)",
+   "SSSR Pedagogika fanlari akademiyasi haqiqiy a'zosi (1967)",
+   "30 dan ortiq monografiya va risola, 60 dan ortiq maqola"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%80%D0%BA%D0%B0%D0%B5%D0%B2,_%D0%9C%D1%83%D0%BB%D0%BB%D0%BE_%D0%98%D1%80%D0%BA%D0%B0%D0%B5%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://www.azattyqasia.org/a/karateginskie-topolya-v-krasnyh-kosynkah-pamyati-pervyh-sovetskih-uchiteljnits-tadzhikistana-chastj-ii/33036520.html"
+   }
+  ]
+ },
+ {
+  "id": "aleksandr-yudin",
+  "slug": "aleksandr-yudin",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Aleksandr Yudin"
+  },
+  "aliases": [],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Родился 26 октября 1949 года в городе Термез Узбекской ССР, детство провёл там же.",
+  "birth_year": 1949,
+  "death_year": 1986,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Termiz şahridan chiqqan velosipedchi, Myunxen-1972 Olimpiadasi ishtirokchisi."
+  },
+  "achievements": [
+   "SSSRning yetti karra chempioni (trek va shosse)",
+   "Myunxen-1972 Olimpiadasi jamoaviy ta'qib poygasida chorak final",
+   "SSSRda xizmat ko'rsatgan sport ustasi (1975)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ru.wikipedia.org/wiki/%D0%AE%D0%B4%D0%B8%D0%BD,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%AE%D1%80%D1%8C%D0%B5%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "http://www.olympedia.org/athletes/14965"
+   }
+  ]
+ },
+ {
+  "id": "vladlen-gavrilchik",
+  "slug": "vladlen-gavrilchik",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Vladlen Gavrilchik"
+  },
+  "aliases": [],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Родился 27 ноября 1929 года в Термезе, Сурхан-Дарьинской области Узбекской Советской Социалистической Республики",
+  "birth_year": 1929,
+  "death_year": 2017,
+  "occupation_id": "sanat",
+  "summary": {
+   "uz": "Termiz şahridan chiqqan rassom, shoir va nosir; Leningrad noqonformist san'atining namoyandasi."
+  },
+  "achievements": [
+   "Asarlari Davlat Ermitaji, Rus muzeyi, Tretyakov galereyasi va Zimmerli muzeyida saqlanadi",
+   "150 dan ortiq guruh ko'rgazmalari ishtirokchisi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%B2%D1%80%D0%B8%D0%BB%D1%8C%D1%87%D0%B8%D0%BA,_%D0%92%D0%BB%D0%B0%D0%B4%D0%BB%D0%B5%D0%BD_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://bigenc.ru/c/gavril-chik-vladlen-vasil-evich-413502"
+   }
+  ]
+ },
+ {
+  "id": "svetlana-kochkurkina",
+  "slug": "svetlana-kochkurkina",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Svetlana Kochkurkina"
+  },
+  "aliases": [],
+  "territory_id": "denov",
+  "birthplace_wording": "Светлана Ивановна Кочкуркина (род. 16 апреля 1940, Денау, Сурхандарьинская область, Узбекская ССР)",
+  "birth_year": 1940,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Denovda tug'ilgan tarixchi va arxeolog, Kareliya tarixi bo'yicha mutaxassis."
+  },
+  "achievements": [
+   "Tarix fanlari doktori (1985)",
+   "Rossiya Federatsiyasida (2001) va Kareliya ASSRda xizmat ko'rsatgan fan arbobi",
+   "150 dan ortiq asar, jumladan «Drevnyaya korela» (1982) va «Narody Karelii» (2004)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ru.wikipedia.org/wiki/Кочкуркина,_Светлана_Ивановна"
+   }
+  ]
+ },
+ {
+  "id": "yuri-sklyar",
+  "slug": "yuri-sklyar",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Yuri Sklyar"
+  },
+  "aliases": [],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Родился 17 мая 1952 года в городе Термез Узбекской ССР в семье военного инженера.",
+  "birth_year": 1952,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Termiz şahridan chiqqan harbiy, general-mayor; Strategik raketa qo'shinlari bo'linmalari qo'mondoni bo'lgan."
+  },
+  "achievements": [
+   "13-Orenburg raketa diviziyasi qo'mondoni (2001–2004)",
+   "General-mayor (2002)",
+   "«Harbiy xizmatlari uchun» ordeni va Jukov medali"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%BB%D1%8F%D1%80,_%D0%AE%D1%80%D0%B8%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87"
+   }
+  ]
+ },
+ {
+  "id": "sergey-isheev",
+  "slug": "sergey-isheev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Sergey Isheev"
+  },
+  "aliases": [],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Сергей Владимирович Ишеев родился 2 сентября 1959 года в городе Термезе Сурхандарьинской области Узбекской Советской Социалистической Республики",
+  "birth_year": 1959,
+  "death_year": 2003,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Termiz şahridan chiqqan xavfsizlik xizmati xodimi; Grozniyda xizmat vazifasini bajarayotib halok bo'lgan."
+  },
+  "achievements": [
+   "Vafotidan keyin «Jasorat» ordeni bilan taqdirlangan",
+   "Nomiga maktab va ko'cha berilgan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%88%D0%B5%D0%B5%D0%B2,_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://www.nmosk-lib.ru/upload/images/sobitija/12.12%20Ишеев%20С.%20В.pdf"
+   }
+  ]
+ },
+ {
+  "id": "serhii-prokazin",
+  "slug": "serhii-prokazin",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Serhii Prokazin"
+  },
+  "aliases": [],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Born 3 November 1975, Termez, Surxondaryo Region, Uzbek SSR, Soviet Union (now Uzbekistan)",
+  "birth_year": 1975,
+  "death_year": 2023,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Termizda tug'ilgani manbada ko'rsatilgan ukrainalik harbiy uchuvchi, Ukraina Qahramoni. Termizda tug'ilgani hozircha bitta manbaga tayanadi."
+  },
+  "achievements": [
+   "Ukraina Qahramoni (2023, vafotidan keyin)",
+   "Ukraina 40-taktik aviatsiya brigadasi shturmani, komandir o'rinbosari"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://en.wikipedia.org/wiki/Serhii_Prokazin"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://hromadske.ua/en/posts/he-chose-the-ukrainian-sky-in-memory-of-pilot-serhii-prokazin-who-died-with-juice"
+   }
+  ]
+ },
+ {
+  "id": "diana-kan",
+  "slug": "diana-kan",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Diana Kan"
+  },
+  "aliases": [],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "Родилась 10 мая 1964 года в военном гарнизоне города Термез Туркестанского военного округа; infobox: Место рождения — Термез, Узбекская ССР, СССР",
+  "birth_year": 1964,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Termiz şahridan chiqqan rus shoirasi va muharrir."
+  },
+  "achievements": [
+   "Rossiya Yozuvchilar uyushmasi a'zosi (1994)",
+   "«Visokosnaya vesna» (1993), «Sogdiana» (1998), «Mezhdurechye» (2007) to'plamlari",
+   "«Nash sovremennik» she'riyat mukofoti ikki karra laureati (1998, 2000)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BD,_%D0%94%D0%B8%D0%B0%D0%BD%D0%B0_%D0%95%D0%BB%D0%B8%D1%81%D0%B5%D0%B5%D0%B2%D0%BD%D0%B0"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://project.orenlib.ru/litmap/index.php?dn=person&to=avtor&mid=1&id=231"
+   }
+  ]
+ },
+ {
+  "id": "saida-mamadalieva",
+  "slug": "saida-mamadalieva",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Saida Mamadalieva"
+  },
+  "aliases": [],
+  "territory_id": "jarqorgon",
+  "birthplace_wording": "Ведущая солистка оперной труппы ГАБТа Саида Мамадалиева родилась в Джаркургане, Сурхандарьинская область.",
+  "birth_year": null,
+  "death_year": null,
+  "occupation_id": "sanat",
+  "summary": {
+   "uz": "Jarqörğondan chiqqan opera xonandasi, Alisher Navoiy nomidagi Davlat akademik katta teatri yetakchi solisti."
+  },
+  "achievements": [
+   "1997-yildan Navoiy teatri opera truppasida, o'nlab rollar ijrochisi",
+   "Leyli, Dilorom, Oyxon, Tatyana, Mikaela, Margarita, Chio-Chio-san rollari",
+   "Nihol mukofoti laureati sifatida qayd etilgan (2004)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://sp.gazeta.uz/page129374833.html"
+   }
+  ]
+ },
+ {
+  "id": "bolta-yoriy",
+  "slug": "bolta-yoriy",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Bolta Yoriy"
+  },
+  "aliases": [
+   "Bolta Yoriev"
+  ],
+  "territory_id": "qumqorgon",
+  "birthplace_wording": "Bolta Yoriy (1941 yil, 1 iyun, Qumqo'rg'on, Arslonboi qishlog'i, 23.10.2020 – Termiz)",
+  "birth_year": 1941,
+  "death_year": 2020,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Qumqörğonning Arslonboi qishlog'idan chiqqan shoir, jurnalist va olim."
+  },
+  "achievements": [
+   "«Bobotog' qo'shiqlari» (1979) va keyingi she'riy/nasriy kitoblar",
+   "Filologiya fanlari nomzodi (1979), dotsent (1994)",
+   "Yozuvchilar uyushmasi a'zosi (1981-yildan)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ojs.renaissance.com.uz/index.php/nrj/article/download/619/582/1195"
+   }
+  ]
+ },
+ {
+  "id": "saidvafo-boboyev",
+  "slug": "saidvafo-boboyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Saidvafo Boboyev"
+  },
+  "aliases": [],
+  "territory_id": "boysun",
+  "birthplace_wording": "Saidvafo Boboyev 1961-yil 10-dekabrda Surxondaryo viloyati Boysun tumanida tug'ilgan.",
+  "birth_year": 1961,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Boysundan chiqqan yozuvchi, shoir va tarjimon."
+  },
+  "achievements": [
+   "«Millat iftixori» (2005), «Sirtmoq qoshidagi o'ylar» (2004) va boshqa kitoblar",
+   "Yozuvchilar uyushmasi a'zosi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://n.ziyouz.com/portal-haqida/xarita/uzbek-nasri/saidvafo-boboyev-1961"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://yoshlikjurnali.uz/?p=3577"
+   }
+  ]
+ },
+ {
+  "id": "nasrullo-ergash",
+  "slug": "nasrullo-ergash",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Nasrullo Ergash"
+  },
+  "aliases": [],
+  "territory_id": "sariosiyo",
+  "birthplace_wording": "1988-yil 12-sentyabrda O'zbekiston Respublikasi Surxondaryo viloyati Sariosiyo tumani Dashnobod qishlog'ida tug'ilgan.",
+  "birth_year": 1988,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Sariosiyoning Dashnobod qishlog'idan chiqqan shoir va muharrir."
+  },
+  "achievements": [
+   "«Ikkimizdan qolsin alanga» va «Yo'lga chiqqan tog'lar» to'plamlari",
+   "She'rlari o'ndan ortiq tilga tarjima qilingan",
+   "Yozuvchilar uyushmasi a'zosi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://azamabidov.uz/?p=5338"
+   }
+  ]
+ },
+ {
+  "id": "shokir-mominov",
+  "slug": "shokir-mominov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Shokir Mo'minov"
+  },
+  "aliases": [],
+  "territory_id": "denov",
+  "birthplace_wording": "Шокир Муминов (узб. Shokir Mo'minov; род. 17 февраля 1983 года, Денауский район, Сурхандарьинская область, Узбекистан)",
+  "birth_year": 1983,
+  "death_year": null,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Denovdan chiqqan dzyudochi, O'zbekiston terma jamoasi a'zosi."
+  },
+  "achievements": [
+   "Pekin-2008 Olimpiadasi ishtirokchisi (9-o'rin, -73 kg)",
+   "Osiyo o'yinlari bronza medali (Doha, 2006)",
+   "Osiyo chempionati bronza medallari (2003, 2007, 2009)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%BC%D0%B8%D0%BD%D0%BE%D0%B2,_%D0%A8%D0%BE%D0%BA%D0%B8%D1%80"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://judoinside.com/judoka/shokir-muminov-27274/"
+   }
+  ]
+ },
+ {
+  "id": "bahriddin-vahobov",
+  "slug": "bahriddin-vahobov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Bahriddin Vahobov"
+  },
+  "aliases": [
+   "Bakhriddin Vakhobov"
+  ],
+  "territory_id": "denov",
+  "birthplace_wording": "Place of birth | Denov, Uzbekistan",
+  "birth_year": 1983,
+  "death_year": null,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Denovdan chiqqan futbolchi, markaziy hujumchi; 2015-yilgi oliy liga mavsumining ikkinchi to'purari."
+  },
+  "achievements": [
+   "2015-yil mavsumida 21 gol — liganing ikkinchi to'purari",
+   "Surxon, Paxtakor, Mash'al, Sho'rtan, Qizilqum, Buxoro klublarida o'ynagan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://nzt-eth.ipns.dweb.link/wiki/Bakhriddin_Vakhobov.html"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://en.wikipedia.org/wiki/2015_Uzbek_League"
    }
   ]
  },
