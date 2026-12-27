@@ -135,6 +135,10 @@ class Site:
         self.occupations = load("occupations.json")
         self.geometry = load("geometry.json")
         all_people = load("people.json")
+        try:
+            self.stories = load("stories.json")
+        except Exception:
+            self.stories = []
         errors = validate(self.territories, self.occupations, all_people)
         if errors:
             raise SystemExit("VALIDATION FAILED:\n- " + "\n- ".join(errors))
@@ -162,8 +166,7 @@ class Site:
         items = [("xarita/", {"uz": "Xarita", "uz_cyrl": "Харита", "ru": "Карта", "en": "Map"}[lang]),
                  ("katalog/", UI["directory"][lang]), ("sohalar/", UI["occupations"][lang]),
                  ("tarixiy-siymolar/", UI["historical"][lang]),
-                 ("adabiy-meros/", UI["literature"][lang]),
-                 ("surxondan-dunyoga/", UI["world"][lang]),
+                 ("hikoyalar/", {"uz": "Surxon hikoyalari", "uz_cyrl": "Сурхон ҳикоялари", "ru": "Истории Сурхана"}[lang]),
                  ("hissa/", {"uz": "Hissa qo'shish", "uz_cyrl": "Ҳисса қўшиш", "ru": "Предложить"}[lang])]
         links = "".join(
             f'<a href="{self.url(lang, p)}"{" aria-current=page" if p == current else ""}>{esc(t)}</a>'
@@ -205,7 +208,8 @@ class Site:
         ph = p.get("photo")
         if not ph:
             return None
-        return (f'<img class="{cls} photo" src="{BASE}/assets/photos/{esc(ph["file"])}" '
+        src = ph.get("url") or (BASE + "/assets/photos/" + ph["file"])
+        return (f'<img class="{cls} photo" src="{esc(src)}" '
                 f'alt="{esc(name_of(p, "uz"))}" loading="lazy">')
 
     def photo_credit(self, p):
@@ -266,7 +270,7 @@ class Site:
             for p in self.atlas: self.person_page(lang, p)
             self.historical_index(lang)
             for p in self.historical: self.historical_page(lang, p)
-            self.literature(lang); self.world(lang); self.methodology(lang); self.nominate(lang); self.contribute(lang)
+            self.literature(lang); self.world(lang); self.methodology(lang); self.nominate(lang); self.contribute(lang); self.stories_index(lang)
         # public JSON (allowlist only)
         public = [{k: p.get(k) for k in PUBLIC_PERSON_FIELDS} for p in self.people]
         (DIST / "data.json").write_text(json.dumps(
@@ -621,6 +625,47 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0), Ochiq Mahalla orqali. Tadqiqot ch
         body = f'<h1 class="centre">{esc(UI["method"][lang])}</h1>{text.get(lang, text["uz"])}'
         self.page(lang, "metodologiya/", UI["method"][lang], body)
 
+
+
+    def stories_index(self, lang):
+        by = {p["slug"]: p for p in self.atlas}
+        cards = ""
+        for st in self.stories:
+            p = by.get(st["slug"])
+            if not p:
+                continue
+            terr = self.tmap.get(p.get("territory_id"), {})
+            img = self.photo_img(p, "story-img") or ""
+            cards += (f'<article class="story-card">{img}<h2><a href="{self.url(lang, "hikoyalar/" + st["slug"] + "/")}">{esc(st["title"])}</a></h2>'
+                      f'<p>{esc(st["dek"])}</p><p class="small">{esc(name_of(p, lang))}'
+                      f'{" · " + esc(terr["name"][lang]) if terr else ""}</p></article>')
+            self.story_page(lang, st, p)
+        body = f"""
+<h1 class="centre">Surxon hikoyalari</h1>
+<p class="centre lede">Surxon odamlarining hujjatlashtirilgan hayot yo'llari</p>
+<p>Har bir hikoya tekshirilgan manbalarga tayanadi: da'volar katalogdagi tarjimayi hol
+va uning manbalari bilan bog'langan. Og'zaki an'ana sifatida yetib kelgan ma'lumot
+shunday deb belgilanadi.</p>
+<div class="story-grid">{cards}</div>"""
+        self.page(lang, "hikoyalar/", "Surxon hikoyalari", body, current="hikoyalar/")
+
+    def story_page(self, lang, st, p):
+        terr = self.tmap.get(p.get("territory_id"), {})
+        summary = (p.get("summary") or {}).get(lang) or (p.get("summary") or {}).get("uz", "")
+        ach = "".join(f"<li>{esc(a)}</li>" for a in p.get("achievements", []))
+        tl = "".join(f'<li><strong>{esc(e.get("year",""))}</strong> {esc(e.get("text",""))}</li>' for e in p.get("timeline", []))
+        body = f"""
+<p class="centre eyebrow">{esc(terr["name"][lang]) if terr else ""}</p>
+<h1 class="centre">{esc(st["title"])}</h1>
+<p class="centre lede">{esc(st["dek"])}</p>
+<div class="centre">{self.photo_img(p, "story-hero") or ""}{self.photo_credit(p)}</div>
+<p class="intro">{esc(summary)}</p>
+<p>{esc(p.get("birthplace_wording") or "")}</p>
+{f'<h2 class="centre">Muhim bosqichlar</h2><ul class="timeline">{tl}</ul>' if tl else ""}
+{f'<h2 class="centre">Yutuqlari</h2><ul>{ach}</ul>' if ach else ""}
+<p class="centre"><a href="{self.person_url(lang, p)}">{esc(name_of(p, lang))} — to'liq tarjimayi hol va manbalar</a></p>
+{self.sources_html(lang, p)}"""
+        self.page(lang, f"hikoyalar/{st['slug']}/", st["title"], body, current="hikoyalar/")
 
     def contribute(self, lang):
         terr_opts = "".join(f'<option>{esc(t["name"][lang])}</option>' for t in self.territories)
