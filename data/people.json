@@ -3478,6 +3478,143 @@
   ]
  },
  {
+  "id": "mahtumquli-mahmudov",
+  "slug": "mahtumquli-mahmudov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Mahtumquli Mahmudov"
+  },
+  "aliases": [],
+  "territory_id": "angor",
+  "birthplace_wording": "1969-yil 29-iyulda Angor tumanida tug'ilgan (manba ifodasi). O'sha paytda Angor tumani Termiz tumani tarkibida edi (1962–1979); «Angor tumani» — hozirgi tumanga nisbatan berilgan belgi, tug'ilgan qishloq ko'rsatilmagan.",
+  "birth_year": 1969,
+  "death_year": null,
+  "occupation_id": "sport",
+  "summary": {
+   "uz": "Angordan chiqqan kurashchi, jahon chempioni (2000, Antaliya). At-Termiziy xotirasiga bag'ishlangan xalqaro musobaqalarining ko'p karra g'olibi."
+  },
+  "achievements": [
+   "Kurash bo'yicha jahon chempioni (2000, Antaliya)",
+   "Jahon chempionati bronza medali (1999, Toshkent)",
+   "O'zbekiston chempioni, 73 kg (2000, Samarqand)",
+   "At-Termiziy xalqaro musobaqalari g'olibi (1995, 1997, 1999)",
+   "«O'zbekiston iftixori» (2000); xalqaro toifadagi sport ustasi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Mahtumquli_Mahmudov"
+   }
+  ]
+ },
+ {
+  "id": "xurram-alimurodov",
+  "slug": "xurram-alimurodov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Xurram Alimurodov"
+  },
+  "aliases": [
+   "Xurram Alimardonov"
+  ],
+  "territory_id": "angor",
+  "birthplace_wording": "1940-yil 14-martda Surxondaryo viloyatining Jarqörğon tumani tarkibidagi Angor qishlog'ida tug'ilgan (Angor qishlog'i — hozirgi Angor tumani markazi; tuman 1952-yilda tashkil etilgan). Familiyasi manba sarlavhasida «Alimurodov», tarjimayi hol jumlasida bir marta «Alimardonov» deb yozilgan.",
+  "birth_year": 1940,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Angor qishlog'ida (o'sha paytda Jarqörğon tumani tarkibida) tug'ilgan tilshunos, filologiya fanlari nomzodi. Quyi Surxondaryo o'zbek qipchoq shevalari morfologiyasini tadqiq qilgan."
+  },
+  "achievements": [
+   "Filologiya fanlari nomzodi (1982, «Quyi Surxondaryo o'zbek qipchoq shevalarining morfologiyasi»)",
+   "Surxondaryo qo'ng'irot shevalari bo'yicha maqolalar muallifi",
+   "Toshkent davlat universiteti va Termiz davlat universitetida o'zbek tilshunosligi o'qituvchisi"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Xurram_Alimurodov"
+   }
+  ]
+ },
+ {
+  "id": "abdurahmon-tashanov",
+  "slug": "abdurahmon-tashanov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Abdurahmon Tashanov"
+  },
+  "aliases": [],
+  "territory_id": "muzrabot",
+  "birthplace_wording": "1976-yil 9-may kuni Surxondaryo viloyatining Muzrabot tumanida tavallud topgan.",
+  "birth_year": 1976,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Muzrabotdan chiqqan jurnalist va huquq himoyachisi, «Ezgulik» inson huquqlari jamiyati asoschisi. Inson huquqlari buzilishlari haqidagi ochiq chiqishlari bilan tanilgan."
+  },
+  "achievements": [
+   "«Ezgulik» inson huquqlari jamiyati asoschisi va markaziy kengashi raisi",
+   "«Hurriyat», «Mohiyat», «XXI asr», «Harakat» nashrlarida jurnalistlik faoliyati"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Abdurahmon_Tashanov"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://www.gazeta.uz/oz/2026/11/29/court/"
+   }
+  ]
+ },
+ {
+  "id": "umarali-qodirov",
+  "slug": "umarali-qodirov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Umarali Qodirov"
+  },
+  "aliases": [
+   "Ummarali Qodirov"
+  ],
+  "territory_id": "muzrabot",
+  "birthplace_wording": "Umarali Qodirov 1974-yil 16-oktyabr Muzrabot tumanida oʻqituvchi oilasida tugʻilgan",
+  "birth_year": 1974,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Muzrabotdan chiqqan psixolog, psixologiya fanlari doktori, professor. Yoshlarni buzg'unchi g'oyalardan himoya qilishning ijtimoiy-psixologik asoslarini tadqiq qilgan."
+  },
+  "achievements": [
+   "Psixologiya fanlari doktori (2020)",
+   "200 dan ortiq ilmiy ish, 3 darslik, monografiya va 16 o'quv qo'llanma muallifi",
+   "O'zbekiston psixologlar ilmiy-amaliy jamiyati ta'sischilaridan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://uz.wikipedia.org/wiki/Umarali_Qodirov"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://psyuzbekistan.uz/en/founders/"
+   }
+  ]
+ },
+ {
   "id": "abu-isa-al-tirmidhi",
   "slug": "abu-isa-al-tirmidhi",
   "collection": "historical",
