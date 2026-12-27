@@ -1,0 +1,840 @@
+[
+ {
+  "centuries": "I–III asrlar",
+  "description_uz": "Eski Termiz xarobalarining şimoli-ğarbida, Qoratepadan taxminan 1 km şimoli-şarqda joylaşgan buddaviy ibodatxona va monastir majmuasi. Markazda ustunli hovli atrofidagi ibodatxona, şimoli-ğarbda rohiblar hujralari, janubi-şarqda xöjalik binolari bölgan; stupa majmua tashqarisida alohida joylaşgani bilan ajralib turadi. 1968-yilda topilgan, 1968–1976-yillarda L. I. Albaum rahbarligida qazilgan; Bodhi daraxti ostidagi Buddha va ikki rohib tasvirlangan mashhur relyef asli Toşkentdagi Özbekiston tarixi davlat muzeyida saqlanadi.",
+  "district_id": "termiz-tumani",
+  "era": "Kuşon davri, buddaviy",
+  "lat": 37.286265,
+  "lon": 67.188027,
+  "name_ru": "Фаязтепа",
+  "name_uz": "Fayoztepa",
+  "photo": {
+   "author": "Jonibek Qo'zimurodov",
+   "commons_title": "File:Fayoztepa majmuasi.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fayoztepa_majmuasi.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fayoztepa%20majmuasi.jpg?width=800"
+  },
+  "slug": "fayoztepa",
+  "sources": [
+   {
+    "title": "UNESCO Tentative List — Ancient Termiz",
+    "url": "https://whc.unesco.org/en/tentativelists/5298"
+   },
+   {
+    "title": "Fayaz Tepe — Wikipedia (EN)",
+    "url": "http://en.wikipedia.org/wiki/Fayaz_Tepe"
+   },
+   {
+    "title": "Fayaz Tepe — Livius.org",
+    "url": "https://www.livius.org/articles/place/fayaz-tepe"
+   },
+   {
+    "title": "Fayaztepa — TRIDM (manzil: Termiz tumani)",
+    "url": "https://tridm.uz/for_guides/unified_texts/?r=surxondaryo&o=06"
+   }
+  ],
+  "tradition_uz": null,
+  "type": "Buddaviy ibodatxona-monastir majmuasi (arxeologik yodgorlik)",
+  "uncertainty_notes": null
+ },
+ {
+  "centuries": "I–IV asrlar (V asrda tanazzul)",
+  "description_uz": "Eski Termizning şimoli-ğarbiy çetidagi üç tepalikda joylaşgan buddaviy majmua bölib, qumtoşga öyilgan ğor xonalari yer ustidagi paxsa va xom ğişt binolar bilan birga qurilgan. Asosi I asrga boradi, III–IV asrlarda Kuşon davrida ravnaq topgan, V asr atrofida tanazzulga uçragan deb hisoblanadi. Qazişmalarda Buddha haykallari, devoriy rasmlar va brahmi yozuvlari topilgan; hudud chegara zonasida joylaşgani uçun kirish tartibi çeklangan bölişi mumkin.",
+  "district_id": "termiz-tumani",
+  "era": "Kuşon davri, buddaviy",
+  "lat": 37.278239,
+  "lon": 67.182916,
+  "name_ru": "Кара-тепе (Коратепа)",
+  "name_uz": "Qoratepa",
+  "photo": {
+   "author": "Marat Nadjibaev",
+   "commons_title": "File:Qoratepa-11.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Qoratepa-11.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qoratepa-11.jpg?width=800"
+  },
+  "slug": "qoratepa",
+  "sources": [
+   {
+    "title": "UNESCO Tentative List — Ancient Termiz (Qoratepa bölimi)",
+    "url": "https://whc.unesco.org/en/tentativelists/5298"
+   },
+   {
+    "title": "Kara Tepe — Mapcarta (OSM/Wikidata koordinatalari)",
+    "url": "https://mapcarta.com/W493758365"
+   },
+   {
+    "title": "Qoratepa buddaviy majmuasi — Maskanlar.uz",
+    "url": "https://maskanlar.uz/en/places/qoratepa-buddaviylik-majmuasi"
+   },
+   {
+    "title": "Gov.uz — Fayoztepa va Qora-tepa Termiz tumanida",
+    "url": "https://gov.uz/ru/uzbektourism/news/view/134221"
+   }
+  ],
+  "tradition_uz": null,
+  "type": "Buddaviy ğor monastiri majmuasi (arxeologik yodgorlik)",
+  "uncertainty_notes": null
+ },
+ {
+  "centuries": "I–II asrlar",
+  "description_uz": "Eski Termizdan janubi-şarqda, Termiz tumanidagi dalalar orasida turgan ulkan buddaviy stupaning saqlanib qolgan özagi. Törtburçak supa (22×16 m) ustidagi silindrsimon xom ğişt tananing diametri taxminan 14,5 m, hozirgi balandligi taxminan 13 m; dastlabki umumiy balandligi 16 m dan oşgan deb baholanadi. I yoki II asrda, Kuşon davrida qurilgan deb hisoblanadi va Özbekistonda hali tik turgan eng qadimgi inshootlardan biri sifatida tilga olinadi.",
+  "district_id": "termiz-tumani",
+  "era": "Kuşon davri, buddaviy",
+  "lat": 37.26391,
+  "lon": 67.23231,
+  "name_ru": "Ступа Зурмала",
+  "name_uz": "Zurmala stupasi",
+  "photo": {
+   "author": "Muso",
+   "commons_title": "File:Zurmala Stupa.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zurmala_Stupa.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zurmala%20Stupa.jpg?width=800"
+  },
+  "slug": "zurmala-stupasi",
+  "sources": [
+   {
+    "title": "Zurmala Stupa — Wikipedia (EN)",
+    "url": "https://en.wikipedia.org/wiki/Zurmala_Stupa"
+   },
+   {
+    "title": "Зурмала — Wikipedia (RU)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%97%D1%83%D1%80%D0%BC%D0%B0%D0%BB%D0%B0"
+   },
+   {
+    "title": "Zurmala — Livius.org",
+    "url": "https://www.livius.org/articles/place/zurmala"
+   },
+   {
+    "title": "Zurmala buddaviy stupasi — Maskanlar.uz (Termiz tumani, koordinatalar)",
+    "url": "https://maskanlar.uz/en/places/zurmala-buddaviylik-stupasi"
+   }
+  ],
+  "tradition_uz": null,
+  "type": "Buddaviy stupa qoldiği",
+  "uncertainty_notes": null
+ },
+ {
+  "centuries": "X–XVII asrlar",
+  "description_uz": "Termiz şahridan taxminan 3 km şimoli-şarqda, Surxondaryoning öng sohilida joylaşgan Termiz sayyidlarining oilaviy xilxonasi. Majmua bir neça asr davomida şakllangan: eng qadimgi ikki katta gumbazli maqbara X asrga (ba'zi tadqiqotlarda XI asrga) nisbat beriladi, ular XV asr ayvoni bilan birlaşgan, atrofiga keyinroq yana maqbaralar, masjid va xonaqohlar qurilgan. Ğarbdan şarqqa taxminan 70 m ga çözilgan majmuada jami yigirmaga yaqin maqbara borligi aytiladi.",
+  "district_id": "termiz-tumani",
+  "era": "Örta asrlar, islomiy",
+  "lat": 37.26335,
+  "lon": 67.30922,
+  "name_ru": "Комплекс Султан Саодат",
+  "name_uz": "Sulton Saodat majmuasi",
+  "photo": {
+   "author": "Lechhansl",
+   "commons_title": "File:Sultan Saodat Komplex Seit.JPG",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sultan_Saodat_Komplex_Seit.JPG",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan%20Saodat%20Komplex%20Seit.JPG?width=800"
+  },
+  "slug": "sulton-saodat-majmuasi",
+  "sources": [
+   {
+    "title": "Sulton Saodat majmui — Wikipedia (UZ)",
+    "url": "https://uz.wikipedia.org/wiki/Sulton_Saodat_majmui"
+   },
+   {
+    "title": "Sultan Saodat — Wikipedia (EN)",
+    "url": "https://en.wikipedia.org/wiki/Sultan_Saodat"
+   },
+   {
+    "title": "UNESCO Tentative List — Ancient Termiz (Sulton-Saodat bölimi)",
+    "url": "https://whc.unesco.org/en/tentativelists/5298"
+   },
+   {
+    "title": "Gov.uz — Sulton Saodat Termiz tumanida",
+    "url": "https://gov.uz/ru/uzbektourism/news/view/134221"
+   }
+  ],
+  "tradition_uz": "An'anada bu yerda dafn etilgan Termiz sayyidlari Payğambar avlodidan deb hisoblanadi; majmua nomi bilan boğliq «Sulton Saodat» (sayyidlar sultoni) Sayyid Ali Akbar Termiziy bölişi haqida ham rivoyat bor — bu nisbatlar tarixiy jihatdan qat'iy isbotlangan emas.",
+  "type": "Maqbaralar, masjid va xonaqohlar majmuasi (sulolaviy xilxona)",
+  "uncertainty_notes": null
+ },
+ {
+  "centuries": "IX–XV asrlar",
+  "description_uz": "Eski Termiz xarobalari çetida, Amudaryo bo'yida joylaşgan majmua IX asr söfiy mutafakkiri Abu Abdulloh Muhammad al-Hakim at-Termiziy (taxminan 750–760–869) qabri atrofida şakllangan. Tarkibida maqbara, öğli al-Hakim Abdullohning X asr maqbarasi, XI–XII asrlar üç gumbazli masjidi va XV asr boshida (1405–1409) qurilgan xonaqoh bor; majmua ölçami taxminan 28×29 m. Xalq orasida «Termiz ota» nomi bilan ham tanilgan va faol ziyoratgoh hisoblanadi.",
+  "district_id": "termiz-tumani",
+  "era": "Örta asrlar, islomiy (söfiylik)",
+  "lat": 37.26585,
+  "lon": 67.18921,
+  "name_ru": "Комплекс Аль-Хаким ат-Термизи",
+  "name_uz": "Hakim at-Termiziy majmuasi",
+  "photo": {
+   "author": "Lechhansl",
+   "commons_title": "File:Khakim-at-Termezi-Komplex Gesamt.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Khakim-at-Termezi-Komplex_Gesamt.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Khakim-at-Termezi-Komplex%20Gesamt.jpg?width=800"
+  },
+  "slug": "hakim-at-termiziy-majmuasi",
+  "sources": [
+   {
+    "title": "Termizi Memorial Complex — Wikipedia (EN)",
+    "url": "https://en.wikipedia.org/wiki/Termizi_Memorial_Complex"
+   },
+   {
+    "title": "Termiziy me'moriy majmui — Wikipedia (UZ)",
+    "url": "https://uz.wikipedia.org/wiki/Termiziy_me%CA%BCmoriy_majmui"
+   },
+   {
+    "title": "Al Hakim At-Termizi Mausoleum — IRCICA (koordinatalar)",
+    "url": "https://www.islamicarchitecturalheritage.com/listings/al-hakim-at-termizi-mausoleum"
+   },
+   {
+    "title": "UNESCO Tentative List — Ancient Termiz (Khakim at-Termiziy bölimi)",
+    "url": "https://whc.unesco.org/en/tentativelists/5298"
+   }
+  ],
+  "tradition_uz": "Rivoyatlarda Hakim at-Termiziy şahar darvozasida duşmanlari tomonidan böğib öldirilgan deyiladi; yana bir rivoyatga köra Çingizxon majmuaning gözalligini körüb uni buzmaslikni buyurgan — ikkalasi ham afsona sifatida qaraladi.",
+  "type": "Maqbara, masjid va xonaqoh majmuasi (ziyoratgoh)",
+  "uncertainty_notes": null
+ },
+ {
+  "centuries": "IX–X asrlar (sanasi bahsli; keyingi asrlarda qayta qurilgan)",
+  "description_uz": "Termiz tumanidagi Namuna qişloği yaqinida, örta asr Termiz devorlaridan taşqarida joylaşgan, rejada deyarli kvadrat (53,3×54,8 m) xom ğişt bino; burchaklarida minoralar, tört tomondan kiriş joylari va markazda hovli/zal bor, xonalari soni 50 dan ortiq. Köpçilik tadqiqotçilar uni IX–X asrlarda Somoniylar davrida qurilgan deb hisoblaydi va XV asrgaça bir neça bor qayta qurilganini aytadi, ammo VI–VII, VIII–IX va XIV–XV asrlarga oid muqobil sanalar ham taklif qilingan. Vazifasi ham aniq emas: qishloq saroyi, xonaqoh, karvonsaroy yoki qal'a-outpost degan talqinlar bor.",
+  "district_id": "termiz-tumani",
+  "era": "Örta asrlar, islomiy (Somoniylar davri deb hisoblanadi)",
+  "lat": 37.2666,
+  "lon": 67.29,
+  "name_ru": "Крепость Кырк-Кыз",
+  "name_uz": "Qirq qiz qal'asi",
+  "photo": {
+   "author": "TwoWings",
+   "commons_title": "File:Kirk-Kiz fortress - Interior-6.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kirk-Kiz_fortress_-_Interior-6.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kirk-Kiz%20fortress%20-%20Interior-6.jpg?width=800"
+  },
+  "slug": "qirq-qiz-qalasi",
+  "sources": [
+   {
+    "title": "Qirqqiz Fortress — Wikipedia (EN)",
+    "url": "https://en.wikipedia.org/wiki/Qirqqiz_Fortress"
+   },
+   {
+    "title": "Kirk Kiz Fortress — IRCICA (koordinatalar, IX asr)",
+    "url": "https://www.islamicarchitecturalheritage.com/listings/kirk-kiz-fortress"
+   },
+   {
+    "title": "Kyrk Kyz Fortress — TRIDM (Termiz tumani)",
+    "url": "https://tridm.uz/en/guides/unified-texts/?r=surxondaryo&o=03"
+   },
+   {
+    "title": "UNESCO Tentative List — Ancient Termiz (Qirq-Qiz bölimi)",
+    "url": "https://whc.unesco.org/en/tentativelists/5298"
+   }
+  ],
+  "tradition_uz": "Nom «qirq qiz» ma'nosini beradi. Rivoyatda jasur Guloyim va uning 40 dugonasi şu yerda yaşab duşman hujumini qaytargan deyiladi; mahalliy an'anada bino qizlar uçun birinchi akademiya/madrasa bölgan, yana bir rivoyatda esa hukmdorning 40 xotini şu yerga surgun qilingan deb aytiladi — bularning bari afsona.",
+  "type": "Qal'a shaklidagi me'moriy yodgorlik (vazifasi bahsli)",
+  "uncertainty_notes": null
+ },
+ {
+  "centuries": "miloddan avvalgi IV – milodiy II asrlar",
+  "description_uz": "Muzrabot tumanida, Şörob qişloği yaqinida, Termizdan taxminan 30 km ğarbda Amudaryoning öng sohilidagi tepalikda joylaşgan qadimgi mustahkam şahar xarobasi. Qurilişi üç bosqiçda kechgan — ellinistik, saka-parfiya va Kuşon davrlari; eng qadimgi qismi miloddan avvalgi IV asrga boradi, hozir körinadigan istehkomlarning köpi I–II asrlar Kuşon davriga oid. 1972-yilda E. Rtveladze tomonidan topilgan; daryo özani özgarib ketgach aholi joyni tark etgan deb hisoblanadi.",
+  "district_id": "muzrabot",
+  "era": "Ellinistik davrdan Kuşon davrigaça",
+  "lat": 37.4105,
+  "lon": 67.0282,
+  "name_ru": "Кампыртепа",
+  "name_uz": "Kampirtepa",
+  "photo": {
+   "author": "Bruce Allardice",
+   "commons_title": "File:Termez Kampyr Tepe (Alexandria Oxiana) end 4th cent BCE-1st cent CE Hellenistic Port Citadel.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Termez_Kampyr_Tepe_(Alexandria_Oxiana)_end_4th_cent_BCE-1st_cent_CE_Hellenistic_Port_Citadel.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Termez%20Kampyr%20Tepe%20%28Alexandria%20Oxiana%29%20end%204th%20cent%20BCE-1st%20cent%20CE%20Hellenistic%20Port%20Citadel.jpg?width=800"
+  },
+  "slug": "kampirtepa",
+  "sources": [
+   {
+    "title": "Kampir Tepe — Wikipedia (EN)",
+    "url": "https://en.wikipedia.org/wiki/Kampir_Tepe"
+   },
+   {
+    "title": "Kampirtepa — TRIDM (Muzrabot tumani)",
+    "url": "https://tridm.uz/en/guides/unified-texts/?r=surxondaryo&o=08"
+   },
+   {
+    "title": "UNESCO Tentative List — Ancient Termiz (Kampirtepa bölimi)",
+    "url": "https://whc.unesco.org/en/tentativelists/5298"
+   },
+   {
+    "title": "Kampir Tepe — Maskanlar.uz (Muzrabot tumani, koordinatalar)",
+    "url": "https://maskanlar.uz/en/places/kampirtepa"
+   }
+  ],
+  "tradition_uz": "Ba'zi tadqiqotçilar, jumladan qazişma rahbari E. Rtveladze, Kampirtepa Ptolemey tilga olgan Oks (Amudaryo) bo'yidagi Aleksandriya şahri ekanini da'vo qiladi; bu aniqlaş bahsli bölib, xuddi şu nom Afğonistondagi Oyxonimga ham nisbat berilgan.",
+  "type": "Qadimgi şahar-qal'a va daryo porti xarobasi (arxeologik yodgorlik)",
+  "uncertainty_notes": null
+ },
+ {
+  "centuries": "XXI asr (2002-yilda ochilgan)",
+  "description_uz": "Termiz şahrida, At-Termiziy köçasi 29A manzilda joylaşgan arxeologiya muzeyi; 2001-yil oktyabrda taşkil etilgan va 2002-yil 2-aprelda Termizning 2500 yilligi munosabati bilan ochilgan. Kolleksiyasi asosan Surxondaryodagi qazişmalar topilmalaridan iborat bölib, Yunon-Baqtriya va Kuşon davrlari ashyolari — haykaltaroshlik, tangalar, devoriy rasm parchalari va qadimgi şaharlar maketlari — alohida örin tutadi. Bu zamonaviy bino bölib, tarixiy yodgorlik emas; u atrofdagi qadimgi ob'yektlarni tuşunish uçun kontekst sifatida keltiriladi.",
+  "district_id": "termiz-shahri",
+  "era": "Zamonaviy (kontekst obyekti, tarixiy yodgorlik emas)",
+  "lat": 37.2442,
+  "lon": 67.2828,
+  "name_ru": "Археологический музей Термеза",
+  "name_uz": "Termiz arxeologiya muzeyi",
+  "photo": {
+   "author": "Sue Fleckney",
+   "commons_title": "File:Termez Archaeological Museum, Termez, Uzbekistan.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Termez_Archaeological_Museum,_Termez,_Uzbekistan.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Termez%20Archaeological%20Museum%2C%20Termez%2C%20Uzbekistan.jpg?width=800"
+  },
+  "slug": "termiz-arxeologiya-muzeyi",
+  "sources": [
+   {
+    "title": "Archaeological Museum of Termez — Wikipedia (EN)",
+    "url": "http://en.wikipedia.org/wiki/Archaeological_Museum_of_Termez"
+   },
+   {
+    "title": "Termiz Arxeologiya muzeyi — Wikipedia (UZ)",
+    "url": "https://uz.wikipedia.org/wiki/Termiz_Arxeologiya_muzeyi"
+   },
+   {
+    "title": "Termez Archaeological Museum — Meros.uz (manzil, 2002)",
+    "url": "https://meros.uz/en/object/arkhyeologicheskii-muzyei-termeza"
+   },
+   {
+    "title": "Termez Archaeological Museum — TRIDM",
+    "url": "https://tridm.uz/en/termez-archaeological-museum/"
+   }
+  ],
+  "tradition_uz": null,
+  "type": "Muzey (kontekst uçun; yodgorlik emas)",
+  "uncertainty_notes": null
+ },
+ {
+  "slug": "dalvarzintepa",
+  "name_uz": "Dalvarzintepa",
+  "name_ru": "Дальверзинтепа",
+  "district_id": "shorchi",
+  "era": "Yunon-Baqtriya – Kuşon – ilk örta asrlar",
+  "centuries": "miloddan avvalgi III asr – milodiy VII asr (gullagan davri I–III asrlar)",
+  "type": "arxeologik şahar xarobasi",
+  "description_uz": "Dalvarzintepa Şörçi tumanida, Şörçidan taxminan 10 km şimoli-şarqda joylaşgan, maydoni 47 gektarga yaqin qadimgi şahar xarobasidir. Yunon-Baqtriya davrida kiçik mustahkam manzil sifatida başlanib, Kuşon davrida (I–III asrlar) yirik şaharga aylangan; bu yerda buddaviy ibodatxonalar topilgan. 1972-yilda topilgan, umumiy oğirligi taxminan 36 kg bölgan I asrga oid oltin xazina Markaziy Osiyodagi eng yirik oltin xazinalardan biri hisoblanadi.",
+  "tradition_uz": "Mahalliy rivoyatda bu yerda bir vaqtlar gullab-yaşnagan şahar bölganı, qon tökilgani sababli odamlar bu yerga qayta joylaşişga jur'at etmagani va şahar tepaga aylangani aytiladi (TRIDM yozib olgan rivoyat).",
+  "lat": 38.10111,
+  "lon": 67.86056,
+  "photo": null,
+  "sources": [
+   {
+    "title": "Dal'verzin Tepe — Encyclopaedia Iranica",
+    "url": "https://www.iranicaonline.org/articles/dalverzin-tepe/",
+    "type": "academic"
+   },
+   {
+    "title": "Dalverzintepa — TRIDM (Shurchi district, 47 ha, gold hoard)",
+    "url": "https://tridm.uz/en/guides/unified-texts/?r=surxondaryo&o=07",
+    "type": "official_tourism"
+   },
+   {
+    "title": "Dalverzin Tepe — Wikipedia (with citations)",
+    "url": "https://en.wikipedia.org/wiki/Dalverzin_Tepe",
+    "type": "reference"
+   }
+  ],
+  "uncertainty_notes": "District is Shorchi (TRIDM/maskanlar), not Denov, although often described as 'near Denau'. Pugachenkova's hypothesis that it was the first Kushan/Yuezhi capital is a hypothesis, not settled fact. Wikipedia infobox coordinates (38°06′04″N 67°51′38″E); approximate site centre. | G. Pugachenkova Dalvarzintepani Kushonlarning dastlabki poytaxti deb hisoblagan — bu ilmiy faraz, isbotlangan fakt emas. Koordinata en.wikipedia dagi 38°06′04″N 67°51′38″E dan olindi."
+ },
+ {
+  "slug": "xolchayon",
+  "name_uz": "Xolçayon",
+  "name_ru": "Халчаян",
+  "district_id": "denov",
+  "era": "Yueçji / ilk Kuşon",
+  "centuries": "miloddan avvalgi I asr örtalari (saroyning bezagi); manzil undan avvalgi ellinistik davrga ham boradi",
+  "type": "arxeologik manzil, saroy/qabul zali xarobasi",
+  "description_uz": "Xolçayon Denov yaqinida, Surxon daryosi vodiysidagi arxeologik manzildir; bu yerda Yueçji (ilk Kuşon) hukmdorlarining kiçik saroyi yoki qabul zali deb hisoblanadigan bino qazib örgänilgan. 1959–1963-yillarda Galina Pugaçenkova qazişmalarida miloddan avvalgi I asr örtalariga oid, deyarli odam böyi barobar rangli loy haykallar va devoriy rasmlar topilgan. Haykallarda hukmdorlar, jangçilar va homiy xudolar tasvirlangan bölib, ular hozir Toşkent va Termiz muzeylarida saqlanadi.",
+  "tradition_uz": null,
+  "lat": 38.29361,
+  "lon": 67.97889,
+  "photo": {
+   "commons_title": "File:Saka warrior Termez Achaeological Museum.jpg",
+   "author": "Nicoletta Stofkoper",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Saka_warrior_Termez_Achaeological_Museum.jpg",
+   "note": "Painted-clay bust found at Khalchayan, now Termez Archaeological Museum; museum object, not the site itself.",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saka%20warrior%20Termez%20Achaeological%20Museum.jpg?width=800"
+  },
+  "sources": [
+   {
+    "title": "Khalchayan — Encyclopaedia Iranica (coordinates, mid-1st c. BCE palace)",
+    "url": "https://www.iranicaonline.org/articles/khalchayan/",
+    "type": "academic"
+   },
+   {
+    "title": "Khalchayan — Wikipedia (with citations)",
+    "url": "https://en.wikipedia.org/wiki/Khalchayan",
+    "type": "reference"
+   },
+   {
+    "title": "Khalchayan in Denau district — Gazeta.uz, Louvre exhibition",
+    "url": "https://www.gazeta.uz/ru/2022/11/24/louvre-museum/",
+    "type": "news"
+   }
+  ],
+  "uncertainty_notes": "Palace date (mid-1st c. BCE, built by Heraus) is disputed; some sculptures may be later (e.g. Parthian king portrait possibly c.45–47 CE). Encyclopaedia Iranica: 38°17′37″N 67°58′44″E, converted to decimal. | Saroyning aniq vazifasi (hukmdor qarorgohi yoki ajdodlar ibodatxonasi) va sanasi bahsli. Koordinatalar Encyclopaedia Iranica dagi 38°17′37″N 67°58′44″E ga yaqin qiymatlardan olindi (38.2936, 67.9789)."
+ },
+ {
+  "slug": "bolaliktepa",
+  "name_uz": "Bolaliktepa",
+  "name_ru": "Балалыктепа",
+  "district_id": "angor",
+  "era": "Ilk örta asrlar, Toxariston (eftaliylar davri bilan boğlanadi)",
+  "centuries": "V asr oxiri – VII asr başi (sanasi bahsli)",
+  "type": "arxeologik manzil, mustahkam qasr/manor xarobasi",
+  "description_uz": "Bolaliktepa Angor tumanidagi arxeologik manzil bölib, u yerda zodagon oilaga tegishli deb hisoblanadigan kiçik mustahkam qasr qoldiqlari qazib örgänilgan. Qasrning asosiy zalidagi devoriy rasmlarda ziyofat sahnalari — nafis kiyim va taqinçoqlar kiygan erkak va ayollar tasvirlangan. 1950-yillarda L. I. Albaum qazişmalarida topilgan rasmlar Toxariston san'atining muhim namunasi hisoblanadi.",
+  "tradition_uz": null,
+  "lat": 37.3762,
+  "lon": 67.2511,
+  "photo": null,
+  "sources": [
+   {
+    "title": "Balalyk Tepe — Wikipedia (dating debate, murals)",
+    "url": "https://en.wikipedia.org/wiki/Balalyk_Tepe",
+    "type": "reference"
+   },
+   {
+    "title": "Balalyk-tepe monograph record: excavations in Angor district 1950–1955 (Albaum 1960)",
+    "url": "https://openlibrary.org/works/OL6752976W/Balalyk-tepe",
+    "type": "academic"
+   },
+   {
+    "title": "Balalyk Tepe — Britannica",
+    "url": "https://www.britannica.com/place/Balalyk-Tepe",
+    "type": "encyclopedia"
+   }
+  ],
+  "uncertainty_notes": "Dating/attribution debated: late 5th–early 7th c., or end 6th–early 7th c.; Hephthalite vs post-571 Turkic-period attribution both argued. Commons mural photos exist (Louvre exhibition files) but author/licence not verified together, so photo=null. Coordinates as listed by Lokali guide; treat as approximate, not independently surveyed."
+ },
+ {
+  "slug": "abu-iso-at-termiziy-maqbarasi",
+  "name_uz": "Abu Iso at-Termiziy maqbarasi",
+  "name_ru": "Мавзолей Абу Исы ат-Термизи",
+  "district_id": "sherobod",
+  "era": "Örta asrlar (islom me'morçiligi)",
+  "centuries": "X–XI asrlar deb ham, XI–XII asrlar deb ham beriladi",
+  "type": "maqbara, ziyoratgoh majmuasi",
+  "description_uz": "Abu Iso at-Termiziy maqbarasi Şerobod tumanining Yaxtiyol qişloği yaqinida, mashhur muhaddis Abu Iso Muhammad at-Termiziy (824–892) qabri ustiga qurilgan me'moriy yodgorlikdir. Bino arkasimon ötişlar bilan boğlangan tört xonadan iborat bölib, janubiy xona — görxona (dafn xonasi) hisoblanadi. Majmua 1990, 2000–2001 va 2016–2017-yillarda ta'mirlangan, yoniga masjid qurilgan.",
+  "tradition_uz": "Ziyoratçilar bu yerga duo qiliş, farzand, salomatlik va işlarida muvaffaqiyat tilab keladi; çorşanba kuni alohida kun sifatida qayd etilgan (TRIDM dala ma'lumoti).",
+  "lat": 37.67598,
+  "lon": 67.07981,
+  "photo": null,
+  "sources": [
+   {
+    "title": "Mausoleum of Abu Isa at-Termizi, Sherobod/Yakhtiyol — TRIDM",
+    "url": "https://tridm.uz/en/guides/unified-texts/?r=surxondaryo&o=10",
+    "type": "official_tourism"
+   },
+   {
+    "title": "Imam Termizi Shrine — termizi.uz (X–XI c., Yakhtiyul, 6 km east of Sherabad)",
+    "url": "https://termizi.uz/en/5801/",
+    "type": "official"
+   },
+   {
+    "title": "Termiziy Mausoleum — Wikipedia (11th–12th c.; coordinates disputed, see note)",
+    "url": "https://en.wikipedia.org/wiki/Termiziy_Mausoleum",
+    "type": "reference"
+   }
+  ],
+  "uncertainty_notes": "Century given as X–XI (termizi.uz/TRIDM) vs XI–XII (Wikipedia). Must not be confused with Hakim at-Termizi mausoleum near Termez. Commons photos by Jonibek Qo'zimurodov CC BY-SA 4.0 are credited by maskanlar but exact file title not verified, so photo=null. Maskanlar coordinates for the Sherobod shrine. WARNING: en.wikipedia 'Termiziy Mausoleum' gives 37.244, 67.284 (near Termez, i.e. Hakim at-Termizi complex) and 'Hakim at-Termizi Mausoleum' gives Sherobod-area coordinates — the two articles appear to swap/confuse the two different Termizis. Do not use Wikipedia coordinates here."
+ },
+ {
+  "slug": "zarautsoy-qoyatosh-rasmlari",
+  "name_uz": "Zarautsoy qoyatoş rasmlari",
+  "name_ru": "Наскальные рисунки Зараутсоя",
+  "district_id": "sherobod",
+  "era": "Toş davri – örta asrlar (qatlamli)",
+  "centuries": "mezolit/neolitdan bronza davri va örta asrlargaça (sanasi bahsli)",
+  "type": "qoyatoş rasmlari, arxeologik yodgorlik",
+  "description_uz": "Zarautsoy qoyatoş rasmlari Şerobod tumanida, Köhitang toğlarining janubi-şarqi yonbağrida, Şeroboddan taxminan 30 km şimoli-ğarbda joylaşgan Zaraut-kamar ğorida saqlangan. Qizil oxra bilan çizingan 200 dan ortiq tasvirda yovvoyi buqalar, itlar, toğ eçkilari va ovçilar sahnalari aks etgan. Rasmlar 1939-yilda topilgan, 2008-yilda UNESCOning Dastlabki (Tentative) röyxatiga kiritilgan; hudud Surxon davlat qöriqxonasi tarkibida.",
+  "tradition_uz": null,
+  "lat": 37.8581,
+  "lon": 66.7347,
+  "photo": {
+   "commons_title": "File:Zarautsoy rasmlari - 6.jpg",
+   "author": "Jonibek Qo'zimurodov",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zarautsoy_rasmlari_-_6.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zarautsoy%20rasmlari%20-%206.jpg?width=800"
+  },
+  "sources": [
+   {
+    "title": "Zarautsoy Rock Paintings — UNESCO Tentative List ref. 5299 (submitted 18/01/2008)",
+    "url": "https://whc.unesco.org/en/tentativelists/5299",
+    "type": "unesco"
+   },
+   {
+    "title": "Zarautsay Rock Paintings — TRIDM (Sherabad district, 200+ paintings, photo credit)",
+    "url": "https://tridm.uz/en/guides/unified-texts/?r=surxondaryo&o=12",
+    "type": "official_tourism"
+   },
+   {
+    "title": "Zarautsoy Rock Paintings — Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Zarautsoy_Rock_Paintings",
+    "type": "reference"
+   }
+  ],
+  "uncertainty_notes": "Age debated (Mesolithic c.7th millennium BCE claimed for oldest; some favour Neolithic/Iron Age/medieval for parts). Tentative List is not World Heritage inscription. Count varies by source (~40 figures in main grotto vs 200+ across shelters). Lokali-listed coordinates, approximate. UNESCO tentative-list page prints 'N39 15 E66 40', which is geographically wrong for Sherobod district — do not use it."
+ },
+ {
+  "slug": "kokildor-ota-xonaqohi",
+  "name_uz": "Kokildor ota xonaqohi",
+  "name_ru": "Ханака Кокильдор-ота",
+  "district_id": "termiz-tumani",
+  "era": "Örta asrlar / ilk yangi davr (sanasi bahsli)",
+  "centuries": "XI–XII asrlar deb ham, XVI asr deb ham beriladi",
+  "type": "xonaqoh-maqbara, ziyoratgoh",
+  "description_uz": "Kokildor ota xonaqohi Termiz tumani Namuna mahallasida, Sulton Saodat majmuasi yaqinida joylaşgan peştoq-gumbazli, beş xonali me'moriy yodgorlikdir. Markaziy gumbazli zalda bir neça qabrtoş, jumladan Kokildor otaga nisbat beriladigan eng kattasi saqlangan. Bino 2001–2002-yillarda Termizning 2500 yilligi munosabati bilan ta'mirlangan.",
+  "tradition_uz": "Mahalliy rivoyatda Kokildor ota X asr olimi Somon Aşur Hamzai Hofiz bölib, Hakim at-Termiziyning kuyovi bölganı aytiladi, biroq bu tarixiy manbalarda tasdiqlanmagan. Nomi nazr qilgan kişilarning kokilini kesiş odati bilan boğlanadi; 2019-yil dala tadqiqotida ziyoratçilar farzand va bolalar salomatligi uchun kelişi qayd etilgan.",
+  "lat": 37.26038,
+  "lon": 67.29835,
+  "photo": {
+   "commons_title": "File:Kokildor ota 2.jpg",
+   "author": "Jonibek Qo'zimurodov",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kokildor_ota_2.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kokildor%20ota%202.jpg?width=800"
+  },
+  "sources": [
+   {
+    "title": "Kokildor Ota Khanaqa — TRIDM (dating dispute, 2019 field research)",
+    "url": "https://tridm.uz/en/guides/unified-texts/?r=surxondaryo&o=04",
+    "type": "official_tourism"
+   },
+   {
+    "title": "Kokildor ota xonaqohi — Maskanlar (16th c. dating, coordinates, photo credit)",
+    "url": "https://maskanlar.uz/en/places/kokildor-ota-xonaqohi",
+    "type": "reference"
+   },
+   {
+    "title": "Kokildor Ota prayer house, Termez district, 16th c. — UzA",
+    "url": "https://uza.uz/en/posts/kokildor-ota-prayer-house-a-monument-of-antiquity_358093",
+    "type": "official_news"
+   }
+  ],
+  "uncertainty_notes": "Building date disputed (11th–12th vs 13th/15th rebuild vs 16th c. Shaybanid). Identity/marriage tradition unconfirmed. District boundary city vs district ambiguous in sources. Maskanlar coordinates; TRIDM address wavers between Termez city and Termez district — Commons file description and maskanlar say Termiz tumani, Namuna MFY, hence district_id=termiz-tumani."
+ },
+ {
+  "slug": "xojaipok-ota-ziyoratgohi",
+  "name_uz": "Xöjaipok ota ziyoratgohi va buloği",
+  "name_ru": "Святилище и источник Ходжаипок-ота",
+  "district_id": "oltinsoy",
+  "era": "Ziyoratgoh an'anasi (quriliş sanasi aniqlanmagan)",
+  "centuries": "aniq emas; rivoyat VII asrga boradi, bu tarixiy sana emas",
+  "type": "ziyoratgoh, ğor va mineral (oltingugurtli) buloq",
+  "description_uz": "Xöjaipok ota ziyoratgohi Oltinsoy tumanida, toğ etagidagi ğordan çiqadigan oltingugurtli buloq yonida joylaşgan. Buloq suvi şifobaxş deb hisoblanadi va uning asosida tumanda sanatoriy faoliyat körsatadi. Bu — Bandixon tumanidagi Xöjaipok mahallasi bilan bir xil joy emas; u mahalla aholi punkti bölib, u yerda yodgorlik qayd etilmagan.",
+  "tradition_uz": "Mahalliy rivoyatga köra bu yerdagi qabr Payğambar sahobalaridan biri Abdurahmon ibn Avfga tegishli deb hisoblanadi; bu nisbat tarixiy jihatdan isbotlanmagan va rivoyat sifatida berilişi kerak.",
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "sources": [
+   {
+    "title": "Xo'jaipok ota ziyoratgohi, Oltinsoy — UzA (official news agency)",
+    "url": "https://uza.uz/oz/posts/prezident-topshirigi-amalda-oltinsoy-ziyorat-tibbiyot-eko-va-etnoturizm-rivojlangan-hududga-aylanadi_480396",
+    "type": "official_news"
+   },
+   {
+    "title": "Khojaipok shrine and sanatorium, Oltinsoy district — journal article",
+    "url": "https://universalpublishings.uz/id/eprint/10604/contents",
+    "type": "academic"
+   },
+   {
+    "title": "Bandixon district mahallas incl. Xo'jaipok — uz.wikipedia (homonym mahalla)",
+    "url": "https://uz.wikipedia.org/wiki/Bandixon_tumani",
+    "type": "reference"
+   }
+  ],
+  "uncertainty_notes": "No dated historic building verified; shrine/spring/sanatorium complex. Healing claims are local belief/official promotion, not medical fact. Commons photo by Shuhrataxmedov CC BY-SA 3.0 credited by AroundCA but file title unverified, so photo=null. No reliably sourced coordinates found; do not pin."
+ },
+ {
+  "slug": "sayrob-chinori",
+  "name_uz": "Sayrob çinorlari",
+  "name_ru": "Сайрабская чинара",
+  "district_id": "boysun",
+  "era": "Tabiat yodgorligi (tirik daraxt)",
+  "centuries": "yoşi taxminan 900–950 yil deb baholanadi (ming yilga yaxlitlab aytiladi)",
+  "type": "tabiat yodgorligi, qadimgi şarq çinori",
+  "description_uz": "Sayrob çinorlari Boysun tumanining Sayrob qişloğidagi ikki ulkan şarq çinori bölib, eng mashhurining böyi taxminan 26 metr, yoşi 900–950 yil atrofida deb baholanadi. Daraxtning taxminan 7 metr balandlikdagi kovagi turli davrlarda maktab, qişloq kengashi idorasi, kutubxona va dökön bölgan, hozir unda kiçik muzey joylaşgan. Çinor tabiat yodgorligi sifatida davlat muhofazasiga olingan.",
+  "tradition_uz": "Rivoyatga köra bir xon çinorlarni kesdirişni buyurgan, ammo daraxtlar yangi novdalar çiqarib omon qolgan; ikki çinor «Alpomiş uyi» va «Barçinoy uyi» deb ham ataladi.",
+  "lat": 38.077311,
+  "lon": 66.966157,
+  "photo": {
+   "commons_title": "File:Sayrob chinorining ichki koʻrinishi. Chinor ichidagi xona.jpg",
+   "author": "Iaa2023",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sayrob_chinorining_ichki_ko%CA%BBrinishi._Chinor_ichidagi_xona.jpg",
+   "note": "Interior of hollow; title/credit via TRIDM photo credit line.",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sayrob%20chinorining%20ichki%20ko%CA%BBrinishi.%20Chinor%20ichidagi%20xona.jpg?width=800"
+  },
+  "sources": [
+   {
+    "title": "Sayrob Plane Tree — TRIDM (natural monument, c.950 years, hollow uses, photo credit)",
+    "url": "https://tridm.uz/en/guides/unified-texts/?r=surxondaryo&o=15",
+    "type": "official_tourism"
+   },
+   {
+    "title": "Sayrob chinori — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Sayrob_chinori",
+    "type": "reference"
+   },
+   {
+    "title": "Ancient trees incl. Sayrob plane c.900 years — gov.uz (Ministry of Ecology)",
+    "url": "https://gov.uz/eco/news/view/48279",
+    "type": "official"
+   }
+  ],
+  "uncertainty_notes": "Age estimate varies 900/950/~1000 years; trunk girth reported 16.5 m (root) vs 21 m in different sources — do not publish both as same measure. Yes: it is a protected natural monument, so include under monuments with type=natural. Maskanlar coordinates for Sayrob village plane tree."
+ },
+ {
+  "slug": "teshiktosh-gori",
+  "name_uz": "Teşiktosh ğori",
+  "name_ru": "Пещера Тешик-Таш",
+  "district_id": "boysun",
+  "era": "Örta paleolit (Mustye madaniyati)",
+  "centuries": "miloddan avvalgi öntarixiy davr (aniq kalendar sana belgilanmagan)",
+  "type": "ğor / arxeologik manzilgoh",
+  "description_uz": "Teşiktosh — Boysun toğlaridagi, dengiz sathidan taxminan 1500 m balandlikdagi ğor-grot (uzunligi taxminan 21 m, kiraverishi 20×7 m). 1938–1939-yillarda A. P. Okladnikov bu yerda Mustye tosh qurollari va 8–11 yoshli neandertal bola qoldiqlarini topgan; suyaklar 150 ga yaqin bölakdan tiklangan. Mitoxondrial DNK tahlili bolaning neandertal ekanini tasdiqlagan, biroq suyaklarning bevosita radiokarbon sanasi aniqlanmagan.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": {
+   "commons_title": "File:Skull of Teshik-Tash Boy.jpg",
+   "author": "Stanislav Kozlovskiy",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/Category:Teshik-Tash",
+   "note": "Foto ğorning özi emas, topilgan bosh suyagining muzeydagi tiklangan nusxasi; sarlavhadagi 'Boy' eski taxmin, jins masalasi keyin qayta körilgan.",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Skull%20of%20Teshik-Tash%20Boy.jpg?width=800"
+  },
+  "sources": [
+   {
+    "title": "Teshiktosh Cave — TRIDM (Surkhandarya guides)",
+    "url": "https://tridm.uz/en/guides/unified-texts/?r=surxondaryo&o=14",
+    "type": "official_guide"
+   },
+   {
+    "title": "Cultural Space of Boysun — ICH Uzbekistan",
+    "url": "http://www.ich.uz/en/ich-of-uzbekistan/elements-included/71-boysun",
+    "type": "official"
+   },
+   {
+    "title": "Тешик-Таш — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/Тешик-Таш",
+    "type": "reference"
+   },
+   {
+    "title": "Category:Teshik-Tash — Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Teshik-Tash",
+    "type": "commons"
+   }
+  ],
+  "uncertainty_notes": "Koordinatalar manbalarda keskin farq qiladi (ru.wikipedia: 38°18′24″N 67°05′05″E; Wikimedia Commons/Wikidata: 37°57′57″N 67°09′23″E), shuning uchun lat/lon qöyilmadi. Bola atrofidagi tog' echkisi shoxlarining ataylab qöyilgani (dafn marosimi) bahsli. Balandlik 1500–1800 m oralig'ida turli beriladi."
+ },
+ {
+  "slug": "darband-darasi-temir-darvoza",
+  "name_uz": "Darband darasi (Temir darvoza)",
+  "name_ru": "Дербентское ущелье (Железные ворота)",
+  "district_id": "boysun",
+  "era": "Antik davr — örta asrlar (strategik dovon)",
+  "centuries": "mil. avv. I mingyillik oxiri — milodiy XV asr (yozma manbalarda VII–XV asrlar)",
+  "type": "dara / tarixiy dovon va mudofaa majmuasi",
+  "description_uz": "Darband — Boysun tumanidagi tor toğ darasi bölib, qadimda Baqtriya bilan Söğd orasidagi eng qulay yöl shu yerdan ötgan; forscha Darband, turkcha Temir Qapïğ, xitoycha Temen nomlari 'temir darvoza' ma'nosini bildiradi. Syuan-tszan 630-yilda bu yerda temir bilan qoplangan qösh tabaqali darvozali mustahkamlangan ötish joyini tasvirlagan, 1404-yilda Klavixo bu yerda bojxona postini qayd etgan. Darband atrofida Kushon davri mudofaa devori va qadimgi manzilgohlar qoldiqlari topilgan; 'Temir darvoza' bitta nuqta emas, Buzğalaxona darasidan hozirgi Darband qishloğigacha bölgan mudofaa majmuasining umumiy nomi degan xulosa ham bor (E. Rtveladze).",
+  "tradition_uz": "Rivoyatlarda darvoza Iskandar Zulqarnayn va uning rafiqasi Roksana otasi Oksiart bilan boğlanadi, shuningdek Ya'juj-Ma'jujni töxtatgan devor haqidagi afsonalar bilan ham aloqador qilinadi; bular tarixiy dalil sifatida emas, rivoyat sifatida berilishi kerak.",
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "sources": [
+   {
+    "title": "Iron Gates — Uzbekistan.travel (official tourism)",
+    "url": "https://uzbekistan.travel/en/o/iron-gates-sogdiana/",
+    "type": "official"
+   },
+   {
+    "title": "Iron Gate (Central Asia) — en.wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Iron_Gate_(Central_Asia)",
+    "type": "reference"
+   },
+   {
+    "title": "The Iron Gate and its environs in the Hellenistic period, Baysun District (Studia Hercynia, via DOAJ)",
+    "url": "https://doaj.org/article/7c549b33f231467c9c6fd17dc51bf76b",
+    "type": "academic"
+   }
+  ],
+  "uncertainty_notes": "Darbandda qoya rasmlari (petrogliflar) borligi tasdiqlanmadi: mashhur qoya rasmlari Zarautsoyda (Köhitang, Sherobod tomoni), Darband bilan adashtirmaslik kerak. Aniq 'Temir darvoza' joylashuvi bahsli, koordinatalar manbalarda farq qiladi (38.222,67.028 va 38.222,66.907 kabi), shuning uchun lat/lon qöyilmadi. Zamonaviy M39 ötdigan Darband darasi bilan eski karvon yölidagi tor dara bir xil emasligi ayrim manbalarda ta'kidlanadi."
+ },
+ {
+  "slug": "omonxona-bulogi",
+  "name_uz": "Omonxona buloği va Xöja Sulton Valiy mozori",
+  "name_ru": "Родник Аманхана и мазар Ходжа Султан Вали",
+  "district_id": "boysun",
+  "era": "Sanasi aniqlanmagan (ziyoratgoh va shifobaxsh buloq; zamonaviy sihatgoh XX asr oxiri)",
+  "centuries": null,
+  "type": "buloq / ziyoratgoh",
+  "description_uz": "Omonxona buloği Boysun tumani markazidan taxminan 16–20 km uzoqlikdagi Omonxona qishloğida, archazorlar orasida joylashgan; suvi tarkibida kremniy kislotasi, temir, alyuminiy va boshqa mikroelementlar aniqlangan. Buloq tepasidagi qoyada Xöja Sulton Valiy mozori bor, yaqinida balandligi 3,5 m, maydoni 60 m² bölgan Omonxona ğori ham qayd etilgan. Buloq yonidagi sihatgoh 2014-yildan 'Özbekiston temir yöllari' AJ ixtiyorida, 2018-yildan suv qadoqlanadi.",
+  "tradition_uz": "Mahalliy rivoyatlarda buloq suvi shifobaxsh hisoblanadi va uning tarixi Amir Temur lashkari bilan boğlab hikoya qilinadi; suvning davolovchi xossalari haqidagi da'volar tibbiy jihatdan ushbu tadqiqotda tasdiqlanmagan.",
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "sources": [
+   {
+    "title": "Omonxona (buloq) — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Omonxona_(buloq)",
+    "type": "reference"
+   },
+   {
+    "title": "Cultural Space of Boysun — ICH Uzbekistan (Omonkhona, tomb of Khoja Sultan Vali)",
+    "url": "http://www.ich.uz/en/ich-of-uzbekistan/elements-included/71-boysun",
+    "type": "official"
+   },
+   {
+    "title": "Surxondaryo viloyatida mineral buloq suvlaridan foydalanish — Özbekiston Milliy universiteti jurnali, 2023",
+    "url": "https://journals.nuu.uz/index.php/actanuuz/article/download/15417/10682/39054",
+    "type": "academic"
+   }
+  ],
+  "uncertainty_notes": "Ziyoratgoh/mozorning qurilish sanasi va Xöja Sulton Valiy shaxsi ishonchli manbalarda aniqlanmadi, shuning uchun centuries=null. Masofa 16 km (uz.wikipedia) va taxminan 20 km (boshqa manbalar) deb farq qiladi. Bu obyekt tarixiy me'moriy yodgorlikdan köra tabiiy-ziyorat maskani; saytda shu tarzda belgilash tavsiya etiladi."
+ },
+ {
+  "slug": "jarqorgon-minorasi",
+  "name_uz": "Jarqörğon minorasi",
+  "name_ru": "Джаркурганский минарет",
+  "district_id": "jarqorgon",
+  "era": "Örta asrlar (Saljuqiylar davri)",
+  "centuries": "XII asr boshi (1108–1109)",
+  "type": "minora",
+  "description_uz": "Jarqörğon minorasi Jarqörğon tumanidagi Minor qishloğida joylashgan bölib, 1108–1109-yillarda Sulton Sanjar davrida me'mor Ali ibn Muhammad as-Saraxsiy tomonidan qurilgan, nomi kufiy yozuvda saqlangan. Sakkiz qirrali asos ustidagi tanasi 16 ta yarim ustundan iborat, ğishtlari 'archasimon' terilib, göfr (burmali) sirt hosil qiladi. Hozir saqlangan balandligi 21,6 m, asos diametri 5,4 m; yonidagi jome masjidi saqlanmagan, dastlabki balandlik taxminan 40 m va undan yuqori deb baholanadi.",
+  "tradition_uz": null,
+  "lat": 37.4766,
+  "lon": 67.3962,
+  "photo": null,
+  "sources": [
+   {
+    "title": "Jarkurgan Minaret — Islamic Civilization Center in Uzbekistan",
+    "url": "https://iccu.uz/en/news/533",
+    "type": "official"
+   },
+   {
+    "title": "Jarkurgan minaret — en.wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jarkurgan_minaret",
+    "type": "reference"
+   },
+   {
+    "title": "Category:Minaret Jarqoʻrgʻon — Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Minaret_Jarqo%CA%BBrg%CA%BBon",
+    "type": "commons"
+   }
+  ],
+  "uncertainty_notes": "Me'mor nomi ayrim manbalarda 'Muhammad bin Ali al-Saraxsiy' tartibida beriladi. Dastlabki balandlik baholari 40–50 m oralig'ida farq qiladi. Koordinata Wikimedia Commons kategoriyasidagi 37°28′35.76″N 67°23′46.32″E dan olindi. Commonsda Jonibek Qözimurodov (CC BY-SA 4.0) va Panpanchik (CC BY-SA 4.0) fotolari borligi ikkilamchi manbalarda körindi, lekin aniq fayl sarlavhasi tekshirilmagani uchun photo=null."
+ },
+ {
+  "slug": "sopollitepa",
+  "name_uz": "Sopollitepa",
+  "name_ru": "Сапаллитепе",
+  "district_id": "muzrabot",
+  "era": "Bronza davri (Sopolli madaniyati)",
+  "centuries": "mil. avv. II mingyillik (keng tarqalgan sana: taxminan XVII–XV asrlar)",
+  "type": "qadimgi manzilgoh / qal'a-shaharcha",
+  "description_uz": "Sopollitepa Muzrabot tumanida, Sherobod chölida joylashgan bronza davri manzilgohi bölib, 1968-yilda L. Albaum topgan, 1969–1974-yillarda A. Asqarov töliq qazib örgangan. Taxminan 3 gektar maydonning markazida 82×82 m kvadrat qal'a, uning atrofida turar joylar, kulolchilik ustaxonalari va qabriston aniqlangan. Bu yodgorlik nomi bilan Shimoliy Baqtriyaning bronza davri dehqonchilik madaniyati 'Sopolli madaniyati' deb ataladi.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "sources": [
+   {
+    "title": "Sapallitepa — TRIDM",
+    "url": "https://tridm.uz/en/guides/unified-texts/?r=surxondaryo&o=09",
+    "type": "official_guide"
+   },
+   {
+    "title": "The World of the Oxus Civilization: Sapalli culture (LMU München, Kaniuth)",
+    "url": "https://www.vorderas-archaeologie.uni-muenchen.de/personen/wiss_mitarbeiter/kaniuth/publikationen/kaniuth-2020_pashkhurt-valley.pdf",
+    "type": "academic"
+   }
+  ],
+  "uncertainty_notes": "Sana bahsli: TRIDM 1700–1500 mil. avv. deydi, ayrim yangi tadqiqotlar Sopolli bosqichini taxminan 2100–1950 mil. avv. deb beradi; shuning uchun keng II mingyillik körsatildi. Ishonchli koordinata topilmadi, lat/lon=null. Nom yozilishi: Sopollitepa / Sapallitepa."
+ },
+ {
+  "slug": "zartepa",
+  "name_uz": "Zartepa",
+  "name_ru": "Зартепе",
+  "district_id": "angor",
+  "era": "Kushon davri",
+  "centuries": "milodiy I–V asrlar (asos solinishi Kushon davridan sal oldin; hayot V–VI asrlargacha davom etgan)",
+  "type": "qadimgi shahar xarobasi",
+  "description_uz": "Zartepa Angordan taxminan 4 km janubda, Termizdan taxminan 25–26 km shimoli-ğarbda joylashgan, har tomoni taxminan 400 m bölgan kvadrat shaklidagi qadimgi shahardir. Shahar Kushon davrida gullab-yashnagan, shimoli-sharqiy burchagida alohida mustahkamlangan qal'a (sitadel) bölgan, devorlari bir necha marta qayta qurilgan. Yaqinidagi Qatlamantepada buddaviy stupa va kech Kushon tangalari xazinasi topilgan; yodgorlik 2019-yilda milliy röyxatga kiritilib davlat muhofazasiga olingan.",
+  "tradition_uz": null,
+  "lat": 37.4105,
+  "lon": 67.1537,
+  "photo": null,
+  "sources": [
+   {
+    "title": "Zar Tepe — Martin Luther University Halle-Wittenberg, Oriental Archaeology",
+    "url": "https://www.orientarch.uni-halle.de/ca/bud/zartext.htm",
+    "type": "academic"
+   },
+   {
+    "title": "Zar tepa — uz.wikipedia (milliy röyxat, 2019)",
+    "url": "https://uz.wikipedia.org/wiki/Zar_tepa",
+    "type": "reference"
+   },
+   {
+    "title": "Archaeological prospection of Zar Tepe (ISPRS Archives 2023)",
+    "url": "https://isprs-archives.copernicus.org/articles/XLVIII-M-2-2023/743/2023/isprs-archives-XLVIII-M-2-2023-743-2023.pdf",
+    "type": "academic"
+   }
+  ],
+  "uncertainty_notes": "Tuman mansubligi manbalarda farq qiladi: milliy röyxatga tayangan uz.wikipedia Angor tumani deydi, Wikidata asosidagi ayrim saytlar Jarqörğon tumani deb beradi; koordinata va 'Angordan 4 km janubda' tavsifi Angor variantini qöllaydi. Koordinata Vici.org (Uz-SD-223: 37.410511, 67.153656) dan olindi."
+ },
+ {
+  "slug": "oqostona-bobo-maqbarasi",
+  "name_uz": "Oqostona bobo maqbarasi",
+  "name_ru": "Мавзолей Ак-Астана-баба",
+  "district_id": "uzun",
+  "era": "Örta asrlar",
+  "centuries": "X asr oxiri — XI asr boshi",
+  "type": "maqbara",
+  "description_uz": "Oqostona bobo maqbarasi Telpakchinor qishloği yaqinida joylashgan, X asr oxiri — XI asr boshiga oid me'moriy yodgorlikdir. Maqbara chorsi (tört xonali) rejali bölib, tashqi ölchami 9×8,7 m, ichki ölchami 5,65×5,80 m, guldasta minorachalar va konus-simon gumbaz bilan yakunlangan, fasadlari naqshli ğisht terimi bilan bezatilgan. Maqbara 1996-yil 1-iyunda UNESCO Butunjahon merosi dastlabki (Tentative) röyxatiga kiritilgan.",
+  "tradition_uz": "Rivoyatga köra bu yerda Payğambar sahobalaridan Abu Hurayra dafn etilgan; bu an'ana tarixiy jihatdan isbotlangan emas va rivoyat sifatida berilishi kerak.",
+  "lat": 38.30126,
+  "lon": 68.01898,
+  "photo": null,
+  "sources": [
+   {
+    "title": "Oqostona bobo maqbarasi — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Oqostona_bobo_maqbarasi",
+    "type": "reference"
+   },
+   {
+    "title": "Ak Astana-baba (mausoleum) — UNESCO Tentative List",
+    "url": "https://whc.unesco.org/en/statesparties/uz",
+    "type": "unesco"
+   },
+   {
+    "title": "Ak Astana-Baba — en.wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ak_Astana-Baba",
+    "type": "reference"
+   }
+  ],
+  "uncertainty_notes": "Tuman mansubligi: uz.wikipedia va UzA Uzun tumani deydi (Telpakchinor Uzun tumanidagi qishloq fuqarolar yiğini), en.wikipedia va eski UNESCO tavsiflari Sariosiyo tumani deb beradi — bu Uzun tumani 1991-yilda qayta tuzilishidan oldingi holat bölishi mumkin; saytda Uzun deb olib, eski manbalardagi Sariosiyo yozuvini izohda qoldirish tavsiya etiladi. Koordinata uz.wikipedia infoboksidan olindi."
+ }
+]
