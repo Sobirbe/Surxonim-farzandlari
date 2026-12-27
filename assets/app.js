@@ -144,3 +144,13 @@
   var link=pick.querySelector("a"); if(link) location.href=link.href;
  });
 })();
+// Rotating hero photo per visit
+(function(){
+ var img=document.querySelector(".hero img"), credit=document.querySelector(".hero-credit");
+ if(!img||!window.HERO_POOL||!window.HERO_POOL.length) return;
+ var pick=window.HERO_POOL[Math.floor(Math.random()*window.HERO_POOL.length)];
+ var pre=new Image();
+ pre.onload=function(){ img.src=pick.url; img.alt=pick.name;
+   if(credit) credit.textContent=pick.name+" · "+pick.author+", "+pick.license; };
+ pre.src=pick.url;
+})();

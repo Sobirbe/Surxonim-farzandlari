@@ -305,6 +305,10 @@ class Site:
                            sorted(self.atlas, key=lambda p: name_of(p, lang))[:8])
         hist = "".join(self.person_row(lang, p) for p in
                        sorted(self.historical, key=lambda p: p.get("birth_year") or ((p.get("death_year") or 9999) - 60))[:6])
+        import json as _json
+        hero_pool = [{"name": m["name_uz"], "url": m["photo"]["url"].replace("width=800", "width=1600"),
+                      "author": m["photo"].get("author", ""), "license": m["photo"].get("license", "")}
+                     for m in self.monuments if m.get("photo")]
         hero_m = next((m for m in self.monuments if m["slug"] == "darband-darasi-temir-darvoza"), None)
         hero = ""
         if hero_m and hero_m.get("photo"):
@@ -313,7 +317,8 @@ class Site:
                     f'alt="{esc(hero_m["name_uz"])}">'
                     f'<div class="hero-overlay"><h1>{esc(UI["tagline"][lang])}</h1>'
                     f'<p>{self.L(lang, "Ular ham shu yerdan boshlagan.", "Улар ҳам шу ердан бошлаган.", "Они тоже начинали отсюда.", "They started here too.")}</p></div>'
-                    f'<p class="hero-credit">{esc(hero_m["name_uz"])} · {esc(ph.get("author",""))}, {esc(ph.get("license",""))}</p></div>')
+                    f'<p class="hero-credit">{esc(hero_m["name_uz"])} · {esc(ph.get("author",""))}, {esc(ph.get("license",""))}</p></div>'
+                    f'<script>window.HERO_POOL={_json.dumps(hero_pool, ensure_ascii=False)};</script>')
         body = f"""
 {hero}
 <p class="centre lede">Surxon vohasida tug'ilib, ilm-fan, adabiyot, san'at, sport va boshqa sohalarda iz qoldirgan insonlarni kashf eting. Ular ham shu yerdan boshlagan.</p>
