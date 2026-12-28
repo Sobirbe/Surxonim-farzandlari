@@ -1225,6 +1225,14 @@
    {
     "title": "Tuğilgan joy manbasi",
     "url": "https://uz.wikipedia.org/wiki/Sanjar_Tursunov_(bokschi)"
+   },
+   {
+    "title": "Olympedia · Sanjar Tursunov",
+    "url": "https://www.olympedia.org/athletes/147538"
+   },
+   {
+    "title": "O‘zbekiston Milliy olimpiya qo‘mitasi · Sanjar Tursunov",
+    "url": "https://www.olympic.uz/oz/news/671"
    }
   ],
   "photo": {
@@ -1340,7 +1348,7 @@
   "occupation_id": "davlat",
   "summary": {
    "uz": "Huquqşunos, Özbekiston Respublikasi adliya vaziri (2000–2005). Jarqörğon tumanida tuğilgan.",
-   "en": "A lawyer who served as Minister of Justice of the Republic of Uzbekistan from 2000 to 2005. He was born in Jarqo'rg'on district.",
+   "en": "A lawyer who served as Minister of Justice of the Republic of Uzbekistan from 2000 to 2005. He was born in Jarqo‘rg‘on district.",
    "ru": "Юрист, министр юстиции Республики Узбекистан в 2000–2005 годах. Родился в Джаркурганском районе."
   },
   "achievements": [
@@ -2812,7 +2820,7 @@
   "occupation_id": "sanat",
   "summary": {
    "uz": "Termiz şahridan çiqqan teatr aktrisasi; Tatariston xalq artisti (1970), G. Töqay mukofoti laureati. Faoliyati asosan Qozonda keçgan.",
-   "en": "A theatre actress from the city of Termiz; People's Artist of Tatariston (1970) and laureate of the G. To'qay Prize. Her career took place mainly in Qozon.",
+   "en": "A stage actress from Termiz who spent most of her career in Kazan. She won the Gabdulla Tukay Prize and was named People’s Artist of the Tatar ASSR in 1970.",
    "ru": "Театральная актриса родом из города Термеза; народная артистка Татарстана (1970), лауреат премии Г. Тукая. Творческая деятельность проходила в основном в Казани."
   },
   "achievements": [
@@ -2828,9 +2836,8 @@
     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%81%D1%84%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F%D1%80%D0%BE%D0%B2%D0%B0,_%D0%A8%D0%B0%D1%85%D1%81%D0%B0%D0%BD%D0%B5%D0%BC_%D0%98%D0%B1%D1%80%D0%B0%D0%B3%D0%B8%D0%BC%D0%B1%D0%B5%D0%BA%D0%BE%D0%B2%D0%BD%D0%B0"
    },
    {
-    "title": "Yutuq manbasi",
-    "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%81%D1%84%D0%B0%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0,_%D0%A8%D0%B0%D1%85%D1%81%D0%B0%D0%BD%D0%B5%D0%BC_%D0%98%D0%B1%D1%80%D0%B0%D0%B3%D0%B8%D0%BC%D0%B1%D0%B5%D0%BA%D0%BE%D0%B2%D0%BD%D0%B0",
-    "unavailable_on": "2026-12-28"
+    "title": "Tatarica · Асфандиярова Шахсанем Ибрагимбековна",
+    "url": "https://tatarica.org/ru/razdely/kultura/iskusstvo/teatr/personalii/asfandiyarova-shahsanem-ibragimbekovna"
    }
   ]
  },
@@ -2861,13 +2868,12 @@
   "international": [],
   "sources": [
    {
-    "title": "Tuğilgan joy manbasi",
-    "url": "https://uz.wikipedia.org/wiki/Ma%CA%BBsis_Xurramova",
-    "unavailable_on": "2026-12-28"
-   },
-   {
     "title": "Yutuq manbasi",
     "url": "https://ru.wikipedia.org/wiki/Хуррамова,_Массис"
+   },
+   {
+    "title": "Герои страны · Хуррамова Массис",
+    "url": "https://www.warheroes.ru/hero/hero.asp?Hero_id=35215"
    }
   ]
  },
@@ -3215,7 +3221,7 @@
   "occupation_id": "sport",
   "summary": {
    "uz": "Boysundan çiqqan kuraşçi, oğir vaznda jahonning mutlaq çempioni (1999, Toşkent). Dzyudoçi Muzaffarbek Töraboyevning otasi.",
-   "en": "A kurash wrestler from Boysun and absolute world champion in the heavyweight class (1999, Toshkent). Father of judoka Muzaffarbek To'raboyev.",
+   "en": "A kurash wrestler from Boysun and absolute world champion in the heavyweight class (1999, Tashkent). Father of judoka Muzaffarbek To'raboyev.",
    "ru": "Курашист родом из Байсуна, абсолютный чемпион мира в тяжёлом весе (1999, Ташкент). Отец дзюдоиста Музаффарбека Турабоева."
   },
   "achievements": [
@@ -3491,7 +3497,7 @@
   "occupation_id": "sport",
   "summary": {
    "uz": "Sariosiyodan çiqqan marafonçi, Parij-2024 Olimpiya öyinlari iştirokçisi, Özbekiston rekordlari sohibi.",
-   "en": "A marathon runner from Sariosiyo, Parij-2024 Olympic Games participant and holder of O'zbekiston records.",
+   "en": "A marathon runner from Sariosiyo, Parij-2024 Olympic Games participant and holder of Uzbekistan records.",
    "ru": "Марафонец родом из Сарыасии, участник Олимпийских игр в Париже-2024, рекордсмен Узбекистана."
   },
   "achievements": [
@@ -3564,7 +3570,7 @@
   "occupation_id": "sport",
   "summary": {
    "uz": "Termiz şahridan çiqqan futbolçi, Özbekiston terma jamoasi a'zosi, 1994-yilgi Osiyo öyinlari çempioni.",
-   "en": "A footballer from the city of Termiz, member of the O'zbekiston national team and 1994 Asian Games champion.",
+   "en": "A footballer from Termiz who represented Uzbekistan and won gold at the 1994 Asian Games.",
    "ru": "Футболист родом из города Термеза, член сборной Узбекистана, чемпион Азиатских игр 1994 года."
   },
   "achievements": [
@@ -3578,6 +3584,10 @@
    {
     "title": "Tuğilgan joy manbasi",
     "url": "https://ru.wikipedia.org/wiki/Дурмонов,_Рустам_Чаршанбиевич"
+   },
+   {
+    "title": "National Football Teams · Rustam Doʻrmonov",
+    "url": "https://www.national-football-teams.com/player/19173/Rustam_Do_Rmonov.html"
    }
   ]
  },
@@ -3597,7 +3607,7 @@
   "occupation_id": "sport",
   "summary": {
    "uz": "Termiz şahridan çiqqan futbolçi, Özbekiston terma jamoasi a'zosi.",
-   "en": "A footballer from the city of Termiz and member of the O'zbekiston national team.",
+   "en": "A footballer from the city of Termiz and member of the Uzbekistan national team.",
    "ru": "Футболист родом из города Термеза, член сборной Узбекистана."
   },
   "achievements": [
@@ -3629,7 +3639,7 @@
   "occupation_id": "sport",
   "summary": {
    "uz": "Termiz şahridan çiqqan futbolçi, Özbekiston terma jamoasi a'zosi, 1994-yilgi Osiyo öyinlari çempioni.",
-   "en": "A footballer from the city of Termiz, member of the O'zbekiston national team and 1994 Asian Games champion.",
+   "en": "A footballer from the city of Termiz, member of the Uzbekistan national team and 1994 Asian Games champion.",
    "ru": "Футболист родом из города Термеза, член сборной Узбекистана, чемпион Азиатских игр 1994 года."
   },
   "achievements": [
@@ -3753,7 +3763,7 @@
   "occupation_id": "sanat",
   "summary": {
    "uz": "Boysunning Munçoq qişloğidan çiqqan baxşi, Özbekiston xalq baxşisi (2000) unvonining ilk sohiblaridan. 25 dan ortiq doston va terma ijro etgan, Surxon baxşilar maktabida 30 dan ortiq şogird tayyorlagan.",
-   "en": "A bakhshi from the village of Munchoq in Boysun and one of the first holders of the title of People's Bakhshi of O'zbekiston (2000). He performed more than 25 epics and terma, and trained more than 30 pupils at the Surxon bakhshi school.",
+   "en": "A bakhshi from the village of Munchoq in Boysun and one of the first holders of the title of People's Bakhshi of Uzbekistan (2000). He performed more than 25 epics and terma, and trained more than 30 pupils at the Surxon bakhshi school.",
    "ru": "Бахши родом из села Мунчок Байсунского района, один из первых обладателей звания народного бахши Узбекистана (2000). Исполнил более 25 дастанов и терма, подготовил в Сурханской школе бахши более 30 учеников."
   },
   "achievements": [
@@ -3790,7 +3800,7 @@
   "occupation_id": "sanat",
   "summary": {
    "uz": "Boysundan çiqqan baxşi, Özbekiston xalq baxşisi (2016). Qodir baxşi, Xöşboq baxşi va Çori baxşilarning şogirdi; Şerobodda baxşiçilik sinfida dars beradi.",
-   "en": "A bakhshi from Boysun and People's Bakhshi of O'zbekiston (2016). A pupil of Qodir bakhshi, Xo'shboq bakshi and Chori bakshi; he teaches in a bakhshi class in Sherobod.",
+   "en": "A bakhshi from Boysun and People's Bakhshi of Uzbekistan (2016). A pupil of Qodir bakhshi, Xo'shboq bakshi and Chori bakshi; he teaches in a bakhshi class in Sherobod.",
    "ru": "Бахши родом из Байсуна, народный бахши Узбекистана (2016). Ученик Кадыр-бахши, Хушбок-бахши и Чори-бахши; преподаёт в классе бахши в Шерабаде."
   },
   "achievements": [
@@ -3830,7 +3840,7 @@
   "occupation_id": "sanat",
   "summary": {
    "uz": "Şerobod şahridan çiqqan musavvir-kulol, Özbekiston xalq ustasi (2000). Milliy kulolçilik şakllarini rivojlantirgan, asarlari mamlakatda va xorijda namoyiş etilgan.",
-   "en": "An artist-potter from the city of Sherobod and People's Master of O'zbekiston (2000). He developed national pottery forms, and his works have been exhibited in the country and abroad.",
+   "en": "An artist-potter from the city of Sherobod and People's Master of Uzbekistan (2000). He developed national pottery forms, and his works have been exhibited in the country and abroad.",
    "ru": "Художник-керамист родом из города Шерабада, народный мастер Узбекистана (2000). Развивал национальные формы керамики, работы выставлялись в стране и за рубежом."
   },
   "achievements": [
@@ -3863,7 +3873,7 @@
   "occupation_id": "fan",
   "summary": {
    "uz": "Termiz tumanidan çiqqan öqituvçi, Özbekiston xalq öqituvçisi.",
-   "en": "A teacher from Termiz district and People's Teacher of O'zbekiston.",
+   "en": "A teacher from Termiz district and People's Teacher of Uzbekistan.",
    "ru": "Учитель родом из Термезского района, народный учитель Узбекистана."
   },
   "achievements": [
@@ -3975,7 +3985,7 @@
   "occupation_id": "sport",
   "summary": {
    "uz": "Angordan çiqqan kuraşçi, jahon çempioni (2000, Antaliya). At-Termiziy xotirasiga bağişlangan xalqaro musobaqalarining köp karra ğolibi.",
-   "en": "A kurash wrestler from Angor and world champion (2000, Antaliya). Multiple winner of the international competitions dedicated to the memory of At-Termiziy.",
+   "en": "A kurash wrestler from Angor and world champion (2000, Antalya). Multiple winner of the international competitions dedicated to the memory of At-Termiziy.",
    "ru": "Курашист родом из Ангора, чемпион мира (2000, Анталья). Многократный победитель международных соревнований памяти ат-Тирмизи."
   },
   "achievements": [
@@ -6212,7 +6222,7 @@
    "Muhammad ibn al-Mundhir al-Harawi",
    "Abu Ja'far Muhammad ibn Ahmad al-Nasafi"
   ],
-  "legacy": "His Jami' remains a core text of Sunni hadith study worldwide; Uzbek translation by Mirzo Kenjabek published Tashkent (Sharq, 2010). Imam al-Tirmidhi International Scientific Research Centre opened in Termez in 2019; 1200th anniversary of his birth marked in Uzbekistan in 2024. Digitised/authorized texts: Jami' al-Tirmidhi and Shama'il widely available via sunnah.com and al-Maktaba al-Shamila (shamela.ws); manuscript copies held in Istanbul (Suleymaniye), Tashkent and other libraries — specific digitised shelfmarks still to be verified before linking.",
+  "legacy": "His Jami' remains a core text of Sunni hadith study worldwide; Uzbek translation by Mirzo Kenjabek published Tashkent (Sharq, 2010). Imam al-Tirmidhi International Scientific Research Centre opened in Termiz in 2019; 1200th anniversary of his birth marked in Uzbekistan in 2024. Digitised/authorized texts: Jami' al-Tirmidhi and Shama'il widely available via sunnah.com and al-Maktaba al-Shamila (shamela.ws); manuscript copies held in Istanbul (Suleymaniye), Tashkent and other libraries.",
   "memorial": "Abu Iso Termiziy Mausoleum (11th-12th c.), Sherobod district, Surxondaryo, built over his grave; restored 1990, 1996, 2000-2001, mosque and ayvans added 2016-2017.",
   "tradition": null,
   "association_type": "Tuğilgan joyi ehtimoliy",
@@ -6251,7 +6261,31 @@
    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "source_url": "https://commons.wikimedia.org/wiki/File:Tomb_of_Abu_Isa_al-Tirmidhi.jpg",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomb%20of%20Abu%20Isa%20al-Tirmidhi.jpg?width=800"
-  }
+  },
+  "regional_context": {
+   "en": "Most accounts place his birth in Bugh near Termiz. Its identification with modern Sherobod remains uncertain.",
+   "uz": "Ko‘p manbalarda tug‘ilgan joyi Termiz yaqinidagi Bug‘ qishlog‘i deb beriladi. Uning hozirgi Sherobodga to‘g‘ri kelishi uzil-kesil tasdiqlanmagan.",
+   "ru": "Большинство биографов называют селение Буг близ Термеза. Его отождествление с современным Шерабадом остаётся предположением.",
+   "dates": "824/825 or 825/826 – 892"
+  },
+  "legacy_uz": "«Al-Jomi’» hadis ta’limining asosiy manbalaridan. 2019-yilda Termizda Imom Termiziy xalqaro ilmiy-tadqiqot markazi ochilgan. 2024-yilda olim tavalludining 1200 yilligi nishonlangan.",
+  "legacy_ru": "«Аль-Джами» остаётся одним из основных трудов по хадисам. В 2019 году в Термезе открылся международный научный центр имени Имама Термизи. В 2024 году отмечалось 1200-летие учёного.",
+  "memorial_uz": "Sherobod tumanidagi XI–XII asrlarga oid maqbara 1990, 1996 va 2000–2001-yillarda ta’mirlangan. 2016–2017-yillarda masjid va ayvonlar qo‘shilgan.",
+  "memorial_ru": "Мавзолей XI–XII веков в Шерабадском районе реставрировали в 1990, 1996 и 2000–2001 годах. В 2016–2017 годах добавили мечеть и айваны.",
+  "works_uz": [
+   "Al-Jomi’ — qo‘lyozmalari va ko‘plab nashrlari saqlangan",
+   "Ash-Shamoil al-Muhammadiyya — saqlangan",
+   "Kitob al-ilal as-sag‘ir — «Al-Jomi’»ga ilova",
+   "Kitob al-ilal al-kabir — qisman saqlangan",
+   "Kitob at-tarix, Kitob al-asmo val-kuno, Kitob az-zuhd va Kitob at-tafsir — faqat nomlari ma’lum"
+  ],
+  "works_ru": [
+   "«Аль-Джами» — сохранились рукописи и многочисленные издания",
+   "«Аш-Шамаиль аль-Мухаммадия» — сохранилась",
+   "«Китаб аль-илаль ас-сагир» — приложение к «Аль-Джами»",
+   "«Китаб аль-илаль аль-кабир» — сохранилась частично",
+   "«Китаб ат-тарих», «Китаб аль-асма ва-ль-куна», «Китаб аз-зухд» и «Китаб ат-тафсир» известны по названиям"
+  ]
  },
  {
   "id": "al-hakim-al-tirmidhi",
@@ -6308,7 +6342,7 @@
    "Abu Ali al-Hasan ibn Ali al-Jurjani"
   ],
   "legacy": "Doctrine of sainthood foundational for later Sufism; Ibn Arabi engaged his 157 questions in al-Jawab al-mustaqim and al-Futuhat al-Makkiyya; al-Ghazali drew on al-Akyas wa'l-mughtarrin. Modern academic anchor: Bernd Radtke & John O'Kane, The Concept of Sainthood in Early Islamic Mysticism (1996), annotated translation of Khatm al-awliya' and the autobiography; Radtke, 'Some Recent Research on al-Hakim al-Tirmidhi', Der Islam 83/1 (2006) 39-89; Genevieve Gobillot, 'al-Hakim al-Tirmidhi', Encyclopaedia of Islam Three (Brill, paywalled). Arabic texts digitised via al-Maktaba al-Shamila / turath.io.",
-  "memorial": "Al-Hakim at-Termiziy architectural complex (9th-15th c.) at Old Termez on the Amu Darya bank: mausoleum, mosque, khanqah; still a pilgrimage site, known locally as Termiz-ota.",
+  "memorial": "Al-Hakim at-Termiziy architectural complex (9th-15th c.) at Old Termiz on the Amu Darya bank: mausoleum, mosque, khanqah; still a pilgrimage site, known locally as Termiz-ota.",
   "tradition": null,
   "association_type": "Tuğilgan joyi ehtimoliy",
   "association_note": "Born in Tirmidh (modern Termez area) into a hadith-scholar family; spent last years teaching/writing there and was buried there. His own autobiography Bad' sha'n Abi Abdallah is the main life source. Nisba here is corroborated by biographical tradition of birth, residence and burial, but exact birthplace within historical Tirmidh is not documented.",
@@ -6346,7 +6380,33 @@
    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "source_url": "https://commons.wikimedia.org/wiki/File:Surxondaryo_Hakim_at-Termiziy.jpg",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Surxondaryo%20Hakim%20at-Termiziy.jpg?width=800"
-  }
+  },
+  "regional_context": {
+   "en": "His autobiography describes his life in Termiz, where he taught and was buried. Scholars disagree about his dates.",
+   "uz": "Tarjimayi holida Termizdagi hayoti haqida yozgan. Shu yerda dars bergan va dafn etilgan. Hayot sanalari yuzasidan turli qarashlar bor.",
+   "ru": "В автобиографии описана его жизнь в Термезе. Здесь он преподавал и был похоронен. Даты жизни остаются предметом споров.",
+   "dates": "≈820–830 — ≈907–913"
+  },
+  "legacy_uz": "Uning valiylik haqidagi qarashlari keyingi tasavvuf ta’limotlariga ta’sir ko‘rsatgan. Bernd Radtke va Jon O’Keyn 1996-yilda asarlari va tarjimayi holining izohli tarjimasini nashr etgan.",
+  "legacy_ru": "Его учение о святости повлияло на последующую суфийскую мысль. В 1996 году Бернд Радтке и Джон О’Кейн опубликовали комментированный перевод его труда о святости и автобиографии.",
+  "memorial_uz": "Eski Termizda Amudaryo bo‘yidagi IX–XV asrlar majmuasi maqbara, masjid va xonaqohdan iborat. Ziyoratgoh Termiz ota nomi bilan ham tanilgan.",
+  "memorial_ru": "Комплекс IX–XV веков на берегу Амударьи в Старом Термезе включает мавзолей, мечеть и ханаку. Другое название святыни — Термиз-ота.",
+  "works_uz": [
+   "Siyrat al-avliyo («Xatm al-avliyo») — saqlangan",
+   "Navodir al-usul — 291 bo‘lim, qo‘lyozmalari Toshkentda ham bor",
+   "Bad’ sha’n Abi Abdulloh — tarjimayi hol, shikastlangan yagona qo‘lyozma Anqara universitetida (Ismail Saib I 1571, 209b–218a)",
+   "Ilal ash-sharia («Isbot al-ilal») — saqlangan",
+   "«Al-Manhiyyot», «Adab an-nafs», «Riyozat an-nafs» va boshqa asarlari qo‘lyozma va nashrlarda saqlangan",
+   "Olimga 80 ga yaqin asar nisbat beriladi. Mahalliy manbalardagi 400 asardan 57 tasi saqlangani haqidagi raqamlar bahsli."
+  ],
+  "works_ru": [
+   "«Сират аль-аулия» («Хатм аль-аулия») — сохранилась",
+   "«Навадир аль-усуль» — 291 раздел, рукописи есть и в Ташкенте",
+   "«Бад’ ша’н Аби Абдаллах» — автобиография, единственная повреждённая рукопись в Анкарском университете (Ismail Saib I 1571, 209b–218a)",
+   "«Илаль аш-шариа» («Исбат аль-илаль») — сохранилась",
+   "«Аль-Манхийят», «Адаб ан-нафс», «Риядат ан-нафс» и другие сочинения сохранились в рукописях и изданиях",
+   "Учёному приписывают около 80 сочинений. Приводимые в местной традиции данные о 400 трудах и 57 сохранившихся спорны."
+  ]
  },
  {
   "id": "abu-bakr-al-warraq",
@@ -6380,7 +6440,7 @@
    "Outstanding educator and spiritual guide; his teaching on discipline of novices (riyada, adab, mu'amala, zuhd) anticipated later Sufi discipleship discipline. Teacher of Abu'l-Qasim Ishaq ibn Muhammad al-Hakim al-Samarqandi."
   ],
   "works": [
-   "Kitab al-'alim wa'l-muta'allim — only work to reaç us (ed. Kawthari, Cairo 1949)",
+   "Kitab al-'alim wa'l-muta'allim — only work to reach us (ed. Kawthari, Cairo 1949)",
    "Works on riyada, mu'amala, adab and zuhd — not extant"
   ],
   "teachers": [
@@ -6391,7 +6451,7 @@
   "students": [
    "Abu'l-Qasim Ishaq ibn Muhammad al-Hakim al-Samarqandi"
   ],
-  "legacy": "Link between Termez and Balkh Sufi circles; later sources (Hujwiri) make him a disciple of al-Hakim al-Tirmidhi, but oldest sources do not — keep relationship flagged as disputed.",
+  "legacy": "He linked the Sufi circles of Termiz and Balkh. Later accounts call him a pupil of al-Hakim al-Tirmidhi, but the earliest sources do not confirm that relationship.",
   "memorial": null,
   "tradition": null,
   "association_type": "Tuğilgan joyi tasdiqlangan",
@@ -6405,6 +6465,22 @@
     "title": "Abu Bakr al-Warraq — Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Abu_Bakr_al-Warraq"
    }
+  ],
+  "regional_context": {
+   "en": "Encyclopaedia Iranica places his birth in Termiz and his work in Balkh. It gives 893 as the year of death. Other accounts give 854 or 907.",
+   "uz": "Encyclopaedia Iranica uning Termizda tug‘ilib, Balxda faoliyat yuritganini, 893-yilda vafot etganini yozadi. Boshqa manbalarda 854 yoki 907-yil keltiriladi.",
+   "ru": "По данным Encyclopaedia Iranica, родился в Термезе, работал в Балхе и умер в 893 году. В других источниках указаны 854 или 907 год.",
+   "dates": "? – 893 (854 / 907)"
+  },
+  "legacy_uz": "Termiz va Balx tasavvuf doiralarini bog‘lagan. Uning Hakim Termiziyga shogird bo‘lgani bahsli.",
+  "legacy_ru": "Связывал суфийские круги Термеза и Балха. Сведения об ученичестве у Хакима ат-Тирмизи спорны.",
+  "works_uz": [
+   "Kitob al-olim val-mutaallim — saqlangan yagona asari (Qohira, 1949)",
+   "Riyozat, muomala, odob va zuhd haqidagi asarlari saqlanmagan"
+  ],
+  "works_ru": [
+   "«Китаб аль-алим ва-ль-мутааллим» — единственный сохранившийся труд (Каир, 1949)",
+   "Сочинения о самодисциплине, общении, этике и аскезе утрачены"
   ]
  },
  {
@@ -6461,6 +6537,20 @@
     "title": "The significance of Munjik Termizi heritage — Oriental Renaissance journal",
     "url": "https://oriens.uz/media/journalarticles/1_Sarvar_Saidov_5-8.pdf"
    }
+  ],
+  "regional_context": {
+   "en": "His name and later biographies suggest a Termiz origin. He wrote for the court of Chaghaniyan in the second half of the tenth century.",
+   "uz": "Nisbasi va tazkiralar uning Termizdan bo‘lganiga ishora qiladi. X asrning ikkinchi yarmida Chag‘oniyon saroyida ijod qilgan.",
+   "ru": "Нисба и позднейшие биографии указывают на возможное происхождение из Термеза. Во второй половине X века писал при дворе Чаганиана.",
+   "dates": ""
+  },
+  "legacy_uz": "Saqlangan she’rlari Chag‘oniyon saroyidagi adabiy hayotni yoritadi.",
+  "legacy_ru": "Уцелевшие стихи помогают воссоздать литературную жизнь двора Чаганиана.",
+  "works_uz": [
+   "Devoni yo‘qolgan. Tazkiralardan qariyb 410–517 satr tiklangan (Ehsan Shavarebi, Brill, 2019)."
+  ],
+  "works_ru": [
+   "Диван утрачен. По антологиям и словарям восстановлено около 410–517 строк (Ehsan Shavarebi, Brill, 2019)."
   ]
  },
  {
@@ -6510,6 +6600,22 @@
     "title": "Abu-Mansur Daqiqi — Wikipedia (citing Encyclopaedia Iranica, Khaleghi-Motlagh 1993)",
     "url": "https://en.wikipedia.org/wiki/Abu-Mansur_Daqiqi"
    }
+  ],
+  "regional_context": {
+   "en": "He began writing at the court of Chaghaniyan. His birthplace is disputed, with no firm evidence that he was born in the valley.",
+   "uz": "Ijodini Chag‘oniyon saroyida boshlagan. Tug‘ilgan joyi bahsli, vohada tug‘ilgani tasdiqlanmagan.",
+   "ru": "Начинал при дворе Чаганиана. Место рождения спорно, подтверждения рождения в долине нет.",
+   "dates": "≈932 – 976/977"
+  },
+  "legacy_uz": "Firdavsiydan avval forsiy dostonchilik rivojiga hissa qo‘shgan. Bu yo‘lda Chag‘oniyon saroyi muhim o‘rin tutgan.",
+  "legacy_ru": "Предшественник Фирдоуси. Его творчество свидетельствует о роли двора Чаганиана в развитии персидского эпоса.",
+  "works_uz": [
+   "Gushtaspnoma — Firdavsiy «Shohnoma»si tarkibida saqlangan",
+   "Lirik devonidan parchalar"
+  ],
+  "works_ru": [
+   "«Гуштасп-наме» сохранилась в составе «Шахнаме» Фирдоуси",
+   "Фрагменты лирического дивана"
   ]
  },
  {
@@ -6548,7 +6654,7 @@
   ],
   "teachers": [],
   "students": [],
-  "legacy": "Model of the classical qasida; Adib Sabir of Termez was later likened to him.",
+  "legacy": "Model of the classical qasida; Adib Sabir of Termiz was later likened to him.",
   "memorial": null,
   "tradition": null,
   "association_type": "Yaşagan / faoliyat yuritgan",
@@ -6558,6 +6664,20 @@
     "title": "Farrokhi Sistani — Encyclopaedia Iranica (de Bruijn)",
     "url": "https://www.iranicaonline.org/articles/farroki-sistani/?generate_pdf=1"
    }
+  ],
+  "regional_context": {
+   "en": "Born in Sistan, he found a patron at the court of Chaghaniyan in 1016. The date of his death comes from a later account.",
+   "uz": "Sistonda tug‘ilgan. 1016-yilda Chag‘oniyon saroyida homiy topgan. Vafot sanasi keyingi manbaga asoslangan.",
+   "ru": "Родился в Систане. В 1016 году нашёл покровителя при дворе Чаганиана. Год смерти известен из позднего источника.",
+   "dates": "≈1000 – 1037/1038?"
+  },
+  "legacy_uz": "Qasidalari mumtoz namuna bo‘lgan. Keyinchalik Adib Sobir Termiziy ijodi uniki bilan qiyoslangan.",
+  "legacy_ru": "Его касыды стали образцом жанра. Позднее с ним сравнивали Адиба Сабира Термези.",
+  "works_uz": [
+   "Devon — qariyb 9 000 satr, 214 qasida"
+  ],
+  "works_ru": [
+   "Диван — около 9 000 строк, 214 касыд"
   ]
  },
  {
@@ -6597,7 +6717,7 @@
   ],
   "teachers": [],
   "students": [],
-  "legacy": "Leading figure of the Termez literary school; praised the Termez observatory of Majd al-Din Ali ibn Ja'far in verse — a contemporary witness to it.",
+  "legacy": "Leading figure of the Termiz literary school; praised the Termiz observatory of Majd al-Din Ali ibn Ja'far in verse — a contemporary witness to it.",
   "memorial": null,
   "tradition": null,
   "association_type": "Tuğilgan joyi ehtimoliy",
@@ -6615,6 +6735,20 @@
     "title": "Astronomy in Termez in the Islamic period — Oriental Renaissance",
     "url": "https://oriens.uz/media/journalarticles/106_Jorabek_Chutmatov_697-707.pdf"
    }
+  ],
+  "regional_context": {
+   "en": "His nisba points to Termiz, though some accounts mention Bukhara. He also lived in Merv, Balkh and Khwarazm in the twelfth century.",
+   "uz": "Nisbasi Termizga ishora qiladi, ayrim manbalarda esa Buxoro tilga olinadi. XII asrda Marv, Balx va Xorazmda ham yashagan.",
+   "ru": "Нисба указывает на Термез, но некоторые источники называют Бухару. В XII веке жил также в Мерве, Балхе и Хорезме.",
+   "dates": ""
+  },
+  "legacy_uz": "Termiz adabiy muhitining yirik vakili. Majdiddin rasadxonasi haqidagi she’ri tarixiy manba sifatida ham qimmatlidir.",
+  "legacy_ru": "Крупный представитель термезской литературной школы. Его стихи об обсерватории Маджд ад-Дина ценны и как исторический источник.",
+  "works_uz": [
+   "Devon — taxminan 3 200 bayt. Tehron nashrlari (1955, 1964), Britaniya kutubxonasi qo‘lyozmasi IO Islamic 132 (1314–1315)."
+  ],
+  "works_ru": [
+   "Диван — около 3 200 двустиший. Тегеранские издания 1955 и 1964 годов, рукопись Британской библиотеки IO Islamic 132 (1314–1315)."
   ]
  },
  {
@@ -6646,13 +6780,13 @@
    "ru": "Государственный деятель и покровитель науки, построил в Термезе обсерваторию (1135–1146) и превратил город в научный центр."
   },
   "achievements": [
-   "Built an observatory in Termez (construction c.530-541/1135-1146), attracted sçolars, and made Termez a centre of learning; al-Şahrastani dedicated Kitab al-Milal wa'l-Nihal (written 521/1127) to a naqib of Termez; Adib Sabir praised him and the observatory."
+   "Built an observatory in Termiz (construction c.530-541/1135-1146), attracted scholars, and made Termiz a centre of learning; al-Shahrastani dedicated Kitab al-Milal wa'l-Nihal (written 521/1127) to a naqib of Termiz; Adib Sabir praised him and the observatory."
   ],
   "works": [],
   "teachers": [],
   "students": [],
-  "legacy": "Termez observatory is the peak of the Surxon astronomical school in local historiography; family necropolis is the Sultan Saodat complex.",
-  "memorial": "Sultan Saodat mausoleum complex (10th-17th c.), Termez — necropolis of the Termez Sayyids.",
+  "legacy": "Termiz observatory is the peak of the Surxon astronomical school in local historiography; family necropolis is the Sultan Saodat complex.",
+  "memorial": "Sultan Saodat mausoleum complex (10th-17th c.), Termiz — necropolis of the Termiz Sayyids.",
   "tradition": null,
   "association_type": "Yaşagan / faoliyat yuritgan",
   "association_note": "Governor/naqib of Termez from the hereditary Sayyid house settled there since the 9th century; birthplace in Termez is plausible from family seat but not separately documented — classify as residence/professional activity, not confirmed native.",
@@ -6669,7 +6803,17 @@
     "title": "The Sayyids of Termez: family history of Burhan al-Din Muhaqqiq Termezi — symposium proceedings",
     "url": "https://isamveri.org/pdfdrg/G01112/2021/2021_MIRZAEVD.pdf"
    }
-  ]
+  ],
+  "regional_context": {
+   "en": "He led the sayyids of Termiz in the twelfth century. The family’s presence in the city does not establish his birthplace.",
+   "uz": "XII asrda Termiz sayyidlariga rahbarlik qilgan. Oilasi shu yerda yashagani uning tug‘ilgan joyini tasdiqlamaydi.",
+   "ru": "В XII веке возглавлял сейидов Термеза. Проживание семьи в городе само по себе не устанавливает место его рождения.",
+   "dates": "? – ≈1150"
+  },
+  "legacy_uz": "Mahalliy tarixchilar uning rasadxonasini voha astronomiya maktabining muhim yutug‘i deb biladi.",
+  "legacy_ru": "Местные историки считают его обсерваторию важным достижением астрономической школы долины.",
+  "memorial_uz": "Termiz sayyidlari dafn etilgan Sulton Saodat majmuasi (X–XVII asrlar).",
+  "memorial_ru": "Некрополь термезских сейидов Султан-Саодат (X–XVII века)."
  },
  {
   "id": "burhan-al-din-muhaqqiq-tirmidhi",
@@ -6714,7 +6858,7 @@
    "Jalal al-Din Rumi"
   ],
   "legacy": "Formative influence on Rumi before Shams Tabrizi; revered in Mevlevi tradition; tomb in Kayseri is a pilgrimage site.",
-  "memorial": "Tomb in Kayseri, Türkiye; family necropolis Sultan Saodat, Termez.",
+  "memorial": "Tomb in Kayseri, Türkiye; family necropolis Sultan Saodat, Termiz.",
   "tradition": null,
   "association_type": "Tuğilgan joyi tasdiqlangan",
   "association_note": "Born in Termez, son of Sayyid Hasan Tirmidhi, of the Termez Sayyid house; educated in Termez, returned there 616/1219 after Balkh years, left for Konya 629/1232.",
@@ -6736,7 +6880,24 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
    "source_url": "https://commons.wikimedia.org/wiki/File:Seyyid_Burhaneddin_T%C3%BCrbesi_3646.jpg",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seyyid%20Burhaneddin%20T%C3%BCrbesi%203646.jpg?width=800"
-  }
+  },
+  "regional_context": {
+   "en": "Born and educated in Termiz, he returned in 1219 and left for Konya in 1232. Sources differ on both dates of his life.",
+   "uz": "Termizda tug‘ilib, ta’lim olgan. 1219-yilda shaharga qaytgan va 1232-yilda Ko‘nyoga ketgan. Tug‘ilgan va vafot etgan yillari turlicha beriladi.",
+   "ru": "Родился и учился в Термезе. В 1219 году вернулся в город, а в 1232 году уехал в Конью. Даты рождения и смерти расходятся.",
+   "dates": "1165/1166/1169 – 1240/1241/1244",
+   "hijri": "561/565–638/639/642"
+  },
+  "legacy_uz": "Rumiy Shams Tabriziy bilan uchrashishidan oldin uning kamolotiga ta’sir ko‘rsatgan. Mavlaviylik an’anasida e’zozlanadi.",
+  "legacy_ru": "Повлиял на становление Руми до его встречи с Шамсом Тебризи. Почитается в традиции мевлеви.",
+  "memorial_uz": "Qabri Turkiyaning Qaysari shahrida, oilaviy xilxonasi Termizdagi Sulton Saodatda.",
+  "memorial_ru": "Могила в турецком Кайсери, семейная усыпальница — Султан-Саодат в Термезе.",
+  "works_uz": [
+   "Maorif — saqlangan, nashr etilgan va o‘rganilgan"
+  ],
+  "works_ru": [
+   "«Маариф» — сохранился, издан и изучен"
+  ]
  },
  {
   "id": "khoja-samandar-tirmidhi",
@@ -6788,6 +6949,22 @@
     "title": "Complex analysis of historical persons and sites in Surkhandarya — journal article (2021)",
     "url": "http://revistageintec.net/old/wp-content/uploads/2022/02/2060.pdf"
    }
+  ],
+  "regional_context": {
+   "en": "Local tradition places his birth near Termiz. His shrine is in Koptokay, Qumqo‘rg‘on district. He lived in the seventeenth and eighteenth centuries.",
+   "uz": "Mahalliy rivoyatlarga ko‘ra, Termiz yaqinida tug‘ilgan. Ziyoratgohi Qumqo‘rg‘on tumanidagi Ko‘ptokayda. XVII–XVIII asrlarda yashagan.",
+   "ru": "По местному преданию, родился близ Термеза. Его мавзолей находится в Коптокае Кумкурганского района. Жил в XVII–XVIII веках.",
+   "dates": ""
+  },
+  "legacy_uz": "«Dastur ul-muluk» XVII asr Buxoro xonligidagi siyosiy tafakkurni o‘rganish uchun muhim manba.",
+  "legacy_ru": "«Дастур ал-мулук» — важный источник по истории политической мысли Бухарского ханства XVII века.",
+  "memorial_uz": "Xo‘ja Samandar ziyoratgohi Qumqo‘rg‘on tumanidagi Ko‘ptokayda (XVII–XVIII asrlar).",
+  "memorial_ru": "Мавзолей Ходжи Самандара в селе Коптокай Кумкурганского района (XVII–XVIII века).",
+  "works_uz": [
+   "Dastur ul-muluk — O‘zbekistonda o‘rganilgan"
+  ],
+  "works_ru": [
+   "«Дастур аль-мулук» — сохранился и исследован в Узбекистане"
   ]
  },
  {
@@ -6839,7 +7016,15 @@
     "title": "Muhtajids — Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Muhtajids"
    }
-  ]
+  ],
+  "regional_context": {
+   "en": "A documented ruler of Chaghaniyan who later governed Khurasan. His birthplace is unknown.",
+   "uz": "Chag‘oniyonni, keyinchalik Xurosonni boshqargan. Tug‘ilgan joyi noma’lum.",
+   "ru": "Правил Чаганианом, позднее управлял Хорасаном. Место рождения неизвестно.",
+   "dates": "? – ≈941"
+  },
+  "legacy_uz": "Chag‘oniyonda Muhtojiylar hukmronligining dastlabki hujjatli dalillari uning faoliyatiga bog‘liq.",
+  "legacy_ru": "С его деятельностью связаны ранние документальные свидетельства власти Мухтаджидов в Чаганиане."
  },
  {
   "id": "abu-ali-chaghani",
@@ -6888,7 +7073,17 @@
     "title": "Abu Ali Chaghani — Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Abu_Ali_Chaghani"
    }
-  ]
+  ],
+  "regional_context": {
+   "en": "He ruled Chaghaniyan from 939 to 955. After his death in Ray, his body was returned to Chaghaniyan for burial.",
+   "uz": "939–955-yillarda Chag‘oniyonni boshqargan. Rayda vafot etgan, jasadi Chag‘oniyonga olib kelib dafn qilingan.",
+   "ru": "Правил Чаганианом в 939–955 годах. Умер в Рее и был похоронен в Чаганиане.",
+   "dates": "? – 955"
+  },
+  "legacy_uz": "Uning homiyligida Chag‘oniyon saroyi ilm ahlini jamlagan.",
+  "legacy_ru": "Благодаря его покровительству двор Чаганиана стал центром учёности.",
+  "memorial_uz": "Chag‘oniyonda dafn etilgan, qabri aniq topilmagan.",
+  "memorial_ru": "Похоронен в Чаганиане, точное место могилы неизвестно."
  },
  {
   "id": "tahir-chagani",
@@ -6936,6 +7131,20 @@
     "title": "Chagani, Taher — Encyclopaedia Iranica",
     "url": "https://www.iranicaonline.org/articles/cagani-taher-b/?generate_pdf=1"
    }
+  ],
+  "regional_context": {
+   "en": "He governed Chaghaniyan and died on a campaign towards Balkh. His birthplace is unknown.",
+   "uz": "Chag‘oniyonni boshqargan va Balxga yurish paytida halok bo‘lgan. Tug‘ilgan joyi noma’lum.",
+   "ru": "Управлял Чаганианом и погиб в походе на Балх. Место рождения неизвестно.",
+   "dates": "? – 991"
+  },
+  "legacy_uz": "She’rlari X asrdagi Chag‘oniyon saroyida forsiy adabiyot rivojlanganini ko‘rsatadi.",
+  "legacy_ru": "Его стихи свидетельствуют о развитии персидской литературы при дворе Чаганиана в X веке.",
+  "works_uz": [
+   "«Lug‘ati furs», «Lubob ul-albob» va «Chahor maqola»da saqlangan she’riy parchalar"
+  ],
+  "works_ru": [
+   "Фрагменты стихов в «Лугат-и фурс», «Лубаб аль-албаб» и «Чахар макала»"
   ]
  },
  {
@@ -6985,7 +7194,15 @@
     "title": "Saghaniyan coinage — Oriental Numismatic Society",
     "url": "https://esnible.github.io/jons/ONS_169.html"
    }
-  ]
+  ],
+  "regional_context": {
+   "en": "Coins document his rule in Chaghaniyan between 1005 and 1016. His birthplace and date of death are unknown.",
+   "uz": "1005–1016-yillardagi tangalar uning Chag‘oniyonda hukmronlik qilganini tasdiqlaydi. Tug‘ilgan joyi va vafot sanasi noma’lum.",
+   "ru": "Монеты 1005–1016 годов свидетельствуют о его правлении в Чаганиане. Место рождения и дата смерти неизвестны.",
+   "dates": ""
+  },
+  "legacy_uz": "Chag‘oniyon saroyi va G‘aznaviylar davri fors she’riyatini bog‘lagan homiy.",
+  "legacy_ru": "Его покровительство связало двор Чаганиана с персидской поэзией эпохи Газневидов."
  },
  {
   "id": "shaya-ibn-farighun",
@@ -7035,6 +7252,20 @@
     "title": "Ibn Farighun — Springer (Biographical Encyclopedia of Islamic Philosophy)",
     "url": "https://link.springer.com/rwe/10.1007/978-94-024-1665-7_222?"
    }
+  ],
+  "regional_context": {
+   "en": "He worked in tenth-century Chaghaniyan and dedicated his compendium to Abu Ali Ahmad. The attribution of Hudud al-Alam to him remains hypothetical.",
+   "uz": "X asrda Chag‘oniyonda ishlagan va qomusini Abu Ali Ahmadga bag‘ishlagan. «Hudud ul-olam» muallifi ekani taxmin qilinadi.",
+   "ru": "Работал в Чаганиане в X веке и посвятил свой свод Абу Али Ахмаду. Авторство «Худуд ал-алам» остаётся гипотезой.",
+   "dates": ""
+  },
+  "legacy_uz": "Agar X asr o‘rtalariga oid sana to‘g‘ri bo‘lsa, bu chizmali qomusning eng ilk namunalaridan biridir.",
+  "legacy_ru": "Если датировка серединой X века верна, это один из первых примеров энциклопедии со схемами.",
+  "works_uz": [
+   "Javomi’ ul-ulum — uch qo‘lyozma, jumladan Eskorial 1003 va To‘pqopi 1006"
+  ],
+  "works_ru": [
+   "«Джавами аль-улум» — три рукописи, в том числе Эскориал 1003 и Топкапы 1006"
   ]
  },
  {
@@ -7082,6 +7313,20 @@
     "title": "Badi Balkhi — Encyclopaedia Iranica",
     "url": "https://www.iranicaonline.org/articles/badi-balki-abu-mohammad-badi-b/"
    }
+  ],
+  "regional_context": {
+   "en": "His nisba points to Balkh. He served the ruler of Chaghaniyan in the late tenth century.",
+   "uz": "Nisbasi Balxga ishora qiladi. X asr oxirida Chag‘oniyon hukmdori saroyida xizmat qilgan.",
+   "ru": "Нисба указывает на Балх. В конце X века служил при дворе правителя Чаганиана.",
+   "dates": ""
+  },
+  "legacy_uz": "She’rlari Chag‘oniyon saroy adabiyotining bir qismidir.",
+  "legacy_ru": "Его стихи входят в наследие придворной поэзии Чаганиана.",
+  "works_uz": [
+   "«Lubob ul-albob»dagi she’riy parchalar"
+  ],
+  "works_ru": [
+   "Фрагменты стихов в «Лубаб аль-албаб»"
   ]
  },
  {
@@ -7131,6 +7376,21 @@
     "title": "Shahid Balkhi — Wikipedia",
     "url": "http://en.wikipedia.org/wiki/Shahid_Balkhi"
    }
+  ],
+  "regional_context": {
+   "en": "Born near Balkh, he visited the court of Chaghaniyan. Sources give two years for his death.",
+   "uz": "Balx yaqinida tug‘ilgan, Chag‘oniyon saroyida bo‘lgan. Vafot yili ikki xil ko‘rsatiladi.",
+   "ru": "Родился близ Балха, бывал при дворе Чаганиана. Источники дают две даты смерти.",
+   "dates": "? – 927/937",
+   "hijri": "?–325?"
+  },
+  "legacy_uz": "Chag‘oniyon saroyida yangi fors adabiyoti shakllanishiga hissa qo‘shgan.",
+  "legacy_ru": "Внёс вклад в раннюю новоперсидскую литературу двора Чаганиана.",
+  "works_uz": [
+   "Fors va arab tillaridagi she’riy parchalar"
+  ],
+  "works_ru": [
+   "Фрагменты стихов на персидском и арабском языках"
   ]
  },
  {
@@ -7152,19 +7412,19 @@
   "death_hijri": 85,
   "date_uncertainty": "Rule 70-85 AH / 689-704. Birth year unknown.",
   "occupation_id": "davlat",
-  "discipline": "Ruler of Termez",
+  "discipline": "Ruler of Termiz",
   "summary": {
    "uz": "689/690-yilda Termiz qal'asini egallab, uni taxminan 15 yil deyarli mustaqil boşqargan arab sarkardasi. Mahalliy emas, Xuroson muhitidan çiqqan.",
    "en": "An Arab commander from outside the region who ruled Termiz for about 15 years after taking its fortress in 689 or 690.",
    "ru": "Арабский полководец, в 689/690 году захватил крепость Термез и около 15 лет управлял ею почти независимо. Не местный, выходец из хорасанской среды."
   },
   "achievements": [
-   "Held Termez against Umayyad and Turkic forces; episode precedes Qutayba's campaigns."
+   "Held Termiz against Umayyad and Turkic forces; episode precedes Qutayba's campaigns."
   ],
   "works": [],
   "teachers": [],
   "students": [],
-  "legacy": "Early Islamic Termez political history.",
+  "legacy": "Early Islamic Termiz political history.",
   "memorial": null,
   "tradition": null,
   "association_type": "Yaşagan / faoliyat yuritgan",
@@ -7178,7 +7438,15 @@
     "title": "Musa ibn Abdallah and Termez 689-704",
     "url": "https://en.totashkent.com/musa-ibn-abdallah-termez-704/"
    }
-  ]
+  ],
+  "regional_context": {
+   "en": "A commander from outside the valley who took the fortress of Termiz in 689 or 690 and ruled until 704.",
+   "uz": "Boshqa o‘lkadan kelgan sarkarda 689 yoki 690-yilda Termiz qal’asini egallab, 704-yilgacha hukmronlik qilgan.",
+   "ru": "Пришедший из-за пределов долины военачальник захватил крепость Термеза в 689 или 690 году и правил до 704 года.",
+   "dates": "? – 704"
+  },
+  "legacy_uz": "Uning hukmronligi Termizning ilk islom davridagi siyosiy tarixiga oiddir.",
+  "legacy_ru": "Его правление относится к раннеисламскому периоду политической истории Термеза."
  },
  {
   "id": "sufi-olloyor",
@@ -7247,7 +7515,17 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/So%27fi%20Olloyor%20%281%29.jpg?width=800"
   },
   "discipline_uz": "Söfiy şoir, tariqat namoyandasi",
-  "date_uncertainty_uz": "Tuğilişi 1634 yoki 1644-yil (ba'zi manbalarda 1630–1650); vafoti 1721 yoki 1724-yil."
+  "date_uncertainty_uz": "Tuğilişi 1634 yoki 1644-yil (ba'zi manbalarda 1630–1650); vafoti 1721 yoki 1724-yil.",
+  "regional_context": {
+   "en": "Born near Kattaqo‘rg‘on in the Samarkand region, he spent his last years in Katta Vaxshivor, now in Oltinsoy district, where he was buried. Dates vary.",
+   "uz": "Samarqand viloyatining Kattaqo‘rg‘on hududida tug‘ilgan. Umrining oxirini hozirgi Oltinsoy tumanidagi Katta Vaxshivorda o‘tkazgan va shu yerda dafn etilgan. Sanalar bahsli.",
+   "ru": "Родился в окрестностях Каттакургана Самаркандской области. Последние годы провёл в Катта-Вахшиворе нынешнего Алтынсайского района, где и похоронен. Даты спорны.",
+   "dates": "1634/1644 – 1721/1724"
+  },
+  "legacy_uz": "Katta Vaxshivorda ziyoratgohi bor. L. Rempel masjid bitigini 1713-yilga oid deb ko‘rsatgan.",
+  "legacy_ru": "Место паломничества находится в Катта-Вахшиворе. Л. Ремпель датировал надпись в мечети 1713 годом.",
+  "memorial_uz": "Oltinsoy tumanining Katta Vaxshivor qishlog‘idagi So‘fi Olloyor majmuasi.",
+  "memorial_ru": "Комплекс Суфи Аллаяра в селе Катта-Вахшивор Алтынсайского района."
  },
  {
   "id": "anvar-normamatov",
@@ -9041,7 +9319,7 @@
   "occupation_id": "media",
   "summary": {
    "uz": "Jurnalist va şoir; «Çağoniyon» gazetasida yigirma yil işlagan, «Özbekiston adabiyoti va san'ati» gazetasida mas'ul kotib bölgan.",
-   "en": "Journalist and poet; worked twenty years at the «Chag'oniyon» newspaper and was executive secretary of «Özbekiston adabiyoti va san'ati».",
+   "en": "Journalist and poet; worked twenty years at the «Chag'oniyon» newspaper and was executive secretary of «Uzbekistan adabiyoti va san'ati».",
    "ru": "Журналист и поэт; двадцать лет работал в газете «Чаганиён», ответственный секретарь газеты «Узбекистон адабиёти ва санъати»."
   },
   "achievements": [
@@ -10368,9 +10646,12 @@
     "url": "https://www.goodreads.com/book/show/127852719-darakhti-azorsola"
    },
    {
-    "title": "Xovar: Sattor Tursun vafoti (2023)",
-    "url": "https://khovar.tj/category/far-ang-va-varzish/culture/page/134/",
-    "unavailable_on": "2026-12-28"
+    "title": "Китобхонаи миллии Тоҷикистон · Саттор Турсун",
+    "url": "https://kmt.tj/navisandai-hal-ii-tojikiston-sattor-tursun-tarki-olam-kard/"
+   },
+   {
+    "title": "АМИТ «Ховар» · Саттор Турсун",
+    "url": "https://khovar.tj/2023/06/navisandai-hal-ii-to-ikiston-sattor-tursun-az-olam-darguzasht/"
    }
   ],
   "status": "approved"
@@ -10674,9 +10955,8 @@
     "url": "https://horticulture.ucdavis.edu/people/saidali-gulov"
    },
    {
-    "title": "Xovar: professor Saidali Gulov",
-    "url": "https://khovar.tj/rus/2023/01/sezon-limonov-v-razgare-bolee-poloviny-urozhaya-etogo-tsitrusovogo-frukta-tadzhikistana-idet-na-eksport/",
-    "unavailable_on": "2026-12-28"
+    "title": "АМИТ «Ховар» · Лимӯ — бренди Тоҷикистон (2025)",
+    "url": "https://khovar.tj/2025/01/lim-brendi-to-ikiston-yak-darahti-lim-to-1500-dona-meva-medi-ad/"
    }
   ],
   "status": "approved",
@@ -11623,7 +11903,7 @@
   "birthplace_wording": "Jurnal jadvalining «tuğilgan yili/joyi» ustunida: «1990, Jarqörğon» (1-jadval, 2009-yilgi mukofot qatori).",
   "summary": {
    "uz": "Jarqörğonda tuğilgan; 2009-yili ta'lim (huquq) yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. 2011-yili vafot etgan.",
-   "en": "Born in Jarqo'rg'on; received the Zulfiya State Prize in education (law) in 2009. She died in 2011.",
+   "en": "Born in Jarqo‘rg‘on; received the Zulfiya State Prize in education (law) in 2009. She died in 2011.",
    "ru": "Родилась в Джаркургане; в 2009 году удостоена Государственной премии имени Зульфии в области образования (право). Скончалась в 2011 году."
   },
   "achievements": [
@@ -11712,7 +11992,7 @@
   "birthplace_wording": "Jurnal jadvalining «tuğilgan yili/joyi» ustunida: «1998, Şörçi» (1-jadval, 2016-yilgi mukofot qatori).",
   "summary": {
    "uz": "Şörçida tuğilgan; 2016-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Mukofot paytida Termiz davlat universiteti qöşidagi litsey öquvçisi bölgan.",
-   "en": "Born in Sho'rchi; received the Zulfiya State Prize in literature in 2016. At the time of the award she was a pupil at the lyceum attached to Termiz State University.",
+   "en": "Born in Sho‘rchi; received the Zulfiya State Prize in literature in 2016. At the time of the award she was a pupil at the lyceum attached to Termiz State University.",
    "ru": "Родилась в Шурчи; в 2016 году удостоена Государственной премии имени Зульфии в области литературы. На момент вручения премии училась в лицее при Термезском государственном университете."
   },
   "achievements": [
@@ -12648,7 +12928,7 @@
   "birthplace_wording": "Yöldoşev Ibrohim (1941, Jarqörğon tumani)",
   "summary": {
    "uz": "Jarqörğon tumanida tuğilgan ona tili va adabiyoti öqituvçisi; Özbekiston Respublikasi xalq öqituvçisi (1995).",
-   "en": "A teacher of Uzbek language and literature born in Jarqo'rg'on district; named People's Teacher of the Republic of Uzbekistan in 1995.",
+   "en": "A teacher of Uzbek language and literature born in Jarqo‘rg‘on district; named People's Teacher of the Republic of Uzbekistan in 1995.",
    "ru": "Учитель родного языка и литературы, родившийся в Джаркурганском районе; народный учитель Республики Узбекистан (1995)."
   },
   "achievements": [
@@ -12677,7 +12957,7 @@
   "birthplace_wording": "Aʼzamjon Xoliqov 1958-yil 10-mart Jarqörğon tumanida ziyoli oilasida tuğilgan.",
   "summary": {
    "uz": "Jarqörğon tumanida tuğilgan pedagogika olimi; pedagogika fanlari doktori va professor (2018), darslik va öquv qöllanmalar muallifi.",
-   "en": "An education scholar born in Jarqo'rg'on district; Doctor of Pedagogical Sciences and professor (2018), author of textbooks and teaching manuals.",
+   "en": "An education scholar born in Jarqo‘rg‘on district; Doctor of Pedagogical Sciences and professor (2018), author of textbooks and teaching manuals.",
    "ru": "Учёный-педагог, родившийся в Джаркурганском районе; доктор педагогических наук и профессор (2018), автор учебников и учебных пособий."
   },
   "achievements": [
@@ -12745,7 +13025,7 @@
   "birthplace_wording": "Salomat Boboxonov (1930.18.3, Şörçi tumani, Surxondaryo viloyati)",
   "summary": {
    "uz": "Şörçi tumanida tuğilgan ona tili va adabiyoti öqituvçisi; Özbekiston Respublikasi xalq öqituvçisi (2001).",
-   "en": "A teacher of Uzbek language and literature born in Sho'rchi district; named People's Teacher of the Republic of Uzbekistan in 2001.",
+   "en": "A teacher of Uzbek language and literature born in Sho‘rchi district; named People's Teacher of the Republic of Uzbekistan in 2001.",
    "ru": "Учитель родного языка и литературы, родившийся в Шурчинском районе; народный учитель Республики Узбекистан (2001)."
   },
   "achievements": [
@@ -12861,7 +13141,7 @@
   "birthplace_wording": "Qarşi Muhammadiyev (1932.20.7, Şörçi tumani)",
   "summary": {
    "uz": "Şörçi tumanida tuğilgan ona tili va adabiyoti öqituvçisi; Özbekiston Respublikasi xalq öqituvçisi (1995).",
-   "en": "A teacher of Uzbek language and literature born in Sho'rchi district; named People's Teacher of the Republic of Uzbekistan in 1995.",
+   "en": "A teacher of Uzbek language and literature born in Sho‘rchi district; named People's Teacher of the Republic of Uzbekistan in 1995.",
    "ru": "Учитель родного языка и литературы, родившийся в Шурчинском районе; народный учитель Республики Узбекистан (1995)."
   },
   "achievements": [
@@ -13270,7 +13550,7 @@
   "occupation_id": "adabiyot",
   "summary": {
    "uz": "Qumqörğon tumanining Böyrabop qişloğida tuğilgan yozuvçi va jurnalist; nasriy kitoblari hamda jurnalistika sohasidagi e’tirofi bilan tanilgan.",
-   "en": "A writer and journalist born in the village of Bo'yrabop in Qumqo'rg'on district, known for his prose books and recognition in journalism.",
+   "en": "A writer and journalist born in the village of Bo'yrabop in Qumqo‘rg‘on district, known for his prose books and recognition in journalism.",
    "ru": "Писатель и журналист, родившийся в селе Буйрабоп Кумкурганского района, известный прозаическими книгами и признанием в журналистике."
   },
   "achievements": [
@@ -13311,7 +13591,7 @@
   "occupation_id": "adabiyot",
   "summary": {
    "uz": "Hozirgi Qumqörğon tumanidagi Şerozi qişloğida tuğilgan şoir va adabiyotşunos; Navoiy ijodi böyiça tadqiqotlari hamda şe’riy töplamlari bilan tanilgan.",
-   "en": "A poet and literary scholar born in the village of Sherozi in present-day Qumqo'rg'on district, known for his research on Navoi's work and his poetry collections.",
+   "en": "A poet and literary scholar born in the village of Sherozi in present-day Qumqo‘rg‘on district, known for his research on Navoi's work and his poetry collections.",
    "ru": "Поэт и литературовед, родившийся в селе Шерози нынешнего Кумкурганского района, известный исследованиями творчества Навои и поэтическими сборниками."
   },
   "achievements": [
@@ -13352,7 +13632,7 @@
   "occupation_id": "davlat",
   "summary": {
    "uz": "Qumqörğon tumanida tuğilgan davlat arbobi; qişloq xöjaligi vaziri örinbosari va moliya vaziri örinbosari lavozimlarida işlagan.",
-   "en": "A statesman born in Qumqo'rg'on district; he served as deputy minister of agriculture and deputy minister of finance.",
+   "en": "A statesman born in Qumqo‘rg‘on district; he served as deputy minister of agriculture and deputy minister of finance.",
    "ru": "Государственный деятель, родившийся в Кумкурганском районе; работал заместителем министра сельского хозяйства и заместителем министра финансов."
   },
   "achievements": [
@@ -13388,7 +13668,7 @@
   "occupation_id": "davlat",
   "summary": {
    "uz": "Qumqörğon tumanida tuğilgan jurnalist va jamoat arbobi; Özbekiston Xalq demokratik partiyasi Markaziy Kengaşi raisi örinbosari lavozimida körsatilgan.",
-   "en": "A journalist and public figure born in Qumqo'rg'on district, listed as deputy chairman of the Central Council of the People's Democratic Party of Uzbekistan.",
+   "en": "A journalist and public figure born in Qumqo‘rg‘on district, listed as deputy chairman of the Central Council of the People's Democratic Party of Uzbekistan.",
    "ru": "Журналист и общественный деятель, родившийся в Кумкурганском районе; указан заместителем председателя Центрального совета Народно-демократической партии Узбекистана."
   },
   "achievements": [
@@ -13420,7 +13700,7 @@
   "occupation_id": "davlat",
   "summary": {
    "uz": "Qumqörğon tumanida tuğilgan moliyaçi va davlat xizmatçisi; Markaziy bankning Surxondaryo viloyati boş boşqarmasi hamda viloyat transport boşqarmasiga rahbarlik qilgan.",
-   "en": "A financier and civil servant born in Qumqo'rg'on district; he headed the Surkhandarya regional main department of the Central Bank and the regional transport department.",
+   "en": "A financier and civil servant born in Qumqo‘rg‘on district; he headed the Surkhandarya regional main department of the Central Bank and the regional transport department.",
    "ru": "Финансист и государственный служащий, родившийся в Кумкурганском районе; руководил Сурхандарьинским областным главным управлением Центрального банка и областным управлением транспорта."
   },
   "achievements": [

@@ -1,186 +1,3554 @@
 {
-  "Olimpiya kumuş medali (Pekin, 2008)": {
-    "en": "Olympic silver medallist (Beijing, 2008)",
-    "ru": "Серебряный призёр Олимпийских игр в Пекине (2008)"
-  },
-  "Olti karra Osiyo çempioni": {
-    "en": "Six Asian titles, including the open category in 2005",
-    "ru": "Шестикратный чемпион Азии, включая победу в абсолютной категории в 2005 году"
-  },
-  "12 karra Özbekiston çempioni": {
-    "en": "Twelve national judo titles in Uzbekistan",
-    "ru": "Двенадцатикратный чемпион Узбекистана"
-  },
-  "Osiyo öyinlarining beş karra medal sohibi": {
-    "en": "Five Asian Games medals",
-    "ru": "Пять медалей Азиатских игр"
-  },
-  "Olimpiya oltin medali: Tokio 2020 va Parij 2024 (öta oğir vazn)": {
-    "en": "Olympic super-heavyweight boxing champion at Tokyo 2020 and Paris 2024",
-    "ru": "Олимпийский чемпион в супертяжёлом весе в Токио (2020) и Париже (2024)"
-  },
-  "Jahon çempioni (havaskorlar): 2019, 2023": {
-    "en": "World amateur boxing champion in 2019 and 2023",
-    "ru": "Чемпион мира по любительскому боксу (2019, 2023)"
-  },
-  "Osiyo çempioni: 2017, 2019, 2021": {
-    "en": "Asian champion in 2017, 2019 and 2021",
-    "ru": "Чемпион Азии (2017, 2019, 2021)"
-  },
-  "Özbekiston xalq şoiri (2000)": {
-    "en": "People’s Poet of Uzbekistan (2000)",
-    "ru": "Народный поэт Узбекистана (2000)"
-  },
-  "«Döstlik» ordeni (1998), «El-yurt hurmati», «Fidokorona xizmatlari uçun» (2026)": {
-    "en": "Recipient of the Dostlik (1998), El-yurt hurmati and Fidokorona xizmatlari uchun (2026) orders",
-    "ru": "Кавалер орденов «Дустлик» (1998), «Эл-юрт хурмати» и «Фидокорона хизматлари учун» (2026)"
-  },
-  "Gruziyaning Mayakovskiy nomidagi Davlat mukofoti (1982)": {
-    "en": "Georgia’s Mayakovsky State Prize (1982)",
-    "ru": "Государственная премия Грузии имени Маяковского (1982)"
-  },
-  "«Alpomiş» (2000) filmi ssenariysi": {
-    "en": "Screenwriter of Alpomish (2000)",
-    "ru": "Автор сценария фильма «Алпомыш» (2000)"
-  },
-  "Özbekiston milliy terma jamoasi sardori": {
-    "en": "Captain of the Uzbekistan national football team",
-    "ru": "Капитан сборной Узбекистана по футболу"
-  },
-  "Terma jamoa tarixidagi eng köp gol muallifi": {
-    "en": "Record goalscorer for the national team",
-    "ru": "Лучший бомбардир в истории сборной"
-  },
-  "Paralimpiya oltin medali (Tokio, 2021)": {
-    "en": "Paralympic gold medallist in Tokyo in 2021",
-    "ru": "Чемпионка Паралимпийских игр в Токио (2021)"
-  },
-  "«Özbekiston iftixori» faxriy unvoni": {
-    "en": "Awarded the honorary title O‘zbekiston iftixori",
-    "ru": "Удостоена почётного звания «Узбекистон ифтихори»"
-  },
-  "1982-yildan şe'riy töplamlar muallifi": {
-    "en": "Published poetry collections since 1982",
-    "ru": "Автор поэтических сборников с 1982 года"
-  },
-  "«Sunani Termiziy» özbekça tarjimasi (2010)": {
-    "en": "Uzbek translation of Sunan al-Tirmidhi (2010)",
-    "ru": "Перевод «Сунан ат-Тирмизи» на узбекский язык (2010)"
-  },
-  "«Termiz tazkirasi» (2001)": {
-    "en": "Author of Termiz tazkirasi (2001)",
-    "ru": "Автор книги «Термиз тазкираси» (2001)"
-  },
-  "Yozuvçilar uyuşmasi a'zosi (1982-yildan)": {
-    "en": "Member of the Writers’ Union since 1982",
-    "ru": "Член Союза писателей с 1982 года"
-  },
-  "Özbekiston xalq baxşisi (2003)": {
-    "en": "People’s Bakhshi of Uzbekistan (2003)",
-    "ru": "Народный бахши Узбекистана (2003)"
-  },
-  "Özbekiston Respublikasi xalq öqituvçisi (1995)": {
-    "en": "People’s Teacher of Uzbekistan (1995)",
-    "ru": "Народный учитель Узбекистана (1995)"
-  },
-  "Qumqörğon tumani hokimi (2022–2025)": {
-    "en": "Head of Qumqo‘rg‘on district (2022–2025)",
-    "ru": "Хоким Кумкурганского района (2022–2025)"
-  },
-  "Denov tumani hokimi (2025-yildan)": {
-    "en": "Head of Denov district from 2025",
-    "ru": "Хоким Денауского района с 2025 года"
-  },
-  "Qiziriq tumani hokimi (2023–2024)": {
-    "en": "Head of Qiziriq district (2023–2024)",
-    "ru": "Хоким Кизирикского района (2023–2024)"
-  },
-  "Surxondaryo viloyati hokimining birinçi örinbosari (2024-yildan)": {
-    "en": "First deputy governor of Surkhandarya from 2024",
-    "ru": "Первый заместитель хокима Сурхандарьинской области с 2024 года"
-  },
-  "Chevening stipendiyasi, Manchester universiteti magistraturasi": {
-    "en": "Chevening scholarship for master’s study at the University of Manchester",
-    "ru": "Стипендия Chevening для обучения в магистратуре Манчестерского университета"
-  },
-  "Yaponiya Milliy siyosat tadqiqotlari instituti magistraturasi (2014)": {
-    "en": "Master’s study at Japan’s National Graduate Institute for Policy Studies (2014)",
-    "ru": "Магистратура Национального института политических исследований Японии (2014)"
-  },
-  "Sirakuza universiteti Maxwell maktabi doktoranturasi; dissertatsiya himoyasi 2026-yil 6-mayga belgilangan": {
-    "en": "Doctoral study at Syracuse University’s Maxwell School, with a defence scheduled for 6 May 2026",
-    "ru": "Докторантура в школе Максвелла Сиракузского университета. Защита была назначена на 6 мая 2026 года."
-  },
-  "«Manzara» (1995), «Anjir guli» (1999), «Gullarni qömsagan oğoç» (2007) töplamlari": {
-    "en": "Published the collections Manzara (1995), Anjir guli (1999) and Gullarni qo‘msagan og‘och (2007)",
-    "ru": "Автор сборников «Манзара» (1995), «Анжир гули» (1999) и «Гулларни қўмсаган оғоч» (2007)"
-  },
-  "Sotsialistik Mehnat Qahramoni (1981)": {
-    "en": "Hero of Socialist Labour (1981)",
-    "ru": "Герой Социалистического Труда (1981)"
-  },
-  "Lenin ordeni (1976, 1981)": {
-    "en": "Order of Lenin (1976 and 1981)",
-    "ru": "Орден Ленина (1976, 1981)"
-  },
-  "«Ezgulik» inson huquqlari jamiyati asosçisi va markaziy kengaşi raisi": {
-    "en": "Founder and chair of the central council of the Ezgulik human rights society",
-    "ru": "Основатель и председатель центрального совета правозащитного общества «Эзгулик»"
-  },
-  "«Hurriyat», «Mohiyat», «XXI asr», «Harakat» naşrlarida jurnalistlik faoliyati": {
-    "en": "Journalist at Hurriyat, Mohiyat, XXI asr and Harakat",
-    "ru": "Журналист изданий «Ҳуррият», «Моҳият», «XXI аср» и «Ҳаракат»"
-  },
-  "Psixologiya fanlari doktori (2020)": {
-    "en": "Doctor of Psychological Sciences (2020)",
-    "ru": "Доктор психологических наук (2020)"
-  },
-  "200 dan ortiq ilmiy iş, 3 darslik, monografiya va 16 öquv qöllanma muallifi": {
-    "en": "Author of over 200 scholarly works, three textbooks, a monograph and 16 teaching manuals",
-    "ru": "Автор более 200 научных работ, трёх учебников, монографии и 16 учебных пособий"
-  },
-  "Özbekiston psixologlar ilmiy-amaliy jamiyati ta'sisçilaridan": {
-    "en": "Co-founder of Uzbekistan’s scientific and practical society of psychologists",
-    "ru": "Один из учредителей научно-практического общества психологов Узбекистана"
-  },
-  "«Surxon» guruhining olti asosçisidan biri (1999)": {
-    "en": "One of the six founders of the band Surxon (1999)",
-    "ru": "Один из шести основателей группы «Сурхон» (1999)"
-  },
-  "Guruh «Tarona» mukofotida eng yaxşi milliy estrada guruhi deb topilgan (2005)": {
-    "en": "The group won the Tarona award for best national pop group in 2005",
-    "ru": "В 2005 году группа получила премию «Тарона» как лучшая группа национальной эстрады"
-  },
-  "«Şuhrat» medali (2023) — «Amirqul bobo» fermer xöjaligi rahbari sifatida": {
-    "en": "Shuhrat medal (2023) as head of the Amirqul bobo farm",
-    "ru": "Медаль «Шухрат» (2023) за работу во главе фермерского хозяйства «Амиркул бобо»"
-  },
-  "Adliya vazirligi boşqarma boşliği": {
-    "en": "Department head at the Ministry of Justice",
-    "ru": "Начальник управления Министерства юстиции"
-  },
-  "1-darajali yurist": {
-    "en": "First-class lawyer",
-    "ru": "Юрист первого класса"
-  },
-  "Toşkent şahri boş imom-xatibi (2021–2023); «Minor» masjidi imom-xatibi": {
-    "en": "Chief imam of Tashkent (2021–2023) and imam of the Minor Mosque",
-    "ru": "Главный имам-хатиб Ташкента (2021–2023), имам-хатиб мечети «Минор»"
-  },
-  "«Yil imomi» respublika tanlovi mutlaq ğolibi (2011), «Eng faol imom xatibi» (2012)": {
-    "en": "National Imam of the Year winner (2011) and Most Active Imam (2012)",
-    "ru": "Победитель республиканского конкурса «Имам года» (2011), самый активный имам-хатиб (2012)"
-  },
-  "«Ummat oldidagi xizmatlari uçun» ordeni (2019), şayx unvoni (2020)": {
-    "en": "Order for Service to the Ummah (2019) and title of sheikh (2020)",
-    "ru": "Орден «За заслуги перед уммой» (2019), звание шейха (2020)"
-  },
-  "2011–2018-yillarda 8 ta kitob muallifi": {
-    "en": "Author of eight books between 2011 and 2018",
-    "ru": "Автор восьми книг в 2011–2018 годах"
-  },
-  "Mir Arab madrasasi va Toşkent islom institutini qizil diplom bilan tamomlagan": {
-    "en": "Graduated with honours from the Mir Arab Madrasa and Tashkent Islamic Institute",
-    "ru": "С отличием окончил медресе Мир Араб и Ташкентский исламский институт"
-  }
+ "Olimpiya kumuş medali (Pekin, 2008)": {
+  "en": "Olympic silver medallist (Beijing, 2008)",
+  "ru": "Серебряный призёр Олимпийских игр в Пекине (2008)"
+ },
+ "Olti karra Osiyo çempioni": {
+  "en": "Six Asian titles, including the open category in 2005",
+  "ru": "Шестикратный чемпион Азии, включая победу в абсолютной категории в 2005 году"
+ },
+ "12 karra Özbekiston çempioni": {
+  "en": "Twelve national judo titles in Uzbekistan",
+  "ru": "Двенадцатикратный чемпион Узбекистана"
+ },
+ "Osiyo öyinlarining beş karra medal sohibi": {
+  "en": "Five Asian Games medals",
+  "ru": "Пять медалей Азиатских игр"
+ },
+ "Olimpiya oltin medali: Tokio 2020 va Parij 2024 (öta oğir vazn)": {
+  "en": "Olympic super-heavyweight boxing champion at Tokyo 2020 and Paris 2024",
+  "ru": "Олимпийский чемпион в супертяжёлом весе в Токио (2020) и Париже (2024)"
+ },
+ "Jahon çempioni (havaskorlar): 2019, 2023": {
+  "en": "World amateur boxing champion in 2019 and 2023",
+  "ru": "Чемпион мира по любительскому боксу (2019, 2023)"
+ },
+ "Osiyo çempioni: 2017, 2019, 2021": {
+  "en": "Asian champion in 2017, 2019 and 2021",
+  "ru": "Чемпион Азии (2017, 2019, 2021)"
+ },
+ "Özbekiston xalq şoiri (2000)": {
+  "en": "People’s Poet of Uzbekistan (2000)",
+  "ru": "Народный поэт Узбекистана (2000)"
+ },
+ "«Döstlik» ordeni (1998), «El-yurt hurmati», «Fidokorona xizmatlari uçun» (2026)": {
+  "en": "Recipient of the Dostlik (1998), El-yurt hurmati and Fidokorona xizmatlari uchun (2026) orders",
+  "ru": "Кавалер орденов «Дустлик» (1998), «Эл-юрт хурмати» и «Фидокорона хизматлари учун» (2026)"
+ },
+ "Gruziyaning Mayakovskiy nomidagi Davlat mukofoti (1982)": {
+  "en": "Georgia’s Mayakovsky State Prize (1982)",
+  "ru": "Государственная премия Грузии имени Маяковского (1982)"
+ },
+ "«Alpomiş» (2000) filmi ssenariysi": {
+  "en": "Screenwriter of Alpomish (2000)",
+  "ru": "Автор сценария фильма «Алпомыш» (2000)"
+ },
+ "Özbekiston milliy terma jamoasi sardori": {
+  "en": "Captain of the Uzbekistan national football team",
+  "ru": "Капитан сборной Узбекистана по футболу"
+ },
+ "Terma jamoa tarixidagi eng köp gol muallifi": {
+  "en": "Record goalscorer for the national team",
+  "ru": "Лучший бомбардир в истории сборной"
+ },
+ "Paralimpiya oltin medali (Tokio, 2021)": {
+  "en": "Paralympic gold medallist in Tokyo in 2021",
+  "ru": "Чемпионка Паралимпийских игр в Токио (2021)"
+ },
+ "«Özbekiston iftixori» faxriy unvoni": {
+  "en": "Awarded the honorary title O‘zbekiston iftixori",
+  "ru": "Удостоена почётного звания «Узбекистон ифтихори»"
+ },
+ "1982-yildan şe'riy töplamlar muallifi": {
+  "en": "Published poetry collections since 1982",
+  "ru": "Автор поэтических сборников с 1982 года"
+ },
+ "«Sunani Termiziy» özbekça tarjimasi (2010)": {
+  "en": "Uzbek translation of Sunan al-Tirmidhi (2010)",
+  "ru": "Перевод «Сунан ат-Тирмизи» на узбекский язык (2010)"
+ },
+ "«Termiz tazkirasi» (2001)": {
+  "en": "Author of Termiz tazkirasi (2001)",
+  "ru": "Автор книги «Термиз тазкираси» (2001)"
+ },
+ "Yozuvçilar uyuşmasi a'zosi (1982-yildan)": {
+  "en": "Member of the Writers’ Union since 1982",
+  "ru": "Член Союза писателей с 1982 года"
+ },
+ "Özbekiston xalq baxşisi (2003)": {
+  "en": "People’s Bakhshi of Uzbekistan (2003)",
+  "ru": "Народный бахши Узбекистана (2003)"
+ },
+ "Özbekiston Respublikasi xalq öqituvçisi (1995)": {
+  "en": "People’s Teacher of Uzbekistan (1995)",
+  "ru": "Народный учитель Узбекистана (1995)"
+ },
+ "Qumqörğon tumani hokimi (2022–2025)": {
+  "en": "Head of Qumqo‘rg‘on district (2022–2025)",
+  "ru": "Хоким Кумкурганского района (2022–2025)"
+ },
+ "Denov tumani hokimi (2025-yildan)": {
+  "en": "Head of Denov district from 2025",
+  "ru": "Хоким Денауского района с 2025 года"
+ },
+ "Qiziriq tumani hokimi (2023–2024)": {
+  "en": "Head of Qiziriq district (2023–2024)",
+  "ru": "Хоким Кизирикского района (2023–2024)"
+ },
+ "Surxondaryo viloyati hokimining birinçi örinbosari (2024-yildan)": {
+  "en": "First deputy governor of Surkhandarya from 2024",
+  "ru": "Первый заместитель хокима Сурхандарьинской области с 2024 года"
+ },
+ "Chevening stipendiyasi, Manchester universiteti magistraturasi": {
+  "en": "Chevening scholarship for master’s study at the University of Manchester",
+  "ru": "Стипендия Chevening для обучения в магистратуре Манчестерского университета"
+ },
+ "Yaponiya Milliy siyosat tadqiqotlari instituti magistraturasi (2014)": {
+  "en": "Master’s study at Japan’s National Graduate Institute for Policy Studies (2014)",
+  "ru": "Магистратура Национального института политических исследований Японии (2014)"
+ },
+ "Sirakuza universiteti Maxwell maktabi doktoranturasi; dissertatsiya himoyasi 2026-yil 6-mayga belgilangan": {
+  "en": "Doctoral study at Syracuse University’s Maxwell School, with a defence scheduled for 6 May 2026",
+  "ru": "Докторантура в школе Максвелла Сиракузского университета. Защита была назначена на 6 мая 2026 года."
+ },
+ "«Manzara» (1995), «Anjir guli» (1999), «Gullarni qömsagan oğoç» (2007) töplamlari": {
+  "en": "Published the collections Manzara (1995), Anjir guli (1999) and Gullarni qo‘msagan og‘och (2007)",
+  "ru": "Автор сборников «Манзара» (1995), «Анжир гули» (1999) и «Гулларни қўмсаган оғоч» (2007)"
+ },
+ "Sotsialistik Mehnat Qahramoni (1981)": {
+  "en": "Hero of Socialist Labour (1981)",
+  "ru": "Герой Социалистического Труда (1981)"
+ },
+ "Lenin ordeni (1976, 1981)": {
+  "en": "Order of Lenin (1976 and 1981)",
+  "ru": "Орден Ленина (1976, 1981)"
+ },
+ "«Ezgulik» inson huquqlari jamiyati asosçisi va markaziy kengaşi raisi": {
+  "en": "Founder and chair of the central council of the Ezgulik human rights society",
+  "ru": "Основатель и председатель центрального совета правозащитного общества «Эзгулик»"
+ },
+ "«Hurriyat», «Mohiyat», «XXI asr», «Harakat» naşrlarida jurnalistlik faoliyati": {
+  "en": "Journalist at Hurriyat, Mohiyat, XXI asr and Harakat",
+  "ru": "Журналист изданий «Ҳуррият», «Моҳият», «XXI аср» и «Ҳаракат»"
+ },
+ "Psixologiya fanlari doktori (2020)": {
+  "en": "Doctor of Psychological Sciences (2020)",
+  "ru": "Доктор психологических наук (2020)"
+ },
+ "200 dan ortiq ilmiy iş, 3 darslik, monografiya va 16 öquv qöllanma muallifi": {
+  "en": "Author of over 200 scholarly works, three textbooks, a monograph and 16 teaching manuals",
+  "ru": "Автор более 200 научных работ, трёх учебников, монографии и 16 учебных пособий"
+ },
+ "Özbekiston psixologlar ilmiy-amaliy jamiyati ta'sisçilaridan": {
+  "en": "Co-founder of Uzbekistan’s scientific and practical society of psychologists",
+  "ru": "Один из учредителей научно-практического общества психологов Узбекистана"
+ },
+ "«Surxon» guruhining olti asosçisidan biri (1999)": {
+  "en": "One of the six founders of the band Surxon (1999)",
+  "ru": "Один из шести основателей группы «Сурхон» (1999)"
+ },
+ "Guruh «Tarona» mukofotida eng yaxşi milliy estrada guruhi deb topilgan (2005)": {
+  "en": "The group won the Tarona award for best national pop group in 2005",
+  "ru": "В 2005 году группа получила премию «Тарона» как лучшая группа национальной эстрады"
+ },
+ "«Şuhrat» medali (2023) — «Amirqul bobo» fermer xöjaligi rahbari sifatida": {
+  "en": "Shuhrat medal (2023) as head of the Amirqul bobo farm",
+  "ru": "Медаль «Шухрат» (2023) за работу во главе фермерского хозяйства «Амиркул бобо»"
+ },
+ "Adliya vazirligi boşqarma boşliği": {
+  "en": "Department head at the Ministry of Justice",
+  "ru": "Начальник управления Министерства юстиции"
+ },
+ "1-darajali yurist": {
+  "en": "First-class lawyer",
+  "ru": "Юрист первого класса"
+ },
+ "Toşkent şahri boş imom-xatibi (2021–2023); «Minor» masjidi imom-xatibi": {
+  "en": "Chief imam of Tashkent (2021–2023) and imam of the Minor Mosque",
+  "ru": "Главный имам-хатиб Ташкента (2021–2023), имам-хатиб мечети «Минор»"
+ },
+ "«Yil imomi» respublika tanlovi mutlaq ğolibi (2011), «Eng faol imom xatibi» (2012)": {
+  "en": "National Imam of the Year winner (2011) and Most Active Imam (2012)",
+  "ru": "Победитель республиканского конкурса «Имам года» (2011), самый активный имам-хатиб (2012)"
+ },
+ "«Ummat oldidagi xizmatlari uçun» ordeni (2019), şayx unvoni (2020)": {
+  "en": "Order for Service to the Ummah (2019) and title of sheikh (2020)",
+  "ru": "Орден «За заслуги перед уммой» (2019), звание шейха (2020)"
+ },
+ "2011–2018-yillarda 8 ta kitob muallifi": {
+  "en": "Author of eight books between 2011 and 2018",
+  "ru": "Автор восьми книг в 2011–2018 годах"
+ },
+ "Mir Arab madrasasi va Toşkent islom institutini qizil diplom bilan tamomlagan": {
+  "en": "Graduated with honours from the Mir Arab Madrasa and Tashkent Islamic Institute",
+  "ru": "С отличием окончил медресе Мир Араб и Ташкентский исламский институт"
+ },
+ "«Quyoşning hidi» (1997), «Ruh anatomiyasi», «Mangu armon», «Körinmas maydon» (2007) töplamlari": {
+  "en": "Collections including «Quyoşning hidi» (1997), «Ruh anatomiyasi», «Mangu armon» and «Körinmas maydon» (2007)",
+  "ru": "Сборники «Quyoşning hidi» (1997), «Ruh anatomiyasi», «Mangu armon» и «Körinmas maydon» (2007)"
+ },
+ "«Quyoşga suyangan odam» hujjatli qissasi": {
+  "en": "Documentary novella «Quyoşga suyangan odam»",
+  "ru": "Документальная повесть «Quyoşga suyangan odam»"
+ },
+ "Rojdestvenskiy va U. Sulaymon asarlari tarjimoni": {
+  "en": "Translations of works by Rozhdestvensky and U. Sulaymon",
+  "ru": "Переводы произведений Рождественского и У. Сулаймона"
+ },
+ "«Töxtamişxon» va «Muhammad Şayboniyxon» tarixiy romanlari": {
+  "en": "Historical novels «Töxtamişxon» and «Muhammad Şayboniyxon»",
+  "ru": "Исторические романы «Töxtamişxon» и «Muhammad Şayboniyxon»"
+ },
+ "«Yurakdan çiqqan söz» esse va tanqidiy maqolalar töplami": {
+  "en": "Essays and literary criticism collected in «Yurakdan çiqqan söz»",
+  "ru": "Сборник эссе и критических статей «Yurakdan çiqqan söz»"
+ },
+ "Yozuvçilar uyuşmasi a'zosi": {
+  "en": "Member of the Writers’ Union",
+  "ru": "Член Союза писателей"
+ },
+ "Biologiya fanlari doktori (1981, Moskva davlat universiteti)": {
+  "en": "Doctor of Biological Sciences (Moscow State University, 1981)",
+  "ru": "Доктор биологических наук (МГУ, 1981)"
+ },
+ "Professor (1983)": {
+  "en": "Professor (1983)",
+  "ru": "Профессор (1983)"
+ },
+ "Biofizik radioekologiya yönalişi asosçisi": {
+  "en": "Pioneer of biophysical radioecology",
+  "ru": "Основоположник биофизической радиоэкологии"
+ },
+ "Zulfiya nomidagi Davlat mukofoti (2013)": {
+  "en": "Zulfiya State Prize (2013)",
+  "ru": "Государственная премия имени Зульфии (2013)"
+ },
+ "Aykido böyiça terma jamoa a'zosi, 1-dan": {
+  "en": "National aikido team member, first dan",
+  "ru": "Член сборной по айкидо, первый дан"
+ },
+ "Özbekistonda xizmat körsatgan jurnalist (2001)": {
+  "en": "Honoured Journalist of Uzbekistan (2001)",
+  "ru": "Заслуженный журналист Узбекистана (2001)"
+ },
+ "Usmon Nosir mukofoti (1994)": {
+  "en": "Usmon Nosir Prize (1994)",
+  "ru": "Премия имени Усмана Насыра (1994)"
+ },
+ "Xalqaro adabiy mukofotlar laureati": {
+  "en": "International literary prizes",
+  "ru": "Международные литературные премии"
+ },
+ "Filologiya fanlari nomzodi (2007)": {
+  "en": "Candidate of Philological Sciences (2007)",
+  "ru": "Кандидат филологических наук (2007)"
+ },
+ "«Şuhrat» medali (1999)": {
+  "en": "Medal «Şuhrat» (1999)",
+  "ru": "Медаль «Şuhrat» (1999)"
+ },
+ "Tört şe'riy kitob muallifi": {
+  "en": "Four books of poetry",
+  "ru": "Четыре книги стихов"
+ },
+ "«Yoruğ yöl» şe'riy töplami (2014, «Birinçi kitobim» turkumi)": {
+  "en": "Poetry collection «Yoruğ yöl» (2014, «Birinçi kitobim» series)",
+  "ru": "Сборник стихов «Yoruğ yöl» (2014, серия «Birinçi kitobim»)"
+ },
+ "Özbekistonda xizmat körsatgan madaniyat xodimi (2012)": {
+  "en": "Honoured Cultural Worker of Uzbekistan (2012)",
+  "ru": "Заслуженный работник культуры Узбекистана (2012)"
+ },
+ "Usmon Nosir mukofoti (1989)": {
+  "en": "Usmon Nosir Prize (1989)",
+  "ru": "Премия имени Усмана Насыра (1989)"
+ },
+ "Ozarbayjonning Baxtiyor Vahobzoda nomidagi Davlat mukofoti (2022)": {
+  "en": "Azerbaijan’s Bakhtiyar Vahabzade State Prize (2022)",
+  "ru": "Государственная премия Азербайджана имени Бахтияра Вагабзаде (2022)"
+ },
+ "«Tong va şom orasida» qissa va hikoyalar töplami (2019)": {
+  "en": "Collection of novellas and short stories «Tong va şom orasida» (2019)",
+  "ru": "Сборник повестей и рассказов «Tong va şom orasida» (2019)"
+ },
+ "M-1 Global çempioni (yarim örta vazn)": {
+  "en": "M-1 Global welterweight champion",
+  "ru": "Чемпион M-1 Global в полусреднем весе"
+ },
+ "Havaskorlar orasida jahon va Osiyo çempioni (WMMAA)": {
+  "en": "World and Asian amateur champion (WMMAA)",
+  "ru": "Чемпион мира и Азии среди любителей (WMMAA)"
+ },
+ "Geografiya fanlari doktori (1987)": {
+  "en": "Doctor of Geographical Sciences (1987)",
+  "ru": "Доктор географических наук (1987)"
+ },
+ "Termiz davlat universiteti geografiya kafedrasi asosçisi": {
+  "en": "Founder of the geography department at Termiz State University",
+  "ru": "Основатель кафедры географии Термезского государственного университета"
+ },
+ "Özbek va Katta Sovet ensiklopediyalarida 59 maqola": {
+  "en": "59 articles in the Uzbek and Great Soviet encyclopedias",
+  "ru": "59 статей в Узбекской и Большой советской энциклопедиях"
+ },
+ "Qişloq xöjaligi fanlari nomzodi (1984)": {
+  "en": "Candidate of Agricultural Sciences (1984)",
+  "ru": "Кандидат сельскохозяйственных наук (1984)"
+ },
+ "Termiz davlat universiteti professori": {
+  "en": "Professor at Termiz State University",
+  "ru": "Профессор Термезского государственного университета"
+ },
+ "Özbekiston SSR xalq artisti (1985)": {
+  "en": "People’s Artist of the Uzbek SSR (1985)",
+  "ru": "Народный артист Узбекской ССР (1985)"
+ },
+ "Surxondaryo musiqali drama teatri aktyori (1960–1999)": {
+  "en": "Actor at the Surkhandarya Musical Drama Theatre (1960–1999)",
+  "ru": "Актёр Сурхандарьинского театра музыкальной драмы (1960–1999)"
+ },
+ "«Yulduzlar şamoli» (2010)": {
+  "en": "«Yulduzlar şamoli» (2010)",
+  "ru": "«Yulduzlar şamoli» (2010)"
+ },
+ "«Bahouddin Naqşband» (2018)": {
+  "en": "«Bahouddin Naqşband» (2018)",
+  "ru": "«Bahouddin Naqşband» (2018)"
+ },
+ "Iqtisodiyot fanlari doktori (2024)": {
+  "en": "Doctor of Economic Sciences (2024)",
+  "ru": "Доктор экономических наук (2024)"
+ },
+ "«Raqobat siyosati va strategiyalari» darsligi": {
+  "en": "Textbook «Raqobat siyosati va strategiyalari»",
+  "ru": "Учебник «Raqobat siyosati va strategiyalari»"
+ },
+ "Rossiya Qurolli Kuçlari boş harbiy dirijyori (2002–2016)": {
+  "en": "Chief military conductor of the Russian Armed Forces (2002–2016)",
+  "ru": "Главный военный дирижёр Вооружённых сил России (2002–2016)"
+ },
+ "Aleksandrov ansambli badiiy rahbari (2016)": {
+  "en": "Artistic director of the Alexandrov Ensemble (2016)",
+  "ru": "Художественный руководитель ансамбля имени Александрова (2016)"
+ },
+ "«Spasskaya başnya» festivali asosçisi": {
+  "en": "Founder of the «Spasskaya başnya» festival",
+  "ru": "Основатель фестиваля «Spasskaya başnya»"
+ },
+ "Filologiya fanlari nomzodi (1970)": {
+  "en": "Candidate of Philological Sciences (1970)",
+  "ru": "Кандидат филологических наук (1970)"
+ },
+ "Grammatik atamalar luğati (Dehli, 1975)": {
+  "en": "Dictionary of grammatical terms (Delhi, 1975)",
+  "ru": "Словарь грамматических терминов (Дели, 1975)"
+ },
+ "Terma jamoa dzyudoçisi, xalqaro musobaqalar medallari sohibi": {
+  "en": "National judo team member and international medallist",
+  "ru": "Член сборной по дзюдо, призёр международных соревнований"
+ },
+ "100 dan ortiq hikoya va qissalar": {
+  "en": "Over 100 short stories and novellas",
+  "ru": "Более 100 рассказов и повестей"
+ },
+ "«Mehrob va masxara» töplami (2024)": {
+  "en": "Collection «Mehrob va masxara» (2024)",
+  "ru": "Сборник «Mehrob va masxara» (2024)"
+ },
+ "«Boysunim» (2012) va boşqa kitoblar": {
+  "en": "Books including «Boysunim» (2012)",
+  "ru": "Среди книг — «Boysunim» (2012)"
+ },
+ "Tojikiston SSR madaniyat a'loçisi (1988)": {
+  "en": "Award for excellence in culture of the Tajik SSR (1988)",
+  "ru": "Отличник культуры Таджикской ССР (1988)"
+ },
+ "Özbekiston xalq yozuvçisi (1991)": {
+  "en": "People’s Writer of Uzbekistan (1991)",
+  "ru": "Народный писатель Узбекистана (1991)"
+ },
+ "Hamza nomidagi Davlat mukofoti (1989)": {
+  "en": "Hamza State Prize (1989)",
+  "ru": "Государственная премия имени Хамзы (1989)"
+ },
+ "Jahon çempioni, -100 kg (2022)": {
+  "en": "World champion, −100 kg (2022)",
+  "ru": "Чемпион мира в категории до 100 кг (2022)"
+ },
+ "Olimpiya bronza medali, Parij 2024": {
+  "en": "Olympic bronze, Paris 2024",
+  "ru": "Бронза Олимпийских игр в Париже (2024)"
+ },
+ "«Denov taronasi» (1995)": {
+  "en": "«Denov taronasi» (1995)",
+  "ru": "«Denov taronasi» (1995)"
+ },
+ "«Denov guldastasi» (1998)": {
+  "en": "«Denov guldastasi» (1998)",
+  "ru": "«Denov guldastasi» (1998)"
+ },
+ "Jahon çempionati bronza medali (2017)": {
+  "en": "World Championship bronze (2017)",
+  "ru": "Бронза чемпионата мира (2017)"
+ },
+ "Osiyo çempionati kumuş (2019) va bronza (2021)": {
+  "en": "Asian Championship silver (2019) and bronze (2021)",
+  "ru": "Серебро (2019) и бронза чемпионата Азии (2021)"
+ },
+ "Özbekiston xalq yozuvçisi (1999)": {
+  "en": "People’s Writer of Uzbekistan (1999)",
+  "ru": "Народный писатель Узбекистана (1999)"
+ },
+ "«Otamdan qolgan dalalar» — Abdulla Qodiriy nomidagi Davlat mukofoti (1994)": {
+  "en": "Abdulla Qodiriy State Prize for «Otamdan qolgan dalalar» (1994)",
+  "ru": "Государственная премия имени Абдуллы Кадыри за «Otamdan qolgan dalalar» (1994)"
+ },
+ "«Yulduzlar mangu yonadi», «Oydinda yurgan odamlar»": {
+  "en": "«Yulduzlar mangu yonadi», «Oydinda yurgan odamlar»",
+  "ru": "«Yulduzlar mangu yonadi», «Oydinda yurgan odamlar»"
+ },
+ "«Mardona yuring» (1942)": {
+  "en": "«Mardona yuring» (1942)",
+  "ru": "«Mardona yuring» (1942)"
+ },
+ "«Baxt qöşiği» saylanma asarlar (2016)": {
+  "en": "Selected works «Baxt qöşiği» (2016)",
+  "ru": "Избранные произведения «Baxt qöşiği» (2016)"
+ },
+ "Özbekiston Respublikasi adliya vaziri (2000–2005)": {
+  "en": "Minister of Justice of Uzbekistan (2000–2005)",
+  "ru": "Министр юстиции Узбекистана (2000–2005)"
+ },
+ "«Köngildan söz» şe'riy kitobi": {
+  "en": "Poetry book «Köngildan söz»",
+  "ru": "Книга стихов «Köngildan söz»"
+ },
+ "Özbekiston xalq şoiri (2006)": {
+  "en": "People’s Poet of Uzbekistan (2006)",
+  "ru": "Народный поэт Узбекистана (2006)"
+ },
+ "«Ruhim xaritasi» (1985) va boşqa töplamlar": {
+  "en": "Collections including «Ruhim xaritasi» (1985)",
+  "ru": "Среди сборников — «Ruhim xaritasi» (1985)"
+ },
+ "«Bodomginam», «Qirq ğazal» va boşqa şe'riy töplamlar": {
+  "en": "Poetry collections including «Bodomginam» and «Qirq ğazal»",
+  "ru": "Среди сборников стихов — «Bodomginam» и «Qirq ğazal»"
+ },
+ "FIDE ustasi (2019)": {
+  "en": "FIDE Master (2019)",
+  "ru": "Мастер ФИДЕ (2019)"
+ },
+ "Zulfiya nomidagi Davlat mukofoti laureati": {
+  "en": "Zulfiya State Prize",
+  "ru": "Государственная премия имени Зульфии"
+ },
+ "Özbekiston xalq rassomi (1987)": {
+  "en": "People’s Painter of Uzbekistan (1987)",
+  "ru": "Народный художник Узбекистана (1987)"
+ },
+ "Hamza nomidagi Davlat mukofoti (1983)": {
+  "en": "Hamza State Prize (1983)",
+  "ru": "Государственная премия имени Хамзы (1983)"
+ },
+ "«Köhi tang hikoyalari» (1977), «Zulayxo daraxti» (2016) va boşqa asarlar": {
+  "en": "Works including «Köhi tang hikoyalari» (1977) and «Zulayxo daraxti» (2016)",
+  "ru": "Среди работ — «Köhi tang hikoyalari» (1977) и «Zulayxo daraxti» (2016)"
+ },
+ "Yuridik fanlar nomzodi (2004)": {
+  "en": "Candidate of Legal Sciences (2004)",
+  "ru": "Кандидат юридических наук (2004)"
+ },
+ "2 monografiya, 2 darslik muallifi": {
+  "en": "Two monographs and two textbooks",
+  "ru": "Две монографии и два учебника"
+ },
+ "Özbekiston Qahramoni (2008)": {
+  "en": "Hero of Uzbekistan (2008)",
+  "ru": "Герой Узбекистана (2008)"
+ },
+ "Özbekistonda xizmat körsatgan paxtakor (1992)": {
+  "en": "Honoured Cotton Grower of Uzbekistan (1992)",
+  "ru": "Заслуженный хлопкороб Узбекистана (1992)"
+ },
+ "«Mehnat şuhrati» ordeni (2005)": {
+  "en": "Order of «Mehnat şuhrati» (2005)",
+  "ru": "Орден «Mehnat şuhrati» (2005)"
+ },
+ "Filologiya fanlari doktori, professor": {
+  "en": "Doctor of Philological Sciences, professor",
+  "ru": "Доктор филологических наук, профессор"
+ },
+ "19 monografiya, 8 darslik, 600 dan ortiq maqola": {
+  "en": "19 monographs, 8 textbooks and over 600 articles",
+  "ru": "19 монографий, 8 учебников и более 600 статей"
+ },
+ "12 fan doktori va 22 nomzod/PhD tayyorlagan": {
+  "en": "Supervised 12 doctoral and 22 candidate or PhD researchers",
+  "ru": "Подготовка 12 докторов наук и 22 кандидатов наук или PhD"
+ },
+ "«Ötayotgan yillar», «Qalbimning vatani», «Quyoş bolasi» töplamlari": {
+  "en": "Collections «Ötayotgan yillar», «Qalbimning vatani» and «Quyoş bolasi»",
+  "ru": "Сборники «Ötayotgan yillar», «Qalbimning vatani» и «Quyoş bolasi»"
+ },
+ "«Yurak iqlimi», «Köngil kitobi», «Borligini bilganlar» töplamlari": {
+  "en": "Collections «Yurak iqlimi», «Köngil kitobi» and «Borligini bilganlar»",
+  "ru": "Сборники «Yurak iqlimi», «Köngil kitobi» и «Borligini bilganlar»"
+ },
+ "«Oqqapçiğay tölqinlari» qissasi": {
+  "en": "Novella «Oqqapçiğay tölqinlari»",
+  "ru": "Повесть «Oqqapçiğay tölqinlari»"
+ },
+ "Harbiylar Jahon öyinlari oltin medali (Uxan, 2019, -73 kg)": {
+  "en": "Military World Games gold (Wuhan, 2019, −73 kg)",
+  "ru": "Золото Всемирных военных игр (Ухань, 2019, до 73 кг)"
+ },
+ "Osiyo çempionati bronza (2019)": {
+  "en": "Asian Championship bronze (2019)",
+  "ru": "Бронза чемпионата Азии (2019)"
+ },
+ "Universiada bronza (Neapol, 2019)": {
+  "en": "Universiade bronze (Naples, 2019)",
+  "ru": "Бронза Универсиады (Неаполь, 2019)"
+ },
+ "«Hurayro», «Buni hayot deydilar», «Ovunçoq toş» töplamlari": {
+  "en": "Collections «Hurayro», «Buni hayot deydilar» and «Ovunçoq toş»",
+  "ru": "Сборники «Hurayro», «Buni hayot deydilar» и «Ovunçoq toş»"
+ },
+ "«Ğordagi omonat», «Qora lola» romanlari": {
+  "en": "Novels «Ğordagi omonat» and «Qora lola»",
+  "ru": "Романы «Ğordagi omonat» и «Qora lola»"
+ },
+ "Şaxsiy körgazmalar: 2004, 2005, 2009, 2016, 2018 (50 dan ortiq asar)": {
+  "en": "Solo exhibitions in 2004, 2005, 2009, 2016 and 2018 featuring over 50 works",
+  "ru": "Персональные выставки в 2004, 2005, 2009, 2016 и 2018 годах (свыше 50 работ)"
+ },
+ "«Osmon beşigi», «Yurakka siğmagan gaplar», «Surxon polvonlari» kitoblari": {
+  "en": "Books «Osmon beşigi», «Yurakka siğmagan gaplar» and «Surxon polvonlari»",
+  "ru": "Книги «Osmon beşigi», «Yurakka siğmagan gaplar» и «Surxon polvonlari»"
+ },
+ "Zulfiya nomidagi Davlat mukofoti (2018)": {
+  "en": "Zulfiya State Prize (2018)",
+  "ru": "Государственная премия имени Зульфии (2018)"
+ },
+ "Psixologiya böyiça PhD, 60 dan ortiq maqola va monografiya": {
+  "en": "PhD in psychology, over 60 articles and a monograph",
+  "ru": "PhD по психологии, свыше 60 статей и монография"
+ },
+ "Qişloq xöjaligi fanlari doktori, professor": {
+  "en": "Doctor of Agricultural Sciences, professor",
+  "ru": "Доктор сельскохозяйственных наук, профессор"
+ },
+ "17 qişloq xöjaligi navi, 16 patent, 270 dan ortiq iş": {
+  "en": "17 crop varieties, 16 patents and over 270 works",
+  "ru": "17 сортов сельскохозяйственных культур, 16 патентов и более 270 работ"
+ },
+ "100 dan ortiq maqola, 12 patent, darslik": {
+  "en": "Over 100 articles, 12 patents and a textbook",
+  "ru": "Свыше 100 статей, 12 патентов и учебник"
+ },
+ "3 PhD tayyorlagan": {
+  "en": "Supervised three PhD graduates",
+  "ru": "Подготовка трёх специалистов со степенью PhD"
+ },
+ "«Paxtakor» bilan çempionlik, Kubok va Superkubok": {
+  "en": "League, Cup and Super Cup titles with «Paxtakor»",
+  "ru": "Победы в чемпионате, Кубке и Суперкубке с командой «Paxtakor»"
+ },
+ "Zulfiya nomidagi Davlat mukofoti (2022)": {
+  "en": "Zulfiya State Prize (2022)",
+  "ru": "Государственная премия имени Зульфии (2022)"
+ },
+ "«Vatanimni sevib yaşayman», «Vatanim ostonasi» töplamlari": {
+  "en": "Collections «Vatanimni sevib yaşayman» and «Vatanim ostonasi»",
+  "ru": "Сборники «Vatanimni sevib yaşayman» и «Vatanim ostonasi»"
+ },
+ "Özbekiston Qahramoni (2003)": {
+  "en": "Hero of Uzbekistan (2003)",
+  "ru": "Герой Узбекистана (2003)"
+ },
+ "«Taşabbus» tanlovi laureati": {
+  "en": "Prize in the «Taşabbus» competition",
+  "ru": "Премия конкурса «Taşabbus»"
+ },
+ "Özbekiston Qahramoni (1996)": {
+  "en": "Hero of Uzbekistan (1996)",
+  "ru": "Герой Узбекистана (1996)"
+ },
+ "Özbekiston Qahramoni (2010)": {
+  "en": "Hero of Uzbekistan (2010)",
+  "ru": "Герой Узбекистана (2010)"
+ },
+ "«Fidokorona xizmatlari uçun» ordeni (2007)": {
+  "en": "Order of «Fidokorona xizmatlari uçun» (2007)",
+  "ru": "Орден «Fidokorona xizmatlari uçun» (2007)"
+ },
+ "Özbekiston temir yöllari 166-yöl maşina stansiyasi maşinisti": {
+  "en": "Machine operator at Uzbekistan Railways track maintenance station No. 166",
+  "ru": "Машинист путевой машинной станции № 166 Узбекских железных дорог"
+ },
+ "Jahon çempioni: 1964, 1967": {
+  "en": "World champion in 1964 and 1967",
+  "ru": "Чемпион мира 1964 и 1967 годов"
+ },
+ "Tört karra Yevropa çempioni": {
+  "en": "Four European titles",
+  "ru": "Четыре титула чемпиона Европы"
+ },
+ "Ikki karra Universiada oltin medali": {
+  "en": "Two Universiade gold medals",
+  "ru": "Две золотые медали Универсиады"
+ },
+ "Rio-2016 Olimpiadasi iştirokçisi": {
+  "en": "Competed at Rio 2016",
+  "ru": "Участие в Олимпиаде в Рио (2016)"
+ },
+ "10 000 m Özbekiston rekordi — 31:57.42": {
+  "en": "Uzbek 10,000 m record of 31:57.42",
+  "ru": "Рекорд Узбекистана на 10 000 м — 31:57.42"
+ },
+ "Osiyo yarim marafon çempionati kumuş medali (2023)": {
+  "en": "Asian Half Marathon Championship silver (2023)",
+  "ru": "Серебро чемпионата Азии по полумарафону (2023)"
+ },
+ "Akademik (2000)": {
+  "en": "Academician (2000)",
+  "ru": "Академик (2000)"
+ },
+ "Fizik elektronika ilmiy maktabi asosçisi": {
+  "en": "Founder of a research school in physical electronics",
+  "ru": "Основатель научной школы физической электроники"
+ },
+ "San'atşunoslik fanlari doktori": {
+  "en": "Doctor of Art History",
+  "ru": "Доктор искусствоведения"
+ },
+ "Badiiy akademiya akademigi (1997), Fanlar akademiyasi akademigi (2017)": {
+  "en": "Member of the Academy of Arts (1997) and Academy of Sciences (2017)",
+  "ru": "Академик Академии художеств (1997) и Академии наук (2017)"
+ },
+ "Fanlar akademiyasi haqiqiy a'zosi (2023)": {
+  "en": "Full member of the Academy of Sciences (2023)",
+  "ru": "Действительный член Академии наук (2023)"
+ },
+ "40 dan ortiq monografiya va darslik": {
+  "en": "Over 40 monographs and textbooks",
+  "ru": "Свыше 40 монографий и учебников"
+ },
+ "Geografiya fanlari doktori (2004)": {
+  "en": "Doctor of Geographical Sciences (2004)",
+  "ru": "Доктор географических наук (2004)"
+ },
+ "130 dan ortiq iş, 2 monografiya": {
+  "en": "Over 130 works and 2 monographs",
+  "ru": "Свыше 130 работ и 2 монографии"
+ },
+ "BBC «100 Women» röyxati": {
+  "en": "Included in the BBC «100 Women» list",
+  "ru": "Включение в список Би-би-си «100 Women»"
+ },
+ "«Mardlik» ordeni": {
+  "en": "Order of «Mardlik»",
+  "ru": "Орден «Mardlik»"
+ },
+ "SSSR Davlat mukofoti (1983)": {
+  "en": "USSR State Prize (1983)",
+  "ru": "Государственная премия СССР (1983)"
+ },
+ "Lenin ordeni (1980)": {
+  "en": "Order of Lenin (1980)",
+  "ru": "Орден Ленина (1980)"
+ },
+ "Özbekistonda xizmat körsatgan artist (1992)": {
+  "en": "Honoured Artist of Uzbekistan (1992)",
+  "ru": "Заслуженный артист Узбекистана (1992)"
+ },
+ "«Kamolot» yoşlar mukofoti (1990)": {
+  "en": "Youth award «Kamolot» (1990)",
+  "ru": "Молодёжная премия «Kamolot» (1990)"
+ },
+ "30 dan ortiq albom": {
+  "en": "Over 30 albums",
+  "ru": "Более 30 альбомов"
+ },
+ "«Oydin keçalar», «Tonglar qöşiği», «Hayajon fasli» kitoblari": {
+  "en": "Books «Oydin keçalar», «Tonglar qöşiği» and «Hayajon fasli»",
+  "ru": "Книги «Oydin keçalar», «Tonglar qöşiği» и «Hayajon fasli»"
+ },
+ "Özbekistonda xizmat körsatgan artist (2008)": {
+  "en": "Honoured Artist of Uzbekistan (2008)",
+  "ru": "Заслуженный артист Узбекистана (2008)"
+ },
+ "«Kelgin yor», «Jon-jon», «Biyigul», «Köpkari» qöşiqlari": {
+  "en": "Songs «Kelgin yor», «Jon-jon», «Biyigul» and «Köpkari»",
+  "ru": "Песни «Kelgin yor», «Jon-jon», «Biyigul» и «Köpkari»"
+ },
+ "«Nihol» mukofoti": {
+  "en": "Award «Nihol»",
+  "ru": "Премия «Nihol»"
+ },
+ "Özbekistonda xizmat körsatgan artist (2010)": {
+  "en": "Honoured Artist of Uzbekistan (2010)",
+  "ru": "Заслуженный артист Узбекистана (2010)"
+ },
+ "«Muhabbatimsan» (2004) filmidagi rol": {
+  "en": "Role in the film «Muhabbatimsan» (2004)",
+  "ru": "Роль в фильме «Muhabbatimsan» (2004)"
+ },
+ "«Zör-zör Star» milliy teleloyihasida 2-örin (2013)": {
+  "en": "Second place in the national TV competition «Zör-zör Star» (2013)",
+  "ru": "Второе место в национальном телепроекте «Zör-zör Star» (2013)"
+ },
+ "Qozoğiston «Golos» loyihasi iştirokçisi (2014)": {
+  "en": "Participated in Kazakhstan’s «Golos» project (2014)",
+  "ru": "Участие в казахстанском проекте «Golos» (2014)"
+ },
+ "«Izhor» (1990), «Intiqom» (1993), «Tanazzul» (1996)": {
+  "en": "«Izhor» (1990), «Intiqom» (1993), «Tanazzul» (1996)",
+  "ru": "«Izhor» (1990), «Intiqom» (1993), «Tanazzul» (1996)"
+ },
+ "«Ayol jodusi» (2003), «Zulfizar» (2011)": {
+  "en": "«Ayol jodusi» (2003), «Zulfizar» (2011)",
+  "ru": "«Ayol jodusi» (2003), «Zulfizar» (2011)"
+ },
+ "«Dil maktublari» töplami — «Eng uluğ, eng aziz» tanlovida 3-örin": {
+  "en": "Third place in the «Eng uluğ, eng aziz» competition for the collection «Dil maktublari»",
+  "ru": "Третье место на конкурсе «Eng uluğ, eng aziz» за сборник «Dil maktublari»"
+ },
+ "Özbekistonda xizmat körsatgan artist (2000)": {
+  "en": "Honoured Artist of Uzbekistan (2000)",
+  "ru": "Заслуженный артист Узбекистана (2000)"
+ },
+ "«Mehmonjonlardan aylanay»dagi Ma'mura roli": {
+  "en": "Played Ma’mura in «Mehmonjonlardan aylanay»",
+  "ru": "Роль Мамуры в «Mehmonjonlardan aylanay»"
+ },
+ "Tatariston ASSR xalq artisti (1970)": {
+  "en": "People’s Artist of the Tatar ASSR (1970)",
+  "ru": "Народный артист Татарской АССР (1970)"
+ },
+ "RSFSRda xizmat körsatgan artist (1977)": {
+  "en": "Honoured Artist of the RSFSR (1977)",
+  "ru": "Заслуженный артист РСФСР (1977)"
+ },
+ "Töqay nomidagi mukofot (1967)": {
+  "en": "Tukay Prize (1967)",
+  "ru": "Премия имени Тукая (1967)"
+ },
+ "Sotsialistik Mehnat Qahramoni (1976)": {
+  "en": "Hero of Socialist Labour (1976)",
+  "ru": "Герой Социалистического Труда (1976)"
+ },
+ "1976-yilda 75 gektardan gektariga örtaça 51 sentner hosil": {
+  "en": "Average yield of 51 centners per hectare across 75 hectares in 1976",
+  "ru": "Средняя урожайность 51 ц/га на площади 75 га в 1976 году"
+ },
+ "Sotsialistik Mehnat Qahramoni (1957)": {
+  "en": "Hero of Socialist Labour (1957)",
+  "ru": "Герой Социалистического Труда (1957)"
+ },
+ "Lenin ordeni": {
+  "en": "Order of Lenin",
+  "ru": "Орден Ленина"
+ },
+ "Sotsialistik Mehnat Qahramoni (1948)": {
+  "en": "Hero of Socialist Labour (1948)",
+  "ru": "Герой Социалистического Труда (1948)"
+ },
+ "1947-yilda 5 gektarda gektariga 66,8 sentner Misr ğözasi hosili": {
+  "en": "Egyptian cotton yield of 66.8 centners per hectare across 5 hectares in 1947",
+  "ru": "Урожайность египетского хлопка 66,8 ц/га на площади 5 га в 1947 году"
+ },
+ "Tibbiyot fanlari doktori (2005)": {
+  "en": "Doctor of Medical Sciences (2005)",
+  "ru": "Доктор медицинских наук (2005)"
+ },
+ "Monografiya, 10 qöllanma, 3 tibbiy ixtiro": {
+  "en": "A monograph, 10 manuals and 3 medical inventions",
+  "ru": "Монография, 10 пособий и 3 медицинских изобретения"
+ },
+ "Biologiya fanlari böyiça PhD": {
+  "en": "PhD in biology",
+  "ru": "PhD по биологии"
+ },
+ "50 dan ortiq iş, monografiya, 5 Scopus maqola": {
+  "en": "Over 50 works, a monograph and 5 articles indexed in Scopus",
+  "ru": "Свыше 50 работ, монография и 5 статей в Scopus"
+ },
+ "Falsafa böyiça PhD (2022)": {
+  "en": "PhD in philosophy (2022)",
+  "ru": "PhD по философии (2022)"
+ },
+ "Dotsent (2025)": {
+  "en": "Associate professor (2025)",
+  "ru": "Доцент (2025)"
+ },
+ "Jahon çempioni U14 (Italiya, 2023) va U16 (Braziliya, 2024)": {
+  "en": "World U14 champion (Italy, 2023) and U16 champion (Brazil, 2024)",
+  "ru": "Мировые титулы до 14 лет (Италия, 2023) и до 16 лет (Бразилия, 2024)"
+ },
+ "Ayollar xalqaro ustasi": {
+  "en": "Woman International Master",
+  "ru": "Международный мастер среди женщин"
+ },
+ "Jahon çempionati aralaş jamoa bronza (Budapeşt, 2021)": {
+  "en": "Mixed team bronze at the World Championships (Budapest, 2021)",
+  "ru": "Бронза чемпионата мира в смешанном командном зачёте (Будапешт, 2021)"
+ },
+ "Osiyo öyinlari aralaş jamoa kumuş (Xançjou)": {
+  "en": "Mixed team silver at the Asian Games in Hangzhou",
+  "ru": "Серебро Азиатских игр в смешанном командном зачёте в Ханчжоу"
+ },
+ "Qöl jangi böyiça uç karra jahon çempioni (2023)": {
+  "en": "Three world titles in hand-to-hand combat (2023)",
+  "ru": "Три мировых титула по рукопашному бою (2023)"
+ },
+ "Osiyo va Qozoğiston MMA çempioni": {
+  "en": "Asian and Kazakh national MMA titles",
+  "ru": "Победы на чемпионатах Азии и Казахстана по ММА"
+ },
+ "Kuraş böyiça oğir vaznda mutlaq jahon çempioni (1999, Toşkent)": {
+  "en": "Overall world heavyweight kurash champion (Tashkent, 1999)",
+  "ru": "Абсолютный чемпион мира по курашу в тяжёлом весе (Ташкент, 1999)"
+ },
+ "Hakim at-Termiziy xalqaro turniri ğolibi (1995, 1999, Termiz)": {
+  "en": "Won the Hakim al-Tirmidhi international tournament in Termiz (1995, 1999)",
+  "ru": "Победы на международном турнире имени Хакима ат-Тирмизи в Термезе (1995, 1999)"
+ },
+ "Özbekiston çempioni (1998)": {
+  "en": "Uzbekistan national title (1998)",
+  "ru": "Победа на чемпионате Узбекистана (1998)"
+ },
+ "Xalqaro toifadagi sport ustasi (1999)": {
+  "en": "International Master of Sport (1999)",
+  "ru": "Мастер спорта международного класса (1999)"
+ },
+ "Kuraş böyiça jahon çempioni (2015, 2017, 2019, 2022)": {
+  "en": "World kurash champion (2015, 2017, 2019, 2022)",
+  "ru": "Чемпион мира по курашу (2015, 2017, 2019, 2022)"
+ },
+ "Osiyo öyinlari oltin medali: Jakarta 2018 va Xançjou 2022 (+90 kg)": {
+  "en": "Asian Games gold in Jakarta 2018 and Hangzhou 2022 (+90 kg)",
+  "ru": "Золото Азиатских игр в Джакарте (2018) и Ханчжоу (2022) в категории свыше 90 кг"
+ },
+ "Ikki karra Osiyo çempioni": {
+  "en": "Two Asian titles",
+  "ru": "Два титула чемпиона Азии"
+ },
+ "Osiyo yopiq inşootlar öyinlari oltin medali (2017)": {
+  "en": "Asian Indoor Games gold (2017)",
+  "ru": "Золото Азиатских игр в закрытых помещениях (2017)"
+ },
+ "GANEFO öyinlari çempioni (Jakarta, 1963)": {
+  "en": "GANEFO champion (Jakarta, 1963)",
+  "ru": "Победа на играх ГАНЕФО (Джакарта, 1963)"
+ },
+ "SSSR çempionati kumuş (1957, 1962) va bronza medallari": {
+  "en": "USSR Championship silver (1957, 1962) and bronze medals",
+  "ru": "Серебряные (1957, 1962) и бронзовые медали чемпионата СССР"
+ },
+ "11 karra Qozoğiston SSR çempioni": {
+  "en": "Eleven Kazakh SSR titles",
+  "ru": "11 побед на чемпионатах Казахской ССР"
+ },
+ "SSSR xizmat körsatgan sport ustasi (1968); keyinçalik Qozoğiston terma jamoasi boş murabbiyi": {
+  "en": "Honoured Master of Sport of the USSR (1968), later head coach of Kazakhstan’s national team",
+  "ru": "Заслуженный мастер спорта СССР (1968), позднее главный тренер сборной Казахстана"
+ },
+ "Ösmirlar Olimpiya öyinlari: yakka bronza va jamoaviy oltin (Nankin, 2014)": {
+  "en": "Individual bronze and team gold at the Youth Olympics (Nanjing, 2014)",
+  "ru": "Личная бронза и командное золото юношеских Олимпийских игр (Нанкин, 2014)"
+ },
+ "Osiyo ösmirlar çempionati kumuş medali (2016)": {
+  "en": "Asian Youth Championship silver (2016)",
+  "ru": "Серебро юношеского чемпионата Азии (2016)"
+ },
+ "Bişkek Osiyo oçiq turniri oltin medali (2023, -81 kg)": {
+  "en": "Asian Open gold in Bishkek (2023, −81 kg)",
+  "ru": "Золото открытого турнира Азии в Бишкеке (2023, до 81 кг)"
+ },
+ "IBA jahon çempionati bronza medali (Dubay, 2025, -57 kg)": {
+  "en": "IBA World Championship bronze (Dubai, 2025, −57 kg)",
+  "ru": "Бронза чемпионата мира IBA (Дубай, 2025, до 57 кг)"
+ },
+ "Özbekiston çempioni (2024, 2025)": {
+  "en": "Uzbekistan national title (2024, 2025)",
+  "ru": "Победа на чемпионате Узбекистана (2024, 2025)"
+ },
+ "«Strandja» va «Buyuk ipak yöli» turnirlari oltin medali (2024)": {
+  "en": "Gold at the «Strandja» and «Buyuk ipak yöli» tournaments (2024)",
+  "ru": "Золото турниров «Strandja» и «Buyuk ipak yöli» (2024)"
+ },
+ "Yoş toifalarida köp karra Özbekiston çempioni, kattalar örtasida kumuş medal (2014)": {
+  "en": "Multiple national youth titles and senior silver in Uzbekistan (2014)",
+  "ru": "Неоднократные победы на юношеских первенствах Узбекистана и серебро среди взрослых (2014)"
+ },
+ "«Şuhrat» medali (2023)": {
+  "en": "Medal «Şuhrat» (2023)",
+  "ru": "Медаль «Şuhrat» (2023)"
+ },
+ "Parij-2024 Olimpiya öyinlari iştirokçisi (marafon)": {
+  "en": "Olympic marathon participant, Paris 2024",
+  "ru": "Участие в олимпийском марафоне в Париже (2024)"
+ },
+ "Marafon böyiça Özbekiston rekordi — 2:07:02": {
+  "en": "Uzbek marathon record of 2:07:02",
+  "ru": "Рекорд Узбекистана в марафоне — 2:07:02"
+ },
+ "Yarim marafon böyiça Özbekiston rekordi — 1:01:48": {
+  "en": "Uzbek half marathon record of 1:01:48",
+  "ru": "Рекорд Узбекистана в полумарафоне — 1:01:48"
+ },
+ "Ikki karra Özbekiston çempioni": {
+  "en": "Two national titles in Uzbekistan",
+  "ru": "Две победы на чемпионате Узбекистана"
+ },
+ "FIDE xalqaro ustasi (2022)": {
+  "en": "FIDE International Master (2022)",
+  "ru": "Международный мастер ФИДЕ (2022)"
+ },
+ "Osiyo öyinlari çempioni (1994)": {
+  "en": "Asian Games champion (1994)",
+  "ru": "Победа на Азиатских играх (1994)"
+ },
+ "Özbekiston terma jamoasida 14 öyin, 2 gol (1992–2000)": {
+  "en": "14 appearances and 2 goals for Uzbekistan (1992–2000)",
+  "ru": "14 матчей и 2 гола за сборную Узбекистана (1992–2000)"
+ },
+ "«Neftçi» bilan tört karra Özbekiston çempioni": {
+  "en": "Four Uzbek league titles with «Neftçi»",
+  "ru": "Четыре победы в чемпионате Узбекистана с командой «Neftçi»"
+ },
+ "Özbekiston terma jamoasida 5 öyin (1998–1999), Osiyo öyinlari (1998) va Osiyo kubogi (1999) iştirokçisi": {
+  "en": "Five matches for Uzbekistan (1998–1999), Asian Games (1998) and Asian Cup (1999) appearances",
+  "ru": "5 матчей за сборную Узбекистана (1998–1999), участие в Азиатских играх (1998) и Кубке Азии (1999)"
+ },
+ "MHSK bilan Özbekiston çempioni (1997)": {
+  "en": "Uzbek league title with MHSK (1997)",
+  "ru": "Чемпион Узбекистана в составе МХСК (1997)"
+ },
+ "Özbekiston terma jamoasida 16 öyin (1992–1994)": {
+  "en": "16 appearances for Uzbekistan (1992–1994)",
+  "ru": "16 матчей за сборную Узбекистана (1992–1994)"
+ },
+ "«Neftçi» sardori; uç karra Özbekiston çempioni va Kubok ğolibi (1994)": {
+  "en": "Captain of «Neftçi», three Uzbek league titles and a cup win (1994)",
+  "ru": "Капитан команды «Neftçi», трёхкратный чемпион Узбекистана и обладатель Кубка (1994)"
+ },
+ "U22 Osiyo çempioni (2022, 2023)": {
+  "en": "Asian U22 title (2022, 2023)",
+  "ru": "Победа на чемпионате Азии до 22 лет (2022, 2023)"
+ },
+ "Ikki karra Özbekiston çempioni (2022, 2023)": {
+  "en": "Two national titles in Uzbekistan (2022, 2023)",
+  "ru": "Две победы на чемпионате Узбекистана (2022, 2023)"
+ },
+ "Jahon boks kubogi final bosqiçi bronza medali (2025)": {
+  "en": "Boxing World Cup finals bronze (2025)",
+  "ru": "Бронза финального этапа Кубка мира по боксу (2025)"
+ },
+ "SSSR sport ustasi": {
+  "en": "USSR Master of Sport",
+  "ru": "Мастер спорта СССР"
+ },
+ "«Paxtakor»da 48 gol; «Dnepr» bilan SSSR çempionati kumuşi va Federatsiya kubogi": {
+  "en": "48 goals for «Paxtakor», USSR league silver and Federation Cup with «Dnepr»",
+  "ru": "48 голов за «Paxtakor», серебро чемпионата СССР и Кубок Федерации в составе «Dnepr»"
+ },
+ "Özbekiston Kubogi sohibi (1995, «Navbahor»)": {
+  "en": "Uzbekistan Cup winner with «Navbahor» (1995)",
+  "ru": "Обладатель Кубка Узбекистана в составе «Navbahor» (1995)"
+ },
+ "Özbekiston xalq baxşisi (2000)": {
+  "en": "People’s Bakhshi of Uzbekistan (2000)",
+  "ru": "Народный бахши Узбекистана (2000)"
+ },
+ "«El-yurt hurmati» ordeni (2007)": {
+  "en": "Order of «El-yurt hurmati» (2007)",
+  "ru": "Орден «El-yurt hurmati» (2007)"
+ },
+ "«Malla savdogar», «Suluvxon», «Avazxon», «Oyparça» dostonlari ijroçisi": {
+  "en": "Performed the epics «Malla savdogar», «Suluvxon», «Avazxon» and «Oyparça»",
+  "ru": "Исполнение дастанов «Malla savdogar», «Suluvxon», «Avazxon» и «Oyparça»"
+ },
+ "Özbekiston xalq baxşisi (2016)": {
+  "en": "People’s Bakhshi of Uzbekistan (2016)",
+  "ru": "Народный бахши Узбекистана (2016)"
+ },
+ "Özbekiston xalq ustasi (2000)": {
+  "en": "People’s Master Craftsman of Uzbekistan (2000)",
+  "ru": "Народный мастер Узбекистана (2000)"
+ },
+ "«Ğijjakçi», «Doiraçi», «Surnayçi», «Rubobçi» asarlari muallifi": {
+  "en": "Works include «Ğijjakçi», «Doiraçi», «Surnayçi» and «Rubobçi»",
+  "ru": "Автор произведений «Ğijjakçi», «Doiraçi», «Surnayçi» и «Rubobçi»"
+ },
+ "Rossiya, Germaniya, Hindiston va Yaponiyada körgazmalar": {
+  "en": "Exhibitions in Russia, Germany, India and Japan",
+  "ru": "Выставки в России, Германии, Индии и Японии"
+ },
+ "Tarix fanlari doktori, professor": {
+  "en": "Doctor of Historical Sciences, professor",
+  "ru": "Доктор исторических наук, профессор"
+ },
+ "Termiz davlat universiteti Arxeologiya-etnografiya markazi direktori": {
+  "en": "Director of the Centre for Archaeology and Ethnography at Termiz State University",
+  "ru": "Директор центра археологии и этнографии Термезского государственного университета"
+ },
+ "«Şerobod tarixi», «Surxondaryo tarixi», «Surxondaryo etnografiyasi» kitoblari": {
+  "en": "Books «Şerobod tarixi», «Surxondaryo tarixi» and «Surxondaryo etnografiyasi»",
+  "ru": "Книги «Şerobod tarixi», «Surxondaryo tarixi» и «Surxondaryo etnografiyasi»"
+ },
+ "12 monografiya, 200 dan ortiq maqola; davlat ilmiy grantlari (2003, 2004, 2010, 2011)": {
+  "en": "12 monographs, over 200 articles and government research grants (2003, 2004, 2010, 2011)",
+  "ru": "12 монографий, свыше 200 статей и государственные научные гранты (2003, 2004, 2010, 2011)"
+ },
+ "Professor, pedagogika fanlari nomzodi": {
+  "en": "Professor, Candidate of Pedagogical Sciences",
+  "ru": "Профессор, кандидат педагогических наук"
+ },
+ "300 dan ortiq maqola, 2 monografiya, 10 dan ortiq darslik": {
+  "en": "Over 300 articles, 2 monographs and more than 10 textbooks",
+  "ru": "Свыше 300 статей, 2 монографии и более 10 учебников"
+ },
+ "Kuraş böyiça jahon çempioni (2000, Antaliya)": {
+  "en": "World kurash champion (Antalya, 2000)",
+  "ru": "Чемпион мира по курашу (Анталья, 2000)"
+ },
+ "Jahon çempionati bronza medali (1999, Toşkent)": {
+  "en": "World Championship bronze (Tashkent, 1999)",
+  "ru": "Бронза чемпионата мира (Ташкент, 1999)"
+ },
+ "Özbekiston çempioni, 73 kg (2000, Samarqand)": {
+  "en": "Uzbekistan champion at 73 kg (Samarkand, 2000)",
+  "ru": "Чемпион Узбекистана в категории 73 кг (Самарканд, 2000)"
+ },
+ "At-Termiziy xalqaro musobaqalari ğolibi (1995, 1997, 1999)": {
+  "en": "Winner of international al-Tirmidhi competitions (1995, 1997, 1999)",
+  "ru": "Победы на международных соревнованиях имени ат-Тирмизи (1995, 1997, 1999)"
+ },
+ "«Özbekiston iftixori» (2000); xalqaro toifadagi sport ustasi": {
+  "en": "«Özbekiston iftixori» (2000), International Master of Sport",
+  "ru": "«Özbekiston iftixori» (2000), мастер спорта международного класса"
+ },
+ "Filologiya fanlari nomzodi (1982, «Quyi Surxondaryo özbek qipçoq şevalarining morfologiyasi»)": {
+  "en": "Candidate of Philological Sciences (1982, «Quyi Surxondaryo özbek qipçoq şevalarining morfologiyasi»)",
+  "ru": "Кандидат филологических наук (1982, «Quyi Surxondaryo özbek qipçoq şevalarining morfologiyasi»)"
+ },
+ "Surxondaryo qönğirot şevalari böyiça maqolalar muallifi": {
+  "en": "Articles on the Qo‘ng‘irot dialects of Surkhandarya",
+  "ru": "Статьи о кунгратских говорах Сурхандарьи"
+ },
+ "Toşkent davlat universiteti va Termiz davlat universitetida özbek tilşunosligi öqituvçisi": {
+  "en": "Taught Uzbek linguistics at Tashkent and Termiz state universities",
+  "ru": "Преподавание узбекского языкознания в Ташкентском и Термезском государственных университетах"
+ },
+ "Sotsialistik Mehnat Qahramoni (1966)": {
+  "en": "Hero of Socialist Labour (1966)",
+  "ru": "Герой Социалистического Труда (1966)"
+ },
+ "Özbekiston SSRda xizmat körsatgan paxtakor (1964)": {
+  "en": "Honoured Cotton Grower of the Uzbek SSR (1964)",
+  "ru": "Заслуженный хлопкороб Узбекской ССР (1964)"
+ },
+ "Lenin, Oktyabr inqilobi va Xalqlar döstligi ordenlari": {
+  "en": "Orders of Lenin, the October Revolution and Friendship of Peoples",
+  "ru": "Ордена Ленина, Октябрьской Революции и Дружбы народов"
+ },
+ "Sotsialistik Mehnat Qahramoni (1971)": {
+  "en": "Hero of Socialist Labour (1971)",
+  "ru": "Герой Социалистического Труда (1971)"
+ },
+ "Ikkinçi jahon uruşida pulemyot vzvodi komandiri, Qizil Yulduz ordeni": {
+  "en": "Machine-gun platoon commander in World War II, Order of the Red Star",
+  "ru": "Командир пулемётного взвода во Второй мировой войне, орден Красной Звезды"
+ },
+ "Sotsialistik Mehnat Qahramoni (1965), Lenin ordeni": {
+  "en": "Hero of Socialist Labour (1965), Order of Lenin",
+  "ru": "Герой Социалистического Труда (1965), орден Ленина"
+ },
+ "Lenin ordeni (1949), II darajali Vatan uruşi ordeni (1985)": {
+  "en": "Order of Lenin (1949) and Order of the Patriotic War, second class (1985)",
+  "ru": "Орден Ленина (1949) и орден Отечественной войны II степени (1985)"
+ },
+ "Sotsialistik Mehnat Qahramoni (1978), Lenin ordeni": {
+  "en": "Hero of Socialist Labour (1978), Order of Lenin",
+  "ru": "Герой Социалистического Труда (1978), орден Ленина"
+ },
+ "Mehnat Qizil Bayroq ordeni": {
+  "en": "Order of the Red Banner of Labour",
+  "ru": "Орден Трудового Красного Знамени"
+ },
+ "Sotsialistik Mehnat Qahramoni (1958)": {
+  "en": "Hero of Socialist Labour (1958)",
+  "ru": "Герой Социалистического Труда (1958)"
+ },
+ "Sotsialistik Mehnat Qahramoni (1973)": {
+  "en": "Hero of Socialist Labour (1973)",
+  "ru": "Герой Социалистического Труда (1973)"
+ },
+ "Lenin ordeni (1971)": {
+  "en": "Order of Lenin (1971)",
+  "ru": "Орден Ленина (1971)"
+ },
+ "PhD, Florida davlat universiteti (2011) — neytron yulduzlar xossalari böyiça": {
+  "en": "PhD on neutron star properties, Florida State University (2011)",
+  "ru": "PhD по свойствам нейтронных звёзд, Университет штата Флорида (2011)"
+ },
+ "Manhattan universiteti fizika professori (2018-yildan)": {
+  "en": "Professor of physics at Manhattan University since 2018",
+  "ru": "Профессор физики Манхэттенского университета с 2018 года"
+ },
+ "Physical Review Letters'da neytron qobiği/simmetriya energiyasi va MXB 1659-29 da tez neytrino sovişi böyiça maqolalar (muharrir tavsiyasi / APS Physics Viewpoint)": {
+  "en": "Physical Review Letters papers on neutron skins, symmetry energy and rapid neutrino cooling in MXB 1659-29, highlighted by editors and APS Physics Viewpoint",
+  "ru": "Статьи в Physical Review Letters о нейтронной оболочке, энергии симметрии и быстром нейтринном охлаждении MXB 1659-29, отмеченные редакцией и APS Physics Viewpoint"
+ },
+ "Tarix fanlari doktori (1959) — Britaniyaning Markaziy Osiyo va Yaqin Şarqdagi sovetga qarşi siyosati muvaffaqiyatsizligi böyiça": {
+  "en": "Doctor of Historical Sciences (1959), thesis on the failure of British anti-Soviet policy in Central Asia and the Middle East",
+  "ru": "Доктор исторических наук (1959), диссертация о провале антисоветской политики Великобритании в Средней Азии и на Ближнем Востоке"
+ },
+ "Professor (1962); Fanlar akademiyasi Iqtisodiyot instituti (1948–1952) va Tarix va arxeologiya instituti (1959–1964) direktori": {
+  "en": "Professor (1962), director of the Academy of Sciences institutes of Economics (1948–1952) and History and Archaeology (1959–1964)",
+  "ru": "Профессор (1962), директор институтов экономики (1948–1952) и истории и археологии (1959–1964) Академии наук"
+ },
+ "80 ga yaqin ilmiy iş, jumladan 1955, 1962 va 1966-yillardagi monografiyalar; asarlari Nyu-York, London, Dehli va Kobulda ham çiqqan": {
+  "en": "About 80 studies, including monographs in 1955, 1962 and 1966. Also published in New York, London, Delhi and Kabul",
+  "ru": "Около 80 работ, включая монографии 1955, 1962 и 1966 годов. Публикации также в Нью-Йорке, Лондоне, Дели и Кабуле"
+ },
+ "Nomzodlik dissertatsiyasi (1970) — yirik periferik nerv jarohatlarini avtoplastika qiliş böyiça": {
+  "en": "Candidate thesis on autografts for major peripheral nerve injuries (1970)",
+  "ru": "Кандидатская диссертация об аутопластике при повреждениях крупных периферических нервов (1970)"
+ },
+ "Doktorlik dissertatsiyasi (1989, Burdenko nomidagi Neyroxirurgiya instituti) — oğir boş miya jarohatini prognozlaş va davolaş böyiça": {
+  "en": "Doctoral thesis on prognosis and treatment of severe brain injuries, Burdenko Institute of Neurosurgery (1989)",
+  "ru": "Докторская диссертация о прогнозе и лечении тяжёлой черепно-мозговой травмы, Институт нейрохирургии имени Бурденко (1989)"
+ },
+ "50 ga yaqin ilmiy iş; Samarqand tibbiyot institutida neyroxirurgiya kafedrasi xodimi/rahbari": {
+  "en": "About 50 studies, staff and leadership roles in neurosurgery at Samarkand Medical Institute",
+  "ru": "Около 50 научных работ, работа на кафедре нейрохирургии Самаркандского медицинского института и руководство ею"
+ },
+ "Nomzodlik dissertatsiyasi (1972) — meteorologik hodisalarni öqitiş böyiça": {
+  "en": "Candidate thesis on teaching meteorological phenomena (1972)",
+  "ru": "Кандидатская диссертация о преподавании метеорологических явлений (1972)"
+ },
+ "Doktorlik dissertatsiyasi (1982, Moskva) — tabiatşunoslik öqitişda ekologik ta'lim böyiça": {
+  "en": "Doctoral thesis on environmental education in natural science classes (Moscow, 1982)",
+  "ru": "Докторская диссертация об экологическом образовании на уроках естествознания (Москва, 1982)"
+ },
+ "100 ga yaqin maqola, 10 uslubiy qöllanma/monografiya; 12 nomzodlik dissertatsiyasiga rahbarlik qilgan": {
+  "en": "About 100 articles, 10 manuals and monographs, supervision of 12 candidate theses",
+  "ru": "Около 100 статей, 10 пособий и монографий, руководство 12 кандидатскими диссертациями"
+ },
+ "Xalq ta'limida xizmat körsatgan xodim (1987)": {
+  "en": "Honoured Public Education Worker (1987)",
+  "ru": "Заслуженный работник народного образования (1987)"
+ },
+ "Iqtisodiyot fanlari doktori, professor": {
+  "en": "Doctor of Economic Sciences, professor",
+  "ru": "Доктор экономических наук, профессор"
+ },
+ "Tarjimayi holiga köra 100 dan ortiq ilmiy iş, jumladan 3 monografiya va 4 darslik muallifi": {
+  "en": "The biography lists over 100 academic works, including 3 monographs and 4 textbooks",
+  "ru": "По данным биографии, свыше 100 научных работ, включая 3 монографии и 4 учебника"
+ },
+ "Nomzodlik dissertatsiyasi (1973) — ingiçka tolali ğözada makrosporioz va alternariozga qarşi agrotexnik/kimyoviy kuraş böyiça": {
+  "en": "Candidate thesis on agricultural and chemical control of macrosporiosis and alternariosis in fine-fibre cotton (1973)",
+  "ru": "Кандидатская диссертация об агротехнической и химической борьбе с макроспориозом и альтернариозом тонковолокнистого хлопчатника (1973)"
+ },
+ "30 dan ortiq maqola («Xlopkovodstvo», «Zaşita rasteniy», «Mikologiya i fitopatologiya» va boşqalar)": {
+  "en": "Over 30 articles, including «Xlopkovodstvo», «Zaşita rasteniy» and «Mikologiya i fitopatologiya»",
+  "ru": "Более 30 статей, в том числе «Xlopkovodstvo», «Zaşita rasteniy» и «Mikologiya i fitopatologiya»"
+ },
+ "Sineb preparati sinovlariga rahbarlik qilgan; Surxondaryo ğözaçilik stansiyasi ösimliklarni himoya qiliş bölimi boşliği (1987-yildan)": {
+  "en": "Led Zineb trials and headed plant protection at the Surkhandarya cotton station from 1987",
+  "ru": "Руководство испытаниями цинеба и отделом защиты растений Сурхандарьинской хлопководческой станции с 1987 года"
+ },
+ "I Respublika maqom ijroçilari tanlovi ğolibi (1983)": {
+  "en": "Winner of the first national maqom performers’ competition (1983)",
+  "ru": "Победа на первом республиканском конкурсе исполнителей макома (1983)"
+ },
+ "Özbekistonda xizmat körsatgan artist (1993), Özbekiston xalq artisti (2005)": {
+  "en": "Honoured Artist of Uzbekistan (1993) and People’s Artist of Uzbekistan (2005)",
+  "ru": "Заслуженный артист Узбекистана (1993), народный артист Узбекистана (2005)"
+ },
+ "Buxoro davlat universiteti maqom kafedrasi mudiri (1994–2002); Özbekiston davlat san'at va madaniyat instituti professori (2004–2021)": {
+  "en": "Head of maqom at Bukhara State University (1994–2002), professor at the Uzbekistan State Institute of Arts and Culture (2004–2021)",
+  "ru": "Заведующий кафедрой макома Бухарского государственного университета (1994–2002), профессор Государственного института искусств и культуры Узбекистана (2004–2021)"
+ },
+ "«Oypalak», «Tavois», «Samo» çolğu asarlari va qöşiq turkumlari muallifi; ijrosi 1984-yilgi «Ölmas Rasulov çaladi» gramplastinkasida çiqqan": {
+  "en": "Instrumental works and song cycles including «Oypalak», «Tavois» and «Samo». Performance released on the 1984 record «Ölmas Rasulov çaladi»",
+  "ru": "Инструментальные произведения и песенные циклы «Oypalak», «Tavois» и «Samo». Запись исполнения на пластинке «Ölmas Rasulov çaladi» (1984)"
+ },
+ "«Osiyo ovozi» I xalqaro festivali Gran-prisi (Olmaota, 1990)": {
+  "en": "Grand Prix at the first international «Osiyo ovozi» festival (Almaty, 1990)",
+  "ru": "Гран-при первого международного фестиваля «Osiyo ovozi» (Алма-Ата, 1990)"
+ },
+ "Özbekistonda xizmat körsatgan artist (1993)": {
+  "en": "Honoured Artist of Uzbekistan (1993)",
+  "ru": "Заслуженный артист Узбекистана (1993)"
+ },
+ "«Qars» guruhi (1989) asosçilaridan; 1991-yildan yakkaxon ijroçi": {
+  "en": "Co-founder of «Qars» (1989), solo performer since 1991",
+  "ru": "Участие в создании группы «Qars» (1989), сольная карьера с 1991 года"
+ },
+ "«Xayol», «Yor-yor yoron-ey», «Biyo-biyo», «Çipradalli», «Kovuşim» kabi qöşiqlar ijroçisi": {
+  "en": "Songs include «Xayol», «Yor-yor yoron-ey», «Biyo-biyo», «Çipradalli» and «Kovuşim»",
+  "ru": "В репертуаре — «Xayol», «Yor-yor yoron-ey», «Biyo-biyo», «Çipradalli» и «Kovuşim»"
+ },
+ "Xalq maorifi a'loçisi": {
+  "en": "Award for excellence in public education",
+  "ru": "Отличник народного просвещения"
+ },
+ "«Tabiat, inson, tafakkur» (2020, 290 bet) hammuallifi": {
+  "en": "Co-author of «Tabiat, inson, tafakkur» (2020, 290 pages)",
+  "ru": "Соавтор книги «Tabiat, inson, tafakkur» (2020, 290 страниц)"
+ },
+ "«Döstlik» ordeni sohibi": {
+  "en": "Order of «Döstlik»",
+  "ru": "Орден «Döstlik»"
+ },
+ "Soğliqni saqlaş a'loçisi va «Özbekiston belgisi» kökrak nişonlari": {
+  "en": "Badges for excellence in health care and «Özbekiston belgisi»",
+  "ru": "Нагрудные знаки «Отличник здравоохранения» и «Özbekiston belgisi»"
+ },
+ "«Xalq ta'limi a'loçisi» kökrak nişoni sohibi": {
+  "en": "Badge of distinction «Xalq ta'limi a'loçisi»",
+  "ru": "Нагрудный знак «Xalq ta'limi a'loçisi»"
+ },
+ "Özbekiston xalq yozuvçisi": {
+  "en": "People’s Writer of Uzbekistan",
+  "ru": "Народный писатель Узбекистана"
+ },
+ "Özbekistonda xizmat körsatgan jurnalist": {
+  "en": "Honoured Journalist of Uzbekistan",
+  "ru": "Заслуженный журналист Узбекистана"
+ },
+ "«El-yurt hurmati» ordeni sohibi": {
+  "en": "Order of «El-yurt hurmati»",
+  "ru": "Орден «El-yurt hurmati»"
+ },
+ "Filologiya fanlari nomzodi": {
+  "en": "Candidate of Philological Sciences",
+  "ru": "Кандидат филологических наук"
+ },
+ "Özbekiston xalq artisti": {
+  "en": "People’s Artist of Uzbekistan",
+  "ru": "Народный артист Узбекистана"
+ },
+ "Qoraqalpoğiston xalq artisti (2010)": {
+  "en": "People’s Artist of Karakalpakstan (2010)",
+  "ru": "Народный артист Каракалпакстана (2010)"
+ },
+ "«Surxon» guruhi asosçilaridan": {
+  "en": "Co-founder of the group «Surxon»",
+  "ru": "Участие в создании группы «Surxon»"
+ },
+ "Dömbira, çanqovuz, sibiziq, sopol nay ijroçisi": {
+  "en": "Performer on the dombra, changqovuz, sibiziq and clay flute",
+  "ru": "Игра на домбре, чанговузе, сибизике и глиняной флейте"
+ },
+ "«Çoy» qisqa metrajli filmi — Kann-2019 doirasidagi Entr'2 Marçes Gran-prisi": {
+  "en": "Short film «Çoy» won the Entr’2 Marches Grand Prix in Cannes in 2019",
+  "ru": "Короткометражный фильм «Çoy» получил Гран-при Entr’2 Marches в Каннах в 2019 году"
+ },
+ "«Yakşanba» filmi — Şanxay xalqaro kinofestivali «Oltin qadah» mukofoti (Osiyo yangi iste'dodi)": {
+  "en": "Film «Yakşanba» won the «Oltin qadah» award in the Asian New Talent section at the Shanghai International Film Festival",
+  "ru": "Фильм «Yakşanba» получил награду «Oltin qadah» в секции новых азиатских талантов Шанхайского международного кинофестиваля"
+ },
+ "«Şuhrat» medali sohibi": {
+  "en": "Medal «Şuhrat»",
+  "ru": "Медаль «Şuhrat»"
+ },
+ "Şe'riy töplamlar va musiqa ta'limi böyiça asarlar": {
+  "en": "Poetry collections and works on music education",
+  "ru": "Сборники стихов и труды по музыкальному образованию"
+ },
+ "«Şuhrat» medali (1998), «El-yurt hurmati» ordeni (2003)": {
+  "en": "Medal «Şuhrat» (1998) and Order of «El-yurt hurmati» (2003)",
+  "ru": "Медаль «Şuhrat» (1998) и орден «El-yurt hurmati» (2003)"
+ },
+ "Sotsialistik Mehnat Qahramoni (1948), Lenin ordeni": {
+  "en": "Hero of Socialist Labour (1948), Order of Lenin",
+  "ru": "Герой Социалистического Труда (1948), орден Ленина"
+ },
+ "Özbekiston çempioni (2016, 2025), kumuş medal (2014)": {
+  "en": "Uzbekistan national titles (2016, 2025) and silver (2014)",
+  "ru": "Победы на чемпионате Узбекистана (2016, 2025) и серебряная медаль (2014)"
+ },
+ "Özbekiston Kubogi sohibi (2014, 2016)": {
+  "en": "Uzbekistan Cup winner (2014, 2016)",
+  "ru": "Обладатель Кубка Узбекистана (2014, 2016)"
+ },
+ "Frontda artilleriyaçi; jasorat uçun orden va medallar": {
+  "en": "Frontline artillery service, orders and medals for bravery",
+  "ru": "Служба артиллеристом на фронте, ордена и медали за мужество"
+ },
+ "«Jasorat» medali, «Xalq maorifi a'loçisi» kökrak nişoni": {
+  "en": "Medal «Jasorat» and badge «Xalq maorifi a'loçisi»",
+  "ru": "Медаль «Jasorat» и нагрудный знак «Xalq maorifi a'loçisi»"
+ },
+ "Pedagogika fanlari doktori (2008), professor": {
+  "en": "Doctor of Pedagogical Sciences (2008), professor",
+  "ru": "Доктор педагогических наук (2008), профессор"
+ },
+ "10 dan ortiq darslik, 10 monografiya, 130 dan ortiq maqola": {
+  "en": "Over 10 textbooks, 10 monographs and over 130 articles",
+  "ru": "Более 10 учебников, 10 монографий и свыше 130 статей"
+ },
+ "Turon akademiyasi akademigi (2018)": {
+  "en": "Member of the Turon Academy (2018)",
+  "ru": "Академик академии «Турон» (2018)"
+ },
+ "Butunittifoq yoşlar öyinlari çempioni (1988)": {
+  "en": "All-Union Youth Games champion (1988)",
+  "ru": "Победа на Всесоюзных юношеских играх (1988)"
+ },
+ "SSSR yoşlar çempionati bronza medali (1989)": {
+  "en": "USSR Youth Championship bronze (1989)",
+  "ru": "Бронза юношеского первенства СССР (1989)"
+ },
+ "Xarlampiyev memoriali kumuş medali (1989, 1990)": {
+  "en": "Kharlampiev Memorial silver (1989, 1990)",
+  "ru": "Серебро мемориала Харлампиева (1989, 1990)"
+ },
+ "Jahon çempionati bronza medali (yili manbalarda turliça beriladi)": {
+  "en": "World Championship bronze (sources disagree on the year)",
+  "ru": "Бронза чемпионата мира (год в источниках различается)"
+ },
+ "M&TVA «Yilning eng yaxşi teleboşlovçisi» (2007)": {
+  "en": "M&TVA «Yilning eng yaxşi teleboşlovçisi» (2007)",
+  "ru": "M&TVA «Yilning eng yaxşi teleboşlovçisi» (2007)"
+ },
+ "«Eng uluğ, eng aziz» respublika tanlovi ğolibi (2019)": {
+  "en": "Winner of the national «Eng uluğ, eng aziz» competition (2019)",
+  "ru": "Победа на республиканском конкурсе «Eng uluğ, eng aziz» (2019)"
+ },
+ "«Kinomaniya» va boşqa milliy dasturlar boşlovçisi": {
+  "en": "Presenter of «Kinomaniya» and other national programmes",
+  "ru": "Ведение программы «Kinomaniya» и других национальных передач"
+ },
+ "Özbekistonda xizmat körsatgan madaniyat xodimi": {
+  "en": "Honoured Cultural Worker of Uzbekistan",
+  "ru": "Заслуженный работник культуры Узбекистана"
+ },
+ "Filologiya fanlari nomzodi, Yozuvçilar uyuşmasi a'zosi": {
+  "en": "Candidate of Philological Sciences and member of the Writers’ Union",
+  "ru": "Кандидат филологических наук, член Союза писателей"
+ },
+ "Pedagogika fanlari doktori (2020), professor": {
+  "en": "Doctor of Pedagogical Sciences (2020), professor",
+  "ru": "Доктор педагогических наук (2020), профессор"
+ },
+ "5 monografiya, 100 dan ortiq maqola": {
+  "en": "5 monographs and over 100 articles",
+  "ru": "5 монографий и свыше 100 статей"
+ },
+ "Sotsialistik Mehnat Qahramoni (1973), Lenin ordeni va «Öroq va bolğa» oltin medali": {
+  "en": "Hero of Socialist Labour (1973), Order of Lenin and gold medal «Öroq va bolğa»",
+  "ru": "Герой Социалистического Труда (1973), орден Ленина и золотая медаль «Öroq va bolğa»"
+ },
+ "Özbekistonda xizmat körsatgan quruvçi (2018)": {
+  "en": "Honoured Builder of Uzbekistan (2018)",
+  "ru": "Заслуженный строитель Узбекистана (2018)"
+ },
+ "«Döstlik» (2000) va «Mehnat şuhrati» (2005) ordenlari": {
+  "en": "Orders of «Döstlik» (2000) and «Mehnat şuhrati» (2005)",
+  "ru": "Ордена «Döstlik» (2000) и «Mehnat şuhrati» (2005)"
+ },
+ "Töpolon va Rezaksoy suv omborlari hamda kanal tizimlari qurilişida qatnaşgan": {
+  "en": "Helped build the To‘polon and Rezaksoy reservoirs and canal systems",
+  "ru": "Участие в строительстве Тупалангского и Резаксайского водохранилищ и систем каналов"
+ },
+ "Önlab şe'riy töplamlar muallifi («Mohitabonim», «Qöş qanot», «Sabr daraxti» va boşqalar)": {
+  "en": "Dozens of poetry collections, including «Mohitabonim», «Qöş qanot» and «Sabr daraxti»",
+  "ru": "Десятки сборников стихов, включая «Mohitabonim», «Qöş qanot» и «Sabr daraxti»"
+ },
+ "Adib Sobir Termiziy mukofoti laureati": {
+  "en": "Adib Sobir Termiziy Prize",
+  "ru": "Премия имени Адиба Сабира Термези"
+ },
+ "Fizika-matematika fanlari doktori (2008), professor (2021)": {
+  "en": "Doctor of Physical and Mathematical Sciences (2008), professor (2021)",
+  "ru": "Доктор физико-математических наук (2008), профессор (2021)"
+ },
+ "Hisoblaş matematikasi va modellaştiriş böyiça 250 dan ortiq iş": {
+  "en": "Over 250 works on computational mathematics and modelling",
+  "ru": "Свыше 250 работ по вычислительной математике и моделированию"
+ },
+ "Sotsialistik Mehnat Qahramoni (1982), Lenin ordeni va «Öroq va bolğa» oltin medali": {
+  "en": "Hero of Socialist Labour (1982), Order of Lenin and gold medal «Öroq va bolğa»",
+  "ru": "Герой Социалистического Труда (1982), орден Ленина и золотая медаль «Öroq va bolğa»"
+ },
+ "Lenin ordeni (1973)": {
+  "en": "Order of Lenin (1973)",
+  "ru": "Орден Ленина (1973)"
+ },
+ "«Çiltor» (1987), «Dili qani Bedilning» (1994), «Fursat darvozasi» (2011), «Vaqt manzili» (2021) töplamlari": {
+  "en": "Collections «Çiltor» (1987), «Dili qani Bedilning» (1994), «Fursat darvozasi» (2011) and «Vaqt manzili» (2021)",
+  "ru": "Сборники «Çiltor» (1987), «Dili qani Bedilning» (1994), «Fursat darvozasi» (2011) и «Vaqt manzili» (2021)"
+ },
+ "Paulo Koelyoning «Alkimyogar»i tarjimoni": {
+  "en": "Translated Paulo Coelho’s «Alkimyogar»",
+  "ru": "Перевод произведения Пауло Коэльо «Alkimyogar»"
+ },
+ "«Döstlik» ordeni (2021)": {
+  "en": "Order of «Döstlik» (2021)",
+  "ru": "Орден «Döstlik» (2021)"
+ },
+ "Özbekiston xalq artisti (2004)": {
+  "en": "People’s Artist of Uzbekistan (2004)",
+  "ru": "Народный артист Узбекистана (2004)"
+ },
+ "1963-yildan Surxondaryo musiqali drama teatri aktrisasi": {
+  "en": "Actress at the Surkhandarya Musical Drama Theatre from 1963",
+  "ru": "Актриса Сурхандарьинского театра музыкальной драмы с 1963 года"
+ },
+ "Nurxon, Ledi Milford, Tölğanoy kabi rollar ijroçisi": {
+  "en": "Roles include Nurxon, Lady Milford and To‘lg‘anoy",
+  "ru": "Среди ролей — Нурхон, леди Мильфорд и Толгонай"
+ },
+ "Tarix fanlari doktori (1964), professor (1963)": {
+  "en": "Doctor of Historical Sciences (1964), professor (1963)",
+  "ru": "Доктор исторических наук (1964), профессор (1963)"
+ },
+ "SSSR Pedagogika fanlari akademiyasi haqiqiy a'zosi (1967)": {
+  "en": "Full member of the USSR Academy of Pedagogical Sciences (1967)",
+  "ru": "Действительный член Академии педагогических наук СССР (1967)"
+ },
+ "30 dan ortiq monografiya va risola, 60 dan ortiq maqola": {
+  "en": "Over 30 monographs and pamphlets and over 60 articles",
+  "ru": "Свыше 30 монографий и брошюр и более 60 статей"
+ },
+ "SSSRning yetti karra çempioni (trek va şosse)": {
+  "en": "Seven USSR track and road cycling titles",
+  "ru": "Семь побед на чемпионатах СССР по велоспорту на треке и шоссе"
+ },
+ "Myunxen-1972 Olimpiadasi jamoaviy ta'qib poygasida çorak final": {
+  "en": "Team pursuit quarter-final at the Munich Olympics (1972)",
+  "ru": "Четвертьфинал командной гонки преследования на Олимпиаде в Мюнхене (1972)"
+ },
+ "SSSRda xizmat körsatgan sport ustasi (1975)": {
+  "en": "Honoured Master of Sport of the USSR (1975)",
+  "ru": "Заслуженный мастер спорта СССР (1975)"
+ },
+ "Asarlari Davlat Ermitaji, Rus muzeyi, Tretyakov galereyasi va Zimmerli muzeyida saqlanadi": {
+  "en": "Works held by the Hermitage, Russian Museum, Tretyakov Gallery and Zimmerli Art Museum",
+  "ru": "Работы в Эрмитаже, Русском музее, Третьяковской галерее и музее Циммерли"
+ },
+ "150 dan ortiq guruh körgazmalari iştirokçisi": {
+  "en": "Over 150 group exhibitions",
+  "ru": "Участие более чем в 150 групповых выставках"
+ },
+ "Tarix fanlari doktori (1985)": {
+  "en": "Doctor of Historical Sciences (1985)",
+  "ru": "Доктор исторических наук (1985)"
+ },
+ "Rossiya Federatsiyasida (2001) va Kareliya ASSRda xizmat körsatgan fan arbobi": {
+  "en": "Honoured Scientist of the Russian Federation (2001) and the Karelian ASSR",
+  "ru": "Заслуженный деятель науки Российской Федерации (2001) и Карельской АССР"
+ },
+ "150 dan ortiq asar, jumladan «Drevnyaya korela» (1982) va «Narody Karelii» (2004)": {
+  "en": "Over 150 works including «Drevnyaya korela» (1982) and «Narody Karelii» (2004)",
+  "ru": "Свыше 150 работ, включая «Drevnyaya korela» (1982) и «Narody Karelii» (2004)"
+ },
+ "13-Orenburg raketa diviziyasi qömondoni (2001–2004)": {
+  "en": "Commander of the 13th Orenburg Missile Division (2001–2004)",
+  "ru": "Командир 13-й Оренбургской ракетной дивизии (2001–2004)"
+ },
+ "General-mayor (2002)": {
+  "en": "Major general (2002)",
+  "ru": "Генерал-майор (2002)"
+ },
+ "«Harbiy xizmatlari uçun» ordeni va Jukov medali": {
+  "en": "Order of «Harbiy xizmatlari uçun» and Zhukov Medal",
+  "ru": "Орден «Harbiy xizmatlari uçun» и медаль Жукова"
+ },
+ "Vafotidan keyin «Jasorat» ordeni bilan taqdirlangan": {
+  "en": "Posthumous award of the Order of «Jasorat»",
+  "ru": "Орден «Jasorat» посмертно"
+ },
+ "Nomiga maktab va köça berilgan": {
+  "en": "A school and street named in tribute",
+  "ru": "В честь героя названы школа и улица"
+ },
+ "Ukraina Qahramoni (2023, vafotidan keyin)": {
+  "en": "Hero of Ukraine (2023, posthumous)",
+  "ru": "Герой Украины (2023, посмертно)"
+ },
+ "Ukraina 40-taktik aviatsiya brigadasi şturmani, komandir örinbosari": {
+  "en": "Navigator and deputy commander of Ukraine’s 40th Tactical Aviation Brigade",
+  "ru": "Штурман и заместитель командира 40-й бригады тактической авиации Украины"
+ },
+ "Rossiya Yozuvçilar uyuşmasi a'zosi (1994)": {
+  "en": "Member of the Writers’ Union of Russia (1994)",
+  "ru": "Член Союза писателей России (1994)"
+ },
+ "«Visokosnaya vesna» (1993), «Sogdiana» (1998), «Mezhdureçye» (2007) töplamlari": {
+  "en": "Collections «Visokosnaya vesna» (1993), «Sogdiana» (1998) and «Mezhdureçye» (2007)",
+  "ru": "Сборники «Visokosnaya vesna» (1993), «Sogdiana» (1998) и «Mezhdureçye» (2007)"
+ },
+ "«Naş sovremennik» şe'riyat mukofoti ikki karra laureati (1998, 2000)": {
+  "en": "Two-time winner of the «Naş sovremennik» poetry prize (1998, 2000)",
+  "ru": "Две победы на конкурсе поэтической премии «Naş sovremennik» (1998, 2000)"
+ },
+ "1997-yildan Navoiy teatri opera truppasida, önlab rollar ijroçisi": {
+  "en": "Dozens of roles with the Navoi Theatre opera company since 1997",
+  "ru": "Десятки партий в оперной труппе театра имени Навои с 1997 года"
+ },
+ "Leyli, Dilorom, Oyxon, Tatyana, Mikaela, Margarita, Çio-Çio-san rollari": {
+  "en": "Roles include Leyli, Dilorom, Oyxon, Tatyana, Micaëla, Marguerite and Cio-Cio-San",
+  "ru": "Партии Лейли, Дилором, Ойхон, Татьяны, Микаэлы, Маргариты и Чио-Чио-сан"
+ },
+ "Nihol mukofoti laureati sifatida qayd etilgan (2004)": {
+  "en": "Listed as a Nihol Prize recipient (2004)",
+  "ru": "В числе лауреатов премии «Нихол» по данным источника (2004)"
+ },
+ "«Bobotoğ qöşiqlari» (1979) va keyingi şe'riy/nasriy kitoblar": {
+  "en": "«Bobotoğ qöşiqlari» (1979) and later books of poetry and prose",
+  "ru": "«Bobotoğ qöşiqlari» (1979) и последующие книги стихов и прозы"
+ },
+ "Filologiya fanlari nomzodi (1979), dotsent (1994)": {
+  "en": "Candidate of Philological Sciences (1979), associate professor (1994)",
+  "ru": "Кандидат филологических наук (1979), доцент (1994)"
+ },
+ "Yozuvçilar uyuşmasi a'zosi (1981-yildan)": {
+  "en": "Member of the Writers’ Union since 1981",
+  "ru": "Член Союза писателей с 1981 года"
+ },
+ "«Millat iftixori» (2005), «Sirtmoq qoşidagi öylar» (2004) va boşqa kitoblar": {
+  "en": "Books including «Millat iftixori» (2005) and «Sirtmoq qoşidagi öylar» (2004)",
+  "ru": "Среди книг — «Millat iftixori» (2005) и «Sirtmoq qoşidagi öylar» (2004)"
+ },
+ "«Ikkimizdan qolsin alanga» va «Yölga çiqqan toğlar» töplamlari": {
+  "en": "Collections «Ikkimizdan qolsin alanga» and «Yölga çiqqan toğlar»",
+  "ru": "Сборники «Ikkimizdan qolsin alanga» и «Yölga çiqqan toğlar»"
+ },
+ "Şe'rlari öndan ortiq tilga tarjima qilingan": {
+  "en": "Poems translated into over ten languages",
+  "ru": "Стихи переведены более чем на десять языков"
+ },
+ "Pekin-2008 Olimpiadasi iştirokçisi (9-örin, -73 kg)": {
+  "en": "Ninth at the Beijing Olympics (2008, −73 kg)",
+  "ru": "9-е место на Олимпиаде в Пекине (2008, до 73 кг)"
+ },
+ "Osiyo öyinlari bronza medali (Doha, 2006)": {
+  "en": "Asian Games bronze (Doha, 2006)",
+  "ru": "Бронза Азиатских игр (Доха, 2006)"
+ },
+ "Osiyo çempionati bronza medallari (2003, 2007, 2009)": {
+  "en": "Asian Championship bronze medals (2003, 2007, 2009)",
+  "ru": "Бронзовые медали чемпионата Азии (2003, 2007, 2009)"
+ },
+ "2015-yil mavsumida 21 gol — liganing ikkinçi töpurari": {
+  "en": "Second-highest league scorer with 21 goals in 2015",
+  "ru": "Второй бомбардир лиги в сезоне 2015 года с 21 голом"
+ },
+ "Surxon, Paxtakor, Maş'al, Şörtan, Qizilqum, Buxoro klublarida öynagan": {
+  "en": "Played for Surxon, Paxtakor, Mash’al, Sho‘rtan, Qizilqum and Buxoro",
+  "ru": "Выступления за «Сурхан», «Пахтакор», «Машъал», «Шуртан», «Кызылкум» и «Бухару»"
+ },
+ "Çirçiq şahar kollejlar voleybol terma jamoasi murabbiyi (2014-yildan)": {
+  "en": "Coach of the Chirchiq colleges’ volleyball team since 2014",
+  "ru": "Тренер сборной колледжей Чирчика по волейболу с 2014 года"
+ },
+ "Talabalik yillarida institut voleybol va qöl töpi jamoalarida sovrinlar": {
+  "en": "Student prizes with the institute’s volleyball and handball teams",
+  "ru": "Призовые места в составе студенческих команд института по волейболу и гандболу"
+ },
+ "Viloyat hokimi örinbosari kotibiyati mudiri (2022)": {
+  "en": "Head of the deputy regional governor’s secretariat (2022)",
+  "ru": "Заведующий секретариатом заместителя хокима области (2022)"
+ },
+ "Texnika fanlari doktori, professor": {
+  "en": "Doctor of Technical Sciences, professor",
+  "ru": "Доктор технических наук, профессор"
+ },
+ "Darslik va monografiyalar muallifi": {
+  "en": "Author of textbooks and monographs",
+  "ru": "Автор учебников и монографий"
+ },
+ "Ikki ixtiro patenti xabar qilingan": {
+  "en": "Two reported patents for inventions",
+  "ru": "По имеющимся сведениям, два патента на изобретения"
+ },
+ "PhD (pedagogika)": {
+  "en": "PhD in education",
+  "ru": "PhD по педагогике"
+ },
+ "Dotsent — muhandislik va kompyuter grafikasi": {
+  "en": "Associate professor of engineering and computer graphics",
+  "ru": "Доцент по инженерной и компьютерной графике"
+ },
+ "DSc, professor": {
+  "en": "DSc, professor",
+  "ru": "Доктор наук (DSc), профессор"
+ },
+ "Kimyo fakulteti dekani (TerDU)": {
+  "en": "Dean of the Faculty of Chemistry at Termiz State University",
+  "ru": "Декан химического факультета Термезского государственного университета"
+ },
+ "ORCID 0000-0003-3858-4868": {
+  "en": "ORCID 0000-0003-3858-4868",
+  "ru": "ORCID 0000-0003-3858-4868"
+ },
+ "PhD (pedagogika fanlari)": {
+  "en": "PhD in education",
+  "ru": "PhD по педагогическим наукам"
+ },
+ "Dotsent": {
+  "en": "Associate professor",
+  "ru": "Доцент"
+ },
+ "Bölim mudiri — Respublika kardiologiya markazi": {
+  "en": "Department head at the National Cardiology Centre",
+  "ru": "Заведующий отделением Республиканского кардиологического центра"
+ },
+ "Kardiologiya böyiça ilmiy maqolalar muallifi": {
+  "en": "Research articles on cardiology",
+  "ru": "Научные статьи по кардиологии"
+ },
+ "Tibbiyot fanlari nomzodi, professor": {
+  "en": "Candidate of Medical Sciences, professor",
+  "ru": "Кандидат медицинских наук, профессор"
+ },
+ "120 dan ortiq maqola xabar qilingan": {
+  "en": "Reportedly published over 120 articles",
+  "ru": "По имеющимся сведениям, свыше 120 статей"
+ },
+ "Viloyat tuğruq xizmati rahbari bölgan": {
+  "en": "Former head of regional maternity services",
+  "ru": "Руководство областной службой родовспоможения"
+ },
+ "Muhandis-mexanizator, boş muhandis": {
+  "en": "Mechanisation engineer and chief engineer",
+  "ru": "Инженер-механизатор, главный инженер"
+ },
+ "Surxondaryo viloyati hokimi bölgan": {
+  "en": "Former governor of Surkhandarya",
+  "ru": "Бывший хоким Сурхандарьинской области"
+ },
+ "Lenin mukofoti laureati": {
+  "en": "Lenin Prize",
+  "ru": "Ленинская премия"
+ },
+ "Sotsialistik Mehnat Qahramoni": {
+  "en": "Hero of Socialist Labour",
+  "ru": "Герой Социалистического Труда"
+ },
+ "RSFSR geologiya vaziri 1970–1987": {
+  "en": "Minister of Geology of the RSFSR (1970–1987)",
+  "ru": "Министр геологии РСФСР (1970–1987)"
+ },
+ "Geologiya-mineralogiya fanlari doktori, professor": {
+  "en": "Doctor of Geological and Mineralogical Sciences, professor",
+  "ru": "Доктор геолого-минералогических наук, профессор"
+ },
+ "Özavtoyöl boş muhandisi bölgan": {
+  "en": "Former chief engineer at O‘zavtoyo‘l",
+  "ru": "Бывший главный инженер «Узавтойула»"
+ },
+ "Viloyat hokimi örinbosari, Şerobod hokimi bölgan": {
+  "en": "Former deputy regional governor and head of Sherobod district",
+  "ru": "Бывший заместитель хокима области и хоким Шерабадского района"
+ },
+ "Quriliş vaziri örinbosari bölgan": {
+  "en": "Former deputy minister of construction",
+  "ru": "Бывший заместитель министра строительства"
+ },
+ "Davlat arxitektura va quriliş qömitasi rais örinbosari bölgan": {
+  "en": "Former deputy chair of the State Committee for Architecture and Construction",
+  "ru": "Бывший заместитель председателя Госкомитета по архитектуре и строительству"
+ },
+ "Texnika fanlari böyiça PhD": {
+  "en": "PhD in engineering",
+  "ru": "PhD по техническим наукам"
+ },
+ "Suv xöjaligi vaziri birinçi örinbosari bölgan": {
+  "en": "Former first deputy minister of water resources",
+  "ru": "Бывший первый заместитель министра водного хозяйства"
+ },
+ "Quriliş muhandisi": {
+  "en": "Civil engineer",
+  "ru": "Инженер-строитель"
+ },
+ "Viloyat hokimi örinbosari (sanoat va quriliş) bölgan": {
+  "en": "Former deputy regional governor for industry and construction",
+  "ru": "Бывший заместитель хокима области по промышленности и строительству"
+ },
+ "Xakaton ğolibi": {
+  "en": "Hackathon winner",
+  "ru": "Победа на хакатоне"
+ },
+ "Numeo AI yetakçi muhandisi (19 yoşida)": {
+  "en": "Lead engineer at Numeo AI at age 19",
+  "ru": "Ведущий инженер Numeo AI в 19 лет"
+ },
+ "IT/robototexnika startaplar asosçisi": {
+  "en": "Founder of IT and robotics startups",
+  "ru": "Основатель стартапов в сфере ИТ и робототехники"
+ },
+ "Töliq stipendiya — Arizona State University (xabar qilingan)": {
+  "en": "Reported full scholarship to Arizona State University",
+  "ru": "По имеющимся сведениям, полная стипендия Университета штата Аризона"
+ },
+ "Iqtisodiy tadqiqotlar va islohotlar markazi direktori bölgan": {
+  "en": "Former director of the Center for Economic Research and Reforms",
+  "ru": "Бывший директор Центра экономических исследований и реформ"
+ },
+ "Prezident maslahatçisi (iqtisodiy siyosat)": {
+  "en": "Presidential adviser on economic policy",
+  "ru": "Советник президента по экономической политике"
+ },
+ "Bir manbada iqtisod fanlari doktori deb körsatilgan": {
+  "en": "One source lists a doctorate in economics",
+  "ru": "В одном источнике указана степень доктора экономических наук"
+ },
+ "Siyosiy fanlar nomzodi": {
+  "en": "Candidate of Political Sciences",
+  "ru": "Кандидат политических наук"
+ },
+ "KISI direktori bölgan": {
+  "en": "Former director of KISI",
+  "ru": "Бывший директор КИСИ"
+ },
+ "Afğoniston böyiça prezident maxsus vakili": {
+  "en": "Special presidential representative for Afghanistan",
+  "ru": "Специальный представитель президента по Афганистану"
+ },
+ "Iqtisodiyot böyiça PhD": {
+  "en": "PhD in economics",
+  "ru": "PhD по экономике"
+ },
+ "Savdo-sanoat palatasi rais örinbosari bölgan": {
+  "en": "Former deputy chair of the Chamber of Commerce and Industry",
+  "ru": "Бывший заместитель председателя Торгово-промышленной палаты"
+ },
+ "Transport vaziri örinbosari": {
+  "en": "Deputy minister of transport",
+  "ru": "Заместитель министра транспорта"
+ },
+ "Prezident Administratsiyasi rahbari 2018–2022": {
+  "en": "Head of the Presidential Administration (2018–2022)",
+  "ru": "Руководитель Администрации президента (2018–2022)"
+ },
+ "Qişloq xöjaligi fanlari doktori": {
+  "en": "Doctor of Agricultural Sciences",
+  "ru": "Доктор сельскохозяйственных наук"
+ },
+ "Qirğiziston xizmat körsatgan qişloq xöjaligi xodimi": {
+  "en": "Honoured Agricultural Worker of Kyrgyzstan",
+  "ru": "Заслуженный работник сельского хозяйства Кыргызстана"
+ },
+ "100 dan ortiq ilmiy iş": {
+  "en": "Over 100 research publications",
+  "ru": "Свыше 100 научных работ"
+ },
+ "Muhandis-konstruktor, Obninsk «Signal» zavodi": {
+  "en": "Design engineer at the «Signal» plant in Obninsk",
+  "ru": "Инженер-конструктор завода «Signal» в Обнинске"
+ },
+ "Rossiya televideniye va radioeşittiriş tarmoği boş direktori (2001–2008)": {
+  "en": "Director general of the Russian Television and Radio Broadcasting Network (2001–2008)",
+  "ru": "Генеральный директор Российской телевизионной и радиовещательной сети (2001–2008)"
+ },
+ "Rossiya Davlat Dumasi deputati (2016-yildan)": {
+  "en": "Member of Russia’s State Duma from 2016",
+  "ru": "Депутат Государственной думы России с 2016 года"
+ },
+ "Rossiya hukumati mukofoti laureati": {
+  "en": "Russian Government Prize",
+  "ru": "Премия Правительства России"
+ },
+ "Surxondaryo komsomol obkomi birinçi kotibi": {
+  "en": "First secretary of the Surkhandarya regional Komsomol committee",
+  "ru": "Первый секретарь Сурхандарьинского обкома комсомола"
+ },
+ "Sariosiyo raykomi birinçi kotibi": {
+  "en": "First secretary of the Sariosiyo district party committee",
+  "ru": "Первый секретарь Сариасийского райкома партии"
+ },
+ "Surxondaryo viloyat ijroiya qömitasi raisi": {
+  "en": "Chair of the Surkhandarya regional executive committee",
+  "ru": "Председатель Сурхандарьинского облисполкома"
+ },
+ "Denov tumani hokimi": {
+  "en": "Head of Denov district",
+  "ru": "Хоким Денауского района"
+ },
+ "ÖzSSR Oliy Soveti va Oliy Majlis deputati": {
+  "en": "Deputy of the Supreme Soviet of the Uzbek SSR and the Oliy Majlis",
+  "ru": "Депутат Верховного Совета Узбекской ССР и Олий Мажлиса"
+ },
+ "«Surxon» sovxozida traktorçi va brigadir (1960–1975)": {
+  "en": "Tractor driver and team leader at the «Surxon» state farm (1960–1975)",
+  "ru": "Тракторист и бригадир совхоза «Surxon» (1960–1975)"
+ },
+ "Budyonniy nomidagi sovxozda kompleks mexanizatsiyalaşgan brigada rahbari (1975–1991)": {
+  "en": "Led an integrated mechanised team at the Budyonny state farm (1975–1991)",
+  "ru": "Руководитель комплексной механизированной бригады совхоза имени Будённого (1975–1991)"
+ },
+ "SSSR Davlat mukofoti laureati": {
+  "en": "USSR State Prize",
+  "ru": "Государственная премия СССР"
+ },
+ "SSSR Oliy Soveti 10-çaqiriq deputati": {
+  "en": "Deputy of the 10th Supreme Soviet of the USSR",
+  "ru": "Депутат Верховного Совета СССР 10-го созыва"
+ },
+ "Agronom va qişloq xöjaligi taşkilotçisi": {
+  "en": "Agronomist and agricultural organiser",
+  "ru": "Агроном и организатор сельскохозяйственного производства"
+ },
+ "Denov tumani işlab çiqariş boşqarmasi boşliği": {
+  "en": "Head of the Denov district production directorate",
+  "ru": "Начальник Денауского районного производственного управления"
+ },
+ "«Hazarboğ» sovxozi direktori (Denov)": {
+  "en": "Director of the «Hazarboğ» state farm in Denov",
+  "ru": "Директор совхоза «Hazarboğ» в Денауском районе"
+ },
+ "Şörçi raykomi birinçi kotibi": {
+  "en": "First secretary of the Sho‘rchi district party committee",
+  "ru": "Первый секретарь Шурчинского райкома партии"
+ },
+ "Muhandis-konstruktor, Yerevan loyiha institutlarida yetakçi lavozimlar": {
+  "en": "Design engineer in senior roles at Yerevan design institutes",
+  "ru": "Инженер-конструктор на руководящих должностях в проектных институтах Еревана"
+ },
+ "Yerevandagi Muqaddas Grigoriy sobori baş konstruktori": {
+  "en": "Chief structural engineer of Saint Gregory Cathedral in Yerevan",
+  "ru": "Главный конструктор собора Святого Григория в Ереване"
+ },
+ "Armaniston Davlat mukofoti (şaharsozlik/arxitektura, 2001)": {
+  "en": "Armenian State Prize for urban planning and architecture (2001)",
+  "ru": "Государственная премия Армении в области градостроительства и архитектуры (2001)"
+ },
+ "Iqtisod fanlari doktori, professor": {
+  "en": "Doctor of Economic Sciences, professor",
+  "ru": "Доктор экономических наук, профессор"
+ },
+ "Ingiçka tolali paxta samaradorligi böyiça tadqiqotlar": {
+  "en": "Research on fine-fibre cotton production efficiency",
+  "ru": "Исследования эффективности выращивания тонковолокнистого хлопка"
+ },
+ "Qişloq va suv xöjaligi vaziri örinbosari (1998–2003)": {
+  "en": "Deputy minister of agriculture and water resources (1998–2003)",
+  "ru": "Заместитель министра сельского и водного хозяйства (1998–2003)"
+ },
+ "Qişloq va suv xöjaligi vaziri (2003–2004)": {
+  "en": "Minister of agriculture and water resources (2003–2004)",
+  "ru": "Министр сельского и водного хозяйства (2003–2004)"
+ },
+ "Budyonniy nomidagi sovxozda paxta teriş maşinasi mexanik-haydovçisi va brigadir": {
+  "en": "Cotton harvester operator and team leader at the Budyonny state farm",
+  "ru": "Механик-водитель хлопкоуборочной машины и бригадир совхоза имени Будённого"
+ },
+ "1974-yilda 660 tonna paxta tergan": {
+  "en": "Harvested 660 tonnes of cotton in 1974",
+  "ru": "Сбор 660 тонн хлопка в 1974 году"
+ },
+ "Sotsialistik Mehnat Qahramoni (6-noyabr 1974)": {
+  "en": "Hero of Socialist Labour (6 November 1974)",
+  "ru": "Герой Социалистического Труда (6 ноября 1974 года)"
+ },
+ "Lenin ordeni sohibi": {
+  "en": "Order of Lenin",
+  "ru": "Орден Ленина"
+ },
+ "Agronom, «Leningrad» kolxozi raisi (Sariosiyo)": {
+  "en": "Agronomist and chair of the «Leningrad» collective farm in Sariosiyo",
+  "ru": "Агроном, председатель колхоза «Leningrad» в Сариасийском районе"
+ },
+ "Boysun tuman ijroiya qömitasi raisi": {
+  "en": "Chair of the Boysun district executive committee",
+  "ru": "Председатель Байсунского райисполкома"
+ },
+ "Denov raykomi birinçi kotibi": {
+  "en": "First secretary of the Denov district party committee",
+  "ru": "Первый секретарь Денауского райкома партии"
+ },
+ "Surxondaryo viloyat ijroiya qömitasi raisi örinbosari": {
+  "en": "Deputy chair of the Surkhandarya regional executive committee",
+  "ru": "Заместитель председателя Сурхандарьинского облисполкома"
+ },
+ "SSSR Oliy Soveti 6-çaqiriq deputati": {
+  "en": "Deputy of the 6th Supreme Soviet of the USSR",
+  "ru": "Депутат Верховного Совета СССР 6-го созыва"
+ },
+ "1939-yilda harbiy xizmatga çaqirilgan": {
+  "en": "Called up for military service in 1939",
+  "ru": "Призыв на военную службу в 1939 году"
+ },
+ "1941-yil avgustdan partizanlar sa fida": {
+  "en": "In the partisan movement from August 1941",
+  "ru": "В партизанском движении с августа 1941 года"
+ },
+ "3-Leningrad partizanlar brigadasida polk komandiri darajasiga kötirilgan": {
+  "en": "Rose to regimental commander in the 3rd Leningrad Partisan Brigade",
+  "ru": "Командир полка в составе 3-й Ленинградской партизанской бригады"
+ },
+ "1942-yil 2-iyun temir yöl diversiya operatsiyasida qatnaşgan": {
+  "en": "Participated in a railway sabotage operation on 2 June 1942",
+  "ru": "Участие в диверсии на железной дороге 2 июня 1942 года"
+ },
+ "1943-yil 15-iyunda halok bölgan": {
+  "en": "Killed on 15 June 1943",
+  "ru": "Дата гибели — 15 июня 1943 года"
+ },
+ "Fizika-matematika fanlari doktori, dotsent": {
+  "en": "Doctor of Physical and Mathematical Sciences, associate professor",
+  "ru": "Доктор физико-математических наук, доцент"
+ },
+ "Qarşi davlat universiteti ilmiy işlar va innovatsiyalar böyiça prorektori (2023-yildan)": {
+  "en": "Vice-rector for research and innovation at Qarshi State University from 2023",
+  "ru": "Проректор Каршинского государственного университета по научной работе и инновациям с 2023 года"
+ },
+ "Pedagogika fanlari doktori (DSc, 2026), dotsent": {
+  "en": "Doctor of Pedagogical Sciences (DSc, 2026), associate professor",
+  "ru": "Доктор педагогических наук (DSc, 2026), доцент"
+ },
+ "Çirçiq davlat pedagogika universiteti Geografiya kafedrasi mudiri (2023-yildan)": {
+  "en": "Head of geography at Chirchiq State Pedagogical University from 2023",
+  "ru": "Заведующий кафедрой географии Чирчикского государственного педагогического университета с 2023 года"
+ },
+ "100 dan ortiq maqola, monografiya va darsliklar muallifi": {
+  "en": "Over 100 articles, monographs and textbooks",
+  "ru": "Свыше 100 статей, монографий и учебников"
+ },
+ "Iqtisodiyot fanlari doktori, dotsent": {
+  "en": "Doctor of Economic Sciences, associate professor",
+  "ru": "Доктор экономических наук, доцент"
+ },
+ "Termiz iqtisodiyot va servis universiteti rektori (2025-yildan)": {
+  "en": "Rector of Termiz University of Economics and Service from 2025",
+  "ru": "Ректор Термезского университета экономики и сервиса с 2025 года"
+ },
+ "Pedagogika fanlari böyiça falsafa doktori (PhD)": {
+  "en": "PhD in education",
+  "ru": "PhD по педагогическим наукам"
+ },
+ "Termiz davlat pedagogika instituti birinçi prorektori (2024-yildan)": {
+  "en": "First vice-rector of Termiz State Pedagogical Institute from 2024",
+  "ru": "Первый проректор Термезского государственного педагогического института с 2024 года"
+ },
+ "Iqtisodiyot fanlari böyiça falsafa doktori (PhD)": {
+  "en": "PhD in economics",
+  "ru": "PhD по экономическим наукам"
+ },
+ "Termiz davlat universiteti moliya-iqtisod işlari böyiça prorektori": {
+  "en": "Vice-rector for finance and economics at Termiz State University",
+  "ru": "Проректор Термезского государственного университета по финансово-экономическим вопросам"
+ },
+ "Özbekiston Respublikasi Fanlar akademiyasi haqiqiy a'zosi (2017-yilda saylangan)": {
+  "en": "Full member of the Academy of Sciences of Uzbekistan, elected in 2017",
+  "ru": "Действительный член Академии наук Узбекистана с 2017 года"
+ },
+ "Muhandis-texnolog": {
+  "en": "Process engineer",
+  "ru": "Инженер-технолог"
+ },
+ "Falsafa fanlari nomzodi (1983), dotsent": {
+  "en": "Candidate of Philosophical Sciences (1983), associate professor",
+  "ru": "Кандидат философских наук (1983), доцент"
+ },
+ "«Ijodkor öqituvçi» kökrak nişoni (2000)": {
+  "en": "Badge of distinction «Ijodkor öqituvçi» (2000)",
+  "ru": "Нагрудный знак «Ijodkor öqituvçi» (2000)"
+ },
+ "Turon fanlar akademiyasi faxriy akademigi (2023)": {
+  "en": "Honorary member of the Turon Academy of Sciences (2023)",
+  "ru": "Почётный академик Академии наук «Турон» (2023)"
+ },
+ "Pedagogika fanlari böyiça falsafa doktori (PhD), dotsent": {
+  "en": "PhD in education, associate professor",
+  "ru": "PhD по педагогическим наукам, доцент"
+ },
+ "Çirçiq davlat pedagogika universiteti Jismoniy madaniyat nazariyasi kafedrasi dotsenti": {
+  "en": "Associate professor of physical education theory at Chirchiq State Pedagogical University",
+  "ru": "Доцент кафедры теории физической культуры Чирчикского государственного педагогического университета"
+ },
+ "«Közgu» televideniyesi direktori": {
+  "en": "Director of «Közgu» television",
+  "ru": "Директор телеканала «Közgu»"
+ },
+ "«Surxon tongi» gazetasi boş muharriri": {
+  "en": "Editor-in-chief of the newspaper «Surxon tongi»",
+  "ru": "Главный редактор газеты «Surxon tongi»"
+ },
+ "Surxondaryo viloyat hokimligi matbuot kotibi": {
+  "en": "Press secretary of the Surkhandarya regional administration",
+  "ru": "Пресс-секретарь хокимията Сурхандарьинской области"
+ },
+ "«Yuragimda bitiksan, Vatan» şe'riy toplami muallifi": {
+  "en": "Poetry collection «Yuragimda bitiksan, Vatan»",
+  "ru": "Сборник стихов «Yuragimda bitiksan, Vatan»"
+ },
+ "«Yoşlar» teleradiokanali jurnalisti va boşlovçisi (2003–2017)": {
+  "en": "Journalist and presenter at «Yoşlar» TV and radio (2003–2017)",
+  "ru": "Журналист и ведущий телерадиоканала «Yoşlar» (2003–2017)"
+ },
+ "«Poytaxt» va «Zamin FM» radiolari boşlovçisi": {
+  "en": "Radio presenter at «Poytaxt» and «Zamin FM»",
+  "ru": "Ведение передач на радиостанциях «Poytaxt» и «Zamin FM»"
+ },
+ "Hujjatli filmlar rejissyori": {
+  "en": "Documentary film director",
+  "ru": "Режиссёр документальных фильмов"
+ },
+ "«Ovozi Samarqand» gazetasi boş muharriri örinbosari": {
+  "en": "Deputy editor-in-chief of the newspaper «Ovozi Samarqand»",
+  "ru": "Заместитель главного редактора газеты «Ovozi Samarqand»"
+ },
+ "Samarqand radio va televideniyesi tojik bölümü muharriri": {
+  "en": "Editor in the Tajik service of Samarkand radio and television",
+  "ru": "Редактор таджикской редакции Самаркандского радио и телевидения"
+ },
+ "«Namozgohi xurşid» kitobi muallifi (2003)": {
+  "en": "Author of the book «Namozgohi xurşid» (2003)",
+  "ru": "Автор книги «Namozgohi xurşid» (2003)"
+ },
+ "Surxondaryo viloyati teleradiokanali direktori (2026-yildan)": {
+  "en": "Director of Surkhandarya regional TV and radio from 2026",
+  "ru": "Директор Сурхандарьинского областного телерадиоканала с 2026 года"
+ },
+ "«Işonç» jamoatçilik televideniyesi boş muharriri": {
+  "en": "Editor-in-chief of public broadcaster «Işonç»",
+  "ru": "Главный редактор общественного телевидения «Işonç»"
+ },
+ "«Janub vaqti» gazetasi boş muharriri": {
+  "en": "Editor-in-chief of the newspaper «Janub vaqti»",
+  "ru": "Главный редактор газеты «Janub vaqti»"
+ },
+ "«Lenin bayroği» (hozirgi «Surxon tongi») gazetasi va viloyat radioeşittiriş qömitasida işlagan": {
+  "en": "Worked for the newspaper «Lenin bayroği» (now «Surxon tongi») and the regional radio committee",
+  "ru": "Работа в газете «Lenin bayroği» (ныне «Surxon tongi») и областном комитете радиовещания"
+ },
+ "Özbekiston Yozuvçilar uyuşmasi Surxondaryo viloyat bölimini 20 yil boşqargan": {
+  "en": "Led the Surkhandarya branch of the Writers’ Union of Uzbekistan for 20 years",
+  "ru": "20 лет во главе Сурхандарьинского отделения Союза писателей Узбекистана"
+ },
+ "«Oltin qalam» va «Muştum» mukofotlari sovrindori": {
+  "en": "Awards «Oltin qalam» and «Muştum»",
+  "ru": "Премии «Oltin qalam» и «Muştum»"
+ },
+ "«Surxon tabassumi», «Boşsiz odam» kabi kitoblar muallifi": {
+  "en": "Books include «Surxon tabassumi» and «Boşsiz odam»",
+  "ru": "Среди книг — «Surxon tabassumi» и «Boşsiz odam»"
+ },
+ "«Ilğor» (hozirgi «Angor yoğdusi») gazetasi boş muharriri": {
+  "en": "Editor-in-chief of «Ilğor» (now «Angor yoğdusi»)",
+  "ru": "Главный редактор газеты «Ilğor» (ныне «Angor yoğdusi»)"
+ },
+ "«Oynadan öpkalama» (1995), «Çorrahasi köpdir umrning» (1997) kitoblari muallifi": {
+  "en": "Books «Oynadan öpkalama» (1995) and «Çorrahasi köpdir umrning» (1997)",
+  "ru": "Книги «Oynadan öpkalama» (1995) и «Çorrahasi köpdir umrning» (1997)"
+ },
+ "«Bandixon ovozi» gazetasi muharriri (2009–2010)": {
+  "en": "Editor of the newspaper «Bandixon ovozi» (2009–2010)",
+  "ru": "Редактор газеты «Bandixon ovozi» (2009–2010)"
+ },
+ "«Angor yoğdusi» gazetasi muharriri (2012–2020)": {
+  "en": "Editor of the newspaper «Angor yoğdusi» (2012–2020)",
+  "ru": "Редактор газеты «Angor yoğdusi» (2012–2020)"
+ },
+ "Surxondaryo tibbiyoti tarixiga oid kitoblar muallifi": {
+  "en": "Books on the history of medicine in Surkhandarya",
+  "ru": "Книги по истории медицины Сурхандарьи"
+ },
+ "Denov televideniyesi boş muharriri va direktori (1992–1997)": {
+  "en": "Editor-in-chief and director of Denov Television (1992–1997)",
+  "ru": "Главный редактор и директор Денауского телевидения (1992–1997)"
+ },
+ "Özbekiston teleradiokompaniyasi «Axborot» körsatuvida maxsus muxbir (1997–2014)": {
+  "en": "Special correspondent for the programme «Axborot» at Uzbekistan’s national broadcaster (1997–2014)",
+  "ru": "Специальный корреспондент программы «Axborot» телерадиокомпании Узбекистана (1997–2014)"
+ },
+ "Denov tumani «Çağoniyon» gazetasi boş muharriri örinbosari": {
+  "en": "Deputy editor-in-chief of Denov district newspaper «Çağoniyon»",
+  "ru": "Заместитель главного редактора газеты Денауского района «Çağoniyon»"
+ },
+ "«Bir tomçi osmon» şe'riy, «Zoyir akaning gulxanlari» publitsistik toplamlari muallifi": {
+  "en": "Poetry collection «Bir tomçi osmon» and collection of journalism «Zoyir akaning gulxanlari»",
+  "ru": "Сборник стихов «Bir tomçi osmon» и сборник публицистики «Zoyir akaning gulxanlari»"
+ },
+ "«Bobotoğ tongi» gazetasi boş muharriri (2016-yildan)": {
+  "en": "Editor-in-chief of the newspaper «Bobotoğ tongi» from 2016",
+  "ru": "Главный редактор газеты «Bobotoğ tongi» с 2016 года"
+ },
+ "Denov tumani hokimi matbuot kotibi": {
+  "en": "Press secretary to the head of Denov district",
+  "ru": "Пресс-секретарь хокима Денауского района"
+ },
+ "Axborot xizmatlari rahbarlari reytingida 1-örin": {
+  "en": "First place in the ranking of press service heads",
+  "ru": "Первое место в рейтинге руководителей информационных служб"
+ },
+ "Surxondaryo viloyati televideniyesida uzoq yillar işlagan": {
+  "en": "Many years of work at Surkhandarya regional television",
+  "ru": "Многолетняя работа на Сурхандарьинском областном телевидении"
+ },
+ "Angor tumani hokimligi axborot xizmati rahbari": {
+  "en": "Head of the Angor district administration’s press service",
+  "ru": "Руководитель информационной службы хокимията Ангорского района"
+ },
+ "«Könglim közgusi» şe'riy toplami muallifi": {
+  "en": "Poetry collection «Könglim közgusi»",
+  "ru": "Сборник стихов «Könglim közgusi»"
+ },
+ "«Surxon» (Termiz) hujumçisi, 1986–1989: 67 öyin, 20 gol": {
+  "en": "Forward for «Surxon» (Termiz), 67 matches and 20 goals in 1986–1989",
+  "ru": "Нападающий команды «Surxon» (Термез), 67 матчей и 20 голов в 1986–1989 годах"
+ },
+ "Özbekiston terma jamoasi, 1992–1997: 26 öyin, 5 gol": {
+  "en": "26 appearances and 5 goals for Uzbekistan in 1992–1997",
+  "ru": "26 матчей и 5 голов за сборную Узбекистана в 1992–1997 годах"
+ },
+ "«NBU-Osiyo» boş murabbiyi (2014); «Norin» boş murabbiyi": {
+  "en": "Head coach of «NBU-Osiyo» (2014) and «Norin»",
+  "ru": "Главный тренер команд «NBU-Osiyo» (2014) и «Norin»"
+ },
+ "Mannon Uyğur nomidagi san'at institutini tamomlagan (2001)": {
+  "en": "Graduate of the Mannon Uyg‘ur Institute of Arts (2001)",
+  "ru": "Окончание Института искусств имени Маннона Уйгура (2001)"
+ },
+ "Surxondaryo Mannon Uyğur musiqali drama teatrida aktyor (2002–2006)": {
+  "en": "Actor at Surkhandarya’s Mannon Uyg‘ur Musical Drama Theatre (2002–2006)",
+  "ru": "Актёр Сурхандарьинского музыкально-драматического театра имени Маннона Уйгура (2002–2006)"
+ },
+ "«Sardor» serialida katta serjant Eşjonov roli bilan tanilgan": {
+  "en": "Known for playing Senior Sergeant Eshjonov in «Sardor»",
+  "ru": "Известность благодаря роли старшего сержанта Эшжонова в сериале «Sardor»"
+ },
+ "Samarqand Davlat Universiteti bitiruvçisi (1966)": {
+  "en": "Graduate of Samarkand State University (1966)",
+  "ru": "Окончание Самаркандского государственного университета (1966)"
+ },
+ "Jarqörğon tumanidagi 47-maktabda biologiya öqituvçisi (1966-yildan)": {
+  "en": "Biology teacher at School No. 47 in Jarqo‘rg‘on district from 1966",
+  "ru": "Учитель биологии школы № 47 Джаркурганского района с 1966 года"
+ },
+ "Qumqörğon tumanidagi 13-maktabda direktor örinbosari (1967-yildan), 2000-yildan kimyo-biologiya öqituvçisi": {
+  "en": "Deputy principal of School No. 13 in Qumqo‘rg‘on district from 1967, chemistry and biology teacher from 2000",
+  "ru": "Заместитель директора школы № 13 Кумкурганского района с 1967 года, учитель химии и биологии с 2000 года"
+ },
+ "Özbekiston Respublikasi xalq öqituvçisi (1993)": {
+  "en": "People’s Teacher of Uzbekistan (1993)",
+  "ru": "Народный учитель Узбекистана (1993)"
+ },
+ "Qarşi pedagogika instituti bitiruvçisi (1965)": {
+  "en": "Graduate of Qarshi Pedagogical Institute (1965)",
+  "ru": "Окончание Каршинского педагогического института (1965)"
+ },
+ "Şörçi tumanidagi 35-maktabda öqituvçi, direktor örinbosari (1965-yildan)": {
+  "en": "Teacher and deputy principal at School No. 35 in Sho‘rchi district from 1965",
+  "ru": "Учитель и заместитель директора школы № 35 Шурчинского района с 1965 года"
+ },
+ "Oltinsoy tumanidagi 24-maktabda boşlanğiç sinf öqituvçisi, direktor örinbosari (1979–1999)": {
+  "en": "Primary teacher and deputy principal at School No. 24 in Oltinsoy district (1979–1999)",
+  "ru": "Учитель начальных классов и заместитель директора школы № 24 Алтынсайского района (1979–1999)"
+ },
+ "Toşkent pedagogika instituti bitiruvçisi (1960)": {
+  "en": "Graduate of Tashkent Pedagogical Institute (1960)",
+  "ru": "Окончание Ташкентского педагогического института (1960)"
+ },
+ "Şerobod tumanidagi 32-maktabda kimyo-biologiya öqituvçisi (1960–1996)": {
+  "en": "Chemistry and biology teacher at School No. 32 in Sherobod district (1960–1996)",
+  "ru": "Учитель химии и биологии школы № 32 Шерабадского района (1960–1996)"
+ },
+ "Top Dog yarim yengil vazn çempioni (sobiq)": {
+  "en": "Former Top Dog featherweight champion",
+  "ru": "Бывший чемпион Top Dog в полулёгком весе"
+ },
+ "ALF Global 2 ğolibi": {
+  "en": "ALF Global 2 winner",
+  "ru": "Победа на ALF Global 2"
+ },
+ "Boks böyiça sport ustasi; kikboksing (K-1) Yevroosiyo çempioni": {
+  "en": "Master of Sport in boxing and Eurasian kickboxing champion (K-1)",
+  "ru": "Мастер спорта по боксу, чемпион Евразии по кикбоксингу (К-1)"
+ },
+ "IBA Bare Knuckle çempioni (2026-yilgi revanşda Timur Musayevni yenggan)": {
+  "en": "IBA Bare Knuckle champion after defeating Timur Musayev in a 2026 rematch",
+  "ru": "Чемпион IBA Bare Knuckle после победы над Тимуром Мусаевым в реванше 2026 года"
+ },
+ "Biologiya fanlari doktori; gidrobiolog, ixtiolog, ekolog": {
+  "en": "Doctor of Biological Sciences, hydrobiologist, ichthyologist and ecologist",
+  "ru": "Доктор биологических наук, гидробиолог, ихтиолог, эколог"
+ },
+ "Rossiya Fanlar akademiyasi Uzoq Şarq bölimi Tinç okeani geografiya instituti Kamçatka filiali direktori (2007–2021), 2021-yildan boş ilmiy xodim": {
+  "en": "Director of the Kamchatka branch of the Pacific Geographical Institute, Far Eastern Branch of the Russian Academy of Sciences (2007–2021), principal researcher from 2021",
+  "ru": "Директор Камчатского филиала Тихоокеанского института географии ДВО РАН (2007–2021), главный научный сотрудник с 2021 года"
+ },
+ "Kamçatka suvlari tub baliqlari biologiyasi böyiça 300 dan ortiq ilmiy naşr muallifi/hammuallifi": {
+  "en": "Author or co-author of over 300 studies on bottom-dwelling fish in Kamchatka waters",
+  "ru": "Автор и соавтор более 300 научных публикаций по биологии донных рыб вод Камчатки"
+ },
+ "Rossiya geografiya jamiyati Kamçatka bölümü raisi (2016-yildan); Kamçatka ölkasining faxriy ekologi (2024)": {
+  "en": "Chair of the Russian Geographical Society’s Kamchatka branch from 2016, Honoured Ecologist of Kamchatka Krai (2024)",
+  "ru": "Председатель Камчатского отделения Русского географического общества с 2016 года, почётный эколог Камчатского края (2024)"
+ },
+ "Siyosiy fanlar doktori (DSc); DSc dissertatsiyasi mavzusi: Xitoy Xalq Respublikasidagi zamonaviy ijtimoiy-siyosiy islohotlarning konseptual asoslari (2023-yilda Helsinki universiteti taqrizidan ötgan)": {
+  "en": "DSc in political science on the conceptual foundations of modern social and political reforms in China, reviewed at the University of Helsinki in 2023",
+  "ru": "Доктор политических наук (DSc). Диссертация о концептуальных основах современных общественно-политических реформ в КНР прошла рецензирование в Хельсинкском университете в 2023 году"
+ },
+ "Toşkent davlat şarqşunoslik universiteti Xitoy filologiyasi va xalqaro munosabatlar kafedrasida faoliyat (1992–2024)": {
+  "en": "Worked in Chinese philology and international relations at Tashkent State University of Oriental Studies (1992–2024)",
+  "ru": "Работа на кафедре китайской филологии и международных отношений Ташкентского государственного университета востоковедения (1992–2024)"
+ },
+ "Diplomat universiteti Ijtimoiy-siyosiy fanlar kafedrasi professori (2026-yildan)": {
+  "en": "Professor of social and political sciences at Diplomat University from 2026",
+  "ru": "Профессор кафедры общественно-политических наук Университета «Дипломат» с 2026 года"
+ },
+ "Özbekiston Respublikasi Milliy xavfsizlik xizmati raisi (1995-yil 27-iyun – 2018-yil 31-yanvar)": {
+  "en": "Chair of Uzbekistan’s National Security Service from 27 June 1995 to 31 January 2018",
+  "ru": "Председатель Службы национальной безопасности Узбекистана с 27 июня 1995 года по 31 января 2018 года"
+ },
+ "General-polkovnik (1999)": {
+  "en": "Colonel general (1999)",
+  "ru": "Генерал-полковник (1999)"
+ },
+ "Prezidentning siyosiy-huquqiy masalalar böyiça davlat maslahatçisi (2018–2021); Oliy Majlis Senati a'zosi (2018-yildan)": {
+  "en": "Presidential state adviser on political and legal affairs (2018–2021), member of the Oliy Majlis Senate from 2018",
+  "ru": "Государственный советник президента по политико-правовым вопросам (2018–2021), член Сената Олий Мажлиса с 2018 года"
+ },
+ "Özbekiston tennis federatsiyasi prezidenti (1999–2020)": {
+  "en": "President of the Uzbekistan Tennis Federation (1999–2020)",
+  "ru": "Президент Федерации тенниса Узбекистана (1999–2020)"
+ },
+ "«Buyuklar muhabbati» (2004), «Ilohiy muhabbat» (2005), «Dunyo malikalari» (2012), «Harobadan çiqqan maşhurlar» (2014) kabi töplamlar muallifi/tuzuvçisi": {
+  "en": "Author or compiler of collections including «Buyuklar muhabbati» (2004), «Ilohiy muhabbat» (2005), «Dunyo malikalari» (2012) and «Harobadan çiqqan maşhurlar» (2014)",
+  "ru": "Автор и составитель сборников «Buyuklar muhabbati» (2004), «Ilohiy muhabbat» (2005), «Dunyo malikalari» (2012) и «Harobadan çiqqan maşhurlar» (2014)"
+ },
+ "Agata Kristi hikoyalarini özbekçaga tarjima qilgan («Öğirlangan million dollar», 2012; «Izquvar Puaro», 2023)": {
+  "en": "Uzbek translations of Agatha Christie stories in «Öğirlangan million dollar» (2012) and «Izquvar Puaro» (2023)",
+  "ru": "Переводы рассказов Агаты Кристи на узбекский язык в «Öğirlangan million dollar» (2012) и «Izquvar Puaro» (2023)"
+ },
+ "«Muloqot» jurnali, «Xabar» va «Mohiyat» gazetalarida muharrir/boş muharrir örinbosari; Özbekiston Jurnalistlar uyuşmasi a'zosi": {
+  "en": "Editorial and deputy editor-in-chief roles at «Muloqot» magazine and newspapers «Xabar» and «Mohiyat», member of the Journalists’ Union of Uzbekistan",
+  "ru": "Работа редактором и заместителем главного редактора в журнале «Muloqot» и газетах «Xabar» и «Mohiyat», член Союза журналистов Узбекистана"
+ },
+ "Şoir; «Benazir Muhammad» taxallusi bilan özbek, turk va ozarbayjon tillarida ijod qilgan deb xabar qilingan": {
+  "en": "Poet reportedly writing in Uzbek, Turkish and Azerbaijani under the pen name «Benazir Muhammad»",
+  "ru": "По имеющимся сведениям, стихи на узбекском, турецком и азербайджанском языках под псевдонимом «Benazir Muhammad»"
+ },
+ "«Ayriliq visoli» şe'riy kitobi Özbekiston Yozuvçilar uyuşmasi «Tirik satrlar» turkumi doirasida vafotidan keyin naşr etilgan": {
+  "en": "Poetry book «Ayriliq visoli» published posthumously in the «Tirik satrlar» series of the Writers’ Union of Uzbekistan",
+  "ru": "Книга стихов «Ayriliq visoli» вышла посмертно в серии «Tirik satrlar» Союза писателей Узбекистана"
+ },
+ "General-mayor (1942-yil 1-yanvar)": {
+  "en": "Major general (1 January 1942)",
+  "ru": "Генерал-майор (1 января 1942 года)"
+ },
+ "106-strelka diviziyasi va 44-armiya qömondoni; Kerç–Feodosiya desant operatsiyasi": {
+  "en": "Commanded the 106th Rifle Division and 44th Army, participated in the Kerch–Feodosia landing operation",
+  "ru": "Командир 106-й стрелковой дивизии, командующий 44-й армией, участник Керченско-Феодосийской десантной операции"
+ },
+ "Örta Osiyo va Odessa harbiy okruglari qömondoni vazifasini bajargan": {
+  "en": "Acting commander of the Central Asian and Odessa military districts",
+  "ru": "Исполнение обязанностей командующего Среднеазиатским и Одесским военными округами"
+ },
+ "Lenin ordeni, tört marta Qizil Bayroq ordeni, Kutuzov ordeni II daraja": {
+  "en": "Order of Lenin, four Orders of the Red Banner and Order of Kutuzov, second class",
+  "ru": "Орден Ленина, четыре ордена Красного Знамени и орден Кутузова II степени"
+ },
+ "Oliy Majlis Qonunçilik palatasi deputati, III va IV çaqiriq": {
+  "en": "Member of the third and fourth convocations of the Legislative Chamber of the Oliy Majlis",
+  "ru": "Депутат Законодательной палаты Олий Мажлиса III и IV созывов"
+ },
+ "Muhandis-gidrotexnik; Surxondaryoda irrigatsiya va kommunal xöjalik sohasida rahbarlik lavozimlari": {
+  "en": "Hydraulic engineer in senior irrigation and municipal services roles in Surkhandarya",
+  "ru": "Инженер-гидротехник на руководящих должностях в ирригации и коммунальном хозяйстве Сурхандарьи"
+ },
+ "Ekologiya va atrof-muhitni muhofaza qiliş qömitasi a'zosi": {
+  "en": "Member of the Committee on Ecology and Environmental Protection",
+  "ru": "Член Комитета по экологии и охране окружающей среды"
+ },
+ "Himoyaçi; Özbekiston milliy terma jamoasida 6 ta öyin (2020), debyuti Tojikistonga qarşi (2020-yil 3-sentabr)": {
+  "en": "Defender with 6 Uzbekistan appearances in 2020, debut against Tajikistan on 3 September 2020",
+  "ru": "Защитник, 6 матчей за сборную Узбекистана в 2020 году, дебют против Таджикистана 3 сентября 2020 года"
+ },
+ "«Söğdiyona» tarkibida 106 ta liga öyini; «Maşʼal», «Metallurg», «Andijon», «Xorazm», «Şörtan» klublarida öynagan": {
+  "en": "106 league appearances for «Söğdiyona», also played for «Maşʼal», «Metallurg», «Andijon», «Xorazm» and «Şörtan»",
+  "ru": "106 матчей чемпионата за «Söğdiyona», выступления за «Maşʼal», «Metallurg», «Andijon», «Xorazm» и «Şörtan»"
+ },
+ "69 kg vazn toifasida boksçi, xalqaro toifadagi sport ustasi": {
+  "en": "Boxer in the 69 kg class, International Master of Sport",
+  "ru": "Боксёр в категории 69 кг, мастер спорта международного класса"
+ },
+ "Ikki karra Özbekiston çempioni (2014, 2017); milliy çempionat kumuş (2016) va bronza (2015) medallari": {
+  "en": "Uzbekistan champion in 2014 and 2017, national silver in 2016 and bronze in 2015",
+  "ru": "Чемпион Узбекистана 2014 и 2017 годов, серебро национального чемпионата в 2016-м и бронза в 2015-м"
+ },
+ "Osiyo yoşlar çempionati kumuş medali (Bangkok, 2014)": {
+  "en": "Asian Youth Championship silver (Bangkok, 2014)",
+  "ru": "Серебро молодёжного чемпионата Азии (Бангкок, 2014)"
+ },
+ "Yoşlar örtasida jahon çempionati iştirokçisi (Sofiya, 2014)": {
+  "en": "World Youth Championships participant (Sofia, 2014)",
+  "ru": "Участие в молодёжном чемпионате мира (София, 2014)"
+ },
+ "«Uzbek Tigers» jamoasi tarkibida Butunjahon boks seriyasida qatnaşgan (2016–2018)": {
+  "en": "Competed in the World Series of Boxing for «Uzbek Tigers» (2016–2018)",
+  "ru": "Участие во Всемирной серии бокса в составе «Uzbek Tigers» (2016–2018)"
+ },
+ "2018-yilda professional boksda debyut qilgan": {
+  "en": "Professional boxing debut in 2018",
+  "ru": "Дебют в профессиональном боксе в 2018 году"
+ },
+ "Oliy Majlis Qonunçilik palatasi deputati": {
+  "en": "Member of the Legislative Chamber of the Oliy Majlis",
+  "ru": "Депутат Законодательной палаты Олий Мажлиса"
+ },
+ "Pedagog; Şerobod tumanidagi 11-maktab direktori (2006–2011)": {
+  "en": "Educator and principal of School No. 11 in Sherobod district (2006–2011)",
+  "ru": "Педагог, директор школы № 11 Шерабадского района (2006–2011)"
+ },
+ "Şerobod tumani hokimi örinbosari va Xotin-qizlar qömitasi raisi (2011–2015)": {
+  "en": "Deputy head of Sherobod district and chair of its Women’s Committee (2011–2015)",
+  "ru": "Заместитель хокима Шерабадского района и председатель Комитета женщин (2011–2015)"
+ },
+ "Adabiyotşunos olim; 1964-yilda «Yigirmançi yillar sovet poeziyasida zamonaviylik uçun kuraş» mavzusida dissertatsiya himoya qilgan": {
+  "en": "Literary scholar who defended a thesis on «Yigirmançi yillar sovet poeziyasida zamonaviylik uçun kuraş» in 1964",
+  "ru": "Литературовед, защита диссертации на тему «Yigirmançi yillar sovet poeziyasida zamonaviylik uçun kuraş» в 1964 году"
+ },
+ "«Xalq maorifi aʼloçisi» (1957)": {
+  "en": "«Xalq maorifi aʼloçisi» (1957)",
+  "ru": "«Xalq maorifi aʼloçisi» (1957)"
+ },
+ "«Orfografik maşğulotlar» (1957) va «Özbek tili grammatikasiga doir» (1958) kitoblari muallifi": {
+  "en": "Books «Orfografik maşğulotlar» (1957) and «Özbek tili grammatikasiga doir» (1958)",
+  "ru": "Книги «Orfografik maşğulotlar» (1957) и «Özbek tili grammatikasiga doir» (1958)"
+ },
+ "Söfizoda, Şokir Sulaymon, Botu, Elbek ijodini örgangan": {
+  "en": "Research on the works of So‘fizoda, Shokir Sulaymon, Botu and Elbek",
+  "ru": "Исследования творчества Суфизаде, Шакира Сулеймана, Боту и Эльбека"
+ },
+ "Termiz davlat universitetida dekan va prorektor (1965–1971), dotsent (1972-yildan)": {
+  "en": "Dean and vice-rector at Termiz State University (1965–1971), associate professor from 1972",
+  "ru": "Декан и проректор Термезского государственного университета (1965–1971), доцент с 1972 года"
+ },
+ "Surxondaryo viloyati hokimi (2012–2013)": {
+  "en": "Governor of Surkhandarya (2012–2013)",
+  "ru": "Хоким Сурхандарьинской области (2012–2013)"
+ },
+ "Oliy Majlis deputati, II çaqiriq (1999, Qumqörğon okrugidan)": {
+  "en": "Member of the second Oliy Majlis, elected in Qumqo‘rg‘on in 1999",
+  "ru": "Депутат Олий Мажлиса II созыва от Кумкурганского округа (1999)"
+ },
+ "100 kg vazn toifasida dzyudo böyiça xalqaro toifadagi sport ustasi": {
+  "en": "International Master of Sport in judo, 100 kg class",
+  "ru": "Мастер спорта международного класса по дзюдо в категории 100 кг"
+ },
+ "Pekin 2008 Olimpiadasi iştirokçisi": {
+  "en": "Competed at the Beijing Olympics in 2008",
+  "ru": "Участие в Олимпиаде в Пекине в 2008 году"
+ },
+ "Osiyo öyinlari bronza medali: Doha 2006 va Guançjou 2010 (mutlaq vazn)": {
+  "en": "Open-category Asian Games bronze in Doha (2006) and Guangzhou (2010)",
+  "ru": "Бронза Азиатских игр в абсолютной категории в Дохе (2006) и Гуанчжоу (2010)"
+ },
+ "Osiyo çempionati bronza medali: Quvayt 2007 va Jeju 2008": {
+  "en": "Asian Championship bronze in Kuwait (2007) and Jeju (2008)",
+  "ru": "Бронза чемпионатов Азии в Кувейте (2007) и на Чеджу (2008)"
+ },
+ "Harbiylar örtasida jahon öyinlari oltin medali (Haydarobod, 2007)": {
+  "en": "Military World Games gold (Hyderabad, 2007)",
+  "ru": "Золото Всемирных военных игр (Хайдарабад, 2007)"
+ },
+ "Gran-pri va Jahon kubogi medallari: Abu-Dabi kumuş, Olmaota kumuş (2010) va oltin (2011), Toşkent kumuş (2012)": {
+  "en": "Grand Prix and World Cup medals including silver in Abu Dhabi, silver (2010) and gold (2011) in Almaty and silver in Tashkent (2012)",
+  "ru": "Медали Гран-при и Кубка мира — серебро в Абу-Даби, серебро (2010) и золото (2011) в Алматы, серебро в Ташкенте (2012)"
+ },
+ "Sambo böyiça SSSR xalqaro toifadagi sport ustasi": {
+  "en": "USSR International Master of Sport in sambo",
+  "ru": "Мастер спорта СССР международного класса по самбо"
+ },
+ "SSSR çempionati kumuş (1985, 1988) va bronza (1985) medallari, SSSR kubogi sovrindori (jamoaviy kubok oltin, 1983)": {
+  "en": "USSR Championship silver (1985, 1988) and bronze (1985), USSR Cup medallist with team gold in 1983",
+  "ru": "Серебро (1985, 1988) и бронза (1985) чемпионата СССР, призёр Кубка СССР с командным золотом в 1983 году"
+ },
+ "Yevropa çempionatlari sovrindori": {
+  "en": "European Championship medallist",
+  "ru": "Призёр чемпионатов Европы"
+ },
+ "RSFSR Spartakiadasi çempioni": {
+  "en": "RSFSR Spartakiad champion",
+  "ru": "Победа на Спартакиаде РСФСР"
+ },
+ "Hozirda Tver şahridagi «Olimp» sport maktabi direktori": {
+  "en": "Director of the «Olimp» sports school in Tver",
+  "ru": "Директор спортивной школы «Olimp» в Твери"
+ },
+ "Özbekiston Fanlar akademiyasi Tarix instituti direktori (1986–1991)": {
+  "en": "Director of the Institute of History, Academy of Sciences of Uzbekistan (1986–1991)",
+  "ru": "Директор Института истории Академии наук Узбекистана (1986–1991)"
+ },
+ "«Turkestan v naçale XX veka» monografiyasi ilmiy muharriri (2000); YUNESKO «Markaziy Osiyo sivilizatsiyalari tarixi» VI jildi mualliflaridan": {
+  "en": "Academic editor of «Turkestan v naçale XX veka» (2000) and co-author of volume VI of UNESCO’s «Markaziy Osiyo sivilizatsiyalari tarixi»",
+  "ru": "Научный редактор монографии «Turkestan v naçale XX veka» (2000), соавтор тома VI издания ЮНЕСКО «Markaziy Osiyo sivilizatsiyalari tarixi»"
+ },
+ "15 ga yaqin kitob va darslik, 100 dan ortiq ilmiy maqola; «Şuhrat» medali (2003)": {
+  "en": "Around 15 books and textbooks, over 100 research articles and the «Şuhrat» medal (2003)",
+  "ru": "Около 15 книг и учебников, свыше 100 научных статей и медаль «Şuhrat» (2003)"
+ },
+ "Özbekiston Respublikasi xalq öqituvçisi (2004)": {
+  "en": "People’s Teacher of Uzbekistan (2004)",
+  "ru": "Народный учитель Узбекистана (2004)"
+ },
+ "1967-yildan Boysun tumani maktablarida boşlanğiç sinf öqituvçisi va maktab direktori": {
+  "en": "Primary teacher and school principal in Boysun district from 1967",
+  "ru": "Учитель начальных классов и директор школы в Байсунском районе с 1967 года"
+ },
+ "Öz mablaği hisobidan 180 örinli maktab binosi qurdirgan": {
+  "en": "Personally financed a school building for 180 pupils",
+  "ru": "Строительство школы на 180 мест за собственные средства"
+ },
+ "AQŞda faoliyat yurituvçi klarnet ijroçisi va musiqa pedagogi": {
+  "en": "US-based clarinettist and music educator",
+  "ru": "Исполнитель на кларнете и музыкальный педагог в США"
+ },
+ "Golden Classical Music Awards 2025 birinçi örin; ğoliblar konsertida Carnegie Hallda ijro etgan": {
+  "en": "First place at the 2025 Golden Classical Music Awards and a performance at the winners’ concert at Carnegie Hall",
+  "ru": "Первое место на Golden Classical Music Awards 2025 и выступление в Карнеги-холле на концерте победителей"
+ },
+ "The American Prize 2026 tanlovida uçinçi örin (bölişilgan)": {
+  "en": "Shared third place in The American Prize 2026",
+  "ru": "Разделённое третье место на конкурсе The American Prize 2026"
+ },
+ "«Contemporary Uzbek Music for Clarinet and Piano» albomi (Clarinet & Saxophone Classics, Buyuk Britaniya, 2026) — zamonaviy özbek klarnet repertuariga töliq bağişlangan ilk tijoriy yozuv": {
+  "en": "«Contemporary Uzbek Music for Clarinet and Piano» (Clarinet & Saxophone Classics, UK, 2026), the first commercial recording devoted entirely to contemporary Uzbek clarinet music",
+  "ru": "Альбом «Contemporary Uzbek Music for Clarinet and Piano» (Clarinet & Saxophone Classics, Великобритания, 2026) — первая коммерческая запись, полностью посвящённая современной узбекской музыке для кларнета"
+ },
+ "Xalqaro klarnet assotsiatsiyasining (ICA) Özbekiston böyiça vakili (International Country Çair)": {
+  "en": "Uzbekistan representative of the International Clarinet Association (ICA International Country Chair)",
+  "ru": "Представитель Международной ассоциации кларнетистов (ICA) в Узбекистане"
+ },
+ "Sovet va Rossiya harbiy arbobi, general-polkovnik": {
+  "en": "Soviet and Russian military officer, colonel general",
+  "ru": "Советский и российский военачальник, генерал-полковник"
+ },
+ "Rossiya Mudofaa vazirligi 12-Boş boşqarmasi boşliği (2005–2010)": {
+  "en": "Head of the 12th Main Directorate of the Russian Ministry of Defence (2005–2010)",
+  "ru": "Начальник 12-го Главного управления Министерства обороны России (2005–2010)"
+ },
+ "Texnika fanlari nomzodi": {
+  "en": "Candidate of Technical Sciences",
+  "ru": "Кандидат технических наук"
+ },
+ "«Vatanga xizmatlari uçun» III va IV darajali, Aleksandr Nevskiy va «Harbiy xizmatlari uçun» ordenlari sohibi": {
+  "en": "Order of «Vatanga xizmatlari uçun», third and fourth classes, and Orders of Alexander Nevsky and «Harbiy xizmatlari uçun»",
+  "ru": "Ордена «Vatanga xizmatlari uçun» III и IV степеней, Александра Невского и «Harbiy xizmatlari uçun»"
+ },
+ "Fizika va termodinamika böyiça olim; Moskva davlat universiteti fizika fakulteti bitiruvçisi (1969), fan doktori (1988)": {
+  "en": "Physicist and thermodynamics researcher, Moscow State University physics graduate (1969), Doctor of Sciences (1988)",
+  "ru": "Специалист по физике и термодинамике, выпускник физического факультета МГУ (1969), доктор наук (1988)"
+ },
+ "IZMIRANda 1971–2020-yillarda kiçik ilmiy xodimdan baş ilmiy xodimgaça": {
+  "en": "From junior to principal researcher at IZMIRAN (1971–2020)",
+  "ru": "От младшего до главного научного сотрудника ИЗМИРАН (1971–2020)"
+ },
+ "Rossiya Federatsiyasi ilmiy mukofoti laureati (1991, Irina Veretennikoff va Yuriy Klimontoviç bilan)": {
+  "en": "Russian Federation science prize with Irina Veretennikoff and Yuri Klimontovich (1991)",
+  "ru": "Научная премия Российской Федерации совместно с Ириной Веретенниковой и Юрием Климонтовичем (1991)"
+ },
+ "Nobel mukofoti laureati Ilya Prigogine bilan hamkorlik; Brüssel Erkin universiteti huzuridagi Solvay instituti / statistik fizika markazi taklif etilgan tadqiqotçisi": {
+  "en": "Collaboration with Nobel laureate Ilya Prigogine, visiting researcher at the Solvay Institute and statistical physics centre at the Free University of Brussels",
+  "ru": "Сотрудничество с нобелевским лауреатом Ильёй Пригожиным, приглашённый исследователь Института Сольвея и центра статистической физики Свободного университета Брюсселя"
+ },
+ "Plazmadagi kinetik nazariya va fluktuatsiya-dissipatsiya teoremasi böyiça Physical Review Letters, Physical Review E va başqa jurnallarda maqolalar": {
+  "en": "Articles on plasma kinetic theory and the fluctuation-dissipation theorem in Physical Review Letters, Physical Review E and other journals",
+  "ru": "Статьи по кинетической теории плазмы и флуктуационно-диссипационной теореме в Physical Review Letters, Physical Review E и других журналах"
+ },
+ "Falsafa fanlari nomzodi; Özbekiston Milliy Universiteti falsafa fakultetida işlagan": {
+  "en": "Candidate of Philosophical Sciences, worked at the Faculty of Philosophy of the National University of Uzbekistan",
+  "ru": "Кандидат философских наук, работа на философском факультете Национального университета Узбекистана"
+ },
+ "50 dan ortiq ilmiy maqola, hikoya va hajviyalari matbuotda elon qilingan": {
+  "en": "Over 50 research articles, stories and satirical pieces published in the press",
+  "ru": "Более 50 научных статей, рассказов и сатирических произведений в печати"
+ },
+ "«Tavallo» (2003), «Bugun» (2008), «Yur, qoçib ketamiz» (2011) şe'riy töplamlari naşr etilgan": {
+  "en": "Poetry collections «Tavallo» (2003), «Bugun» (2008) and «Yur, qoçib ketamiz» (2011)",
+  "ru": "Сборники стихов «Tavallo» (2003), «Bugun» (2008) и «Yur, qoçib ketamiz» (2011)"
+ },
+ "Özbekiston yoş ijodkorlarining an'anaviy «Zomin» seminari iştirokçisi": {
+  "en": "Participant in Uzbekistan’s traditional «Zomin» seminar for young writers",
+  "ru": "Участие в традиционном семинаре молодых литераторов Узбекистана «Zomin»"
+ },
+ "«Boysun» gazetasi adabiy bölim muharriri bölib işlagan": {
+  "en": "Literary editor of the newspaper «Boysun»",
+  "ru": "Редактор литературного отдела газеты «Boysun»"
+ },
+ "«Tuyğular şaharçasi» şe'riy töplami (Toşkent, «ADIB», 2014) — Özbekiston Yozuvçilar uyuşmasi tavsiyasi bilan, «Ijod» fondi homiyligida naşr etilgan; mas'ul muharrir Sirojiddin Sayyid": {
+  "en": "Poetry collection «Tuyğular şaharçasi» (Tashkent, «ADIB», 2014), recommended by the Writers’ Union of Uzbekistan, sponsored by the «Ijod» foundation and edited by Sirojiddin Sayyid",
+  "ru": "Сборник стихов «Tuyğular şaharçasi» (Ташкент, «ADIB», 2014) издан по рекомендации Союза писателей Узбекистана при поддержке фонда «Ijod». Ответственный редактор — Сирожиддин Саййид"
+ },
+ "Özbekiston Milliy Universiteti jurnalistika fakulteti bitiruvçisi": {
+  "en": "Journalism graduate of the National University of Uzbekistan",
+  "ru": "Окончание факультета журналистики Национального университета Узбекистана"
+ },
+ "Beşta nazmiy va nasriy töplam muallifi: «Dil asrori» (1997), «Suyukli ma'vo» (2002), «Vafodor» (2005), «Sönggi ov» (2011), «Tuzoq» (2019)": {
+  "en": "Five poetry and prose collections — «Dil asrori» (1997), «Suyukli ma'vo» (2002), «Vafodor» (2005), «Sönggi ov» (2011) and «Tuzoq» (2019)",
+  "ru": "Пять сборников стихов и прозы — «Dil asrori» (1997), «Suyukli ma'vo» (2002), «Vafodor» (2005), «Sönggi ov» (2011) и «Tuzoq» (2019)"
+ },
+ "«Yoşlar» radiokanalida boş muharrir, Özbekiston radiosi «Maş'al» va «Yoşlik» muharririyatlarida muharrir/şarhlovçi bölib işlagan; «Xalq sözi» gazetasida işlaydi": {
+  "en": "Editor-in-chief at «Yoşlar» radio, editor and commentator for Uzbekistan Radio’s «Maş'al» and «Yoşlik» services, and work at the newspaper «Xalq sözi»",
+  "ru": "Главный редактор радиоканала «Yoşlar», редактор и обозреватель в редакциях «Maş'al» и «Yoşlik» Радио Узбекистана, работа в газете «Xalq sözi»"
+ },
+ "«Baxtimizning zar tumorlari» şe'riy kitobi naşr etilgan": {
+  "en": "Published poetry book «Baxtimizning zar tumorlari»",
+  "ru": "Издание книги стихов «Baxtimizning zar tumorlari»"
+ },
+ "Özbekiston davlat san'at va madaniyat instituti bitiruvçisi": {
+  "en": "Graduate of the Uzbekistan State Institute of Arts and Culture",
+  "ru": "Окончание Государственного института искусств и культуры Узбекистана"
+ },
+ "Oliy toifali bolalar şifokori; Uzun tumani tibbiyot birlaşmasi şoşilinç tibbiy yordam markazida işlagan": {
+  "en": "Highest-category paediatrician at the emergency care centre of the Uzun district medical association",
+  "ru": "Врач-педиатр высшей категории в центре экстренной помощи медицинского объединения Узунского района"
+ },
+ "Tibbiy qöllanmalar («Yoş bolalarga tibbiy yordam körsatiş», 1997; «Soğlom tuğilgan çaqaloq çilla davri», 2000) hamda hajviy hikoya va qissalar töplamlari, ikki jildlik «Saylanma» (2008, 2010) muallifi": {
+  "en": "Medical manuals «Yoş bolalarga tibbiy yordam körsatiş» (1997) and «Soğlom tuğilgan çaqaloq çilla davri» (2000), collections of satirical stories and novellas, and the two-volume «Saylanma» (2008, 2010)",
+  "ru": "Медицинские пособия «Yoş bolalarga tibbiy yordam körsatiş» (1997) и «Soğlom tuğilgan çaqaloq çilla davri» (2000), сборники сатирических рассказов и повестей, двухтомник «Saylanma» (2008, 2010)"
+ },
+ "Tatariston ASSRda xizmat körsatgan san'at arbobi (1977)": {
+  "en": "Honoured Art Worker of the Tatar ASSR (1977)",
+  "ru": "Заслуженный деятель искусств Татарской АССР (1977)"
+ },
+ "G. Tuqay nomidagi Tatariston Davlat mukofoti laureati": {
+  "en": "Tatarstan’s Gabdulla Tukay State Prize",
+  "ru": "Государственная премия Татарстана имени Г. Тукая"
+ },
+ "Hayoti va ijodiga alohida kitob bağişlangan (2013)": {
+  "en": "Subject of a book on the artist’s life and work (2013)",
+  "ru": "Жизни и творчеству посвящена отдельная книга (2013)"
+ },
+ "Tojikiston xalq yozuvçisi (1998)": {
+  "en": "People’s Writer of Tajikistan (1998)",
+  "ru": "Народный писатель Таджикистана (1998)"
+ },
+ "Rudakiy nomidagi Tojikiston Davlat mukofoti laureati": {
+  "en": "Tajikistan’s Rudaki State Prize",
+  "ru": "Государственная премия Таджикистана имени Рудаки"
+ },
+ "Tojikiston Yozuvçilar uyuşmasi a'zosi (1972)": {
+  "en": "Member of the Writers’ Union of Tajikistan (1972)",
+  "ru": "Член Союза писателей Таджикистана (1972)"
+ },
+ "GITIS bitiruvçisi (1981)": {
+  "en": "GITIS graduate (1981)",
+  "ru": "Окончание ГИТИСа (1981)"
+ },
+ "Fontanka yoşlar teatrida 30 yildan ortiq xizmat": {
+  "en": "Over 30 years at the Youth Theatre on the Fontanka",
+  "ru": "Более 30 лет в Молодёжном театре на Фонтанке"
+ },
+ "45 ga yaqin kino va serial rollari": {
+  "en": "About 45 film and television roles",
+  "ru": "Около 45 ролей в фильмах и сериалах"
+ },
+ "Özbekiston Superligasida muntazam öyinlar («Surxon», «Lokomotiv»)": {
+  "en": "Regular Uzbekistan Super League appearances for «Surxon» and «Lokomotiv»",
+  "ru": "Регулярные выступления в Суперлиге Узбекистана за «Surxon» и «Lokomotiv»"
+ },
+ "Özbekiston U20 terma jamoasida öynagan": {
+  "en": "Played for Uzbekistan’s U20 team",
+  "ru": "Выступления за сборную Узбекистана до 20 лет"
+ },
+ "Özbekiston Birinçi ligasi ğolibi (2017)": {
+  "en": "Uzbekistan First League winner (2017)",
+  "ru": "Победа в Первой лиге Узбекистана (2017)"
+ },
+ "Kareliya Qonunçilik majlisi deputati (1998–2006, 2011–2021), vitse-spiker": {
+  "en": "Member of the Legislative Assembly of Karelia (1998–2006, 2011–2021) and deputy speaker",
+  "ru": "Депутат Законодательного собрания Карелии (1998–2006, 2011–2021), вице-спикер"
+ },
+ "Rossiya Davlat dumasi deputati (2016)": {
+  "en": "Member of Russia’s State Duma (2016)",
+  "ru": "Депутат Государственной думы России (2016)"
+ },
+ "Kareliya rahbarligi saylovida 18,05% ovoz olgan (2017)": {
+  "en": "Received 18.05% of the vote in the election for head of Karelia (2017)",
+  "ru": "18,05% голосов на выборах главы Карелии (2017)"
+ },
+ "Özbekça Vikipediya administratori (2023)": {
+  "en": "Uzbek Wikipedia administrator (2023)",
+  "ru": "Администратор узбекской Википедии (2023)"
+ },
+ "WikiStipendiya marafoni birinçi mavsumida kuçli önlik": {
+  "en": "Top ten in the first WikiStipendiya marathon",
+  "ru": "Место в первой десятке первого сезона марафона WikiStipendiya"
+ },
+ "Vikimedia loyihalarida 25 000 dan ortiq hissa": {
+  "en": "Over 25,000 contributions to Wikimedia projects",
+  "ru": "Более 25 000 правок в проектах Викимедиа"
+ },
+ "Özbekiston ayollar milliy terma jamoasi a'zosi (2018, 2 gol)": {
+  "en": "Uzbekistan women’s national team member (2018, 2 goals)",
+  "ru": "Игрок женской сборной Узбекистана (2018, 2 гола)"
+ },
+ "AFC U19 saralaşida 10 gol bilan töpurarlar qatorida (2019)": {
+  "en": "Among the leading scorers in AFC U19 qualifying with 10 goals (2019)",
+  "ru": "В числе лучших бомбардиров отбора АФК до 19 лет с 10 голами (2019)"
+ },
+ "«Söğdiyona» bilan AFC ayollar klublari çempionati (2022, Ğarb)": {
+  "en": "AFC Women’s Club Championship with «Söğdiyona» (West, 2022)",
+  "ru": "Женский клубный чемпионат АФК в составе «Söğdiyona» (Запад, 2022)"
+ },
+ "Sotsiologiya fanlari doktori (1992)": {
+  "en": "Doctor of Sociological Sciences (1992)",
+  "ru": "Доктор социологических наук (1992)"
+ },
+ "NOVAK sotsiologik laboratoriyasi asosçisi va rahbari": {
+  "en": "Founder and director of the NOVAK sociological laboratory",
+  "ru": "Основатель и руководитель социологической лаборатории НОВАК"
+ },
+ "«Belarus madaniyati» ensiklopediyasiga kiritilgan": {
+  "en": "Included in the encyclopedia «Belarus madaniyati»",
+  "ru": "Статья в энциклопедии «Belarus madaniyati»"
+ },
+ "Özbekiston Respublikasi san'at arbobi, «Döstlik» ordeni sohibi": {
+  "en": "Honoured Art Worker of Uzbekistan, Order of «Döstlik»",
+  "ru": "Деятель искусств Узбекистана, кавалер ордена «Döstlik»"
+ },
+ "Özbekiston Badiiy akademiyasi raisi (1997–2012)": {
+  "en": "Chair of the Academy of Arts of Uzbekistan (1997–2012)",
+  "ru": "Председатель Академии художеств Узбекистана (1997–2012)"
+ },
+ "Madaniyat va sport işlari vaziri (2011–2013)": {
+  "en": "Minister of Culture and Sports (2011–2013)",
+  "ru": "Министр по делам культуры и спорта (2011–2013)"
+ },
+ "«Özbek fotografiyasi. 125 yil» antologiyasi muallifi": {
+  "en": "Author of the anthology «Özbek fotografiyasi. 125 yil»",
+  "ru": "Автор антологии «Özbek fotografiyasi. 125 yil»"
+ },
+ "Biologiya fanlari doktori (1998), professor (2001)": {
+  "en": "Doctor of Biological Sciences (1998), professor (2001)",
+  "ru": "Доктор биологических наук (1998), профессор (2001)"
+ },
+ "Tojikiston Fanlar akademiyasi muxbir a'zosi": {
+  "en": "Corresponding member of the Academy of Sciences of Tajikistan",
+  "ru": "Член-корреспондент Академии наук Таджикистана"
+ },
+ "Tojikistonda xizmat körsatgan xodim (2011), Prezident mukofoti (2014)": {
+  "en": "Honoured Worker of Tajikistan (2011), Presidential Prize (2014)",
+  "ru": "Заслуженный работник Таджикистана (2011), президентская премия (2014)"
+ },
+ "Pedagogika fanlari doktori (2009), professor (2010)": {
+  "en": "Doctor of Pedagogical Sciences (2009), professor (2010)",
+  "ru": "Доктор педагогических наук (2009), профессор (2010)"
+ },
+ "Psixologiya fanlari nomzodi (1974)": {
+  "en": "Candidate of Psychological Sciences (1974)",
+  "ru": "Кандидат психологических наук (1974)"
+ },
+ "Dissertatsiyalarga ilmiy rahbarlik qilgan": {
+  "en": "Supervised dissertations",
+  "ru": "Научное руководство диссертациями"
+ },
+ "«LXR» birinçi boş vaziri (2014-yil may–iyul)": {
+  "en": "First prime minister of «LXR» (May–July 2014)",
+  "ru": "Первый премьер-министр «LXR» (май–июль 2014 года)"
+ },
+ "Yevropa Ittifoqi, AQŞ va Şveysariya sanksiyalari röyxatida": {
+  "en": "Listed under EU, US and Swiss sanctions",
+  "ru": "Включение в санкционные списки ЕС, США и Швейцарии"
+ },
+ "Tatariston ASSR xalq artisti (1964)": {
+  "en": "People’s Artist of the Tatar ASSR (1964)",
+  "ru": "Народный артист Татарской АССР (1964)"
+ },
+ "RSFSR xalq artisti (1970)": {
+  "en": "People’s Artist of the RSFSR (1970)",
+  "ru": "Народный артист РСФСР (1970)"
+ },
+ "M. Jalil nomidagi Tatar opera va balet teatri solisti (1950–1972)": {
+  "en": "Soloist at the Musa Jalil Tatar Opera and Ballet Theatre (1950–1972)",
+  "ru": "Солист Татарского театра оперы и балета имени Мусы Джалиля (1950–1972)"
+ },
+ "Tarix fanlari doktori (1994), professor (1999)": {
+  "en": "Doctor of Historical Sciences (1994), professor (1999)",
+  "ru": "Доктор исторических наук (1994), профессор (1999)"
+ },
+ "Tojikiston xizmat körsatgan sanʼat arbobi (1991)": {
+  "en": "Honoured Art Worker of Tajikistan (1991)",
+  "ru": "Заслуженный деятель искусств Таджикистана (1991)"
+ },
+ "Tojikiston Bastakorlar uyuşmasining Borbad nomidagi mukofoti (1992)": {
+  "en": "Borbad Prize of the Composers’ Union of Tajikistan (1992)",
+  "ru": "Премия имени Борбада Союза композиторов Таджикистана (1992)"
+ },
+ "«Şaşmaqom donişnomasi» (2009) mualliflaridan biri": {
+  "en": "Co-author of «Şaşmaqom donişnomasi» (2009)",
+  "ru": "Соавтор «Şaşmaqom donişnomasi» (2009)"
+ },
+ "Belarus politexnika instituti 11-öquv-laboratoriya korpusi (1970–1980, jamoa tarkibida)": {
+  "en": "Part of the team responsible for teaching and laboratory building No. 11 at Belarusian Polytechnic Institute (1970–1980)",
+  "ru": "Учебно-лабораторный корпус № 11 Белорусского политехнического института (1970–1980, в составе коллектива)"
+ },
+ "Baykal–Amur magistralidagi Taksimo stansiyasi temiryölçilar posyolkasi (1985–1987, jamoa tarkibida)": {
+  "en": "Part of the team responsible for the railway settlement at Taksimo station on the Baikal–Amur Mainline (1985–1987)",
+  "ru": "Посёлок железнодорожников станции Таксимо на БАМе (1985–1987, в составе коллектива)"
+ },
+ "SSSR Meʼmorlar uyuşmasi aʼzosi (1972-yildan)": {
+  "en": "Member of the USSR Union of Architects from 1972",
+  "ru": "Член Союза архитекторов СССР с 1972 года"
+ },
+ "«Sovet Belarusiyasi meʼmorlari» biografik maʼlumotnomasiga kiritilgan (1991)": {
+  "en": "Included in the biographical directory «Sovet Belarusiyasi meʼmorlari» (1991)",
+  "ru": "Статья в биографическом справочнике «Sovet Belarusiyasi meʼmorlari» (1991)"
+ },
+ "Ukraina Prezidenti farmoni bilan vafotidan keyin «Jasorat uçun» ordeni III darajasi (2016)": {
+  "en": "Posthumous Order of «Jasorat uçun», third class, by decree of the President of Ukraine (2016)",
+  "ru": "Орден «Jasorat uçun» III степени посмертно по указу президента Украины (2016)"
+ },
+ "Çernivtsidagi köça akasi bilan birga «Mamçiylar» nomi bilan atalgan": {
+  "en": "A street in Chernivtsi named «Mamçiylar» in tribute to both brothers",
+  "ru": "В честь обоих братьев улица в Черновцах получила название «Mamçiylar»"
+ },
+ "1994-yilgi Osiyo öyinlari oltin medali (finalda Xitoyga qarşi töliq öyin)": {
+  "en": "Asian Games gold in 1994, played the entire final against China",
+  "ru": "Золото Азиатских игр 1994 года, полный матч против Китая в финале"
+ },
+ "«Neftçi» bilan beş karra Özbekiston çempioni (1992, 1993, 1994, 1995, 2001)": {
+  "en": "Five Uzbek league titles with «Neftçi» (1992, 1993, 1994, 1995, 2001)",
+  "ru": "Пять побед в чемпионате Узбекистана в составе «Neftçi» (1992, 1993, 1994, 1995, 2001)"
+ },
+ "Özbekiston terma jamoasida 7 öyin (1992–1994)": {
+  "en": "Seven appearances for Uzbekistan (1992–1994)",
+  "ru": "7 матчей за сборную Узбекистана (1992–1994)"
+ },
+ "Özbekiston xizmat körsatgan sportçi va murabbiy": {
+  "en": "Honoured Athlete and Coach of Uzbekistan",
+  "ru": "Заслуженный спортсмен и тренер Узбекистана"
+ },
+ "«Surxon» safida 13, «Qöqon-1912» safida 51 liga öyini (2026-yil iyul holatiga)": {
+  "en": "13 league appearances for «Surxon» and 51 for «Qöqon-1912» as of July 2026",
+  "ru": "К июлю 2026 года 13 матчей чемпионата за «Surxon» и 51 за «Qöqon-1912»"
+ },
+ "Özbekiston olimpiya terma jamoasi tarkibida xalqaro turnirga çaqirilgan (2019)": {
+  "en": "Called up to Uzbekistan’s Olympic team for an international tournament (2019)",
+  "ru": "Вызов в олимпийскую сборную Узбекистана на международный турнир (2019)"
+ },
+ "1993-yilda «Navröz» (Andijon) safida Özbekiston oliy ligasida 26 öyin": {
+  "en": "26 Uzbekistan top-flight appearances for «Navröz» (Andijan) in 1993",
+  "ru": "26 матчей высшей лиги Узбекистана за «Navröz» (Андижан) в 1993 году"
+ },
+ "«Torpedo» (Vladimir) safida 131 öyin (1994–1999)": {
+  "en": "131 appearances for «Torpedo» (Vladimir) (1994–1999)",
+  "ru": "131 матч за «Torpedo» (Владимир) (1994–1999)"
+ },
+ "Futbolçilikdan keyin hakam bölgan": {
+  "en": "Became a referee after retiring as a player",
+  "ru": "Судейская карьера после завершения выступлений в футболе"
+ },
+ "1976-yilgi UEFA ösmirlar turniri ğolibi (SSSR ösmirlar terma jamoasi)": {
+  "en": "UEFA Youth Tournament winner with the USSR youth team in 1976",
+  "ru": "Победа на юношеском турнире УЕФА 1976 года в составе сборной СССР"
+ },
+ "«Paxtakor» safida 4 öyin (1976), «Surxon» safida köp yillik faoliyat": {
+  "en": "Four matches for «Paxtakor» (1976), followed by many years with «Surxon»",
+  "ru": "4 матча за «Paxtakor» (1976), многолетние выступления за «Surxon»"
+ },
+ "1974-yilda V. I. Minkin va Yu. A. Jdanov bilan asilotropiya hodisasini kaşf etgan (kaşfiyot diplomi № 146)": {
+  "en": "Co-discovered acylotropy in 1974 with V. I. Minkin and Yu. A. Zhdanov (discovery diploma No. 146)",
+  "ru": "Открытие явления ацилотропии в 1974 году совместно с В. И. Минкиным и Ю. А. Ждановым (диплом № 146)"
+ },
+ "Kimyo fanlari doktori, tautomeriya va stereodinamika tadqiqotlarining peşqadamlaridan": {
+  "en": "Doctor of Chemical Sciences, pioneer in tautomerism and stereodynamics research",
+  "ru": "Доктор химических наук, один из пионеров исследований таутомерии и стереодинамики"
+ },
+ "«Molekulyar dizayn» monografiyasi hammuallifi (1977; inglizça naşri 1988)": {
+  "en": "Co-author of the monograph «Molekulyar dizayn» (1977, English edition 1988)",
+  "ru": "Соавтор монографии «Molekulyar dizayn» (1977, английское издание 1988 года)"
+ },
+ "«Surxon» safida Superligada köp mavsum, 2025-yilda 31 öyinda 8 gol (Tribuna)": {
+  "en": "Multiple Super League seasons with «Surxon», 8 goals in 31 matches in 2025 according to Tribuna",
+  "ru": "Несколько сезонов в Суперлиге за «Surxon», 8 голов в 31 матче в 2025 году по данным Tribuna"
+ },
+ "2026-yilda «Şörtan»da ijara asosida 29 öyinda 8 gol": {
+  "en": "Eight goals in 29 appearances on loan at «Şörtan» in 2026",
+  "ru": "8 голов в 29 матчах в аренде в «Şörtan» в 2026 году"
+ },
+ "Öq otiş böyiça SSSR sport ustasi": {
+  "en": "USSR Master of Sport in shooting",
+  "ru": "Мастер спорта СССР по стрельбе"
+ },
+ "Ukrainada xizmat körsatgan murabbiy (1997)": {
+  "en": "Honoured Coach of Ukraine (1997)",
+  "ru": "Заслуженный тренер Украины (1997)"
+ },
+ "Ukrainada xizmat körsatgan jismoniy tarbiya va sport xodimi (2013)": {
+  "en": "Honoured Physical Education and Sports Worker of Ukraine (2013)",
+  "ru": "Заслуженный работник физической культуры и спорта Украины (2013)"
+ },
+ "Şogirdlari orasida xalqaro toifadagi sport ustalari bor": {
+  "en": "Trained athletes who became International Masters of Sport",
+  "ru": "Среди учеников — мастера спорта международного класса"
+ },
+ "Özbekiston oliy ligasida 72 gol (RSSSF all-time topscorers)": {
+  "en": "72 goals in Uzbekistan’s top division according to the RSSSF all-time scoring list",
+  "ru": "72 гола в высшей лиге Узбекистана по списку бомбардиров RSSSF"
+ },
+ "«Surxon», «Dinamo» (Samarqand), «Neftçi» jamoalarida öynagan": {
+  "en": "Played for «Surxon», «Dinamo» (Samarkand) and «Neftçi»",
+  "ru": "Выступления за «Surxon», «Dinamo» (Самарканд) и «Neftçi»"
+ },
+ "Termizda yoş futbolçilar murabbiyi bölgan": {
+  "en": "Youth football coach in Termiz",
+  "ru": "Тренер юных футболистов в Термезе"
+ },
+ "1993-yilda «Uralets-ARMA» safida Qozogiston oliy ligasida 10 öyin, 3 gol": {
+  "en": "Three goals in 10 Kazakhstan top-flight appearances for «Uralets-ARMA» in 1993",
+  "ru": "3 гола в 10 матчах высшей лиги Казахстана за «Uralets-ARMA» в 1993 году"
+ },
+ "«Volga» (Ulyanovsk) boş murabbiyi (2019–2022)": {
+  "en": "Head coach of «Volga» (Ulyanovsk) (2019–2022)",
+  "ru": "Главный тренер «Volga» (Ульяновск) (2019–2022)"
+ },
+ "Ulyanovsk viloyati futbol federatsiyasi prezidenti (2023-yildan)": {
+  "en": "President of the Ulyanovsk regional football federation from 2023",
+  "ru": "Президент Федерации футбола Ульяновской области с 2023 года"
+ },
+ "Sotsialistik Mehnat Qahramoni (1-mart 1948)": {
+  "en": "Hero of Socialist Labour (1 March 1948)",
+  "ru": "Герой Социалистического Труда (1 марта 1948 года)"
+ },
+ "Lenin ordeni (1948 va 23-iyun 1949)": {
+  "en": "Order of Lenin (1948 and 23 June 1949)",
+  "ru": "Орден Ленина (1948 и 23 июня 1949 года)"
+ },
+ "Tojikiston SSR paxta ustasi (1957)": {
+  "en": "Master Cotton Grower of the Tajik SSR (1957)",
+  "ru": "Мастер хлопководства Таджикской ССР (1957)"
+ },
+ "1947-yilda 5 gektarda gektaridan örtaça 60,2 sentner Misr paxtasi hosili": {
+  "en": "Average Egyptian cotton yield of 60.2 centners per hectare across 5 hectares in 1947",
+  "ru": "Средняя урожайность египетского хлопка 60,2 ц/га на площади 5 га в 1947 году"
+ },
+ "2012-yili adabiyot yōnalişida Zulfiya nomidagi Davlat mukofoti laureati": {
+  "en": "Zulfiya State Prize for literature (2012)",
+  "ru": "Государственная премия имени Зульфии в области литературы (2012)"
+ },
+ "«Kaftimga in qurar laylaklar», «Gulu gul ōynagan menman» va «Quyoşga yaqin maskan» (2011) kitoblari çap etilgan": {
+  "en": "Published books «Kaftimga in qurar laylaklar», «Gulu gul ōynagan menman» and «Quyoşga yaqin maskan» (2011)",
+  "ru": "Изданы книги «Kaftimga in qurar laylaklar», «Gulu gul ōynagan menman» и «Quyoşga yaqin maskan» (2011)"
+ },
+ "Özbekiston Milliy universiteti talabasi bōlgan": {
+  "en": "Studied at the National University of Uzbekistan",
+  "ru": "Учёба в Национальном университете Узбекистана"
+ },
+ "Şaşka sport turi böyiça ötkazilgan respublika musobaqalarida 2 marta ğoliblikni qölga kiritgan (ÖzA, 2021)": {
+  "en": "Two national draughts competition wins (UzA, 2021)",
+  "ru": "Две победы на республиканских соревнованиях по шашкам (УзА, 2021)"
+ },
+ "2019 yilda Moskva şahrida «Central Asia's Got Talent» körsatuvida şukronalik haqidagi öz şe'rini öqib bergan": {
+  "en": "Recited an original poem about gratitude on «Central Asia's Got Talent» in Moscow in 2019",
+  "ru": "Чтение собственного стихотворения о благодарности в передаче «Central Asia's Got Talent» в Москве в 2019 году"
+ },
+ "Şe'r yozadi; Toşkentdagi 100-sonli ixtisoslaşgan maktab-internat öquvçisi (2021 yilda 8-sinf, 15 yoş)": {
+  "en": "Wrote poetry while attending Tashkent Specialised Boarding School No. 100 (grade 8, age 15 in 2021)",
+  "ru": "Сочинение стихов во время учёбы в специализированной школе-интернате № 100 Ташкента (8-й класс, 15 лет в 2021 году)"
+ },
+ "Kimyo fanlari nomzodi, dotsent": {
+  "en": "Candidate of Chemical Sciences, associate professor",
+  "ru": "Кандидат химических наук, доцент"
+ },
+ "Toşkent davlat texnika universiteti Termiz filiali direktori etib tayinlangan (2021)": {
+  "en": "Appointed director of the Termiz branch of Tashkent State Technical University (2021)",
+  "ru": "Назначение директором Термезского филиала Ташкентского государственного технического университета (2021)"
+ },
+ "Termiz muhandislik-texnologiya instituti rektori etib tayinlangan (2022)": {
+  "en": "Appointed rector of Termiz Institute of Engineering and Technology (2022)",
+  "ru": "Назначение ректором Термезского инженерно-технологического института (2022)"
+ },
+ "Termiz davlat universiteti fizika-matematika fakultetini bitirgan (1998)": {
+  "en": "Graduate of the Faculty of Physics and Mathematics, Termiz State University (1998)",
+  "ru": "Окончание физико-математического факультета Термезского государственного университета (1998)"
+ },
+ "Özbekiston Fanlar akademiyasi V.I. Romanovskiy nomidagi Matematika instituti tayanç doktoranturasida tahsil olgan (2022–2025); dissertatsiya mavzusi OAK Byulleteni reyestrida qayd etilgan (B2024.2.PhD/FM1065, ilmiy rahbar A.R. Hayotov)": {
+  "en": "Doctoral studies at the V. I. Romanovsky Institute of Mathematics, Academy of Sciences of Uzbekistan (2022–2025). Thesis registered in the Higher Attestation Commission Bulletin (B2024.2.PhD/FM1065, supervisor A. R. Hayotov)",
+  "ru": "Докторантура Института математики имени В. И. Романовского Академии наук Узбекистана (2022–2025). Тема внесена в реестр Бюллетеня ВАК (B2024.2.PhD/FM1065, руководитель А. Р. Хаётов)"
+ },
+ "2026-yil 27-fevralda falsafa doktori (PhD) dissertatsiyasini himoya qilgan (iş beruvçi universitet sahifasi malumoti)": {
+  "en": "PhD thesis defended on 27 February 2026 according to the employing university",
+  "ru": "По данным университета-работодателя, защита диссертации PhD состоялась 27 февраля 2026 года"
+ },
+ "22 ilmiy iş muallifi: 8 maqola va 14 konferensiya tezisi (universitet sahifasi malumoti)": {
+  "en": "The university lists 22 publications, including 8 articles and 14 conference abstracts",
+  "ru": "По данным университета, 22 работы, включая 8 статей и 14 тезисов конференций"
+ },
+ "2001-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati": {
+  "en": "Zulfiya State Prize for literature (2001)",
+  "ru": "Государственная премия имени Зульфии в области литературы (2001)"
+ },
+ "2002-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati": {
+  "en": "Zulfiya State Prize for literature (2002)",
+  "ru": "Государственная премия имени Зульфии в области литературы (2002)"
+ },
+ "Falsafa doktori (PhD)": {
+  "en": "PhD",
+  "ru": "Доктор философии (PhD)"
+ },
+ "2003-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati": {
+  "en": "Zulfiya State Prize for literature (2003)",
+  "ru": "Государственная премия имени Зульфии в области литературы (2003)"
+ },
+ "2004-yili ta'lim yönalişida Zulfiya nomidagi Davlat mukofoti laureati": {
+  "en": "Zulfiya State Prize for education (2004)",
+  "ru": "Государственная премия имени Зульфии в области образования (2004)"
+ },
+ "2005-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati": {
+  "en": "Zulfiya State Prize for literature (2005)",
+  "ru": "Государственная премия имени Зульфии в области литературы (2005)"
+ },
+ "2006-yili ta'lim yönalişida Zulfiya nomidagi Davlat mukofoti laureati": {
+  "en": "Zulfiya State Prize for education (2006)",
+  "ru": "Государственная премия имени Зульфии в области образования (2006)"
+ },
+ "Filologiya böyiça falsafa doktori (PhD)": {
+  "en": "PhD in philology",
+  "ru": "PhD по филологии"
+ },
+ "2008-yili fan (tarix) yönalişida Zulfiya nomidagi Davlat mukofoti laureati": {
+  "en": "Zulfiya State Prize for science (history) (2008)",
+  "ru": "Государственная премия имени Зульфии в области науки (история) (2008)"
+ },
+ "2009-yili ta'lim (huquq) yönalişida Zulfiya nomidagi Davlat mukofoti laureati": {
+  "en": "Zulfiya State Prize for education (law) (2009)",
+  "ru": "Государственная премия имени Зульфии в области образования (право) (2009)"
+ },
+ "2014-yili sport (karate-do) yönalişida Zulfiya nomidagi Davlat mukofoti laureati": {
+  "en": "Zulfiya State Prize for sport (karate-do) (2014)",
+  "ru": "Государственная премия имени Зульфии в области спорта (карате-до) (2014)"
+ },
+ "2015-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati": {
+  "en": "Zulfiya State Prize for literature (2015)",
+  "ru": "Государственная премия имени Зульфии в области литературы (2015)"
+ },
+ "2016-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati": {
+  "en": "Zulfiya State Prize for literature (2016)",
+  "ru": "Государственная премия имени Зульфии в области литературы (2016)"
+ },
+ "2017-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati": {
+  "en": "Zulfiya State Prize for literature (2017)",
+  "ru": "Государственная премия имени Зульфии в области литературы (2017)"
+ },
+ "2019-yili sport (karate) yönalişida Zulfiya nomidagi Davlat mukofoti laureati": {
+  "en": "Zulfiya State Prize for sport (karate) (2019)",
+  "ru": "Государственная премия имени Зульфии в области спорта (карате) (2019)"
+ },
+ "2018-yili ösmirlar Olimpiadasi bronza medali (karate, -53 kg)": {
+  "en": "Youth Olympic bronze in karate (2018, −53 kg)",
+  "ru": "Бронза юношеских Олимпийских игр по карате (2018, до 53 кг)"
+ },
+ "2021-yili MDH öyinlari oltin medali (karate)": {
+  "en": "CIS Games gold in karate (2021)",
+  "ru": "Золото Игр СНГ по карате (2021)"
+ },
+ "2020-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati": {
+  "en": "Zulfiya State Prize for literature (2020)",
+  "ru": "Государственная премия имени Зульфии в области литературы (2020)"
+ },
+ "Osiyo öyinlari bronza medali, Jakarta-2018, kumite -60 kg": {
+  "en": "Asian Games bronze in kumite (Jakarta, 2018, −60 kg)",
+  "ru": "Бронза Азиатских игр в кумите (Джакарта, 2018, до 60 кг)"
+ },
+ "Islom birdamlik öyinlari oltin medali, Boku-2017, -60 kg; Konya-2021, -67 kg": {
+  "en": "Islamic Solidarity Games gold in Baku (2017, −60 kg) and Konya (2021, −67 kg)",
+  "ru": "Золото Игр исламской солидарности в Баку (2017, до 60 кг) и Конье (2021, до 67 кг)"
+ },
+ "Osiyo çempionati oltin medali, Toşkent-2019, -60 kg; bronza, Toşkent-2022, -67 kg": {
+  "en": "Asian Championship gold in Tashkent (2019, −60 kg) and bronze in Tashkent (2022, −67 kg)",
+  "ru": "Золото чемпионата Азии в Ташкенте (2019, до 60 кг) и бронза в Ташкенте (2022, до 67 кг)"
+ },
+ "9 karra Özbekiston çempioni (2009–2017), 7 karra Özbekiston kubogi ğolibi (2009–2015) — Sports.uz ma'lumoti": {
+  "en": "Sports.uz reports 9 national titles (2009–2017) and 7 Uzbekistan Cup wins (2009–2015)",
+  "ru": "По данным Sports.uz, 9 побед на чемпионате Узбекистана (2009–2017) и 7 в Кубке Узбекистана (2009–2015)"
+ },
+ "2017-yilda yilning eng yahşi karateçisi deb topilgan (Kun.uz)": {
+  "en": "Named karate athlete of the year in 2017 (Kun.uz)",
+  "ru": "Лучший каратист 2017 года по данным Kun.uz"
+ },
+ "Özbekiston Superligasi kumuş medali, «Söğdiyona» tarkibida, 2021-yil": {
+  "en": "Uzbekistan Super League silver with «Söğdiyona» in 2021",
+  "ru": "Серебро Суперлиги Узбекистана в составе «Söğdiyona» в 2021 году"
+ },
+ "OFK kubogi iştirokçisi, «Söğdiyona» tarkibida, 2022-yil": {
+  "en": "AFC Cup appearance with «Söğdiyona» in 2022",
+  "ru": "Участие в Кубке АФК в составе «Söğdiyona» в 2022 году"
+ },
+ "Özbekiston U-23 terma jamoasida 1 öyin, 2017-yil": {
+  "en": "One appearance for Uzbekistan U23 in 2017",
+  "ru": "1 матч за сборную Узбекистана до 23 лет в 2017 году"
+ },
+ "Superligada «Obod», «Dinamo» (Samarqand), «Buhoro», «Bunyodkor», «Söğdiyona» va «Neftçi» klublarida öynagan": {
+  "en": "Super League appearances for «Obod», «Dinamo» (Samarkand), «Buhoro», «Bunyodkor», «Söğdiyona» and «Neftçi»",
+  "ru": "Выступления в Суперлиге за «Obod», «Dinamo» (Самарканд), «Buhoro», «Bunyodkor», «Söğdiyona» и «Neftçi»"
+ },
+ "Rassomlar uyuşmasi a'zosi (1995-yildan)": {
+  "en": "Member of the Artists’ Union from 1995",
+  "ru": "Член Союза художников с 1995 года"
+ },
+ "Omskdagi «Lyuboçka», «Stepaniç», «Farişta» va «Şahar posboni» haykallari muallifi": {
+  "en": "Sculptures in Omsk include «Lyuboçka», «Stepaniç», «Farişta» and «Şahar posboni»",
+  "ru": "Автор скульптур «Lyuboçka», «Stepaniç», «Farişta» и «Şahar posboni» в Омске"
+ },
+ "Çernobil fojiasiga bağışlangan yodgorliklar orasida «Farişta» haykali Rossiya böyiça ikkinçi örinni olgan va muallif medal bilan taqdirlangan": {
+  "en": "The sculpture «Farişta» placed second among Russian Chernobyl memorials and earned its creator a medal",
+  "ru": "Скульптура «Farişta» заняла второе место среди памятников Чернобыльской катастрофе в России, автор награждён медалью"
+ },
+ "Omskda front orti mehnatkaşlari yodgorligi loyihasi tanlovi ğolibi (me'mor bilan hamkorlikda; 2010-yilda örnatilgan)": {
+  "en": "Won the design competition for the Omsk home-front workers’ memorial with an architect. The memorial was installed in 2010",
+  "ru": "Победа совместно с архитектором в конкурсе проектов памятника труженикам тыла в Омске. Памятник установлен в 2010 году"
+ },
+ "«Ölding aziz bölding», «Kampir topaymi dadajon» va «Muhabbatim qismatim» sahna asarlari muallifi": {
+  "en": "Stage works «Ölding aziz bölding», «Kampir topaymi dadajon» and «Muhabbatim qismatim»",
+  "ru": "Автор сценических произведений «Ölding aziz bölding», «Kampir topaymi dadajon» и «Muhabbatim qismatim»"
+ },
+ "Surxon raqs va folklor an'analarini taşuvçilar qatorida tilga olinadi": {
+  "en": "Recognised as a bearer of Surkhan dance and folklore traditions",
+  "ru": "Упоминается среди хранителей традиций танца и фольклора Сурхана"
+ },
+ "Hayoti va ijodiga bağışlangan alohida kitob çap etilgan (2021)": {
+  "en": "A book dedicated to the artist’s life and work (2021)",
+  "ru": "Жизни и творчеству посвящена отдельная книга (2021)"
+ },
+ "Tojikistonda xizmat körsatgan artist (2008)": {
+  "en": "Honoured Artist of Tajikistan (2008)",
+  "ru": "Заслуженный артист Таджикистана (2008)"
+ },
+ "Tojikiston xalq hofizi (2023)": {
+  "en": "People’s Hafiz of Tajikistan (2023)",
+  "ru": "Народный хафиз Таджикистана (2023)"
+ },
+ "«Tojikam» qoşiği bilan keng tanilgan": {
+  "en": "Widely known for the song «Tojikam»",
+  "ru": "Широкую известность принесла песня «Tojikam»"
+ },
+ "«Xalq Fikri» blogi asosçisi (YouTube/Telegram)": {
+  "en": "Founder of the «Xalq Fikri» blog on YouTube and Telegram",
+  "ru": "Основатель блога «Xalq Fikri» на YouTube и в Telegram"
+ },
+ "Işi xalqaro taşkilotlar — BMT işçi guruhi, CPJ, Human Rights Watç, RSF — tomonidan yoritilgan": {
+  "en": "Case covered by a UN working group, CPJ, Human Rights Watch and RSF",
+  "ru": "Дело освещали рабочая группа ООН, CPJ, Human Rights Watch и RSF"
+ },
+ "AQŞ Kongressi Tom Lantos inson huquqlari komissiyasi rasmiy sahifasida qayd etilgan": {
+  "en": "Listed on the website of the US Congress’s Tom Lantos Human Rights Commission",
+  "ru": "Упоминание на сайте Комиссии Конгресса США по правам человека имени Тома Лантоса"
+ },
+ "Surxondaryo viloyati hokimi (2019–2022)": {
+  "en": "Governor of Surkhandarya (2019–2022)",
+  "ru": "Хоким Сурхандарьинской области (2019–2022)"
+ },
+ "Oliy Majlis Senati a'zosi, IV çaqiriq (2020–2023)": {
+  "en": "Member of the fourth convocation of the Oliy Majlis Senate (2020–2023)",
+  "ru": "Член Сената Олий Мажлиса IV созыва (2020–2023)"
+ },
+ "Surxondaryo viloyati hokimining iqtisodiy masalalar böyiça birinçi örinbosari (2017–2019)": {
+  "en": "First deputy governor of Surkhandarya for economic affairs (2017–2019)",
+  "ru": "Первый заместитель хокима Сурхандарьинской области по экономическим вопросам (2017–2019)"
+ },
+ "Özbekiston Savdo-sanoat palatasi Surxondaryo viloyat boşqarmasi boşliği (2004–2016)": {
+  "en": "Head of the Surkhandarya branch of Uzbekistan’s Chamber of Commerce and Industry (2004–2016)",
+  "ru": "Руководитель Сурхандарьинского управления Торгово-промышленной палаты Узбекистана (2004–2016)"
+ },
+ "Oliy Majlis Senati a'zosi, V çaqiriq (2024-yildan)": {
+  "en": "Member of the fifth convocation of the Oliy Majlis Senate from 2024",
+  "ru": "Член Сената Олий Мажлиса V созыва с 2024 года"
+ },
+ "Senat Fan, ta'lim va soğliqni saqlaş masalalari qömitasi a'zosi": {
+  "en": "Member of the Senate Committee on Science, Education and Health",
+  "ru": "Член Комитета Сената по вопросам науки, образования и здравоохранения"
+ },
+ "Prezidentning Surxondaryo viloyatidagi Xalq qabulxonasi mudiri, keyinçalik mudir örinbosari": {
+  "en": "Head and later deputy head of the President’s public reception office in Surkhandarya",
+  "ru": "Руководитель, затем заместитель руководителя Народной приёмной президента в Сурхандарьинской области"
+ },
+ "Termiz davlat universiteti öqituvçisi": {
+  "en": "Lecturer at Termiz State University",
+  "ru": "Преподаватель Термезского государственного университета"
+ },
+ "Oliy Majlis Qonunçilik palatasi deputati, III çaqiriq (2015–2020), Ekologiya qömitasi a'zosi": {
+  "en": "Member of the third Legislative Chamber of the Oliy Majlis (2015–2020) and its Ecology Committee",
+  "ru": "Депутат Законодательной палаты Олий Мажлиса III созыва (2015–2020), член Комитета по экологии"
+ },
+ "Surxondaryo viloyati tabiatni muhofaza qiliş qömitasi raisi": {
+  "en": "Chair of the Surkhandarya regional nature protection committee",
+  "ru": "Председатель Сурхандарьинского областного комитета по охране природы"
+ },
+ "Viloyat ösimliklar karantini va himoyasi boşqarmasi boşliği": {
+  "en": "Head of the regional plant quarantine and protection department",
+  "ru": "Начальник областного управления карантина и защиты растений"
+ },
+ "Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat inspeksiyasi Surxondaryo viloyati boşqarmasi boşliği (2026-yildan)": {
+  "en": "Head of the Surkhandarya branch of the Cabinet’s agro-industrial inspection service from 2026",
+  "ru": "Начальник Сурхандарьинского управления Инспекции по контролю за агропромышленным комплексом при Кабинете Министров с 2026 года"
+ },
+ "Özbekiston Fanlar akademiyasi vitse-prezidenti (2017-yildan)": {
+  "en": "Vice-president of the Academy of Sciences of Uzbekistan from 2017",
+  "ru": "Вице-президент Академии наук Узбекистана с 2017 года"
+ },
+ "280 dan ortiq ilmiy iş, 3 monografiya va 8 patent muallifi": {
+  "en": "Over 280 research works, 3 monographs and 8 patents",
+  "ru": "Свыше 280 научных работ, 3 монографии и 8 патентов"
+ },
+ "Rahbarligida 4 fan doktori va 4 falsafa doktori tayyorlangan": {
+  "en": "Supervised 4 Doctors of Sciences and 4 PhD graduates",
+  "ru": "Подготовка 4 докторов наук и 4 докторов философии (PhD)"
+ },
+ "Xalqaro akademiyalar assotsiatsiyasi (MAAN) akademigi": {
+  "en": "Member of the International Association of Academies of Sciences",
+  "ru": "Академик Международной ассоциации академий наук (МААН)"
+ },
+ "Gyottingen universiteti Uçinçi fizika instituti taklif etilgan tadqiqotçisi": {
+  "en": "Visiting researcher at the University of Göttingen’s Third Institute of Physics",
+  "ru": "Приглашённый исследователь Третьего физического института Гёттингенского университета"
+ },
+ "2006–2019-yillarda Markaziy bankda işlagan": {
+  "en": "Worked at the Central Bank from 2006 to 2019",
+  "ru": "Работа в Центральном банке в 2006–2019 годах"
+ },
+ "2019–2020-yillarda Özsanoatqurilişbank boşqaruvi raisining birinçi örinbosari": {
+  "en": "First deputy chair of the management board of Uzsanoatqurilishbank (2019–2020)",
+  "ru": "Первый заместитель председателя правления Узпромстройбанка (2019–2020)"
+ },
+ "2020–2026-yillarda Mikrokreditbank boşqaruvi raisi": {
+  "en": "Chair of the management board of Mikrokreditbank (2020–2026)",
+  "ru": "Председатель правления Микрокредитбанка (2020–2026)"
+ },
+ "2025-yil avgustda «Sodiq xizmatlari uçun» medali bilan mukofotlangan": {
+  "en": "Awarded the «Sodiq xizmatlari uçun» medal in August 2025",
+  "ru": "Награждение медалью «Sodiq xizmatlari uçun» в августе 2025 года"
+ },
+ "2026-yil 12-maydan qişloq xöjaligi vaziri örinbosari — Çorvaçilik va yaylov xöjaligini rivojlantiriş agentligi direktori": {
+  "en": "Deputy minister of agriculture and director of the Agency for Livestock and Pasture Development from 12 May 2026",
+  "ru": "Заместитель министра сельского хозяйства и директор Агентства по развитию животноводства и пастбищного хозяйства с 12 мая 2026 года"
+ },
+ "Taşqi işlar vazirligi, Prezident Administratsiyasi, Strategik va mintaqalararo tadqiqotlar instituti va Taşqi savdo vazirligida mas’ul lavozimlarda işlagan": {
+  "en": "Senior roles at the Foreign Ministry, Presidential Administration, Institute for Strategic and Regional Studies and Ministry of Foreign Trade",
+  "ru": "Ответственные должности в МИД, Администрации президента, Институте стратегических и межрегиональных исследований и Министерстве внешней торговли"
+ },
+ "Qişloq xöjaligi vazirligi Strategik rivojlantiriş va xalqaro hamkorlikni muvofiqlaştiriş boş boşqarmasi boşliği": {
+  "en": "Head of the Ministry of Agriculture’s directorate for strategic development and international cooperation coordination",
+  "ru": "Начальник главного управления стратегического развития и координации международного сотрудничества Министерства сельского хозяйства"
+ },
+ "2021-yil aprel — 2022-yil aprel: Davlat bojxona qömitasi raisining örinbosari": {
+  "en": "Deputy chair of the State Customs Committee (April 2021–April 2022)",
+  "ru": "Заместитель председателя Государственного таможенного комитета с апреля 2021 по апрель 2022 года"
+ },
+ "2011–2015-yillarda Moliya vazirligi boşqarma va Boş boşqarma boşliği": {
+  "en": "Head of department and directorate at the Ministry of Finance (2011–2015)",
+  "ru": "Начальник управления и главного управления Министерства финансов (2011–2015)"
+ },
+ "2017–2018-yillarda Hisob palatasi boş inspektori, şöba mudiri": {
+  "en": "Chief inspector and section head at the Chamber of Accounts (2017–2018)",
+  "ru": "Главный инспектор и заведующий сектором Счётной палаты (2017–2018)"
+ },
+ "2018-yil dekabr — 2019-yil: Davlat soliq qömitasi raisining örinbosari": {
+  "en": "Deputy chair of the State Tax Committee from December 2018 to 2019",
+  "ru": "Заместитель председателя Государственного налогового комитета с декабря 2018 года по 2019 год"
+ },
+ "2019-yil sentabrdan Hisob palatasi raisining örinbosari": {
+  "en": "Deputy chair of the Chamber of Accounts from September 2019",
+  "ru": "Заместитель председателя Счётной палаты с сентября 2019 года"
+ },
+ "2020-yil 15-sentabr farmoni bilan Hisob palatasi raisining birinçi örinbosari etib tayinlangan": {
+  "en": "Appointed first deputy chair of the Chamber of Accounts by decree of 15 September 2020",
+  "ru": "Назначение первым заместителем председателя Счётной палаты по указу от 15 сентября 2020 года"
+ },
+ "Termiz şahar va Surxondaryo viloyati «Kamolot» jamğarmasida turli lavozimlarda, viloyat hokimi yordamçisi bölib işlagan": {
+  "en": "Roles at the «Kamolot» foundation in Termiz and Surkhandarya and as assistant to the regional governor",
+  "ru": "Работа в фонде «Kamolot» в Термезе и Сурхандарьинской области и помощником хокима области"
+ },
+ "Surxondaryo viloyati «Avtotexizmat» AJ raisi va xususiy kompaniyalar boş direktori": {
+  "en": "Chair of the Surkhandarya joint-stock company «Avtotexizmat» and director general of private companies",
+  "ru": "Председатель АО «Avtotexizmat» Сурхандарьинской области и генеральный директор частных компаний"
+ },
+ "«Özbekipaksanoat» uyuşmasi boşqaruvi raisi": {
+  "en": "Chair of the management board of the «Özbekipaksanoat» association",
+  "ru": "Председатель правления ассоциации «Özbekipaksanoat»"
+ },
+ "2022-yil 19-oktabr — 2023-yil 17-avgust: Ipakçilik va jun sanoatini rivojlantiriş qömitasi raisi": {
+  "en": "Chair of the Committee for the Development of Sericulture and the Wool Industry from 19 October 2022 to 17 August 2023",
+  "ru": "Председатель Комитета по развитию шелководства и шерстяной промышленности с 19 октября 2022 года по 17 августа 2023 года"
+ },
+ "1994–2022-yillarda Ekologiya davlat qömitasi, Vazirlar Mahkamasi va Oliy Majlis Senatida turli lavozimlarda işlagan": {
+  "en": "Positions in the State Ecology Committee, Cabinet of Ministers and Oliy Majlis Senate (1994–2022)",
+  "ru": "Работа в Госкомитете по экологии, Кабинете Министров и Сенате Олий Мажлиса (1994–2022)"
+ },
+ "2022-yildan Vazirlar Mahkamasi Ekologik nazorat bölimi mudiri": {
+  "en": "Head of the Cabinet’s environmental oversight department from 2022",
+  "ru": "Заведующий отделом экологического контроля Кабинета Министров с 2022 года"
+ },
+ "2023-yil yanvardan Boysun tumani hokimi": {
+  "en": "Head of Boysun district from January 2023",
+  "ru": "Хоким Байсунского района с января 2023 года"
+ },
+ "Nurafşon şahri kambağallikni qisqartiriş va bandlikka kömaklaşiş bölimi rahbari": {
+  "en": "Head of Nurafshon’s department for poverty reduction and employment promotion",
+  "ru": "Руководитель отдела сокращения бедности и содействия занятости города Нурафшана"
+ },
+ "2023-yil avgust — 2026-yil: Toşkent viloyati Yangiyöl tumani hokimi": {
+  "en": "Head of Yangiyo‘l district in Tashkent Region from August 2023 to 2026",
+  "ru": "Хоким Янгиюльского района Ташкентской области с августа 2023 года по 2026 год"
+ },
+ "Özbekiston Respublikasi xalq öqituvçisi (2002)": {
+  "en": "People’s Teacher of Uzbekistan (2002)",
+  "ru": "Народный учитель Узбекистана (2002)"
+ },
+ "Termiz şahridagi 2- va 12-maktablarda biologiya öqituvçisi": {
+  "en": "Biology teacher at schools No. 2 and 12 in Termiz",
+  "ru": "Учитель биологии школ № 2 и 12 Термеза"
+ },
+ "Özbekiston Respublikasi Oliy sudi raisi (1991–2001)": {
+  "en": "Chair of the Supreme Court of Uzbekistan (1991–2001)",
+  "ru": "Председатель Верховного суда Узбекистана (1991–2001)"
+ },
+ "Toşkent şahar sudi raisi (1990–1991)": {
+  "en": "Chair of Tashkent City Court (1990–1991)",
+  "ru": "Председатель Ташкентского городского суда (1990–1991)"
+ },
+ "Fidokorona xizmatlari uçun ordeni (2018)": {
+  "en": "Order of Fidokorona xizmatlari uchun (2018)",
+  "ru": "Орден «Фидокорона хизматлари учун» (2018)"
+ },
+ "Özbekistonda xizmat körsatgan yoşlar murabbiysi (2025)": {
+  "en": "Honoured Youth Mentor of Uzbekistan (2025)",
+  "ru": "Заслуженный наставник молодёжи Узбекистана (2025)"
+ },
+ "Filologiya fanlari doktori (1984)": {
+  "en": "Doctor of Philological Sciences (1984)",
+  "ru": "Доктор филологических наук (1984)"
+ },
+ "3 monografiya, jumladan «Adib Sobir Termiziy hayoti va ijodiyoti»": {
+  "en": "Three monographs including «Adib Sobir Termiziy hayoti va ijodiyoti»",
+  "ru": "3 монографии, в том числе «Adib Sobir Termiziy hayoti va ijodiyoti»"
+ },
+ "1965–1996-yillarda Jarqörğon tumanidagi 15-maktab öqituvçisi": {
+  "en": "Teacher at School No. 15 in Jarqo‘rg‘on district (1965–1996)",
+  "ru": "Учитель школы № 15 Джаркурганского района (1965–1996)"
+ },
+ "Pedagogika fanlari doktori (2018), professor (2018)": {
+  "en": "Doctor of Pedagogical Sciences (2018), professor (2018)",
+  "ru": "Доктор педагогических наук (2018), профессор (2018)"
+ },
+ "5 darslik, 20 öquv-metodik qöllanma, 60 dan ortiq ilmiy maqola": {
+  "en": "5 textbooks, 20 teaching manuals and over 60 research articles",
+  "ru": "5 учебников, 20 учебно-методических пособий и свыше 60 научных статей"
+ },
+ "«Xalq taʼlimi aʼloçisi» kökrak nişoni (2015)": {
+  "en": "Badge of distinction «Xalq taʼlimi aʼloçisi» (2015)",
+  "ru": "Нагрудный знак «Xalq taʼlimi aʼloçisi» (2015)"
+ },
+ "Sotsialistik Mehnat Qahramoni (1957), Lenin ordeni": {
+  "en": "Hero of Socialist Labour (1957), Order of Lenin",
+  "ru": "Герой Социалистического Труда (1957), орден Ленина"
+ },
+ "Qizil Yulduz ordeni, «Jasurlik uçun» medali": {
+  "en": "Order of the Red Star and medal «Jasurlik uçun»",
+  "ru": "Орден Красной Звезды и медаль «Jasurlik uçun»"
+ },
+ "Özbekiston SSR Oliy Soveti deputati (1962–1985)": {
+  "en": "Deputy of the Supreme Soviet of the Uzbek SSR (1962–1985)",
+  "ru": "Депутат Верховного Совета Узбекской ССР (1962–1985)"
+ },
+ "Özbekiston Respublikasi xalq öqituvçisi (2001)": {
+  "en": "People’s Teacher of Uzbekistan (2001)",
+  "ru": "Народный учитель Узбекистана (2001)"
+ },
+ "Şörçi tuman maktablarida 1954–2003-yillarda öqituvçi va öquv bölimi mudiri": {
+  "en": "Teacher and head of studies in Sho‘rchi district schools (1954–2003)",
+  "ru": "Учитель и завуч школ Шурчинского района (1954–2003)"
+ },
+ "Tojikiston Oliy ligasi çempioni (2013)": {
+  "en": "Tajikistan Premier League champion (2013)",
+  "ru": "Победа в Высшей лиге Таджикистана (2013)"
+ },
+ "Tojikiston Superkubogi sohibi (2013)": {
+  "en": "Tajikistan Super Cup winner (2013)",
+  "ru": "Обладатель Суперкубка Таджикистана (2013)"
+ },
+ "Özbekiston Respublikasi xalq öqituvçisi (2003)": {
+  "en": "People’s Teacher of Uzbekistan (2003)",
+  "ru": "Народный учитель Узбекистана (2003)"
+ },
+ "Denov, Pastdarğom va Qiziriq tuman maktablarida öqituvçi": {
+  "en": "Teacher in Denov, Pastdarg‘om and Qiziriq district schools",
+  "ru": "Учитель школ Денауского, Пастдаргомского и Кизирикского районов"
+ },
+ "Termiz, Şerobod va Qiziriq tuman maktablarida öqituvçi": {
+  "en": "Teacher in Termiz, Sherobod and Qiziriq district schools",
+  "ru": "Учитель школ Термезского, Шерабадского и Кизирикского районов"
+ },
+ "1954–1997-yillarda Şörçi tumanidagi 10-maktab öqituvçisi": {
+  "en": "Teacher at School No. 10 in Sho‘rchi district (1954–1997)",
+  "ru": "Учитель школы № 10 Шурчинского района (1954–1997)"
+ },
+ "Denov tumanidagi 41- va 42-maktablarda matematika öqituvçisi": {
+  "en": "Mathematics teacher at schools No. 41 and 42 in Denov district",
+  "ru": "Учитель математики школ № 41 и 42 Денауского района"
+ },
+ "Özbekiston U23 terma jamoasi — 7 öyin (2022–2023)": {
+  "en": "Seven appearances for Uzbekistan U23 (2022–2023)",
+  "ru": "7 матчей за сборную Узбекистана до 23 лет (2022–2023)"
+ },
+ "Özbekiston Olimpiya terma jamoasi — 6 öyin (2022–2023)": {
+  "en": "Six appearances for Uzbekistan’s Olympic team (2022–2023)",
+  "ru": "6 матчей за олимпийскую сборную Узбекистана (2022–2023)"
+ },
+ "General-polkovnik (1981)": {
+  "en": "Colonel general (1981)",
+  "ru": "Генерал-полковник (1981)"
+ },
+ "Privolje harbiy okrugi qömondoni (1981–1985)": {
+  "en": "Commander of the Volga Military District (1981–1985)",
+  "ru": "Командующий войсками Приволжского военного округа (1981–1985)"
+ },
+ "5-umumqoşin armiyasi qömondoni (1974-yildan)": {
+  "en": "Commander of the 5th Combined Arms Army from 1974",
+  "ru": "Командующий 5-й общевойсковой армией с 1974 года"
+ },
+ "SSSR Oliy Soveti Millatlar Soveti deputati, 11-çaqiriq (1984–1989)": {
+  "en": "Member of the Council of Nationalities of the 11th Supreme Soviet of the USSR (1984–1989)",
+  "ru": "Депутат Совета Национальностей Верховного Совета СССР 11-го созыва (1984–1989)"
+ },
+ "Lenin ordeni va Qizil Bayroq ordeni sohibi": {
+  "en": "Orders of Lenin and the Red Banner",
+  "ru": "Ордена Ленина и Красного Знамени"
+ },
+ "Termizning «Spartak» va «Avtomobilist» jamoalari darvozaboni (SSSR ikkinçi ligasi)": {
+  "en": "Goalkeeper for Termiz clubs «Spartak» and «Avtomobilist» in the USSR Second League",
+  "ru": "Вратарь термезских команд «Spartak» и «Avtomobilist» во Второй лиге СССР"
+ },
+ "«Energetik» (Uren) baş murabbiyi (1997–2008), 440 dan ortiq öyin": {
+  "en": "Head coach of «Energetik» (Uren) for over 440 matches in 1997–2008",
+  "ru": "Главный тренер «Energetik» (Урень), свыше 440 матчей в 1997–2008 годах"
+ },
+ "Rossiya Kubogi 1/8 finali (2000/01), «Alaniya» ustidan ğalaba": {
+  "en": "Russian Cup round of 16 (2000/01), victory over «Alaniya»",
+  "ru": "Выход в 1/8 финала Кубка России (2000/01), победа над «Alaniya»"
+ },
+ "«Ximik» (Dzerjinsk) va «Znamya Truda» murabbiyi; «A» toifali murabbiylik litsenziyasi": {
+  "en": "Coach at «Ximik» (Dzerzhinsk) and «Znamya Truda», category «A» coaching licence",
+  "ru": "Тренер команд «Ximik» (Дзержинск) и «Znamya Truda», тренерская лицензия категории «A»"
+ },
+ "Uzun tumani hokimi (2023-yildan)": {
+  "en": "Head of Uzun district from 2023",
+  "ru": "Хоким Узунского района с 2023 года"
+ },
+ "2003–2022-yillarda içki işlar organlarida turli lavozimlarda xizmat qilgan": {
+  "en": "Served in various law enforcement posts between 2003 and 2022",
+  "ru": "Служба на разных должностях в органах внутренних дел в 2003–2022 годах"
+ },
+ "Toşkent şahar IIBB Jamoat tartibini saqlaş boşqarmasi boşliğining ma’naviy-ma’rifiy işlar böyiça örinbosari (2022)": {
+  "en": "Deputy head for civic education in the Public Order Directorate of Tashkent City Police (2022)",
+  "ru": "Заместитель начальника управления охраны общественного порядка ГУВД Ташкента по духовно-просветительской работе (2022)"
+ },
+ "Qarşi şahar davlat soliq inspeksiyasi boşliği örinbosari (2022)": {
+  "en": "Deputy head of the Qarshi city tax inspectorate (2022)",
+  "ru": "Заместитель начальника государственной налоговой инспекции Карши (2022)"
+ },
+ "Soliq xizmatining II darajali inspektori": {
+  "en": "Second-class tax inspector",
+  "ru": "Инспектор налоговой службы II класса"
+ },
+ "Qaşqadaryo viloyati davlat soliq boşqarmasi kameral soliq tekşiruvlari şöbasi katta inspektori bölgan": {
+  "en": "Former senior inspector in the desk audit section of the Kashkadarya regional tax directorate",
+  "ru": "Старший инспектор отдела камеральных проверок налогового управления Кашкадарьинской области"
+ },
+ "Yoşlar işlari agentligi Surxondaryo viloyati boşqarmasi boşliği (2021)": {
+  "en": "Head of the Youth Affairs Agency’s Surkhandarya branch (2021)",
+  "ru": "Начальник Сурхандарьинского управления Агентства по делам молодёжи (2021)"
+ },
+ "Angor tumani hokimining yoşlar siyosati, ijtimoiy rivojlantiriş va ma’naviy-ma’rifiy işlar böyiça örinbosari bölgan": {
+  "en": "Former deputy head of Angor district for youth policy, social development and civic education",
+  "ru": "Бывший заместитель хокима Ангорского района по молодёжной политике, социальному развитию и духовно-просветительской работе"
+ },
+ "Özbekiston mahallalari uyuşmasi Surxondaryo viloyati boşqarmasi boşliği": {
+  "en": "Head of the Surkhandarya branch of the Uzbekistan Mahalla Association",
+  "ru": "Руководитель Сурхандарьинского управления Ассоциации махаллей Узбекистана"
+ },
+ "Xalq deputatlari Surxondaryo viloyati kengaşi deputati (2020-yildan)": {
+  "en": "Deputy of the Surkhandarya Regional Council of People’s Deputies from 2020",
+  "ru": "Депутат Сурхандарьинского областного Кенгаша народных депутатов с 2020 года"
+ },
+ "Viloyat kengaşi kotibiyati mudiri bölgan": {
+  "en": "Former head of the regional council secretariat",
+  "ru": "Бывший заведующий секретариатом областного Кенгаша"
+ },
+ "Angor tumani hokimi (2020-yildan)": {
+  "en": "Head of Angor district from 2020",
+  "ru": "Хоким Ангорского района с 2020 года"
+ },
+ "Viloyat Iqtisodiy rivojlantiriş va kambağallikni qisqartiriş boş boşqarmasi boşliğining birinçi örinbosari bölgan": {
+  "en": "Former first deputy head of the regional directorate for economic development and poverty reduction",
+  "ru": "Бывший первый заместитель начальника областного главного управления экономического развития и сокращения бедности"
+ },
+ "Şörçi tumani hokimining birinçi örinbosari bölgan": {
+  "en": "Former first deputy head of Sho‘rchi district",
+  "ru": "Бывший первый заместитель хокима Шурчинского района"
+ },
+ "Surxondaryo viloyati hokimining örinbosari, investitsiyalar, sanoat va savdo boşqarmasi boşliği (2024)": {
+  "en": "Deputy governor of Surkhandarya and head of the investment, industry and trade directorate (2024)",
+  "ru": "Заместитель хокима Сурхандарьинской области, начальник управления инвестиций, промышленности и торговли (2024)"
+ },
+ "Mahallabay işlaş va tadbirkorlikni rivojlantiriş agentligi viloyat boşqarmasi boşliği bölgan": {
+  "en": "Former regional director of the Agency for Mahalla Outreach and Entrepreneurship Development",
+  "ru": "Бывший руководитель областного управления Агентства по работе с махаллями и развитию предпринимательства"
+ },
+ "Moliya vazirligi Oilaviy tadbirkorlikni rivojlantiriş boşqarmasi boşliği (2020)": {
+  "en": "Head of the family business development department at the Ministry of Finance (2020)",
+  "ru": "Начальник управления развития семейного предпринимательства Министерства финансов (2020)"
+ },
+ "Davlat budjeti boşqarmasida bölim boşliği bölgan": {
+  "en": "Former section head in the state budget department",
+  "ru": "Бывший начальник отдела в управлении государственного бюджета"
+ },
+ "«Maktub» va «Köklam kuyi» nasriy kitoblari muallifi": {
+  "en": "Prose books «Maktub» and «Köklam kuyi»",
+  "ru": "Книги прозы «Maktub» и «Köklam kuyi»"
+ },
+ "«Yilning eng faol jurnalisti» tanlovida inson qadrini uluğlaş mavzusidagi eng yaxşi material uçun ğolib bölgan": {
+  "en": "Won the «Yilning eng faol jurnalisti» competition for the best feature on human dignity",
+  "ru": "Победа в конкурсе «Yilning eng faol jurnalisti» за лучший материал о достоинстве человека"
+ },
+ "2026-yilda Janubiy Koreyaning Gvanju şahrida ötkazilgan Osiyo adabiyoti festivalida Özbekiston vakili sifatida qatnaşgan": {
+  "en": "Represented Uzbekistan at the 2026 Asian Literature Festival in Gwangju, South Korea",
+  "ru": "Участие от Узбекистана в Азиатском литературном фестивале в Кванджу, Южная Корея (2026)"
+ },
+ "«Sukunat sibizğasi» va «Tungi sayr» şe’riy töplamlari muallifi": {
+  "en": "Poetry collections «Sukunat sibizğasi» and «Tungi sayr»",
+  "ru": "Сборники стихов «Sukunat sibizğasi» и «Tungi sayr»"
+ },
+ "Alişer Navoiy nomidagi Til va adabiyot institutida Navoiy ijodi böyiça tadqiqot olib borgan": {
+  "en": "Research on Navoi’s writing at the Alisher Navoi Institute of Language and Literature",
+  "ru": "Исследование творчества Навои в Институте языка и литературы имени Алишера Навои"
+ },
+ "«Majoziy muhabbat haqiqatlari» kitobi 2015-yilda Akademnaşrda çiqqan": {
+  "en": "Book «Majoziy muhabbat haqiqatlari» published by Akademnashr in 2015",
+  "ru": "Книга «Majoziy muhabbat haqiqatlari» вышла в издательстве «Академнашр» в 2015 году"
+ },
+ "Özbekiston Respublikasi qişloq xöjaligi vaziri örinbosari bölgan": {
+  "en": "Former deputy minister of agriculture of Uzbekistan",
+  "ru": "Бывший заместитель министра сельского хозяйства Узбекистана"
+ },
+ "2019-yilda Prezident qarori bilan moliya vaziri örinbosari etib tayinlangan": {
+  "en": "Appointed deputy minister of finance by presidential resolution in 2019",
+  "ru": "Назначение заместителем министра финансов постановлением президента в 2019 году"
+ },
+ "2023-yil 15-mart holatiga köra Özbekiston Xalq demokratik partiyasi Markaziy Kengaşi raisi örinbosari bölgan": {
+  "en": "Deputy chair of the Central Council of the People’s Democratic Party of Uzbekistan as of 15 March 2023",
+  "ru": "Заместитель председателя Центрального совета Народно-демократической партии Узбекистана по состоянию на 15 марта 2023 года"
+ },
+ "Özbekiston Milliy universitetining jurnalistika yönalişini 2009-yilda tamomlagan": {
+  "en": "Journalism graduate of the National University of Uzbekistan (2009)",
+  "ru": "Окончание факультета журналистики Национального университета Узбекистана (2009)"
+ },
+ "Markaziy bankning Surxondaryo viloyati boş boşqarmasi boşliğı bölgan": {
+  "en": "Former head of the Central Bank’s Surkhandarya regional directorate",
+  "ru": "Бывший начальник главного управления Центрального банка по Сурхандарьинской области"
+ },
+ "2020-yilda Surxondaryo viloyati transport boşqarmasi boşliğı etib tayinlangan": {
+  "en": "Appointed head of Surkhandarya’s transport directorate in 2020",
+  "ru": "Назначение начальником управления транспорта Сурхандарьинской области в 2020 году"
+ },
+ "Compiler of al-Jami' (Sunan/Jami' al-Tirmidhi), one of the six canonical Sunni hadith collections (Kutub al-Sitta); systematised hadith grading in his collection (sahih, hasan, da'if, hasan sahih, hasan gharib) and recorded comparative fiqh positions and transmitter criticism alongside reports.": {
+  "uz": "«Al-Jomi’»da hadislarni darajalarga ajratgan, roviylar haqidagi baholar va faqihlarning turli qarashlarini qiyoslagan. Mirzo Kenjabekning o‘zbekcha tarjimasi 2010-yilda chop etilgan.",
+  "ru": "В «Аль-Джами» сопоставил оценки передатчиков хадисов, степени достоверности и позиции правоведов. Узбекский перевод Мирзо Кенжабека вышел в 2010 году."
+ },
+ "First Sufi author to present a broad synthesis of mystical experience, anthropology, cosmology and theology; formulated the doctrine of walaya (sainthood) and the 'seal of the saints' (khatm al-awliya), with a hierarchy of saints and 157 questions later answered by Ibn Arabi. Founder-figure of the Hakimiyya school.": {
+  "uz": "Valiylik va «avliyolar muhri» haqidagi ta’limotni rivojlantirgan. Uning 157 savoliga keyinchalik Ibn Arabiy javob bergan.",
+  "ru": "Развил учение о святости и «печати святых». На его 157 вопросов позднее ответил Ибн Араби."
+ },
+ "Outstanding educator and spiritual guide; his teaching on discipline of novices (riyada, adab, mu'amala, zuhd) anticipated later Sufi discipleship discipline. Teacher of Abu'l-Qasim Ishaq ibn Muhammad al-Hakim al-Samarqandi.": {
+  "uz": "Shogird tarbiyasida riyozat, odob, muomala va zuhdga e’tibor qaratgan. Hakim Samarqandiyga ustozlik qilgan.",
+  "ru": "В обучении учеников уделял особое внимание самодисциплине, этике, общению и аскезе. Был наставником Хакима Самарканди."
+ },
+ "Among the most skilled Persian poets of the 10th century, famed for satirical verse; contemporary of Daqiqi and Farrukhi at the Chaghaniyan court.": {
+  "uz": "Chag‘oniyon saroyida hajviy she’rlari bilan tanilgan. Nosir Xusravning «Safarnoma»si uning devoni XI asrda mavjud bo‘lganidan dalolat beradi.",
+  "ru": "Прославился сатирическими стихами при дворе Чаганиана. «Сафар-наме» Насира Хосрова свидетельствует о существовании его дивана в XI веке."
+ },
+ "Began the versified Shahnama; his c.1,000 verses on Goshtasp were incorporated verbatim by Ferdowsi with attribution.": {
+  "uz": "Gushtasp haqidagi qariyb ming baytini Firdavsiy muallifini ko‘rsatgan holda «Shohnoma»ga kiritgan.",
+  "ru": "Фирдоуси включил в «Шахнаме» около тысячи его бейтов о Гоштаспе, указав автора."
+ },
+ "One of the most successful court poets in Persian literary history; panegyrist of Mahmud and Mas'ud I of Ghazna. His two Chaghaniyan qasidas (caravan poem; branding of the colts) won him lasting fame (Nizami Arudi, Chahar maqala).": {
+  "uz": "Chag‘oniyonda karvon va toylarni tamg‘alash haqida yozgan ikki qasidasi bilan shuhrat qozongan. Keyinchalik Mahmud va Mas’ud G‘aznaviy saroylarida ijod qilgan.",
+  "ru": "Известность принесли две чаганианские касыды о караване и клеймении жеребят. Позднее писал при дворе Махмуда и Масуда Газневи."
+ },
+ "Panegyrist of Seljuk Sultan Sanjar and of Khwarazmshah Atsiz; entrusted with official missions. His warning to Sanjar about Atsiz's assassins (letter hidden in an old woman's sock) led to his execution by drowning. Poetry noted for clarity, simplicity and delicate ghazals, standing comparable to Farrukhi's in his day.": {
+  "uz": "Sulton Sanjar va Xorazmshoh Otsiz saroylarida xizmat qilgan. Termiz rasadxonasiga bag‘ishlangan she’ri uning davridan qolgan guvohlikdir.",
+  "ru": "Служил при дворах султана Санджара и хорезмшаха Атсыза. Стихотворение о Термезской обсерватории сохранило свидетельство современника."
+ },
+ "Disciple of Baha al-Din Walad and first spiritual master (lala/atabeg, then sheikh for nine years) of Jalal al-Din Rumi; sent Rumi to Aleppo and Damascus for study. Author of Ma'arif, showing command of tafsir, hadith, Arabic and kalam.": {
+  "uz": "Jaloliddin Rumiyga ustozlik qilgan, uni Halab va Damashqqa o‘qishga yuborgan. «Maorif» asarini yozgan.",
+  "ru": "Наставник Джалаладдина Руми, направивший его на учёбу в Алеппо и Дамаск. Автор «Маариф»."
+ },
+ "Author of Dastur al-Muluk ('Manual for Kings'), a didactic treatise on governance and chronicle of the Ashtarkhanid era; served as diplomat (missions to Samarkand, Balkh, India) and military figure.": {
+  "uz": "«Dastur ul-muluk»da davlat boshqaruvi va Ashtarxoniylar davri voqealarini yoritgan. Samarqand, Balx va Hindistonga elchi sifatida borgan.",
+  "ru": "В «Дастур ал-мулук» описал управление государством и события эпохи Аштарханидов. Выполнял дипломатические поручения в Самарканде, Балхе и Индии."
+ },
+ "Established Muhtajid power; loyal to Nasr ibn Ahmad in 929-30 crisis; governed Khurasan from 933.": {
+  "uz": "Chag‘oniyonda Muhtojiylar hokimiyatini mustahkamlagan. 929–930-yillardagi inqirozda Nasr ibn Ahmadni qo‘llagan, 933-yildan Xurosonni boshqargan.",
+  "ru": "Укрепил власть Мухтаджидов в Чаганиане. В кризис 929–930 годов поддержал Насра ибн Ахмада, с 933 года управлял Хорасаном."
+ },
+ "Most prominent Muhtajid; Samanid governor of Khurasan, campaigned to Ray/Hamadan, kingmaker episode 947; patron of Sha'ya ibn Farighun's Compendium of the Sciences.": {
+  "uz": "Somoniylarning Xurosondagi noibi bo‘lgan. Ray va Hamadonga yurishlar qilgan, Ibn Farig‘unning «Javomi’ ul-ulum» asariga homiylik qilgan.",
+  "ru": "Наместник Саманидов в Хорасане. Совершал походы на Рей и Хамадан, покровительствовал созданию свода наук Ибн Фаригуна."
+ },
+ "Poet-prince; c.36 verses preserved in dictionaries/tadhkiras; patron of Badi Balkhi.": {
+  "uz": "Lug‘at va tazkiralarda qariyb 36 misrasi saqlangan. Badi’ Balxiyga homiylik qilgan.",
+  "ru": "В словарях и антологиях сохранилось около 36 стихотворных строк. Покровительствовал Бади Балхи."
+ },
+ "Patron of Farrukhi Sistani; his dagh-gah (branding ground) ode launched Farrukhi's fame; coinage documents Chaghaniyan's vassal status shifts.": {
+  "uz": "Farruxiy Sistoniyga homiylik qilgan. Uning tangalari Chag‘oniyonning siyosiy tobeligi qanday o‘zgarganini ko‘rsatadi.",
+  "ru": "Покровительствовал Фаррухи Систани. Монеты его времени отражают смену политической зависимости Чаганиана."
+ },
+ "Jawami' al-'ulum — pioneering diagrammed compendium/handbook for the katib covering grammar, administration, statecraft, theology, science, occult.": {
+  "uz": "«Javomi’ ul-ulum»da til, boshqaruv, ilohiyot va boshqa fanlarga oid bilimlarni kotiblar uchun chizmalar yordamida tartiblagan.",
+  "ru": "В «Джавами ал-улум» с помощью схем систематизировал для писцов сведения о языке, управлении, богословии и других науках."
+ },
+ "Verses preserved in Awfi's Lubab al-albab; praised Tahir as gallant and generous.": {
+  "uz": "Avfiyning «Lubob ul-albob»ida saqlangan she’rlarida Tohirning jasorati va saxovatini madh etgan.",
+  "ru": "В стихах, сохранившихся в «Лубаб ал-албаб» Ауфи, воспел отвагу и щедрость Тахира."
+ },
+ "Pioneer of New Persian poetry; opponent of al-Razi; elegised by Rudaki.": {
+  "uz": "Yangi fors she’riyatining ilk namoyandalaridan. Roziy bilan bahslashgan, Rudakiy unga marsiya bag‘ishlagan.",
+  "ru": "Один из первых поэтов на новоперсидском языке. Полемизировал с ар-Рази. Рудаки посвятил ему элегию."
+ },
+ "Major Uzbek Sufi poet; Sabot ul-ojizin widely read in madrasas.": {
+  "uz": "«Sabot ul-ojizin» madrasalarda keng o‘qilgan. Katta Vaxshivordagi masjid bitigi 1713-yilga oid.",
+  "ru": "«Сабат ал-аджизин» широко изучали в медресе. Надпись в мечети Катта-Вахшивора датируется 1713 годом."
+ },
+ "Saqlangan şe'riy parçalar; Farruxiyga marsiyasi": {
+  "en": "Surviving poetic fragments include an elegy for Farrukhi.",
+  "ru": "Среди сохранившихся стихотворных фрагментов — элегия на смерть Фаррухи."
+ },
+ "Kitob al-Milal va-n-Nihal": {
+  "en": "Kitab al-Milal wa al-Nihal",
+  "ru": "«Китаб аль-милаль ва-н-нихаль»"
+ },
+ "Musara'at al-falasifa": {
+  "en": "Musara‘at al-Falasifa",
+  "ru": "«Мусараат аль-фаласифа»"
+ },
+ "Termiz sayyidlari (Sulton Saodat) sulolasiga asos solgan": {
+  "en": "Founded the dynasty of the sayyids of Termiz associated with Sultan Saodat.",
+  "ru": "Основатель династии термезских сейидов, связанной с комплексом Султан-Саодат."
+ },
+ "Ra'no va Zebo dostoni": {
+  "en": "The epic poem Ra’no va Zebo",
+  "ru": "Поэма «Раъно ва Зебо»"
+ },
+ "Built an observatory in Termiz (construction c.530-541/1135-1146), attracted scholars, and made Termiz a centre of learning; al-Shahrastani dedicated Kitab al-Milal wa'l-Nihal (written 521/1127) to a naqib of Termiz; Adib Sabir praised him and the observatory.": {
+  "uz": "Taxminan 1135–1146-yillarda Termizda rasadxona qurdirib, olimlarni jamlagan. Adib Sobir rasadxonani she’rida tasvirlagan.",
+  "ru": "Примерно в 1135–1146 годах построил обсерваторию в Термезе и пригласил учёных. Обсерваторию воспел Адиб Сабир."
+ },
+ "Held Termiz against Umayyad and Turkic forces; episode precedes Qutayba's campaigns.": {
+  "uz": "Qutayba yurishlaridan oldin Termiz qal’asini Umaviylar va turkiy qo‘shinlardan himoya qilgan.",
+  "ru": "До походов Кутайбы удерживал крепость Термеза в борьбе с Омейядами и тюркскими силами."
+ }
 }

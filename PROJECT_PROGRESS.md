@@ -81,3 +81,9 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 ## 2026-12-28 · Local histories
 - Added /tarix/hudud/ and 15 place readings across four editions, linked to the history map, filter and district profiles. 20 regional chapters unchanged. Added 19 references.
 - Treat each place reading as a short thematic introduction. Full district chronologies and direct archival verification of the wartime discrepancy remain future research.
+
+## 2026-12-28 — Atlas and cultural localization
+- Based on 7e6ffcc, including the district readings. EN and RU achievement coverage 342/342 atlas profiles (888 entries, 864 unique strings). All 23 historical profiles have localized contributions. Preserve original creative titles and source citations.
+- Localized regional context, disputed dates, works, memorials and legacies. Localized notes on 22 place stories and metadata for 64 sites and 24 museum entries. Fixed six serialized evidence lists.
+- Replaced four unavailable references and added supporting sources for two previously single-source profiles. 194 atlas entries still cite one URL. Continue primary-source review. Translated copy does not verify the underlying claims.
+- 48 checks passed, 5,084 pages generated. Chromium at 320, 390, 768 and 1440 px. Retain English beta pending editorial review of wording, names and original evidence excerpts.

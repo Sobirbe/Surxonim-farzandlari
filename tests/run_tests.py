@@ -147,8 +147,29 @@ check("map viewBox leaves room for city count", 'viewBox="0 0 800 644"' in site.
 check("all historical association types translated", all(site.association("en",p) != p["association_type"] for p in hist))
 check("single source caution", "one active reference" in site.sources_html("en",{"sources":[{"url":"https://example.org"}]}))
 check("centuries", [site.century("en",c) for c in (11,12,13,21)] == ["11th century","12th century","13th century","21st century"])
-check("Muzrabot profiles translated", all("original-note" not in site.achievement_section(lang,p)
-    for lang in ("en","ru") for p in atlas if p.get("territory_id")=="muzrabot"))
+# Check every visible record, including historical entries originally written in English.
+from build import story_text, works_for
+check("all achievement lists localized", all(
+    "original-note" not in site.achievement_section(lang,p)
+    for lang in ("uz","uz_cyrl","en","ru") for p in atlas+hist))
+check("all historical evidence notes localized", all(
+    not p.get("association_note") or all(p.get("regional_context",{}).get(l) for l in ("en","uz","ru"))
+    for p in hist))
+check("all historical work lists preserved", all(
+    len(works_for(p,l)) == len(p.get("works",[])) for p in hist for l in ("uz","ru","uz_cyrl")))
+check("culture stories have localized evidence and caveats", all(
+    st.get(k+"_"+l) and isinstance(story_text(st,k,l),str)
+    for st in site.stories if st.get("place") for l in ("ru","en")
+    for k in ("legend_note","documented_note")))
+check("structured story notes render as prose", all(
+    not story_text(st,"documented_note",l).startswith("[{") for st in site.stories
+    for l in ("uz","uz_cyrl","ru","en")))
+check("place and museum fields localized", all(
+    m.get("type_"+l) and (not m.get("tradition_uz") or m.get("tradition_"+l))
+    and all(e.get("name_"+l) and e.get("period_"+l) for e in m.get("museum_exhibits",[]))
+    for m in site.monuments for l in ("en","ru")))
+check("source caution remains on Wikipedia-only entries", "Wikipedia" in site.sources_html("en", {
+    "sources":[{"url":"https://ru.wikipedia.org/wiki/A"},{"url":"https://uz.wikipedia.org/wiki/B"}]}))
 
 print(f"\n{len(failures)} failures")
 sys.exit(1 if failures else 0)

@@ -131,7 +131,15 @@ def name_of(person, lang):
     n = person.get("name", {})
     return n.get(lang) or n.get("uz") or person["slug"]
 
+def works_for(person, lang):
+    if lang == "uz_cyrl" and person.get("works_uz"):
+        return [to_cyrl(t) for t in person["works_uz"]]
+    return person.get("works_" + lang) or person.get("works", [])
+
+
 def years(person):
+    if "regional_context" in person:
+        return person["regional_context"]["dates"]
     b, d = person.get("birth_year"), person.get("death_year")
     if b and d: return f"{b}–{d}"
     if b: return f"{b}–"
@@ -139,6 +147,10 @@ def years(person):
     return ""
 
 def to_cyrl(t):
+    if re.search(r"\b[IVXLCDM]+\b", t):
+        return "".join(part if re.fullmatch(r"[IVXLCDM]+", part) else to_cyrl(part)
+                       for part in re.split(r"(\b[IVXLCDM]+\b)", t))
+    t = re.sub("[‘’ʻʼ]", "'", t)
     pairs=[("Ö","Ў"),("ö","ў"),("Ğ","Ғ"),("ğ","ғ"),("Ş","Ш"),("ş","ш"),("Ç","Ч"),("ç","ч"),
     ("O'","Ў"),("o'","ў"),("G'","Ғ"),("g'","ғ"),("Sh","Ш"),("sh","ш"),("Ch","Ч"),("ch","ч"),
     ("Ng","Нг"),("ng","нг"),("Ya","Я"),("ya","я"),("Yu","Ю"),("yu","ю"),("Yo","Ё"),("yo","ё"),
@@ -149,6 +161,13 @@ def to_cyrl(t):
     ("U","У"),("u","у"),("V","В"),("v","в"),("X","Х"),("x","х"),("Y","Й"),("y","й"),("Z","З"),("z","з"),("'","ъ")]
     for a,b in pairs: t=t.replace(a,b)
     return t
+
+
+def story_text(st, field, lang):
+    value = st.get(field+"_"+lang) or st.get(field+"_uz") or st.get(field) or ""
+    if isinstance(value, list):
+        value = " · ".join(f"{row['label']}: {row['value']}" for row in value)
+    return to_cyrl(value) if lang == "uz_cyrl" else value
 
 
 def mname(m,lang):
@@ -274,11 +293,12 @@ class Site:
         return (f'<img class="{cls} photo" src="{esc(src)}" '
                 f'alt="{esc(name_of(p, "uz"))}" loading="lazy">')
 
-    def photo_credit(self, p):
+    def photo_credit(self, p, lang):
         ph = p.get("photo")
         if not ph:
             return ""
-        kind = "Maqbara / yodgorlik surati" if ph.get("kind") == "memorial" else "Surat"
+        kind = (self.L(lang,"Maqbara / yodgorlik surati","Мақбара ёки ёдгорлик сурати","Фото памятника","Memorial photo")
+                if ph.get("kind") == "memorial" else self.L(lang,"Surat","Сурат","Фото","Photo"))
         return (f'<p class="small centre photo-credit">{kind}: {esc(ph.get("author",""))}, '
                 f'<a href="{esc(ph.get("license_url",""))}">{esc(ph.get("license",""))}</a>, '
                 f'<a href="{esc(ph.get("source_url",""))}">Wikimedia Commons</a></p>')
@@ -648,8 +668,9 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         translated, pending = [], []
         for text in p.get("achievements", []):
             value = text if lang == primary else self.translations.get(text, {}).get(lang)
-            if primary == "uz" and lang == "uz_cyrl" and not value:
-                value = to_cyrl(text)
+            if lang == "uz_cyrl" and not value:
+                uz = text if primary == "uz" else self.translations.get(text, {}).get("uz")
+                value = to_cyrl(uz) if uz else None
             (translated if value else pending).append(f'<li>{esc(value or text)}</li>')
         if not translated and not pending:
             return ""
@@ -715,7 +736,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         ach = self.achievement_section(lang, p)
         tl = "".join(f'<li><strong>{esc(e.get("year", ""))}</strong> {esc(e.get("text", ""))}</li>'
                      for e in p.get("timeline", []))
-        works = "".join(f"<li>{esc(w if isinstance(w, str) else w.get('title', ''))}</li>" for w in p.get("works", []))
+        works = "".join(f"<li>{esc(w if isinstance(w, str) else w.get('title', ''))}</li>" for w in works_for(p, lang))
         same_place = [q for q in self.atlas if q["id"] != p["id"] and q.get("territory_id") == p.get("territory_id")]
         same_field = [q for q in self.atlas if q["id"] != p["id"] and q.get("occupation_id") == p.get("occupation_id")]
         contemporaries=[q for q in self.atlas if q['id']!=p['id'] and p.get('birth_year') and q.get('birth_year') and abs(q['birth_year']-p['birth_year'])<=10]
@@ -725,7 +746,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 <h1 class="centre">{esc(name_of(p, lang))}</h1>
 <p class="centre lede">{esc(years(p))}</p>
 <div class="profile-grid">
- <aside>{self.photo_img(p, 'avatar big') or ''}{self.photo_credit(p)}{self.photo_link(lang, p)}
+ <aside>{self.photo_img(p, 'avatar big') or ''}{self.photo_credit(p, lang)}{self.photo_link(lang, p)}
  <dl>
   <dt>{esc(UI['birthplace'][lang])}</dt>
   <dd>{f'<a href="{self.url(lang, "hudud/" + terr["id"] + "/")}">{esc(terr["name"][lang])}</a>' if terr else self.L(lang,"Surxondaryo viloyati","Сурхондарё вилояти","Сурхандарьинская область","Surkhandarya Region")}
@@ -769,7 +790,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         rows = "".join(f'<h2>{label}</h2><ul class="people">' + "".join(self.person_row(lang,p) for p in group) + '</ul>' for label,group in groups if group)
         undated = [p for p in people if not (p.get("birth_year") or p.get("death_year"))]
         if undated:
-            timeline += ('<section><h3 class="centre">Sanasi aniq emas</h3><ul class="people">'
+            timeline += (f'<section><h3 class="centre">{self.L(lang,"Sanasi aniq emas","Санаси аниқ эмас","Точная дата неизвестна","Dates uncertain")}</h3><ul class="people">'
                          + "".join(self.person_row(lang, p) for p in undated) + "</ul></section>")
         body = f"""
 <h1 class="centre">{esc(UI['historical'][lang])}</h1>
@@ -782,32 +803,44 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         occ = self.omap.get(p.get("occupation_id"), {})
         summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz_cyrl" else (p.get("summary") or {}).get("uz", ""))
         ach = self.achievement_section(lang, p)
-        works = "".join(f"<li>{esc(w if isinstance(w, str) else w.get('title', ''))}</li>" for w in p.get("works", []))
+        works = "".join(f"<li>{esc(w if isinstance(w, str) else w.get('title', ''))}</li>" for w in works_for(p, lang))
         related = [q for q in self.historical if q["id"] != p["id"] and
                    (q.get("occupation_id") == p.get("occupation_id") or q.get("tradition") == p.get("tradition"))]
-        hijri = ""
+        context = p.get("regional_context", {})
+        regional = to_cyrl(context.get("uz","")) if lang=="uz_cyrl" else context.get(lang,"")
+        discipline = occ.get("name", {}).get(lang, "")
+        if lang=="en" and p.get("discipline"):
+            discipline = p["discipline"]
+        dates = years(p)
         if p.get("birth_hijri") or p.get("death_hijri"):
-            hijri = f" · {p.get('birth_hijri') or '?'}–{p.get('death_hijri') or '?'} {self.L(lang,'hijriy','ҳижрий','г. х.','AH')}"
-        contemporaries=[q for q in self.atlas if q['id']!=p['id'] and p.get('birth_year') and q.get('birth_year') and abs(q['birth_year']-p['birth_year'])<=10]
-        initials = "".join(w[0] for w in name_of(p, "uz").split()[:2]).upper()
+            ah = f"{p.get('birth_hijri') or '?'}–{p.get('death_hijri') or '?'}"
+            ah = context.get("hijri", ah)
+            dates += " · " + ah + " " + self.L(lang,"hijriy","ҳижрий","г. х.","AH")
+        extras = ""
+        for key, title in (("memorial", self.L(lang,"Yodgorlik","Ёдгорлик","Мемориал","Memorial")),
+                           ("legacy", self.L(lang,"Merosi","Мероси","Наследие","Legacy"))):
+            text = mfield(p,key,lang) if lang != "en" else p.get(key)
+            if text:
+                body = f"<p>{esc(text)}</p>"
+                extras += f"<h2>{title}</h2>" + body
         body = f"""
-<p class="centre eyebrow">{esc(p.get('discipline_uz') if lang in ('uz','uz_cyrl') and p.get('discipline_uz') else (p.get('discipline') if lang=='en' else occ.get('name', {}).get(lang, '')))}</p>
+<p class="centre eyebrow">{esc(discipline)}</p>
 <h1 class="centre">{esc(name_of(p, lang))}</h1>
 {f'<p class="centre original" dir="rtl" lang="ar">{esc(p["original_name"])}</p>' if p.get('original_name') else ''}
-<p class="centre lede">{esc(years(p))}{esc(hijri)}{' · ' + esc(p.get('date_uncertainty_uz') if lang in ('uz','uz_cyrl') else p.get('date_uncertainty')) if (p.get('date_uncertainty_uz') if lang in ('uz','uz_cyrl') else p.get('date_uncertainty')) else ''}</p>
+<p class="centre lede">{esc(dates)}</p>
 <div class="profile-grid">
- <aside>{self.photo_img(p, 'avatar big') or ''}{self.photo_credit(p)}{self.photo_link(lang, p)}
+ <aside>{self.photo_img(p, 'avatar big') or ''}{self.photo_credit(p, lang)}{self.photo_link(lang, p)}
  <dl>
   <dt>{self.L(lang,"Voha bilan aloqasi","Воҳа билан алоқаси","Связь с долиной","Connection to the valley")}</dt>
-  <dd>{esc(self.association(lang,p))}<span class="small">{esc(p.get('association_note') or '')}</span></dd>
+  <dd>{esc(self.association(lang,p))}<p class="small">{esc(regional)}</p></dd>
   {f'<dt>{self.L(lang,"Ustozlari","Устозлари","Учителя","Teachers")}</dt><dd>{esc(", ".join(p["teachers"]))}</dd>' if p.get('teachers') else ''}
   {f'<dt>{self.L(lang,"Şogirdlari","Шогирдлари","Ученики","Students")}</dt><dd>{esc(", ".join(p["students"]))}</dd>' if p.get('students') else ''}
-  {f'<dt>Yodgorlik</dt><dd>{esc(p["memorial"])}</dd>' if p.get('memorial') else ''}
+
  </dl></aside>
  <section><p class="intro">{esc(summary)}</p>
  {ach}
  {f'<h2 class="centre">{esc(UI["works"][lang])}</h2><ul>{works}</ul>' if works else ''}
- {f'<h2 class="centre">{self.L(lang,"Merosi","Мероси","Наследие","Legacy")}</h2><p>{esc(p["legacy"])}</p>' if p.get('legacy') else ''}
+ {extras}
  {self.sources_html(lang, p)}
  <p class="share"><a href="https://t.me/share/url?url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Telegram</a>
  <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href)">{self.L(lang,"Havolani nusxalaş","Ҳаволани нусхалаш","Скопировать ссылку","Copy link")}</button></p>
@@ -822,7 +855,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         authors = [p for p in self.people if p.get("works")]
         rows = ""
         for p in sorted(authors, key=lambda p: name_of(p, lang)):
-            works = "".join(f"<li>{esc(w if isinstance(w, str) else w.get('title', ''))}</li>" for w in p["works"])
+            works = "".join(f"<li>{esc(w if isinstance(w, str) else w.get('title', ''))}</li>" for w in works_for(p, lang))
             rows += (f'<section><h2 class="centre"><a href="{self.person_url(lang, p)}">{esc(name_of(p, lang))}</a></h2>'
                      f'<ul>{works}</ul></section>')
         self.page(lang, "adabiy-meros/", UI["literature"][lang],
@@ -880,15 +913,15 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
                 terr = self.tmap.get(st.get("district_id"), {})
                 ph = st.get("photo") or {}
                 img = f'<img class="story-img" src="{esc(ph["url"])}" alt="" loading="lazy">' if ph.get("url") else ""
-                cards += (f'<article class="story-card" data-cat="{st.get("category","")}">{img}<h2><a href="{self.url(lang, "hikoyalar/" + st["slug"] + "/")}">{esc(st.get("title_"+lang) or st["title"])}</a></h2>'
-                          f'<p>{esc(st.get("dek_"+lang) or st["dek"])}</p><p class="small">{esc(st.get("place") or "")}'
+                cards += (f'<article class="story-card" data-cat="{st.get("category","")}">{img}<h2><a href="{self.url(lang, "hikoyalar/" + st["slug"] + "/")}">{esc(story_text(st,"title",lang))}</a></h2>'
+                          f'<p>{esc(story_text(st,"dek",lang))}</p><p class="small">{esc(story_text(st,"place",lang))}'
                           f'{" · " + esc(terr["name"][lang]) if terr else ""}</p></article>')
                 self.place_story_page(lang, st)
                 continue
             terr = self.tmap.get(p.get("territory_id"), {})
             img = self.photo_img(p, "story-img") or ""
-            cards += (f'<article class="story-card" data-cat="{st.get("category","")}">{img}<h2><a href="{self.url(lang, "hikoyalar/" + st["slug"] + "/")}">{esc(st.get("title_"+lang) or st["title"])}</a></h2>'
-                      f'<p>{esc(st.get("dek_"+lang) or st["dek"])}</p><p class="small">{esc(name_of(p, lang))}'
+            cards += (f'<article class="story-card" data-cat="{st.get("category","")}">{img}<h2><a href="{self.url(lang, "hikoyalar/" + st["slug"] + "/")}">{esc(story_text(st,"title",lang))}</a></h2>'
+                      f'<p>{esc(story_text(st,"dek",lang))}</p><p class="small">{esc(name_of(p, lang))}'
                       f'{" · " + esc(terr["name"][lang]) if terr else ""}</p></article>')
             self.story_page(lang, st, p)
         body = f"""
@@ -903,39 +936,41 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         tl = "".join(f'<li><strong>{esc(e.get("year",""))}</strong> {esc(e.get("text",""))}</li>' for e in p.get("timeline", []))
         body = f"""
 <p class="centre eyebrow">{esc(terr["name"][lang]) if terr else ""}</p>
-<h1 class="centre">{esc(st.get("title_"+lang) or st["title"])}</h1>
-<p class="centre lede">{esc(st.get("dek_"+lang) or st["dek"])}</p>
-<div class="centre">{self.photo_img(p, "story-hero") or ""}{self.photo_credit(p)}</div>
+<h1 class="centre">{esc(story_text(st,"title",lang))}</h1>
+<p class="centre lede">{esc(story_text(st,"dek",lang))}</p>
+<div class="centre">{self.photo_img(p, "story-hero") or ""}{self.photo_credit(p, lang)}</div>
 <p class="intro">{esc(summary)}</p>
 <div>{self.birthplace(lang,p)}</div>
 {f'<h2 class="centre">{self.L(lang,"Muhim bosqiçlar","Муҳим босқичлар","Вехи жизни","Milestones")}</h2><ul class="timeline">{tl}</ul>' if tl else ""}
  {ach}
 <p class="centre"><a href="{self.person_url(lang, p)}">{esc(name_of(p, lang))} — {self.L(lang,"töliq tarjimai hol va manbalar","тўлиқ таржимаи ҳол ва манбалар","биография и источники","biography and sources")}</a></p>
 {self.sources_html(lang, p)}"""
-        self.page(lang, f"hikoyalar/{st['slug']}/", st["title"], body, current="hikoyalar/")
+        self.page(lang, f"hikoyalar/{st['slug']}/", story_text(st,"title",lang), body, current="hikoyalar/")
 
 
     def place_story_page(self, lang, st):
         terr = self.tmap.get(st.get("district_id"), {})
         ph = st.get("photo") or {}
         img = f'<img class="story-hero" src="{esc(ph["url"])}" alt="" loading="lazy">' if ph.get("url") else ""
-        paras = "".join(f"<p>{esc(x)}</p>" for x in (st.get("narrative_"+lang) or st.get("narrative_uz") or "").split("\n\n") if x.strip())
+        paras = "".join(f"<p>{esc(x)}</p>" for x in story_text(st,"narrative",lang).split("\n\n") if x.strip())
         body = f"""
-<p class="centre eyebrow">{esc(st.get("place") or "")}{" · " + esc(terr["name"][lang]) if terr else ""}</p>
-<h1 class="centre">{esc(st.get("title_"+lang) or st["title"])}</h1>
-<p class="centre lede">{esc(st.get("dek_"+lang) or st["dek"])}</p>
+<p class="centre eyebrow">{esc(story_text(st,"place",lang))}{" · " + esc(terr["name"][lang]) if terr else ""}</p>
+<h1 class="centre">{esc(story_text(st,"title",lang))}</h1>
+<p class="centre lede">{esc(story_text(st,"dek",lang))}</p>
 <div class="centre">{img}</div>
 {paras}
-{f'<h2 class="centre">Afsona va an\'ana</h2><p>{esc(st["legend_note_uz"])}</p>' if st.get("legend_note_uz") else ""}
-{f'<h2 class="centre">Hujjatlaştirilgan qismi</h2><p>{esc(st["documented_note_uz"])}</p>' if st.get("documented_note_uz") else ""}
+<h2 class="centre">{self.L(lang,"Rivoyat va talqin","Ривоят ва талқин","Предания и интерпретации","Tradition and interpretation") if not isinstance(st.get("documented_note_uz"),list) else self.L(lang,"Izoh","Изоҳ","Примечание","Context")}</h2>
+<p>{esc(story_text(st,"legend_note",lang))}</p>
+<h2 class="centre">{self.L(lang,"Manbalarda","Манбаларда","Что говорят источники","What the sources say")}</h2>
+<p>{esc(story_text(st,"documented_note",lang))}</p>
 {self.sources_html(lang, st)}"""
-        self.page(lang, f"hikoyalar/{st['slug']}/", st["title"], body, current="hikoyalar/")
+        self.page(lang, f"hikoyalar/{st['slug']}/", story_text(st,"title",lang), body, current="hikoyalar/")
 
-    def monument_img(self, m, cls="story-img"):
+    def monument_img(self, m, lang, cls="story-img"):
         ph = m.get("photo")
         if not ph or not ph.get("url"):
-            return f'<div class="{cls} photo-placeholder" aria-hidden="true">{esc(m["name_uz"][:1])}</div>'
-        return f'<img class="{cls} photo" src="{esc(ph["url"])}" alt="{esc(m["name_uz"])}" loading="lazy">'
+            return f'<div class="{cls} photo-placeholder" aria-hidden="true">{esc(mname(m,lang)[:1])}</div>'
+        return f'<img class="{cls} photo" src="{esc(ph["url"])}" alt="{esc(mname(m,lang))}" loading="lazy">'
 
 
     def md_lite(self, text):
@@ -957,7 +992,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         cards = ""
         for m in self.monuments:
             terr = self.tmap.get(m.get("district_id"), {})
-            cards += (f'<article class="story-card">{self.monument_img(m)}'
+            cards += (f'<article class="story-card">{self.monument_img(m,lang)}'
                       f'<h2><a href="{self.url(lang, "yodgorliklar/" + m["slug"] + "/")}">{esc(mname(m,lang))}</a></h2>'
                       f'<p class="small">{esc(mfield(m,"era",lang))} · {esc(mfield(m,"centuries",lang))}</p>'
                       f'<p class="small">{esc(terr["name"][lang]) if terr else ""}</p></article>')
@@ -973,7 +1008,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 
     def illustrated_map(self, lang):
         palette=["#F6C6C6","#F9DFB8","#D9EBC0","#BFE3D0","#BFD9EA","#DCCFEE","#F6D3E0","#E8E3B8","#CDE8C5","#F9CFC0","#C5E0E8","#E5D8F0","#D8EBC8","#F3E2B3","#C8DCE8"]
-        parts=[f'<svg class="bwmap illus" viewBox="{self.geometry["viewBox"]}" role="img" aria-label="Surxon maskanlari xaritasi"><g class="map-g">']
+        parts=[f'<svg class="bwmap illus" viewBox="{self.geometry["viewBox"]}" role="img" aria-label="{self.L(lang,"Surxon maskanlari xaritasi","Сурхон масканлари харитаси","Карта достопримечательностей","Map of places to visit")}"><g class="map-g">']
         for i,t in enumerate(self.territories):
             d=self.geometry["paths"].get(t["id"],"")
             if d: parts.append(f'<path fill="{palette[i%len(palette)]}" stroke="#fff" d="{d}"/>')
@@ -986,11 +1021,11 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
             x=323.45*m["lon"]-21499.2; y=-323.76*m["lat"]+12648.0
             ph=m.get("photo") or {}
             if ph.get("url"):
-                parts.append(f'<a href="{self.url(lang,"yodgorliklar/"+m["slug"]+"/")}"><defs><clipPath id="cp-{m["slug"]}"><circle cx="{x:.0f}" cy="{y:.0f}" r="16"/></clipPath></defs><image href="{esc(ph["url"].replace("width=800","width=200"))}" x="{x-16:.0f}" y="{y-16:.0f}" width="32" height="32" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-{m["slug"]})"><title>{esc(m["name_uz"])}</title></image><circle class="illus-ring" cx="{x:.0f}" cy="{y:.0f}" r="16"/></a>')
+                parts.append(f'<a href="{self.url(lang,"yodgorliklar/"+m["slug"]+"/")}"><defs><clipPath id="cp-{m["slug"]}"><circle cx="{x:.0f}" cy="{y:.0f}" r="16"/></clipPath></defs><image href="{esc(ph["url"].replace("width=800","width=200"))}" x="{x-16:.0f}" y="{y-16:.0f}" width="32" height="32" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-{m["slug"]})"><title>{esc(mname(m,lang))}</title></image><circle class="illus-ring" cx="{x:.0f}" cy="{y:.0f}" r="16"/></a>')
             else:
-                parts.append(f'<a href="{self.url(lang,"yodgorliklar/"+m["slug"]+"/")}"><circle class="illus-pin" cx="{x:.0f}" cy="{y:.0f}" r="7"><title>{esc(m["name_uz"])}</title></circle></a>')
+                parts.append(f'<a href="{self.url(lang,"yodgorliklar/"+m["slug"]+"/")}"><circle class="illus-pin" cx="{x:.0f}" cy="{y:.0f}" r="7"><title>{esc(mname(m,lang))}</title></circle></a>')
             if m["slug"] in ("sangardak","darband","fayoztepa","zarautsoy","sulton-saodat","qoratepa","kampirtepa","dalvarzintepa","teshiktosh"):
-                parts.append(f'<text class="illus-label" x="{x+10:.0f}" y="{y:.0f}">{esc(m["name_uz"][:28])}</text>')
+                parts.append(f'<text class="illus-label" x="{x+10:.0f}" y="{y:.0f}">{esc(mname(m,lang)[:28])}</text>')
         for t in self.territories:
             ms=[m for m in self.mahallas if m["district_id"]==t["id"]]
             if not ms: continue
@@ -1001,7 +1036,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 
     def monuments_map(self, lang):
         import json as _j
-        pts=[{"name":m["name_uz"],"lat":m["lat"],"lon":m["lon"],"url":self.url(lang,"yodgorliklar/"+m["slug"]+"/")} for m in self.monuments if m.get("lat")]
+        pts=[{"name":mname(m,lang),"lat":m["lat"],"lon":m["lon"],"url":self.url(lang,"yodgorliklar/"+m["slug"]+"/")} for m in self.monuments if m.get("lat")]
         return f"""<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <div id="mon-map-{lang}" class="district-map"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -1027,7 +1062,7 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
             cards += (f'<article class="story-card" data-cat="{self.monument_category(m)}" '
                       f'data-district="{esc(m.get("district_id") or "")}" '
                       f'data-search="{esc(normalize(m["name_uz"] + " " + (terr.get("name", {}).get("uz", ""))))}">'
-                      f'{self.monument_img(m)}'
+                      f'{self.monument_img(m,lang)}'
                       f'<h2><a href="{self.url(lang, "yodgorliklar/" + m["slug"] + "/")}">{esc(mname(m,lang))}</a></h2>'
                       f'<p class="small">{esc(mfield(m,"era",lang))} · {esc(mfield(m,"centuries",lang))}</p>'
                       f'<p class="small"><strong>{self.L(lang, "Manzil", "Манзил", "Адрес", "Address")}:</strong> '
@@ -1037,23 +1072,23 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
     def monument_page(self, lang, m):
         terr = self.tmap.get(m.get("district_id"), {})
         ph = m.get("photo") or {}
-        credit = (f'<p class="small centre photo-credit">Surat: {esc(ph.get("author",""))}, '
+        credit = (f'<p class="small centre photo-credit">{self.L(lang,"Surat","Сурат","Фото","Photo")}: {esc(ph.get("author",""))}, '
                   f'<a href="{esc(ph.get("license_url",""))}">{esc(ph.get("license",""))}</a>, '
                   f'<a href="{esc(ph.get("source_url",""))}">Wikimedia Commons</a></p>') if ph else ""
         srcs = "".join(f'<li><a href="{esc(x.get("url",""))}">{esc(x.get("title",""))}</a></li>' for x in m.get("sources", []))
         coords = (f' · {m["lat"]:.5f}, {m["lon"]:.5f} · '
-                  f'<a href="https://www.openstreetmap.org/?mlat={m["lat"]}&mlon={m["lon"]}#map=13/{m["lat"]}/{m["lon"]}">Xaritada oçiş</a>'
+                  f'<a href="https://www.openstreetmap.org/?mlat={m["lat"]}&mlon={m["lon"]}#map=13/{m["lat"]}/{m["lon"]}">{self.L(lang,"Xaritada oçiş","Харитада очиш","Открыть карту","Open map")}</a>'
                   ) if m.get("lat") and m.get("lon") else ""
         body = f"""
-<p class="centre eyebrow">{esc(terr["name"][lang]) if terr else ""} · {esc(m.get("type",""))}</p>
+<p class="centre eyebrow">{esc(terr["name"][lang]) if terr else ""} · {esc(mfield(m,"type",lang))}</p>
 <h1 class="centre">{esc(mname(m,lang))}</h1>
 <p class="centre lede">{esc(mfield(m,"era",lang))} · {esc(mfield(m,"centuries",lang))}</p>
-<div class="centre">{self.monument_img(m, "story-hero")}
+<div class="centre">{self.monument_img(m,lang, "story-hero")}
 <p class="small centre"><strong>{self.L(lang, "Manzil", "Манзил", "Адрес", "Address")}:</strong> {esc(terr["name"][lang]) if terr else ""}, {self.L(lang, "Surxondaryo viloyati", "Сурхондарё вилояти", "Сурхандарьинская область", "Surkhandarya region")}{coords}</p>{credit}</div>
 <p class="intro">{esc(m.get("description_"+lang) or (to_cyrl(m.get("description_uz","")) if lang=="uz_cyrl" else m.get("description_uz","")))}</p>
 {f'<p class="fact"><strong>{self.L(lang,"Qiziqarli fakt","Қизиқарли факт","Интересный факт","Interesting fact")}:</strong> {esc(m.get("fact_"+lang) or (to_cyrl(m.get("fact_uz","")) if lang=="uz_cyrl" else m.get("fact_uz","")))}</p>' if m.get("fact_uz") else ""}
 {f'<h2 class="centre">{self.L(lang,"Rivoyat","Ривоят","Предание","Tradition")}</h2><p>{esc(m.get("tradition_"+lang) or (to_cyrl(m.get("tradition_uz","")) if lang=="uz_cyrl" else m.get("tradition_uz","")))}</p>' if m.get("tradition_uz") else ""}
-{f'<h2 class="centre">Manbalar</h2><ul>{srcs}</ul>' if srcs else ""}
+{f'<h2 class="centre">{esc(UI["sources"][lang])}</h2><ul>{srcs}</ul>' if srcs else ""}
 {self.history.related(lang, "sites", m["slug"])}
 {self.related_monuments(lang, m)}"""
         self.page(lang, f"yodgorliklar/{m['slug']}/", mname(m,lang), body, current="yodgorliklar/")
@@ -1073,8 +1108,8 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
         people = [p for p in self.atlas if p.get("territory_id") == m.get("district_id")][:6]
         out = ""
         if m.get("museum_exhibits"):
-            items="".join(f'<li>{esc(e["name_uz"])} ({esc(e.get("period") or "")})</li>' for e in m["museum_exhibits"])
-            out += f'<h2 class="centre">Termiz arxeologiya muzeyida</h2><ul>{items}</ul><p class="centre"><a href="https://arxeologiya-muzeyi.uz/exhibits">Muzey sahifasida köriş ↗</a></p>'
+            items="".join(f'<li>{esc(mfield(e,"name",lang))} ({esc(mfield(e,"period",lang))})</li>' for e in m["museum_exhibits"])
+            out += f'<h2 class="centre">{self.L(lang,"Termiz arxeologiya muzeyida","Термиз археология музейида","В Термезском археологическом музее","At the Termiz Archaeological Museum")}</h2><ul>{items}</ul><p class="centre"><a href="https://arxeologiya-muzeyi.uz/exhibits">{self.L(lang,"Muzey sahifasida köriş","Музей саҳифасида кўриш","Сайт музея","Visit the museum website")} ↗</a></p>'
         if nearby:
             out += (f'<h2 class="centre">{self.L(lang, "Yaqin atrofdagi maskanlar", "Яқин атрофдаги масканлар", "Места рядом", "Nearby places")}</h2>'
                     f'<div class="story-grid">{self.monument_cards(lang, nearby)}</div>')
@@ -1254,15 +1289,14 @@ if(navigator.clipboard&&navigator.clipboard.writeText){{navigator.clipboard.writ
     def nominate(self, lang):
         body = f"""
 <h1 class="centre">{esc(UI['nominate'][lang])}</h1>
-<p class="centre">Bu şakl hozirça heç qayerga yuborilmaydi — u sizning qurilmangizda
-matn fayl tayyorlaydi. Uni saqlab, keyin tahririyatga yetkazişingiz mumkin.</p>
+<p class="centre">{self.L(lang,"Şakl matn faylini qurilmangizda saqlaydi. Uni tahririyatga özingiz yuborişingiz mumkin.","Шакл матн файлини қурилмангизда сақлайди. Уни таҳририятга ўзингиз юборишингиз мумкин.","Форма создаёт текстовый файл на вашем устройстве. Вы можете отправить его в редакцию самостоятельно.","This form saves a text file on your device. You can send the file to the editors yourself.")}</p>
 <form class="filters" id="nominate-form">
-<label>Ism<input name="name" required></label>
+<label>{self.L(lang,"Ism","Исм","Имя","Name")}<input name="name" required></label>
 <label>{self.L(lang,"Hudud","Ҳудуд","Территория","Area")}<select name="territory">{''.join(f'<option>{esc(t["name"][lang])}</option>' for t in self.territories)}</select></label>
 <label>{self.L(lang,"Soha","Соҳа","Сфера","Field")}<input name="field"></label>
-<label>Manba havolasi<input name="source" type="url"></label>
-<label>Izoh<textarea name="note" rows="4"></textarea></label>
-<button type="submit">Faylni yuklab oliş</button></form>"""
+<label>{self.L(lang,"Manba havolasi","Манба ҳаволаси","Ссылка на источник","Source URL")}<input name="source" type="url"></label>
+<label>{self.L(lang,"Izoh","Изоҳ","Примечание","Note")}<textarea name="note" rows="4"></textarea></label>
+<button type="submit">{self.L(lang,"Faylni yuklab oliş","Файлни юклаб олиш","Скачать файл","Download file")}</button></form>"""
         self.page(lang, "nomzod/", UI["nominate"][lang], body, current="")
 
 if __name__ == "__main__":
