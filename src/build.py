@@ -448,12 +448,11 @@ class Site:
                             "meta": years(p)} for p in people[:6]]}
         body = f"""
 <h1 class="centre">{L[0]}</h1>
-<p class="centre lede">{len(self.territories)} {L[1]} · {len(self.mahallas)} mahalla</p>
 <div class="map-layout">
  <aside class="map-left"><ul class="terr-list">{rows}</ul>
  <p><label><input type="checkbox" id="toggle-mahalla"> {L[2]}</label></p></aside>
  <section class="map-centre">{self.bw_map(lang)}
- <p class="legend"><strong>{L[3]}:</strong> {legend}</p></section>
+ <p class="centre small">{len(self.territories)} {L[1]} · {len(self.mahallas)} mahalla</p><p class="legend"><strong>{L[3]}:</strong> {legend}</p></section>
  <aside class="map-right" id="district-panel" aria-live="polite"></aside>
 </div>
 <script>window.DISTRICT_DATA={_json.dumps(panel_data, ensure_ascii=False)};window.VIEW_ALL="{L[4]}";</script>
