@@ -503,7 +503,7 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
 <script>(function(){{var map=L.map('mahalla-map');
 var topo=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{{z}}/{{y}}/{{x}}',{{attribution:'Esri'}});
 var sat=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{{z}}/{{y}}/{{x}}',{{attribution:'Esri'}});
-topo.addTo(map);L.control.layers({{'Geografik':topo,'Satellite':sat}}).addTo(map);
+sat.addTo(map);
 fetch('{BASE}/assets/geo/{t["soato"]}.json').then(function(r){{return r.json()}}).then(function(g){{
 var layer=L.geoJSON(g,{{style:function(f){{return f.properties.id=='{m["id"]}'?{{color:'#164E43',weight:1.5,fillColor:'#2E7D64',fillOpacity:.35}}:{{color:'#888',weight:.7,fillOpacity:.05}}}}}}).addTo(map);
 layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBounds(l.getBounds());}});
