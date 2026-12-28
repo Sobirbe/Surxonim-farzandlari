@@ -918,6 +918,9 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
             nearby = sorted([x for x in self.monuments if x["slug"] != m["slug"] and x.get("lat")], key=dist)[:4]
         people = [p for p in self.atlas if p.get("territory_id") == m.get("district_id")][:6]
         out = ""
+        if m.get("museum_exhibits"):
+            items="".join(f'<li>{esc(e["name_uz"])} ({esc(e.get("period") or "")})</li>' for e in m["museum_exhibits"])
+            out += f'<h2 class="centre">Termiz arxeologiya muzeyida</h2><ul>{items}</ul><p class="centre"><a href="https://arxeologiya-muzeyi.uz/exhibits">Muzey sahifasida ko\'rish ↗</a></p>'
         if nearby:
             out += (f'<h2 class="centre">{self.L(lang, "Yaqin atrofdagi maskanlar", "Яқин атрофдаги масканлар", "Места рядом", "Nearby places")}</h2>'
                     f'<div class="story-grid">{self.monument_cards(lang, nearby)}</div>')

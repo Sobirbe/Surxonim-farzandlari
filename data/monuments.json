@@ -40,7 +40,24 @@
   "uncertainty_notes": null,
   "fact_uz": "Fayoztepa nomi Termiz muzeyi direktori, arxeolog R. Fayozov şarafiga berilgan; u yodgorlikni qazişga katta hissa qöşgan.",
   "fact_en": "Fayoztepa was named in honour of R. Fayazov, director of the Termez museum, who made a major contribution to excavating the monument.",
-  "description_en": "A Buddhist temple and monastery complex north-west of the ruins of Old Termez, about 1 km north-east of Qoratepa. In the centre was a temple around a columned courtyard, with monks' cells to the north-west and service buildings to the south-east; it is distinguished by its stupa standing separately, outside the complex. It was found in 1968 and excavated in 1968–1976 under L. I. Albaum; the original of the famous relief showing the Buddha beneath the Bodhi tree with two monks is kept at the State Museum of History of Uzbekistan in Tashkent."
+  "description_en": "A Buddhist temple and monastery complex north-west of the ruins of Old Termez, about 1 km north-east of Qoratepa. In the centre was a temple around a columned courtyard, with monks' cells to the north-west and service buildings to the south-east; it is distinguished by its stupa standing separately, outside the complex. It was found in 1968 and excavated in 1968–1976 under L. I. Albaum; the original of the famous relief showing the Buddha beneath the Bodhi tree with two monks is kept at the State Museum of History of Uzbekistan in Tashkent.",
+  "museum_exhibits": [
+   {
+    "name_uz": "Budda boshi haykali",
+    "period": "I–III asr",
+    "url": "https://arxeologiya-muzeyi.uz/exhibits"
+   },
+   {
+    "name_uz": "Tosh hovuz",
+    "period": "Milodiy II–III asr",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   },
+   {
+    "name_uz": "Ikki qavatli Budda haykali",
+    "period": "Milodiy II–III asr",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   }
+  ]
  },
  {
   "centuries": "I–IV asrlar (V asrda tanazzul)",
@@ -83,7 +100,14 @@
   "uncertainty_notes": null,
   "fact_uz": "Qoratepadagi yozuvlarda ayrim monastirlar nomi, jumladan Podşo monastiri, hamda Buddaşir, Buddamitra va Jivananda kabi rohiblar nomi saqlanib qolgan.",
   "fact_en": "Inscriptions at Qoratepa preserve the names of some of its monasteries, including the Podsho (King's) Monastery, and of monks such as Buddashir, Buddamitra and Jivananda.",
-  "description_en": "A Buddhist complex on three hills at the north-western edge of Old Termez, where cave rooms cut into sandstone were built together with above-ground pakhsa and mud-brick buildings. Its origins go back to the 1st century; it is thought to have flourished in the Kushan period in the 3rd–4th centuries and declined around the 5th century. Excavations have found Buddha statues, wall paintings and Brahmi inscriptions; because the area lies in a border zone, access may be restricted."
+  "description_en": "A Buddhist complex on three hills at the north-western edge of Old Termez, where cave rooms cut into sandstone were built together with above-ground pakhsa and mud-brick buildings. Its origins go back to the 1st century; it is thought to have flourished in the Kushan period in the 3rd–4th centuries and declined around the 5th century. Excavations have found Buddha statues, wall paintings and Brahmi inscriptions; because the area lies in a border zone, access may be restricted.",
+  "museum_exhibits": [
+   {
+    "name_uz": "Budda haykali",
+    "period": "Kushan davri",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   }
+  ]
  },
  {
   "centuries": "I–II asrlar",
@@ -126,7 +150,14 @@
   "uncertainty_notes": null,
   "fact_uz": "G. A. Pugaçenkova hisobiga köra, Zurmala minorasini quriş uçun 1,2 milliondan ortiq xom ğişt tayyorlaş kerak bölgan.",
   "fact_en": "By G. A. Pugachenkova's calculation, building the Zurmala tower required making more than 1.2 million mud bricks.",
-  "description_en": "The surviving core of a huge Buddhist stupa standing among fields in Termez district, south-east of Old Termez. The cylindrical mud-brick body on a rectangular platform (22×16 m) is about 14.5 m in diameter and now about 13 m high; its original total height is estimated to have exceeded 16 m. It is thought to have been built in the 1st or 2nd century, in the Kushan period, and is cited as one of the oldest structures still standing in Uzbekistan."
+  "description_en": "The surviving core of a huge Buddhist stupa standing among fields in Termez district, south-east of Old Termez. The cylindrical mud-brick body on a rectangular platform (22×16 m) is about 14.5 m in diameter and now about 13 m high; its original total height is estimated to have exceeded 16 m. It is thought to have been built in the 1st or 2nd century, in the Kushan period, and is cited as one of the oldest structures still standing in Uzbekistan.",
+  "museum_exhibits": [
+   {
+    "name_uz": "Juft haykallar tasviri",
+    "period": "Milodiy I–II asr",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   }
+  ]
  },
  {
   "centuries": "X–XVII asrlar",
@@ -298,7 +329,14 @@
   "uncertainty_notes": null,
   "fact_uz": "Kampirtepa sun'iy supa ustidagi xom ğişt şahar bölib, Amudaryodagi daryo porti tepasida joylaşgan; port çetida kemalarni yölga başlaş uçun mayoq bölgan.",
   "fact_en": "Kampirtepa was a mud-brick town on an artificial terrace above a river port on the Amu Darya, with a lighthouse at the edge of the harbour to guide ships across the river.",
-  "description_en": "The ruins of an ancient fortified town on a hill on the right bank of the Amu Darya, near Shorob village in Muzrabot district, about 30 km west of Termez. Its construction went through three stages — Hellenistic, Saka-Parthian and Kushan; the oldest part goes back to the 4th century BCE, while most of the fortifications visible today belong to the Kushan period of the 1st–2nd centuries CE. It was found in 1972 by E. Rtveladze; the inhabitants are thought to have left the place after the river changed its course."
+  "description_en": "The ruins of an ancient fortified town on a hill on the right bank of the Amu Darya, near Shorob village in Muzrabot district, about 30 km west of Termez. Its construction went through three stages — Hellenistic, Saka-Parthian and Kushan; the oldest part goes back to the 4th century BCE, while most of the fortifications visible today belong to the Kushan period of the 1st–2nd centuries CE. It was found in 1972 by E. Rtveladze; the inhabitants are thought to have left the place after the river changed its course.",
+  "museum_exhibits": [
+   {
+    "name_uz": "Kampirtepa qal'asi materiallari/maketi",
+    "period": "Mil. avv. 329 yildan, Yunon-Baqtriya davri",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   }
+  ]
  },
  {
   "centuries": "XXI asr (2002-yilda ochilgan)",
@@ -384,7 +422,29 @@
   "uncertainty_notes": "District is Shorchi (TRIDM/maskanlar), not Denov, although often described as 'near Denau'. Pugachenkova's hypothesis that it was the first Kushan/Yuezhi capital is a hypothesis, not settled fact. Wikipedia infobox coordinates (38°06′04″N 67°51′38″E); approximate site centre. | G. Pugachenkova Dalvarzintepani Kushonlarning dastlabki poytaxti deb hisoblagan — bu ilmiy faraz, isbotlangan fakt emas. Koordinata en.wikipedia dagi 38°06′04″N 67°51′38″E dan olindi.",
   "fact_uz": "Xazinadagi köp oltin yombilarda xaroşti yozuvlari bor: ularda yombining oğirligi va şartnomalar homiysi Mitra nomi körsatilgan, bu ularni Kuşon pul tizimi bilan boğlaydi.",
   "fact_en": "Many gold ingots in the hoard bear Kharoshthi inscriptions giving the ingot's weight and naming Mitra, protector of contracts, linking them to the Kushan monetary system.",
-  "description_en": "Dalvarzintepa is the ruin of an ancient town of nearly 47 hectares in Shorchi district, about 10 km north-east of Shorchi. It began as a small fortified settlement in the Greco-Bactrian period and became a large town in the Kushan period (1st–3rd centuries CE); Buddhist temples have been found here. The 1st-century gold hoard found in 1972, weighing about 36 kg in total, is considered one of the largest gold hoards in Central Asia."
+  "description_en": "Dalvarzintepa is the ruin of an ancient town of nearly 47 hectares in Shorchi district, about 10 km north-east of Shorchi. It began as a small fortified settlement in the Greco-Bactrian period and became a large town in the Kushan period (1st–3rd centuries CE); Buddhist temples have been found here. The 1st-century gold hoard found in 1972, weighing about 36 kg in total, is considered one of the largest gold hoards in Central Asia.",
+  "museum_exhibits": [
+   {
+    "name_uz": "Kushan oltin tangasi (Kanishka tasviri)",
+    "period": "II asr",
+    "url": "https://arxeologiya-muzeyi.uz/exhibits"
+   },
+   {
+    "name_uz": "Shahzoda haykali boshi",
+    "period": "Milodiy I–III asr",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   },
+   {
+    "name_uz": "Bodhisatva haykali",
+    "period": "Milodiy I–II asr",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   },
+   {
+    "name_uz": "Zodagon hovlisi / ruhoniy va bola devoriy surati / aristokrat haykali",
+    "period": "Kushan davri",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   }
+  ]
  },
  {
   "slug": "xolchayon",
@@ -427,7 +487,14 @@
   "uncertainty_notes": "Palace date (mid-1st c. BCE, built by Heraus) is disputed; some sculptures may be later (e.g. Parthian king portrait possibly c.45–47 CE). Encyclopaedia Iranica: 38°17′37″N 67°58′44″E, converted to decimal. | Saroyning aniq vazifasi (hukmdor qarorgohi yoki ajdodlar ibodatxonasi) va sanasi bahsli. Koordinatalar Encyclopaedia Iranica dagi 38°17′37″N 67°58′44″E ga yaqin qiymatlardan olindi (38.2936, 67.9789).",
   "fact_uz": "Xolçayon haykallari 2022–2023-yillarda Parijdagi Luvr muzeyida ötkazilgan Özbekiston vohalariga bağışlangan körgazmaning eng e'tiborli eksponatlaridan biri bölgan.",
   "fact_en": "The Khalchayan statues were among the star attractions of the Louvre exhibition on the oases of Uzbekistan held in Paris in 2022–2023.",
-  "description_en": "Khalchayan is an archaeological site near Denov, in the Surkhan Darya valley, where a building thought to be a small palace or reception hall of the Yuezhi (early Kushan) rulers has been excavated. In Galina Pugachenkova's excavations of 1959–1963, nearly life-size coloured clay statues and wall paintings dating to the mid-1st century BCE were found. The statues depict rulers, warriors and patron deities, and are now kept in museums in Tashkent and Termez."
+  "description_en": "Khalchayan is an archaeological site near Denov, in the Surkhan Darya valley, where a building thought to be a small palace or reception hall of the Yuezhi (early Kushan) rulers has been excavated. In Galina Pugachenkova's excavations of 1959–1963, nearly life-size coloured clay statues and wall paintings dating to the mid-1st century BCE were found. The statues depict rulers, warriors and patron deities, and are now kept in museums in Tashkent and Termez.",
+  "museum_exhibits": [
+   {
+    "name_uz": "Xolchayon saroyi maketi",
+    "period": "Kushan davri",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   }
+  ]
  },
  {
   "slug": "bolaliktepa",
@@ -462,7 +529,14 @@
   "uncertainty_notes": "Dating/attribution debated: late 5th–early 7th c., or end 6th–early 7th c.; Hephthalite vs post-571 Turkic-period attribution both argued. Commons mural photos exist (Louvre exhibition files) but author/licence not verified together, so photo=null. Coordinates as listed by Lokali guide; treat as approximate, not independently surveyed.",
   "fact_uz": "Bolaliktepa rasmlarining mavzusi deyarli faqat ziyofat: Toxariston buddaviy rasmlaridan farqli ölaroq, ular diniy xarakterga ega emas.",
   "fact_en": "The theme of the Balalyk Tepe paintings is almost uniformly feasting: unlike the Buddhist murals of Tokharistan, they do not have a religious character.",
-  "description_en": "Balalyk Tepe is an archaeological site in Angor district where the remains of a small fortified castle thought to have belonged to a noble family have been excavated. The wall paintings in the castle's main hall show banquet scenes — men and women in fine clothes and jewellery. The paintings, found in L. I. Albaum's excavations in the 1950s, are considered an important example of the art of Tokharistan."
+  "description_en": "Balalyk Tepe is an archaeological site in Angor district where the remains of a small fortified castle thought to have belonged to a noble family have been excavated. The wall paintings in the castle's main hall show banquet scenes — men and women in fine clothes and jewellery. The paintings, found in L. I. Albaum's excavations in the 1950s, are considered an important example of the art of Tokharistan.",
+  "museum_exhibits": [
+   {
+    "name_uz": "Ziyofat sahnasi devor suratlari",
+    "period": "Ilk o'rta asrlar, IV–VIII asr",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   }
+  ]
  },
  {
   "slug": "abu-iso-at-termiziy-maqbarasi",
@@ -547,7 +621,14 @@
   "uncertainty_notes": "Age debated (Mesolithic c.7th millennium BCE claimed for oldest; some favour Neolithic/Iron Age/medieval for parts). Tentative List is not World Heritage inscription. Count varies by source (~40 figures in main grotto vs 200+ across shelters). Lokali-listed coordinates, approximate. UNESCO tentative-list page prints 'N39 15 E66 40', which is geographically wrong for Sherobod district — do not use it.",
   "fact_uz": "Tadqiqotçilar talqiniga köra, katta buqa atrofidagi quş-odam siymolari tuvaloq yoki tuyaquş qiyofasiga kirgan, yoxud keng plaş kiygan ovçilarni tasvirlaydi.",
   "fact_en": "In researchers' interpretation, the bird-human figures around the large bull depict hunters disguised as bustards or ostriches, or wearing wide cloaks.",
-  "description_en": "The Zarautsoy rock paintings survive in the Zaraut-kamar grotto in Sherobod district, on the south-eastern slope of the Kohitang mountains, about 30 km north-west of Sherobod. More than 200 images drawn in red ochre show scenes of wild bulls, dogs, mountain goats and hunters. The paintings were found in 1939 and entered on UNESCO's Tentative List in 2008; the area forms part of the Surkhan State Reserve."
+  "description_en": "The Zarautsoy rock paintings survive in the Zaraut-kamar grotto in Sherobod district, on the south-eastern slope of the Kohitang mountains, about 30 km north-west of Sherobod. More than 200 images drawn in red ochre show scenes of wild bulls, dogs, mountain goats and hunters. The paintings were found in 1939 and entered on UNESCO's Tentative List in 2008; the area forms part of the Surkhan State Reserve.",
+  "museum_exhibits": [
+   {
+    "name_uz": "Qoyatosh suratlari (yovvoyi buqa ovi sahnasi)",
+    "period": "Mezolit/neolit konteksti",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   }
+  ]
  },
  {
   "slug": "kokildor-ota-xonaqohi",
@@ -715,7 +796,19 @@
   "uncertainty_notes": "Koordinatalar manbalarda keskin farq qiladi (ru.wikipedia: 38°18′24″N 67°05′05″E; Wikimedia Commons/Wikidata: 37°57′57″N 67°09′23″E), shuning uchun lat/lon qöyilmadi. Bola atrofidagi tog' echkisi shoxlarining ataylab qöyilgani (dafn marosimi) bahsli. Balandlik 1500–1800 m oralig'ida turli beriladi.",
   "fact_uz": "2007-yilgi mitoxondrial DNK tadqiqoti Teşiktoş bolasi neandertal ekanini körsatib, neandertallar areali ilgari öylangandan kamida 2 000 km şarqroqqaca yetganini aniqlagan.",
   "fact_en": "A 2007 mitochondrial DNA study showed that the Teshik-Tash child was a Neanderthal, establishing that the Neanderthal range extended at least 2,000 km further east than previously assumed.",
-  "description_en": "Teshik-Tash is a cave-grotto in the Boysun mountains, about 1,500 m above sea level (about 21 m long, with an entrance 20×7 m). In 1938–1939 A. P. Okladnikov found Mousterian stone tools and the remains of an 8–11-year-old Neanderthal child here; the bones were reconstructed from about 150 fragments. Mitochondrial DNA analysis confirmed that the child was a Neanderthal, although the bones have not been directly radiocarbon dated."
+  "description_en": "Teshik-Tash is a cave-grotto in the Boysun mountains, about 1,500 m above sea level (about 21 m long, with an entrance 20×7 m). In 1938–1939 A. P. Okladnikov found Mousterian stone tools and the remains of an 8–11-year-old Neanderthal child here; the bones were reconstructed from about 150 fragments. Mitochondrial DNA analysis confirmed that the child was a Neanderthal, although the bones have not been directly radiocarbon dated.",
+  "museum_exhibits": [
+   {
+    "name_uz": "Tosh va suyak asboblar (yadrolar, o'q uchlari)",
+    "period": "Tosh davri",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   },
+   {
+    "name_uz": "Neandertal bola bosh suyagi (tasvir/maket kontekstida)",
+    "period": "Paleolit",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   }
+  ]
  },
  {
   "slug": "darband-darasi-temir-darvoza",
@@ -866,7 +959,14 @@
   "uncertainty_notes": "Sana bahsli: TRIDM 1700–1500 mil. avv. deydi, ayrim yangi tadqiqotlar Sopolli bosqichini taxminan 2100–1950 mil. avv. deb beradi; shuning uchun keng II mingyillik körsatildi. Ishonchli koordinata topilmadi, lat/lon=null. Nom yozilishi: Sopollitepa / Sapallitepa.",
   "fact_uz": "Sopollitepa aholisi manzilgohni taşqi bosim sababli emas, uni suv bilan ta'minlagan Ulanbuloqsoy özanini özgartirgani uçun tark etgan. Dehqonçilik jamoalari şundan söng Böstansoy sohillariga köçib ötgan.",
   "fact_en": "The people of Sopollitepa abandoned the settlement not because of external pressure, but because the Ulanbuloqsoy stream that supplied it with water changed its course. The farming communities then moved to the banks of the Böstansoy.",
-  "description_en": "Sopollitepa is a Bronze Age settlement in Muzrabot district, in the Sherobod steppe, discovered by L. Albaum in 1968 and fully excavated by A. Asqarov in 1969–1974. At the centre of an area of approximately 3 hectares is an 82×82 m square fortress, around which dwellings, pottery workshops and a cemetery have been identified. The Bronze Age farming culture of Northern Bactria is named the “Sopolli culture” after this site."
+  "description_en": "Sopollitepa is a Bronze Age settlement in Muzrabot district, in the Sherobod steppe, discovered by L. Albaum in 1968 and fully excavated by A. Asqarov in 1969–1974. At the centre of an area of approximately 3 hectares is an 82×82 m square fortress, around which dwellings, pottery workshops and a cemetery have been identified. The Bronze Age farming culture of Northern Bactria is named the “Sopolli culture” after this site.",
+  "museum_exhibits": [
+   {
+    "name_uz": "Sopolli madaniyati topilmalari",
+    "period": "Bronza davri, mil. avv. III–I ming yillik 2-yarmi",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   }
+  ]
  },
  {
   "slug": "zartepa",
@@ -1363,7 +1463,29 @@
   ],
   "fact_uz": "Eski Termiz arkidagi madaniy qatlamlar qalinligi 2 metrdan 19 metrgaça yetadi. Bu şahar hayotining ming yilliklar davomida bir joyning özida qatlam-qatlam bölib saqlanganini körsatadi.",
   "fact_en": "The cultural layers on the citadel of Old Termiz are between 2 and 19 metres thick. This shows that the city's life was preserved layer upon layer in the same place over millennia.",
-  "description_en": "The ruins of the ancient city, located approximately 5 km north-west of present-day Termiz on the bank of the Amudaryo and covering a total area of approximately 500 hectares, consist of a citadel (ark), two shahristans and a rabad. The city, which in the Kushan period was a major administrative and ideological centre of Northern Bactria, was destroyed by the Mongols in 1220 and later revived only partially."
+  "description_en": "The ruins of the ancient city, located approximately 5 km north-west of present-day Termiz on the bank of the Amudaryo and covering a total area of approximately 500 hectares, consist of a citadel (ark), two shahristans and a rabad. The city, which in the Kushan period was a major administrative and ideological centre of Northern Bactria, was destroyed by the Mongols in 1220 and later revived only partially.",
+  "museum_exhibits": [
+   {
+    "name_uz": "Fil tasvirlangan me'moriy bezak",
+    "period": "Milodiy II–III asr",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   },
+   {
+    "name_uz": "Grifon tasvirlangan karniz",
+    "period": "Milodiy II–III asr",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   },
+   {
+    "name_uz": "To'rt qavatli antablement",
+    "period": "Milodiy II–III asr",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   },
+   {
+    "name_uz": "'Alloh yagona' epigrafik yozuvli tosh me'moriy dekor",
+    "period": "Ilk o'rta asrlar",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   }
+  ]
  },
  {
   "slug": "ayritom",
@@ -1399,7 +1521,14 @@
   ],
   "fact_uz": "Ayritomda 1933-yilda ilk qazişmalar ötkazilgan, ammo ekspeditsiya kundaliklari va çizmalar yonib ketgan. Şunga qaramay, keçki inşootlar qoldiqlari bu yerda Yunon-Baqtriya davri istehkomi va Kuşon davri buddaviy majmuasi bölganini aniqlaş imkonini bergan.",
   "fact_en": "The first excavations at Ayritom were carried out in 1933, but the expedition diaries and drawings were burned. Despite this, the remains of the later buildings made it possible to establish that a Greco-Bactrian fortification and a Kushan-period Buddhist complex stood here.",
-  "description_en": "The ruins of the ancient city, covering an area of approximately 90 hectares, are located 18 km east of Termiz, on the steep bank of the Amudaryo beside an ancient crossing. A Buddhist temple complex was built in the Kushan period over the Greco-Bactrian fortification, and the famous Ayritom frieze depicting musicians, found in 1932–1933, is now kept in the State Hermitage in Saint Petersburg."
+  "description_en": "The ruins of the ancient city, covering an area of approximately 90 hectares, are located 18 km east of Termiz, on the steep bank of the Amudaryo beside an ancient crossing. A Buddhist temple complex was built in the Kushan period over the Greco-Bactrian fortification, and the famous Ayritom frieze depicting musicians, found in 1932–1933, is now kept in the State Hermitage in Saint Petersburg.",
+  "museum_exhibits": [
+   {
+    "name_uz": "Ayritom frizi maketi",
+    "period": "Kushan davri",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   }
+  ]
  },
  {
   "slug": "jarqoton",
@@ -1427,7 +1556,14 @@
   ],
   "fact_uz": "Jarqöton qatlamlaridan topilgan temir parçinlar va halqa Markaziy Osiyoda ma'lum bölgan eng qadimgi temir namunalar hisoblanadi. Bu bronza davri şahri aholisining metallga işlov berişda ilgor bölganini körsatadi.",
   "fact_en": "The iron rivets and ring found in the layers of Jarqöton are the earliest iron specimens known in Central Asia. This shows that the inhabitants of this Bronze Age city were advanced in metalworking.",
-  "description_en": "The Bronze Age proto-city, located south-west of Sherobod in the old bed of the Böstansoy and covering more than 100 hectares, consists of a citadel, a palace and temple complex, a potters' quarter and a large necropolis. More than 2,000 Bronze Age burials have been studied at the site, discovered in 1973 by Pidayev and Pilipko, and it is considered one of the largest centres of the Sopolli culture."
+  "description_en": "The Bronze Age proto-city, located south-west of Sherobod in the old bed of the Böstansoy and covering more than 100 hectares, consists of a citadel, a palace and temple complex, a potters' quarter and a large necropolis. More than 2,000 Bronze Age burials have been studied at the site, discovered in 1973 by Pidayev and Pilipko, and it is considered one of the largest centres of the Sopolli culture.",
+  "museum_exhibits": [
+   {
+    "name_uz": "Sopol idish",
+    "period": "Mil. avv. II ming yillik",
+    "url": "https://arxeologiya-muzeyi.uz/exhibits"
+   }
+  ]
  },
  {
   "slug": "qiziltepa-shorchi",
@@ -1455,7 +1591,14 @@
   ],
   "fact_uz": "Qazişmalar Qiziltepa dastlab zarduştiylar olov ibodatxonasi sifatida qurilganini körsatdi; uning katta xom ğışt olov qurbongohi bölgan. Ibodatxona yopilganda asosiy eşik oldiga tik qilib yaşil qumtoş qöyilgan — tadqiqotçilar buni muqaddas joyning ramziy «ölümü» belgisi deb talqin qiladi.",
   "fact_en": "Excavations showed that Qiziltepa began as a Zoroastrian fire temple with a large mudbrick fire altar. When the temple was sealed, a piece of green sandstone was planted upright before its main doorway — researchers interpret it as a sign of the sacred space's ritual “death”.",
-  "description_en": "Ruins of an ancient city in Shorchi district, on the right bank of the Qizilsuv River, rectangular in plan (420×360 m) and about 16 hectares in area. Surrounded by thick pakhsa and mudbrick walls, towers, arrow slits and a moat, the city is considered to have been the centre of the Mirshodi oasis."
+  "description_en": "Ruins of an ancient city in Shorchi district, on the right bank of the Qizilsuv River, rectangular in plan (420×360 m) and about 16 hectares in area. Surrounded by thick pakhsa and mudbrick walls, towers, arrow slits and a moat, the city is considered to have been the centre of the Mirshodi oasis.",
+  "museum_exhibits": [
+   {
+    "name_uz": "Qiziltepa shaharchasi materiallari",
+    "period": "Ilk temir davri / Ahamoniylar davri",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   }
+  ]
  },
  {
   "slug": "hayitobodtepa",
@@ -1703,7 +1846,14 @@
   ],
   "fact_uz": "Molalida turar joy hududidan taşqarida ikki kulolçilik peçi topilgan, tahlillar esa çarhda yasalgan nafis sopolning mahalliy işlab çiqarilganini körsatdi. Demak, bu qişloq öz kulolçilik markaziga ega bölgan.",
   "fact_en": "Two pottery kilns were found outside Molali's residential area, and analyses showed its wheel-made fine ware was produced locally. The village thus had its own pottery-making centre.",
-  "description_en": "A Late Bronze Age settlement in the “Karsagen” mahalla of Oltinsoy district; the Molali phase of the Sopolli culture is named after this site. Excavations found a large circular structure, a pottery kiln and production waste, and much of the site now lies beneath the modern village and has been partly destroyed."
+  "description_en": "A Late Bronze Age settlement in the “Karsagen” mahalla of Oltinsoy district; the Molali phase of the Sopolli culture is named after this site. Excavations found a large circular structure, a pottery kiln and production waste, and much of the site now lies beneath the modern village and has been partly destroyed.",
+  "museum_exhibits": [
+   {
+    "name_uz": "Sopolli madaniyati yodgorligi sifatida Mollalitepa",
+    "period": "Bronza davri",
+    "url": "https://arxeologiya-muzeyi.uz/halls"
+   }
+  ]
  },
  {
   "slug": "takiya-ota-ziyoratgohi",
