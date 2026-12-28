@@ -125,6 +125,19 @@ def years(person):
     if d: return f"–{d}"
     return ""
 
+def to_cyrl(t):
+    pairs=[("Ö","Ў"),("ö","ў"),("Ğ","Ғ"),("ğ","ғ"),("Ş","Ш"),("ş","ш"),("Ç","Ч"),("ç","ч"),
+    ("O'","Ў"),("o'","ў"),("G'","Ғ"),("g'","ғ"),("Sh","Ш"),("sh","ш"),("Ch","Ч"),("ch","ч"),
+    ("Ng","Нг"),("ng","нг"),("Ya","Я"),("ya","я"),("Yu","Ю"),("yu","ю"),("Yo","Ё"),("yo","ё"),
+    ("Ye","Е"),("ye","е"),("A","А"),("a","а"),("B","Б"),("b","б"),("D","Д"),("d","д"),("E","Э"),("e","е"),
+    ("F","Ф"),("f","ф"),("G","Г"),("g","г"),("H","Ҳ"),("h","ҳ"),("I","И"),("i","и"),("J","Ж"),("j","ж"),
+    ("K","К"),("k","к"),("L","Л"),("l","л"),("M","М"),("m","м"),("N","Н"),("n","н"),("O","О"),("o","о"),
+    ("P","П"),("p","п"),("Q","Қ"),("q","қ"),("R","Р"),("r","р"),("S","С"),("s","с"),("T","Т"),("t","т"),
+    ("U","У"),("u","у"),("V","В"),("v","в"),("X","Х"),("x","х"),("Y","Й"),("y","й"),("Z","З"),("z","з"),("'","ъ")]
+    for a,b in pairs: t=t.replace(a,b)
+    return t
+
+
 class Site:
     def __init__(self):
         self.territories = load("territories.json")
@@ -232,7 +245,7 @@ class Site:
         color = occ.get("color", "#888")
         terr = self.tmap.get(p.get("territory_id"), {})
         terr_name = terr.get("name", {}).get(lang, "")
-        summary = (p.get("summary") or {}).get(lang) or (p.get("summary") or {}).get("uz", "")
+        summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz-cyrl" else (p.get("summary") or {}).get("uz", ""))
         contemporaries=[q for q in self.atlas if q['id']!=p['id'] and p.get('birth_year') and q.get('birth_year') and abs(q['birth_year']-p['birth_year'])<=10]
         initials = "".join(w[0] for w in name_of(p, "uz").split()[:2]).upper()
         avatar = self.photo_img(p) or f'<span class="avatar" style="--c:{color}" aria-hidden="true">{esc(initials)}</span>'
@@ -584,7 +597,7 @@ map.fitBounds(layer.getBounds());}});}})();</script>{self.info_cards(lang, t['id
     def person_page(self, lang, p):
         occ = self.omap.get(p.get("occupation_id"), {})
         terr = self.tmap.get(p.get("territory_id"), {})
-        summary = (p.get("summary") or {}).get(lang) or (p.get("summary") or {}).get("uz", "")
+        summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz-cyrl" else (p.get("summary") or {}).get("uz", ""))
         fallback = f'<p class="small centre">{esc(UI["fallback"][lang])}</p>' if lang != "uz" and not (p.get("summary") or {}).get(lang) else ""
         ach = "".join(f"<li>{esc(a)}</li>" for a in p.get("achievements", []))
         tl = "".join(f'<li><strong>{esc(e.get("year", ""))}</strong> {esc(e.get("text", ""))}</li>'
@@ -650,7 +663,7 @@ map.fitBounds(layer.getBounds());}});}})();</script>{self.info_cards(lang, t['id
 
     def historical_page(self, lang, p):
         occ = self.omap.get(p.get("occupation_id"), {})
-        summary = (p.get("summary") or {}).get(lang) or (p.get("summary") or {}).get("uz", "")
+        summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz-cyrl" else (p.get("summary") or {}).get("uz", ""))
         ach = "".join(f"<li>{esc(a)}</li>" for a in p.get("achievements", []))
         works = "".join(f"<li>{esc(w if isinstance(w, str) else w.get('title', ''))}</li>" for w in p.get("works", []))
         related = [q for q in self.historical if q["id"] != p["id"] and
@@ -755,7 +768,7 @@ map.fitBounds(layer.getBounds());}});}})();</script>{self.info_cards(lang, t['id
 
     def story_page(self, lang, st, p):
         terr = self.tmap.get(p.get("territory_id"), {})
-        summary = (p.get("summary") or {}).get(lang) or (p.get("summary") or {}).get("uz", "")
+        summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz-cyrl" else (p.get("summary") or {}).get("uz", ""))
         ach = "".join(f"<li>{esc(a)}</li>" for a in p.get("achievements", []))
         tl = "".join(f'<li><strong>{esc(e.get("year",""))}</strong> {esc(e.get("text",""))}</li>' for e in p.get("timeline", []))
         body = f"""
