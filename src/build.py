@@ -733,10 +733,6 @@ map.fitBounds(layer.getBounds());}});}})();</script></section>
             self.story_page(lang, st, p)
         body = f"""
 <h1 class="centre">{self.L(lang, "Surxon hikoyalari", "Сурхон ҳикоялари", "Истории Сурхана", "Surkhan Stories")}</h1>
-<p class="centre lede">Surxon odamlarining hujjatlashtirilgan hayot yo'llari</p>
-<p>Har bir hikoya tekshirilgan manbalarga tayanadi: da'volar katalogdagi tarjimai hol
-va uning manbalari bilan bog'langan. Og'zaki an'ana sifatida yetib kelgan ma'lumot
-shunday deb belgilanadi.</p>
 <p class="centre"><button class="chip" data-storycat="all">Barchasi</button> <button class="chip" data-storycat="yutuqlar">Vohaning buyuk yutuqlari</button> <button class="chip" data-storycat="tarix">Tarix sahifalari</button> <button class="chip" data-storycat="qahramonlar">Unutilgan qahramonlar</button> <button class="chip" id="random-story">Tasodifiy hikoya</button></p><div class="story-grid">{cards}</div>"""
         self.page(lang, "hikoyalar/", "Surxon hikoyalari", body, current="hikoyalar/")
 
