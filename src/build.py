@@ -534,17 +534,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         body = f"""
 <p class="crumb"><a href="{self.url(lang, 'hududlar/')}">{esc(UI['territories'][lang])}</a> / {esc(t['name'][lang])}</p>
 <h1 class="centre">{esc(heading)}</h1>
-<div class="place-grid"><section><div id="district-map" class="district-map" data-soato="{t['soato']}" data-base="{BASE}"></div>
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script>(function(){{var el=document.getElementById('district-map');var map=L.map(el);
-var topo=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{{z}}/{{y}}/{{x}}',{{attribution:'Esri'}});
-var sat=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{{z}}/{{y}}/{{x}}',{{attribution:'Esri'}});
-topo.addTo(map);L.control.layers({{'Geografik':topo,'Satellite':sat}}).addTo(map);
-fetch(el.dataset.base+'/assets/geo/'+el.dataset.soato+'.json').then(function(r){{return r.json()}}).then(function(g){{
-var layer=L.geoJSON(g,{{style:{{color:'#164E43',weight:1.4,fillColor:'#164E43',fillOpacity:.08}},
-onEachFeature:function(f,l){{l.bindTooltip(f.properties.name+' mahallasi');l.on('click',function(){{location.href=el.dataset.base+'/mahalla/'+f.properties.id+'/';}});}}}}).addTo(map);
-map.fitBounds(layer.getBounds());}});}})();</script>{self.info_cards(lang, t['id'])}</section>
+<div class="place-grid"><section>{self.info_cards(lang, t['id'])}</section>
 <section><div class="chips" style="flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start">{chips}</div>
 <h2 class="centre">{esc(UI['born_here'][lang])}</h2>
 <ul class="people">{rows or f'<li class="empty">{esc(UI["none_yet"][lang])}</li>'}</ul></section></div>
