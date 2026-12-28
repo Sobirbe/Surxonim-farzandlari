@@ -1047,35 +1047,51 @@ t.onchange=f;o.onchange=f;f();}})();</script>"""
         self.page(lang,"yonalishlar/","Mavzuli yo'nalishlar",f'<h1 class="centre">Mavzuli yo\'nalishlar</h1>{secs}')
 
     def contribute(self, lang):
-        terr_opts = "".join(f'<option>{esc(t["name"][lang])}</option>' for t in self.territories)
-        occ_opts = "".join(f'<option>{esc(o["name"][lang])}</option>' for o in self.occupations)
+        def tr(*values):
+            return self.L(lang, *values)
+
+        title = tr("Hissa qo‘shish","Ҳисса қўшиш","Внести вклад","Contribute")
+        topics = [
+            tr("Shaxs","Шахс","Человек","Person"),
+            tr("Tarixiy voqea yoki obida","Тарихий воқеа ёки обида","Историческое событие или памятник","Historical event or monument"),
+            tr("Tabiat va diqqatga sazovor joylar","Табиат ва диққатга сазовор жойлар","Природа и достопримечательности","Nature and landmarks"),
+            tr("Urf-odat va an’analar","Урф-одат ва анъаналар","Обычаи и традиции","Customs and traditions"),
+            tr("Mahalliy hikoya yoki xotira","Маҳаллий ҳикоя ёки хотира","Местная история или воспоминание","Local story or memory"),
+            tr("Tuzatish yoki qo‘shimcha","Тузатиш ёки қўшимча","Исправление или дополнение","Correction or addition"),
+        ]
+        tips = [
+            tr("Kim yoki nima haqida yozmoqchisiz? Uning Surxon vohasi bilan bog‘liqligini tushuntiring.","Ким ёки нима ҳақида ёзмоқчисиз? Унинг Сурхон воҳаси билан боғлиқлигини тушунтиринг.","Расскажите, о ком или о чём вы пишете и как это связано с Сурханской долиной.","Tell us who or what you are writing about and how it relates to the Surkhan Valley."),
+            tr("Joy nomini va voqea qachon bo‘lganini bilsangiz, yozing.","Жой номини ва воқеа қачон бўлганини билсангиз, ёзинг.","Если известны место и дата, укажите их.","Include the place and date if known."),
+            tr("Manba sifatida havola yoki nashr nomi va yilini ko‘rsating. Shaxsiy xotira yoki rivoyat bo‘lsa, buni qayd eting.","Манба сифатида ҳавола ёки нашр номи ва йилини кўрсатинг. Шахсий хотира ёки ривоят бўлса, буни қайд этинг.","Приведите ссылку или название и год издания. Отметьте, если это личное воспоминание или предание.","Include a link or a publication title and year. Identify personal memories and oral traditions as such."),
+        ]
+        options = "".join(f"<option>{esc(t)}</option>" for t in topics)
         body = f"""
-<h1 class="centre">{self.L(lang,"Hissa qo'shish","Ҳисса қўшиш","Внести вклад","Contribute")}</h1>
-<p class="centre lede">{self.L(lang,"Ro'yxatda yo'q, lekin o'rinli deb bilgan insoningiz bormi?","Рўйхатда йўқ, лекин ўринли деб билган инсонингиз борми?","Знаете достойного человека, которого нет в списке?","Know a worthy person missing from the list?")}</p>
-<p>{self.L(lang,"Surxon vohasidan chiqqan, ammo saytda hali yo'q insonni bilsangiz, tarjimai holini yozib yuboring. Tug'ilgan joyi va yutuqlari manbalar bilan tasdiqlangan shaxslar saytga qo'shiladi.","Сурхон воҳасидан чиққан, аммо сайтда ҳали йўқ инсонни билсангиз, таржимаи ҳолини ёзиб юборинг.","Если вы знаете человека из Сурханской долины, которого ещё нет на сайте, пришлите его биографию. Добавляются личности, чьё место рождения и достижения подтверждены источниками.","If you know a person from the Surkhan Valley not yet on the site, send their biography. People whose birthplace and achievements are source-verified are added.")}</p>
-<h2 class="centre">{self.L(lang,"Nima kerak?","Нима керак?","Что нужно?","What is needed?")}</h2>
-<ul>
-<li><strong>Tug'ilgan joyi</strong> — tuman (va bilsangiz, qishloq/mahalla), buni tasdiqlovchi manba havolasi bilan;</li>
-<li><strong>Yutuqlari</strong> — kitob, mukofot, chempionlik, ilmiy ish kabi tekshiriladigan natija;</li>
-<li><strong>Tarjimai holi</strong> — o'z so'zingiz bilan qisqa yozing, tayyor matnni ko'chirmang;</li>
-<li><strong>Manbalar</strong> — havolalar, kitob yoki gazeta nomi va yili.</li>
-</ul>
-<p>{self.L(lang,"Familiya, ish joyi yoki yashash joyidan tug'ilgan joy xulosa qilinmaydi. Har bir taklif e'lon qilinishi kafolatlanmaydi.","Фамилия, иш жойи ёки яшаш жойидан туғилган жой хулоса қилинмайди.","Место рождения не выводится из фамилии, места работы или проживания. Публикация каждого предложения не гарантируется.","Birthplace is never inferred from surname, workplace or residence. Publication of every suggestion is not guaranteed.")}</p>
-<h2 class="centre">{self.L(lang,"Taklif yozish","Таклиф ёзиш","Написать предложение","Write a suggestion")}</h2>
+<h1 class="centre">{title}</h1>
+<p class="centre lede">{tr("Surxon vohasini birgalikda kashf etaylik!","Сурхон воҳасини биргаликда кашф этайлик!","Давайте вместе откроем для себя Сурханскую долину!","Let’s explore the Surkhan Valley together!")}</p>
+<p>{tr("Qishlog‘ingizda qanday an’analar saqlanib qolgan? Mahallangizda kimlarni faxr bilan eslashadi? Voha insonlari, tarixi va tabiati haqida bilganlaringizni biz bilan bo‘lishing.","Қишлоғингизда қандай анъаналар сақланиб қолган? Маҳаллангизда кимларни фахр билан эслашади? Воҳа инсонлари, тарихи ва табиати ҳақида билганларингизни биз билан бўлишинг.","Какие традиции сохранились в вашем селе? Кого с гордостью вспоминают в вашей махалле? Поделитесь тем, что знаете о людях, истории и природе долины.","Which traditions live on in your village? Who does your community remember with pride? Share what you know about the valley’s people, history and landscapes.")}</p>
+<h2 class="centre">{tr("Nimalarni yozish kerak?","Нималарни ёзиш керак?","Что указать?","What to include")}</h2>
+<ul>{''.join(f'<li>{tip}</li>' for tip in tips)}</ul>
+<h2 class="centre">{tr("Taklifingiz","Таклифингиз","Ваше предложение","Your contribution")}</h2>
 <form class="filters contrib" id="contrib-form">
-<label>{self.L(lang,"Shaxs ismi","Шахс исми","Имя человека","Person's name")} *<input name="name" required></label>
-<label>{self.L(lang,"Tug'ilgan yili","Туғилган йили","Год рождения","Birth year")}<input name="birth_year" inputmode="numeric"></label>
-<label>{self.L(lang,"Tug'ilgan hududi","Туғилган ҳудуди","Территория рождения","Birth territory")} *<select name="territory">{terr_opts}</select></label>
-<label>{self.L(lang,"Qishloq / mahalla","Қишлоқ / маҳалла","Село / махалля","Village / mahalla")}<input name="settlement"></label>
-<label>{self.L(lang,"Soha","Соҳа","Сфера","Field")}<select name="field">{occ_opts}</select></label>
-<label>{self.L(lang,"Tarjimai holi","Таржимаи ҳоли","Биография","Biography")} *<textarea name="biography" rows="6" required></textarea></label>
-<label>{self.L(lang,"Asosiy yutuqlari","Асосий ютуқлари","Основные достижения","Main achievements")} *<textarea name="achievements" rows="3" required></textarea></label>
-<label>{self.L(lang,"Manbalar (havolalar)","Манбалар (ҳаволалар)","Источники (ссылки)","Sources (links)")} *<textarea name="sources" rows="3" required></textarea></label>
-<label>{self.L(lang,"Ismingiz (ixtiyoriy)","Исмингиз (ихтиёрий)","Ваше имя (необязательно)","Your name (optional)")}<input name="suggester"></label>
+<label>{tr("Mavzu","Мавзу","Тема","Topic")} *<select name="topic" required><option value="">—</option>{options}</select></label>
+<label>{tr("Ism yoki sarlavha","Исм ёки сарлавҳа","Имя или заголовок","Name or title")} *<input name="name" required></label>
+<div id="person-details" hidden>
+<p>{tr("Tug‘ilgan joyi va yutuqlarini manbalar bilan tasdiqlang. Familiya, ish yoki yashash joyiga qarab tug‘ilgan joyni taxmin qilmang.","Туғилган жойи ва ютуқларини манбалар билан тасдиқланг. Фамилия, иш ёки яшаш жойига қараб туғилган жойни тахмин қилманг.","Укажите источники для места рождения и достижений. Не определяйте место рождения по фамилии, работе или месту жительства.","Cite sources for birthplace and achievements. Never infer birthplace from a surname, workplace or residence.")}</p>
+<label>{tr("Tug‘ilgan joyi","Туғилган жойи","Место рождения","Birthplace")}<input name="birthplace"></label>
+<label>{tr("Soha","Соҳа","Сфера","Field")}<input name="field"></label>
+<label>{tr("Asosiy yutuqlari","Асосий ютуқлари","Основные достижения","Main achievements")}<textarea name="achievements" rows="3"></textarea></label>
+</div>
+<label>{tr("Joy nomi","Жой номи","Место","Place")}<input name="territory"></label>
+<label>{tr("Sana yoki davr","Сана ёки давр","Дата или период","Date or period")}<input name="period"></label>
+<label>{tr("Qisqacha ma’lumot","Қисқача маълумот","Краткое описание","Brief description")} *<textarea name="biography" rows="6" required></textarea></label>
+<label>{tr("Manba","Манба","Источник","Source")} *<textarea name="sources" rows="3" required></textarea></label>
+<label>{tr("Ismingiz (ixtiyoriy)","Исмингиз (ихтиёрий)","Ваше имя (необязательно)","Your name (optional)")}<input name="suggester"></label>
+<button type="submit">{self.L(lang,"GitHub orqali yuborish","GitHub орқали юбориш","Отправить через GitHub","Send via GitHub")}</button>
 <button type="button" id="contrib-email">{self.L(lang,"Email orqali yuborish","Email орқали юбориш","Отправить по email","Send by email")}</button>
+<button type="button" id="contrib-download">{self.L(lang,"Matn faylini yuklab olish","Матн файлини юклаб олиш","Скачать текстовый файл","Download text file")}</button>
 </form>
-<p class="small centre">{self.L(lang,"Taklif","Таклиф","Предложение","Suggestion")} <a href="mailto:sobirbek@gmail.com">sobirbek@gmail.com</a></p>"""
-        self.page(lang, "hissa/", "Hissa qo'shish", body)
+<p class="small centre">{tr("GitHub’da taklifingiz hammaga ko‘rinadi. Shaxsiy ma’lumotlarni kiritmang. Taklifingizni elektron pochta orqali ham yuborishingiz mumkin.","GitHub’да таклифингиз ҳаммага кўринади. Шахсий маълумотларни киритманг. Таклифингизни электрон почта орқали ҳам юборишингиз мумкин.","Предложения в GitHub публичны. Не указывайте личные данные. Можно также написать по электронной почте.","GitHub submissions are public. Leave out private details. You can also email us.")} <a href="mailto:sobirbek@gmail.com">sobirbek@gmail.com</a></p>"""
+        self.page(lang, "hissa/", title, body)
 
     def nominate(self, lang):
         body = f"""
