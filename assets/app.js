@@ -158,3 +158,5 @@
 
 document.querySelectorAll('[data-storycat]').forEach(b=>b.onclick=()=>{document.querySelectorAll('.story-card').forEach(c=>c.style.display=(b.dataset.storycat=='all'||c.dataset.cat==b.dataset.storycat)?'':'none')});
 var rs=document.getElementById('random-story');if(rs)rs.onclick=()=>{var l=[...document.querySelectorAll('.story-card a')];location.href=l[Math.floor(Math.random()*l.length)].href};
+
+window.zoomMap=function(btn,f){var svg=btn.parentElement.nextElementSibling,g=svg.querySelector('.map-g');var z=parseFloat(g.dataset.z||1)*f;z=Math.max(.6,Math.min(4,z));g.dataset.z=z;g.setAttribute('transform','translate('+(400-400*z)+' '+(310-310*z)+') scale('+z+')');};

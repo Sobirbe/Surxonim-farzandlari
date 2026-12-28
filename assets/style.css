@@ -158,3 +158,5 @@ body.show-mahalla .mahalla-layer{display:block}
 .illus-ring{fill:none;stroke:#D6455B;stroke-width:2.5;cursor:pointer}
 
 .illus-road{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;opacity:.9;filter:drop-shadow(0 0 1px #999)}
+
+.map-zoom{text-align:right}.map-zoom button{width:36px;height:36px;font-size:20px;margin-left:6px;border-radius:8px;border:1px solid #ccc;background:#fff;cursor:pointer}
