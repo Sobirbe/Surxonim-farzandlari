@@ -716,12 +716,12 @@ map.fitBounds(layer.getBounds());}});}})();</script>{self.info_cards(lang, t['id
          sifatida alohida belgilanadi. Aniqlanmagan ma'lumot bo'sh qoldiriladi — taxminiy sana yoki
          koordinata yozilmaydi. Sonlar saytda e'lon qilingan tarjimai hollar soni bo'lib, hududlar
          iste'dodi bo'yicha reyting emas. Xatolar tuzatiladi, tortishuvli da'volar manbalar bilan
-         birga saqlanadi.</p>""",
+         birga saqlanadi. Davlat xizmatchilari faqat tug'ilgan joyi hujjatlashtirilgan va lavozimi respublika yoki viloyat darajasida ahamiyatli bo'lganda kiritiladi; mahalliy lavozimning o'zi yetarli emas.</p>""",
          "en": """<p>Every biography rests on checkable evidence for birthplace and achievement.
          Birthplace is never inferred from surname, nisba, work or residence. Historical figures are
          labelled by association type: confirmed birthplace, probable, historical association,
          residence/activity, or burial/memorial. Unknowns stay blank; no precise dates or coordinates
-         are manufactured. Counts are published biographies, not a ranking of districts.</p>""",
+         are manufactured. Counts are published biographies, not a ranking of districts. Officials are included only with documented birthplace and republic- or region-level office; local office alone is not enough.</p>""",
         }
         body = f'<h1 class="centre">{esc(UI["method"][lang])}</h1>{text.get(lang, text["uz"])}'
         self.page(lang, "metodologiya/", UI["method"][lang], body)
