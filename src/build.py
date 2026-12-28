@@ -325,7 +325,7 @@ class Site:
             ensure_ascii=False, indent=1), encoding="utf-8")
         sm = ['<?xml version="1.0" encoding="UTF-8"?>',
               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-        sm += [f"<url><loc>{esc(p)}</loc></url>" for p in sorted(set(self.pages))]
+        sm += [f"<url><loc>https://sobirbe.github.io{esc(p)}</loc></url>" for p in sorted(set(self.pages))]
         sm.append("</urlset>")
         (DIST / "sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
         print(f"built {len(set(self.pages))} pages; atlas={len(self.atlas)} historical={len(self.historical)}")
@@ -1048,10 +1048,10 @@ t.onchange=f;o.onchange=f;f();}})();</script>"""
 
 
     def routes(self, lang):
-        routes=[("Termiziylar izidan",["al-hakim-al-tirmidhi","sayyid-rahmatulloh-termiziy"],["sulton-saodat-majmuasi"]),
-        ("Kushonlar merosi",[],["fayoztepa","qoratepa","dalvarzintepa","kampirtepa","ayritom"]),
-        ("Boysun mo'jizalari",[],["teshiktosh-gori","zarautsoy-qoyatosh-rasmlari","machay-gori","toda-gori"]),
-        ("Qadimgi Baqtriya",[],["sopollitepa","xolchayon","bolaliktepa"])]
+        routes=[(self.L(lang,"Termiziylar izidan","Термизийлар изидан","По следам термезских учёных","In the footsteps of the Termez scholars"),["abu-isa-al-tirmidhi","al-hakim-al-tirmidhi","sayyid-rahmatulloh-termiziy"],["sulton-saodat-majmuasi"]),
+        (self.L(lang,"Kushonlar merosi","Кушонлар мероси","Наследие Кушан","Kushan heritage"),[],["fayoztepa","qoratepa","dalvarzintepa","kampirtepa","ayritom"]),
+        (self.L(lang,"Boysun mo'jizalari","Бойсун мўъжизалари","Чудеса Бойсуна","Wonders of Boysun"),[],["teshiktosh-gori","zarautsoy-qoyatosh-rasmlari","machay-gori","toda-gori"]),
+        (self.L(lang,"Qadimgi Baqtriya","Қадимий Бақтрия","Древняя Бактрия","Ancient Bactria"),[],["sopollitepa","xolchayon","bolaliktepa"])]
         secs=""
         for title,slugs,mslugs in routes:
             people=[p for p in self.atlas+self.historical if p["slug"] in slugs]

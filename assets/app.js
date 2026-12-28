@@ -63,32 +63,6 @@
 // Mahalla layer toggle on the B&W map
 (function(){var t=document.getElementById("toggle-mahalla");if(!t)return;
  t.addEventListener("change",function(){document.querySelectorAll(".mahalla-layer").forEach(function(g){g.style.display=t.checked?"":"none";});});})();
-// Contribution form: open a prefilled email draft
-(function(){
- var form=document.getElementById("contrib-form"); if(!form) return;
- var topic=form.elements.topic, details=document.getElementById("person-details");
- function syncTopic(){
-  details.hidden=topic.selectedIndex!==1;
-  details.querySelectorAll("input, textarea").forEach(function(el){el.disabled=details.hidden;});
- }
- topic.addEventListener("change",syncTopic);
- window.addEventListener("pageshow",syncTopic);
- syncTopic();
- function draft(){
-  var lines=[];
-  form.querySelectorAll("label").forEach(function(label){
-   var field=label.querySelector("input,select,textarea");
-   if(field && !field.disabled && field.value.trim()){
-    lines.push(label.firstChild.textContent.replace(/\s*\*?\s*$/,"")+": "+field.value.trim());
-   }
-  });
-  return {title:topic.value+" — "+form.elements.name.value.trim(),body:lines.join("\n\n")};
- }
- form.addEventListener("submit",function(e){
-  e.preventDefault();var t=draft();
-  location.href="mailto:sobirbek@gmail.com?subject="+encodeURIComponent(t.title)+"&body="+encodeURIComponent(t.body);
- });
-})();
 // Map: district panel + mahalla toggle
 (function(){
  var panel=document.getElementById("district-panel");
