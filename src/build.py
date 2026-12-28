@@ -983,8 +983,9 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
             if y: bc[(y-1)//100+1].append(p)
         secs=""
         for c in sorted(bc):
-            secs+=f'<section><h2 class="centre">{c}-asr</h2><ul class="people">'+"".join(self.person_row(lang,q) for q in bc[c])+'</ul></section>'
-        self.page(lang,"davrlar/","Davrlar",f'<h1 class="centre">Davrlar</h1>{secs}')
+            secs+=f'<section data-century="{c}"><h2 class="centre">{c}-asr</h2><ul class="people">'+"".join(self.person_row(lang,q) for q in bc[c])+'</ul></section>'
+        chips="".join(f'<button type="button" class="chip" onclick="document.querySelectorAll(\'[data-century]\').forEach(function(x){{x.style.display=(x.dataset.century==\'{c}\'||\'{c}\'==\'all\')?\'\':\'none\'}})">{c}-asr</button>' for c in sorted(bc))
+        self.page(lang,"davrlar/","Davrlar",f'<h1 class="centre">Davrlar</h1><p class="centre">{chips}</p>{secs}')
 
     def raqamlarda(self, lang):
         counts=self.counts_by_territory(); mx=max(counts.values()) if counts else 1
