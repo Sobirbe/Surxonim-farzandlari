@@ -1081,7 +1081,7 @@ t.onchange=f;o.onchange=f;f();}})();</script>"""
 <h2 style="color:#FAF9F6">{self.L(lang,"Har bir hikoya saqlanishi kerak","Ҳар бир ҳикоя сақланиши керак","Каждая история должна сохраниться","Every story deserves to be preserved")}</h2>
 <p style="max-width:560px;margin:0 auto;line-height:1.6">{self.L(lang,"Bu ensiklopediya mustaqil mehnat bilan yaratilmoqda. Sizning hissangiz yangi tadqiqotlar, fotosuratlar va sahifalarga aylanadi.","Бу энциклопедия мустақил меҳнат билан яратилмоқда. Сизнинг ҳиссангиз янги тадқиқотлар, фотосуратлар ва саҳифаларга айланади.","Эта энциклопедия создаётся независимым трудом. Ваш вклад превратится в новые исследования, фотографии и страницы.","This encyclopedia is built by independent work. Your contribution becomes new research, photographs and pages.")}</p>
 <div style="display:inline-block;border:1px solid #B08D57;border-radius:14px;padding:20px 32px;margin-top:22px">
-<div style="font-family:monospace;font-size:22px;letter-spacing:2px" id="donate-card">4067 0700 2780 3696</div>
+<div style="font-family:monospace;font-size:22px;letter-spacing:2px" id="donate-card">4067 0700 2780 3696</div><div style="margin-top:6px;opacity:.85">Shukurov S.</div>
 <button type="button" onclick="navigator.clipboard.writeText('4067070027803696');this.textContent='✓'" style="background:#B08D57;color:#164E43;font-weight:bold;border:0;border-radius:8px;padding:10px 26px;margin-top:12px;cursor:pointer">{self.L(lang,"Nusxalash","Нусхалаш","Скопировать","Copy")}</button>
 </div></section>
 """)
