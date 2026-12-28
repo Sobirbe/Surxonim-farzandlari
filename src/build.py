@@ -628,13 +628,7 @@ map.fitBounds(layer.getBounds());}});}})();</script></section>
         body = f"""
 <h1 class="centre">{esc(UI['historical'][lang])}</h1>
 <p class="centre lede">{len(people)}</p>
-<form class="filters" id="directory-filters">
-<label>{esc(UI['search'][lang])}<input type="search" id="q" autocomplete="off"></label>
-<label>{esc(UI['occupations'][lang])}<select id="f-occupation"><option value="">—</option>
-{''.join(f'<option value="{o["id"]}">{esc(o["name"][lang])}</option>' for o in self.occupations)}</select></label>
-<button type="button" id="f-clear">{esc(UI['clear'][lang])}</button></form>
-<p class="centre" id="result-count" aria-live="polite"></p>
-<ul class="people" id="directory-list">{rows}</ul>
+<ul class="people">{rows}</ul>
 <p class="empty centre" id="no-results" hidden>{esc(UI['none_yet'][lang])}</p>
 <h2 class="centre">Asrlar bo'yicha</h2>{timeline}"""
         self.page(lang, "tarixiy-siymolar/", UI["historical"][lang], body)
