@@ -832,7 +832,7 @@ shunday deb belgilanadi.</p>
         vb=[float(x) for x in self.geometry["viewBox"].split()]
         for m in self.monuments:
             if not m.get("lat"): continue
-            x=vb[0]+(m["lon"]-66.7)/(68.3-66.7)*vb[2]; y=vb[1]+(38.6-m["lat"])/(38.6-37.1)*vb[3]
+            x=323.45*m["lon"]-21499.2; y=-323.76*m["lat"]+12648.0
             parts.append(f'<a href="{self.url(lang,"yodgorliklar/"+m["slug"]+"/")}"><circle class="illus-pin" cx="{x:.0f}" cy="{y:.0f}" r="7"><title>{esc(m["name_uz"])}</title></circle></a>')
             if m["slug"] in ("sangardak","darband","fayoztepa","jarqorgon-minorasi","zarautsoy","sulton-saodat","qoratepa","kampirtepa","dalvarzintepa","teshiktosh"):
                 parts.append(f'<text class="illus-label" x="{x+10:.0f}" y="{y:.0f}">{esc(m["name_uz"][:28])}</text>')
