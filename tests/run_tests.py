@@ -40,6 +40,14 @@ dup = [dict(id="a", slug="a", status="candidate", name={"uz": "A"}),
 check("duplicate ids rejected", any("duplicate" in e for e in validate(terr, occ, dup)))
 
 site = Site()
+chapters = site.history.chapters
+check("history spans prehistory to living heritage", {"teshiktosh", "viloyat", "boysun"} <= {c["slug"] for c in chapters})
+check("history sources use HTTPS", all(s["url"].startswith("https://") for s in site.history.sources.values()))
+check("history is localized without Uzbek fallback", all(
+    len(set(c["body"].values())) == 4 and len(set(c["title"].values())) == 4 for c in chapters))
+check("profiles link back to their history chapters", all(
+    site.history.url("en", c) in site.history.related("en", kind, key)
+    for c in chapters for kind in ("people", "sites", "districts") for key in c[kind]))
 check("only approved published", all(p.get("status") == "approved" for p in site.people))
 check("no school-level fields", not any(any("school" in k or "maktab" in k for k in p) for p in people))
 

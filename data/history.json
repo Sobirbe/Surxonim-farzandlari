@@ -1,0 +1,621 @@
+{
+  "sources": {
+    "smith": {
+      "title": "Smithsonian Human Origins Program · Teshik-Tash",
+      "url": "https://humanorigins.si.edu/evidence/human-fossils/fossils/teshik-tash"
+    },
+    "dna": {
+      "title": "Krause et al. · Neanderthals in central Asia and Siberia · Nature 449 (2007), 902–904",
+      "url": "https://www.nature.com/articles/nature06193"
+    },
+    "bone": {
+      "title": "The Mousterian child from Teshik-Tash is a Neanderthal · Journal of Human Evolution (2012)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22976750/"
+    },
+    "rock": {
+      "title": "UNESCO · Zarautsoy Rock Paintings · Tentative List 5299",
+      "url": "https://whc.unesco.org/en/tentativelists/5299/"
+    },
+    "jar": {
+      "title": "Kai Kaniuth · Die Bestattungen des Hügels 4 von Džarkutan · AMIT 46",
+      "url": "https://www.vorderas-archaeologie.uni-muenchen.de/personen/wiss_mitarbeiter/kaniuth/publikationen/kaniuth-2014_amit-46_dzarkutan.pdf"
+    },
+    "bact": {
+      "title": "Encyclopaedia Iranica · Art in Iran VI · Pre-Islamic Eastern Iran and Central Asia",
+      "url": "https://www.iranicaonline.org/articles/art-in-iran-vi-pre-islamic-eastern-iran-and-central-asia/"
+    },
+    "fay": {
+      "title": "Livius · Fayaz Tepe",
+      "url": "https://www.livius.org/articles/place/fayaz-tepe/"
+    },
+    "old": {
+      "title": "UNESCO · Ancient Termiz · Tentative List 5298",
+      "url": "https://whc.unesco.org/en/tentativelists/5298/"
+    },
+    "city": {
+      "title": "TDV İslâm Ansiklopedisi · Tirmiz",
+      "url": "https://islamansiklopedisi.org.tr/tirmiz"
+    },
+    "hadith": {
+      "title": "Yaşar Kandemir · Tirmizî · TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/tirmizi"
+    },
+    "hakim": {
+      "title": "TDV İslâm Ansiklopedisi · Hakîm et-Tirmizî",
+      "url": "https://islamansiklopedisi.org.tr/hakim-et-tirmizi"
+    },
+    "court": {
+      "title": "Encyclopaedia Iranica · Āl-e Moḥtāj",
+      "url": "https://www.iranicaonline.org/articles/al-e-mohtaj-a-local-dynasty/"
+    },
+    "river": {
+      "title": "Encyclopaedia Iranica · Čaḡānrūd",
+      "url": "https://www.iranicaonline.org/articles/caganrud-caganirud-in-farroki-the-seventh-and-last-right-bank-tributary-of-the-oxus-or-amu-darya-q/"
+    },
+    "rail": {
+      "title": "Большая российская энциклопедия · Термез",
+      "url": "https://old.bigenc.ru/geography/text/4188818"
+    },
+    "province": {
+      "title": "Сурхондарё вилояти ҳокимлиги · 06.03.2025",
+      "url": "https://gov.uz/uz/surxondaryo/news/view/39205"
+    },
+    "living": {
+      "title": "UNESCO · Cultural space of Boysun District · 00019",
+      "url": "https://ich.unesco.org/en/lists?RL=00019"
+    }
+  },
+  "chapters": [
+    {
+      "slug": "teshiktosh",
+      "districts": [
+        "boysun"
+      ],
+      "sites": [
+        "teshiktosh-gori"
+      ],
+      "people": [],
+      "sources": [
+        "smith",
+        "dna",
+        "bone"
+      ],
+      "period": {
+        "uz": "Toş davri",
+        "uz_cyrl": "Тош даври",
+        "ru": "Каменный век",
+        "en": "Stone Age"
+      },
+      "title": {
+        "uz": "Teşiktoşdagi bola kim edi?",
+        "uz_cyrl": "Тешиктошдаги бола ким эди?",
+        "ru": "Кем был ребёнок из Тешик-Таша?",
+        "en": "Who was the child of Teshik-Tash?"
+      },
+      "lead": {
+        "uz": "Boysun toğlaridan topilgan bolaning ismini bilmaymiz. Lekin bir parça suyak uning kim bölgani haqidagi bahsga oydinlik kiritdi.",
+        "uz_cyrl": "Бойсун тоғларидан топилган боланинг исмини билмаймиз. Лекин бир парча суяк унинг ким бўлгани ҳақидаги баҳсга ойдинлик киритди.",
+        "ru": "Имени ребёнка из гор Байсуна мы не знаем. А вот спор о его происхождении помог разрешить крошечный фрагмент кости.",
+        "en": "We will probably never know the name of the child found in the Boysun mountains. A fragment of bone helped settle a different question about the child’s identity."
+      },
+      "body": {
+        "uz": "1938 yili arxeolog Aleksey Okladnikov Boysundagi Teşiktoş ğoridan bolaning suyaklarini topdi. Boş suyagini örgangan olimlar bola vafot etganida taxminan sakkiz yoşdan ön bir yoşgaça bölgan, degan xulosaga kelişdi.\nKöpçilik tadqiqotçilar uni neandertalь deb hisoblagan. Ammo bolaning boş suyagi hali ösib borayotgan böladi. Uni katta yoşli odamning boş suyagi bilan soliştirganda qaysi farqlar yoşga boğliqligini qanday ajratiş mumkin?\nQariyb yetmiş yil ötgaç, olimlar bu savolga boşqa yöl bilan yondaşdilar. Ular suyakda saqlanib qolgan mitoxondrial DNKni, ya’ni onadan farzandga ötadigan irsiy axborotni öqidilar. 2007 yili e’lon qilingan natija Teşiktoş bolasi neandertalь bölganini tasdiqladi.\nBoysundagi topilma yana bir savolga javob berdi. Neandertallar qayerlargaça borgan? Endi olimlar xaritada Örta Osiyoni ham işonç bilan körsata olardilar.",
+        "uz_cyrl": "1938 йили археолог Алексей Окладников Бойсундаги Тешиктош ғоридан боланинг суякларини топди. Бош суягини ўрганган олимлар бола вафот этганида тахминан саккиз ёшдан ўн бир ёшгача бўлган, деган хулосага келишди.\nКўпчилик тадқиқотчилар уни неандерталь деб ҳисоблаган. Аммо боланинг бош суяги ҳали ўсиб бораётган бўлади. Уни катта ёшли одамнинг бош суяги билан солиштирганда қайси фарқлар ёшга боғлиқлигини қандай ажратиш мумкин?\nҚарийб етмиш йил ўтгач, олимлар бу саволга бошқа йўл билан ёндашдилар. Улар суякда сақланиб қолган митохондриал ДНКни, яъни онадан фарзандга ўтадиган ирсий ахборотни ўқидилар. 2007 йили эълон қилинган натижа Тешиктош боласи неандерталь бўлганини тасдиқлади.\nБойсундаги топилма яна бир саволга жавоб берди. Неандерталлар қаерларгача борган? Энди олимлар харитада Ўрта Осиёни ҳам ишонч билан кўрсата олардилар.",
+        "ru": "В 1938 году археолог Алексей Окладников обнаружил в пещере Тешик-Таш останки ребёнка. По строению черепа исследователи определили, что на момент смерти ему было от восьми до одиннадцати лет.\nБольшинство учёных считали ребёнка неандертальцем. Но кости детского черепа ещё растут. Сравнивая их с костями взрослого, как понять, какие различия объясняются возрастом?\nПочти семьдесят лет спустя исследователи подошли к вопросу с другой стороны. Из кости удалось извлечь митохондриальную ДНК, которая передаётся по материнской линии. Результаты, опубликованные в 2007 году, подтвердили, что ребёнок был неандертальцем.\nНаходка из Байсуна помогла ответить и на другой вопрос. Как далеко на восток расселились неандертальцы? Теперь на карте их обитания можно было с уверенностью отметить Центральную Азию.",
+        "en": "In 1938, archaeologist Alexei Okladnikov found the remains of a child in Teshik-Tash Cave. From the skull, researchers estimated that the child was between eight and eleven years old at the time of death.\nMost researchers thought the child was a Neanderthal. But a child’s skull is still growing. Compare it with an adult skull and a puzzle arises. Which differences are simply a matter of age?\nNearly seventy years after the discovery, a team tried another approach. The bone still held traces of mitochondrial DNA, genetic material passed down through the maternal line. The results, published in 2007, confirmed that the child was a Neanderthal.\nThat answer mattered far beyond Boysun. It helped settle a much larger question about how far east Neanderthals lived. Researchers could now place them firmly in Central Asia."
+      }
+    },
+    {
+      "slug": "zarautsoy",
+      "districts": [
+        "sherobod"
+      ],
+      "sites": [
+        "zarautsoy-qoyatosh-rasmlari"
+      ],
+      "people": [],
+      "sources": [
+        "rock"
+      ],
+      "period": {
+        "uz": "Qoyatoş suratlari",
+        "uz_cyrl": "Қоятош суратлари",
+        "ru": "Наскальная живопись",
+        "en": "Rock art"
+      },
+      "title": {
+        "uz": "Quşmi yoki ovçimi?",
+        "uz_cyrl": "Қушми ёки овчими?",
+        "ru": "Птицы или охотники?",
+        "en": "Birds or hunters?"
+      },
+      "lead": {
+        "uz": "Zarautsoydagi suratlarning köpi atigi 5–7 santimetr. Şunday kiçkina tasvirga butun bir ov manzarasi qanday siğgan?",
+        "uz_cyrl": "Зараутсойдаги суратларнинг кўпи атиги 5–7 сантиметр. Шундай кичкина тасвирга бутун бир ов манзараси қандай сиғган?",
+        "ru": "Многие фигуры в Зараутсае высотой всего 5–7 сантиметров. Как на таком небольшом участке скалы удалось уместить целую охоту?",
+        "en": "Many of the figures at Zarautsoy measure just five to seven centimetres. Look closely and a whole hunt comes into view."
+      },
+      "body": {
+        "uz": "Şeroboddagi Zarautkamarning şimoliy devorida öq tekkan buqa tasvirlangan. Yonida kamonçi bor. Buqa atrofidagi boşqa şakllar esa ham odamga, ham quşga öxşaydi.\nBa’zi tadqiqotçilar ovçilar öljasiga yaqinlaşiş uçun quş qiyofasiga kirgan deb taxmin qilişadi. Boşqalar bu şakllarda keng yopinçiq kiygan odamlarni körişadi. Möyqalam izlari saqlangan bölsa ham, rassom nimani nazarda tutganini aniq bilmaymiz.\nSuratlar orasidagi böş joylarga ham e’tibor bering. Örta asrlarda bu yerga kelgan kişilar arab yozuvida bitiklar qoldirişgan. Bitta devorda bir-biridan olis ikki davrning izi bor.",
+        "uz_cyrl": "Шерободдаги Зарауткамарнинг шимолий деворида ўқ теккан буқа тасвирланган. Ёнида камончи бор. Буқа атрофидаги бошқа шакллар эса ҳам одамга, ҳам қушга ўхшайди.\nБаъзи тадқиқотчилар овчилар ўлжасига яқинлашиш учун қуш қиёфасига кирган деб тахмин қилишади. Бошқалар бу шаклларда кенг ёпинчиқ кийган одамларни кўришади. Мўйқалам излари сақланган бўлса ҳам, рассом нимани назарда тутганини аниқ билмаймиз.\nСуратлар орасидаги бўш жойларга ҳам эътибор беринг. Ўрта асрларда бу ерга келган кишилар араб ёзувида битиклар қолдиришган. Битта деворда бир-биридан олис икки даврнинг изи бор.",
+        "ru": "На северной стене грота Зарауткамар в Шерабадском районе изображён бык, в которого попала стрела. Рядом лучник. А вот другие фигуры вокруг быка похожи одновременно на людей и птиц.\nПо одной версии, охотники маскировались под птиц, чтобы подобраться к добыче. По другой, на них просто широкие накидки. Очертания фигур сохранились, но замысел художника остаётся загадкой.\nСтоит присмотреться и к промежуткам между рисунками. В Средние века здесь оставили надписи арабским письмом. На одной стене встретились следы двух далёких друг от друга эпох.",
+        "en": "On the north wall of the Zarautkamar rock shelter in Sherobod, an arrow has struck a bull. An archer stands nearby. The other figures around the bull look part human, part bird.\nSome researchers see hunters disguised as birds to approach their prey. Others see people in wide cloaks. The outlines survive, but the painter left us no key to the puzzle.\nLook at the gaps between the figures, too. Centuries later, medieval visitors used the open spaces for inscriptions in Arabic script. The same wall held a different kind of message for each group."
+      }
+    },
+    {
+      "slug": "jarqoton",
+      "districts": [
+        "sherobod",
+        "muzrabot"
+      ],
+      "sites": [
+        "jarqoton",
+        "sopollitepa"
+      ],
+      "people": [],
+      "sources": [
+        "jar"
+      ],
+      "period": {
+        "uz": "Sönggi bronza davri",
+        "uz_cyrl": "Сўнгги бронза даври",
+        "ru": "Поздний бронзовый век",
+        "en": "Late Bronze Age"
+      },
+      "title": {
+        "uz": "Tepaliklar orasidagi şahar",
+        "uz_cyrl": "Тепаликлар орасидаги шаҳар",
+        "ru": "Город среди холмов",
+        "en": "A town in the low hills"
+      },
+      "lead": {
+        "uz": "Jarqötonning qayerida odamlar yaşagan, qayeriga marhumlarini dafn etişgan? Javobni Böstonsoy böyidagi tepaliklardan izlaymiz.",
+        "uz_cyrl": "Жарқўтоннинг қаерида одамлар яшаган, қаерига марҳумларини дафн этишган? Жавобни Бўстонсой бўйидаги тепаликлардан излаймиз.",
+        "ru": "Где жители Джаркутана строили дома, а где хоронили умерших? Подсказку даёт цепочка холмов вдоль Бустансая.",
+        "en": "Where did the people of Jarkutan build their homes, and where did they bury their dead? A line of low hills beside the Bustansay offers a clue."
+      },
+      "body": {
+        "uz": "Soyning çap sohilida pastak tepaliklar bir-biriga ulanib ketadi. Arxeologlar şimol tomonda turar joylarni, janubda esa qabristonlarni aniqlaşgan. Eng baland joyda ark bölgan. Undan ikki-uç metr pastdagi hududni olimlar quyi şahar deb ataşadi.\nBugun tepalik bölib köringan bu joylarda bir neça avlod yaşagan. Qazişmada bir qatlamdan boşqasiga ötgan sari arxeologlar turli davrlarga oid buyumlarni taqqoslay olişadi.\nMuzrabotdagi Sopollitepa nomi bilan ataladigan arxeologik madaniyatning deyarli barça bosqiçlari Jarqötonda uçraydi. Şu bois bir manzilgohni örganib, butun vohadagi özgarişlarni kuzatiş mumkin.",
+        "uz_cyrl": "Сойнинг чап соҳилида пастак тепаликлар бир-бирига уланиб кетади. Археологлар шимол томонда турар жойларни, жанубда эса қабристонларни аниқлашган. Энг баланд жойда арк бўлган. Ундан икки-уч метр пастдаги ҳудудни олимлар қуйи шаҳар деб аташади.\nБугун тепалик бўлиб кўринган бу жойларда бир неча авлод яшаган. Қазишмада бир қатламдан бошқасига ўтган сари археологлар турли даврларга оид буюмларни таққослай олишади.\nМузработдаги Сополлитепа номи билан аталадиган археологик маданиятнинг деярли барча босқичлари Жарқўтонда учрайди. Шу боис бир манзилгоҳни ўрганиб, бутун воҳадаги ўзгаришларни кузатиш мумкин.",
+        "ru": "На левом берегу тянутся невысокие холмы. В северной части археологи обнаружили жилые кварталы, в южной — могильники. Самую высокую точку занимала цитадель. Участок на два-три метра ниже исследователи называют нижним городом.\nНа этих холмах сменилось много поколений. Раскрывая один слой за другим, археологи могут сопоставить вещи, которыми люди пользовались в разное время.\nАрхеологическая культура получила имя по другому поселению, Сапаллитепа в Музрабатском районе. В Джаркутане представлены почти все её этапы. Получается, что по раскопкам одного поселения можно проследить перемены во всём оазисе.",
+        "en": "On the left bank of the stream, archaeologists found living quarters to the north and burial grounds to the south. The citadel stood on the highest ground. Just two or three metres below it lay what excavators call the lower town.\nGeneration after generation lived on this ground. Working down through the layers, researchers can compare objects people used at different times.\nAnother settlement, Sapallitepa in Muzrabot, gave its name to the archaeological culture these communities shared. Almost every phase of that culture survives at Jarkutan. Digging in one place can tell us how life changed across the oasis."
+      }
+    },
+    {
+      "slug": "baqtriya",
+      "districts": [
+        "termiz-tumani"
+      ],
+      "sites": [
+        "kampirtepa",
+        "eski-termiz"
+      ],
+      "people": [],
+      "sources": [
+        "bact",
+        "fay",
+        "old"
+      ],
+      "period": {
+        "uz": "Qadimgi Baqtriya",
+        "uz_cyrl": "Қадимги Бақтрия",
+        "ru": "Древняя Бактрия",
+        "en": "Ancient Bactria"
+      },
+      "title": {
+        "uz": "Daryoning qaysi sohili Baqtriya edi?",
+        "uz_cyrl": "Дарёнинг қайси соҳили Бақтрия эди?",
+        "ru": "На каком берегу была Бактрия?",
+        "en": "Which bank was Bactria on?"
+      },
+      "lead": {
+        "uz": "Bugun Termizdan Amudaryoning narigi sohiliga qarasangiz, Afğonistonni körasiz. Qadimgi Baqtriyani xaritadan izlasangiz, daryoning ikki sohiliga ham qaraşga töğri keladi.",
+        "uz_cyrl": "Бугун Термиздан Амударёнинг нариги соҳилига қарасангиз, Афғонистонни кўрасиз. Қадимги Бақтрияни харитадан изласангиз, дарёнинг икки соҳилига ҳам қарашга тўғри келади.",
+        "ru": "Сегодня из Термеза за Амударьёй виден Афганистан. Чтобы найти на карте древнюю Бактрию, придётся посмотреть на оба берега.",
+        "en": "Look across the Amu Darya from Termez today and you see Afghanistan. To find ancient Bactria on a map, look on both banks."
+      },
+      "body": {
+        "uz": "Yunonlar Oks deb atagan bu daryoning har ikki sohilida baqtriya tilida sözlaşgan aholi yaşagan. Hozirgi Surxondaryoning bir qismi öşa keng ölkaning şimoliga töğri keladi.\nMiloddan avvalgi 329 yilda Iskandar Baqtriyaga kirib kelganida bu yerda yunonlar ham yaşar edi. Keyinçalik, miloddan avvalgi III asrda mustaqil Yunon-Baqtriya podşoligi vujudga keldi.\nOradan asrlar ötib ham yunon me’morçiligiga xos bezaklar Termiz yaqinidagi buddaviy ibodatxonada uçraydi. Buni köriş uçun Fayoztepadan topilgan bir asarning ikki çetiga qaraş kifoya.",
+        "uz_cyrl": "Юнонлар Окс деб атаган бу дарёнинг ҳар икки соҳилида бақтрия тилида сўзлашган аҳоли яшаган. Ҳозирги Сурхондарёнинг бир қисми ўша кенг ўлканинг шимолига тўғри келади.\nМилоддан аввалги 329 йилда Искандар Бақтрияга кириб келганида бу ерда юнонлар ҳам яшар эди. Кейинчалик, милоддан аввалги III асрда мустақил Юнон-Бақтрия подшолиги вужудга келди.\nОрадан асрлар ўтиб ҳам юнон меъморчилигига хос безаклар Термиз яқинидаги буддавий ибодатхонада учрайди. Буни кўриш учун Фаёзтепадан топилган бир асарнинг икки четига қараш кифоя.",
+        "ru": "На обоих берегах реки, которую греки называли Оксом, жили люди, говорившие на бактрийском языке. Часть современной Сурхандарьинской области приходилась на север этой обширной территории.\nКогда в 329 году до н. э. Александр Македонский пришёл в Бактрию, здесь уже жили греки. В III веке до н. э. возникло независимое Греко-Бактрийское царство.\nМного веков спустя детали греческой архитектуры всё ещё можно было увидеть в буддийском храме близ Термеза. Присмотритесь к краям рельефа из Фаязтепа.",
+        "en": "People spoke Bactrian on either side of the river the Greeks called the Oxus. Part of today’s Surkhandarya lay in the north of this much larger region.\nWhen Alexander arrived in Bactria in 329 BCE, Greek communities already lived here. An independent Greco-Bactrian kingdom emerged in the third century BCE.\nCenturies later, a sculptor working on a Buddhist monument near Termez still drew on Greek architectural forms. The clue lies at the very edges of a relief found at Fayaztepa."
+      }
+    },
+    {
+      "slug": "fayoztepa",
+      "districts": [
+        "termiz-tumani"
+      ],
+      "sites": [
+        "fayoztepa",
+        "qoratepa",
+        "zurmala-stupasi"
+      ],
+      "people": [],
+      "sources": [
+        "old",
+        "fay"
+      ],
+      "period": {
+        "uz": "Kuşonlar davri",
+        "uz_cyrl": "Кушонлар даври",
+        "ru": "Кушанская эпоха",
+        "en": "Kushan period"
+      },
+      "title": {
+        "uz": "Budda tasvirining ikki çetida nima bor?",
+        "uz_cyrl": "Будда тасвирининг икки четида нима бор?",
+        "ru": "Что видно по краям рельефа с Буддой?",
+        "en": "What frames the Buddha?"
+      },
+      "lead": {
+        "uz": "Fayoztepadan topilgan börtma tasvirda Budda daraxt tagida ötiribdi. Ikki yonida ikki rohib. Ulardan sal narida esa ikkita ustun körinadi.",
+        "uz_cyrl": "Фаёзтепадан топилган бўртма тасвирда Будда дарахт тагида ўтирибди. Икки ёнида икки роҳиб. Улардан сал нарида эса иккита устун кўринади.",
+        "ru": "На рельефе из Фаязтепа Будда сидит под деревом. Рядом стоят два монаха. Чуть дальше, с обеих сторон, видны колонны.",
+        "en": "In a relief from Fayaztepa, the Buddha sits beneath a tree with a monk on either side. Look a little farther out and you will see two columns."
+      },
+      "body": {
+        "uz": "Ustunlarning tepasi öymakor barglar bilan bezatilgan. San’at tarixida bunday ustunlar korinf uslubiga mansub. Nomi yunon şahridan olingan bu uslub Amudaryo böyida buddaviy asarga hoşiya bölgan.\nKuşonlar davrida Termiz atrofida bir qança buddaviy monastirlar bölgan. Fayoztepadan turib Qoratepani köriş mumkin edi. U yerda rohiblar yaşagan hujralar va kiçik stupalar, ya’ni buddaviy ziyorat inşootlari saqlanib qolgan.\nIkki manzilgohni xaritadan yonma-yon topib köring. Tasvirdagi rohiblar qanday muhitda yaşaganini şunda tasavvur qiliş osonroq.",
+        "uz_cyrl": "Устунларнинг тепаси ўймакор барглар билан безатилган. Санъат тарихида бундай устунлар коринф услубига мансуб. Номи юнон шаҳридан олинган бу услуб Амударё бўйида буддавий асарга ҳошия бўлган.\nКушонлар даврида Термиз атрофида бир қанча буддавий монастирлар бўлган. Фаёзтепадан туриб Қоратепани кўриш мумкин эди. У ерда роҳиблар яшаган ҳужралар ва кичик ступалар, яъни буддавий зиёрат иншоотлари сақланиб қолган.\nИкки манзилгоҳни харитадан ёнма-ён топиб кўринг. Тасвирдаги роҳиблар қандай муҳитда яшаганини шунда тасаввур қилиш осонроқ.",
+        "ru": "Верхушки колонн украшены резными листьями. Такой ордер называют коринфским. Стиль, названный в честь греческого города, здесь, у Амударьи, обрамляет буддийское изображение.\nВ кушанскую эпоху вокруг Термеза было несколько буддийских монастырей. Из Фаязтепа можно было увидеть Каратепа. Там сохранились кельи монахов и небольшие ступы — буддийские культовые сооружения.\nНайдите оба памятника на карте. На таком близком расстоянии друг от друга жили целые общины монахов.",
+        "en": "Carved leaves crown each column. Art historians call this design Corinthian. Here on the Amu Darya, a style named after a Greek city frames a Buddhist image.\nSeveral Buddhist monasteries surrounded Termez under the Kushans. From Fayaztepa you could see another at Kara-tepe, where the remains of monks’ rooms and small Buddhist monuments called stupas survive.\nFind the two sites on the map. The short distance between them gives a sense of how closely these communities lived alongside one another."
+      }
+    },
+    {
+      "slug": "kechuv",
+      "districts": [
+        "termiz-tumani"
+      ],
+      "sites": [
+        "eski-termiz"
+      ],
+      "people": [
+        "musa-ibn-abdallah-ibn-khazim"
+      ],
+      "sources": [
+        "city"
+      ],
+      "period": {
+        "uz": "VII–VIII asrlar",
+        "uz_cyrl": "VII–VIII асрлар",
+        "ru": "VII–VIII века",
+        "en": "7th–8th centuries"
+      },
+      "title": {
+        "uz": "Qayiqlardan qurilgan köprik",
+        "uz_cyrl": "Қайиқлардан қурилган кўприк",
+        "ru": "Мост из лодок",
+        "en": "A bridge made of boats"
+      },
+      "lead": {
+        "uz": "Daryo örtasidagi orolga qöşinni qanday ötkaziş mumkin? Termiz uçun kuraşda sarkardalardan biri qayiqlarni bir-biriga boğlatgan.",
+        "uz_cyrl": "Дарё ўртасидаги оролга қўшинни қандай ўтказиш мумкин? Термиз учун курашда саркардалардан бири қайиқларни бир-бирига боғлатган.",
+        "ru": "Как перебросить отряд на остров посреди реки? Во время борьбы за Термез один из военачальников соединил лодки в мост.",
+        "en": "How do you move troops to an island in the middle of a river? One commander fighting for Termez joined boats together to make a bridge."
+      },
+      "body": {
+        "uz": "676 yili Xuroson voliysi Said ibn Usmon Termizni egalladi. Ammo şahar ustidan nazorat hali uzoq vaqt qöldan qölga ötdi. 689 yoki 690 yili bu yerda Muso ibn Abdulloh hokimiyatni qölga oldi.\nOradan ön beş yilça ötib, unga qarşi yuborilgan Usmon ibn Mas’ud qayiqlardan köprik qurib, daryodagi orolga yetib bordi. Bu töqnaşuvda Muso halok böldi.\nŞaharda hokimiyat qaçon almaşganini aytiş mumkin. Har bir xonadonda islom dini qaçon qabul qilinganini esa bu voqealardan bilib bölmaydi.",
+        "uz_cyrl": "676 йили Хуросон волийси Саид ибн Усмон Термизни эгаллади. Аммо шаҳар устидан назорат ҳали узоқ вақт қўлдан қўлга ўтди. 689 ёки 690 йили бу ерда Мусо ибн Абдуллоҳ ҳокимиятни қўлга олди.\nОрадан ўн беш йилча ўтиб, унга қарши юборилган Усмон ибн Масъуд қайиқлардан кўприк қуриб, дарёдаги оролга етиб борди. Бу тўқнашувда Мусо ҳалок бўлди.\nШаҳарда ҳокимият қачон алмашганини айтиш мумкин. Ҳар бир хонадонда ислом дини қачон қабул қилинганини эса бу воқеалардан билиб бўлмайди.",
+        "ru": "В 676 году наместник Хорасана Саид ибн Усман взял Термез. Город ещё долго переходил из рук в руки. В 689 или 690 году власть захватил Муса ибн Абдаллах.\nПримерно пятнадцать лет спустя против него направили Усмана ибн Масуда. По мосту из лодок он добрался до острова. В этой схватке Муса погиб.\nПо таким событиям можно датировать смену власти. А вот когда отдельные семьи Термеза приняли ислам, военная хроника нам не расскажет.",
+        "en": "In 676, Saʿid ibn Uthman, the governor of Khorasan, took Termez. Control of the city remained contested. In 689 or 690, Musa ibn Abdallah seized power.\nSome fifteen years later, Uthman ibn Masud was sent against him. He reached the island by a bridge of boats. Musa died in the encounter.\nThese events give us dates for changes of government. They cannot tell us when individual households in Termez embraced Islam."
+      }
+    },
+    {
+      "slug": "termiziylar",
+      "districts": [
+        "termiz-tumani",
+        "sherobod"
+      ],
+      "sites": [
+        "hakim-at-termiziy-majmuasi",
+        "abu-iso-at-termiziy-maqbarasi"
+      ],
+      "people": [
+        "abu-isa-al-tirmidhi",
+        "al-hakim-al-tirmidhi"
+      ],
+      "sources": [
+        "hadith",
+        "hakim",
+        "city"
+      ],
+      "period": {
+        "uz": "IX asr",
+        "uz_cyrl": "IX аср",
+        "ru": "IX век",
+        "en": "9th century"
+      },
+      "title": {
+        "uz": "Ikki Termiziyni qanday ajratamiz?",
+        "uz_cyrl": "Икки Термизийни қандай ажратамиз?",
+        "ru": "Как различить двух ат-Тирмизи?",
+        "en": "Which al-Tirmidhi?"
+      },
+      "lead": {
+        "uz": "Şerobodda Imom Termiziyni, Eski Termizda Hakim Termiziyni ziyorat qilişadi. Nega ikki alloma bir nom bilan tanilgan?",
+        "uz_cyrl": "Шерободда Имом Термизийни, Эски Термизда Ҳаким Термизийни зиёрат қилишади. Нега икки аллома бир ном билан танилган?",
+        "ru": "В Шерабаде почитают имама ат-Тирмизи, а в Старом Термезе — Хакима ат-Тирмизи. Откуда у двух учёных одно имя?",
+        "en": "Visitors honour Imam al-Tirmidhi in Sherobod and Hakim al-Tirmidhi in Old Termez. Why do two scholars share a name?"
+      },
+      "body": {
+        "uz": "«Termiziy» — kişining Termiz bilan boğliqligini bildiruvçi nisba. Ikki olimni bir-biridan ajratiş uçun ular qanday savollarga javob izlaganiga qaraylik.\nAbu Iso Muhammad at-Termiziy hadislarni kim kimdan eşitganini örgangan. Termizda boşlagan tahsilini Xuroson, Iroq va Hijozda davom ettirgan. Uning «Al-Jome’» asari sunniylikdagi olti asosiy hadis töplamidan biriga aylangan.\nHakim Termiziy esa tasavvufda valiylik masalasini örgangan. Inson qanday qilib Allohga yaqinlaşadi? Uning asarlarini öqişni şu savoldan boşlaş mumkin.",
+        "uz_cyrl": "«Термизий» — кишининг Термиз билан боғлиқлигини билдирувчи нисба. Икки олимни бир-биридан ажратиш учун улар қандай саволларга жавоб излаганига қарайлик.\nАбу Исо Муҳаммад ат-Термизий ҳадисларни ким кимдан эшитганини ўрганган. Термизда бошлаган таҳсилини Хуросон, Ироқ ва Ҳижозда давом эттирган. Унинг «Ал-Жомеъ» асари суннийликдаги олти асосий ҳадис тўпламидан бирига айланган.\nҲаким Термизий эса тасаввуфда валийлик масаласини ўрганган. Инсон қандай қилиб Аллоҳга яқинлашади? Унинг асарларини ўқишни шу саволдан бошлаш мумкин.",
+        "ru": "«Ат-Тирмизи» — это нисба, указание на связь человека с Термезом. Различить учёных помогают вопросы, которыми они занимались.\nАбу Иса Мухаммад ат-Тирмизи изучал, кто и от кого слышал хадисы — предания о пророке Мухаммаде. Начав учиться в Термезе, он продолжил занятия в Хорасане, Ираке и Хиджазе. Его «Аль-Джами» вошёл в число шести основных суннитских сборников хадисов.\nХаким ат-Тирмизи исследовал суфийское представление о святости. Как человек приближается к Богу? С этого вопроса можно начать знакомство с его трудами.",
+        "en": "Al-Tirmidhi is a nisba, a name indicating a connection to Termez. One way to tell the two men apart is to ask what each wanted to know.\nAbu Isa Muhammad al-Tirmidhi traced who had heard reports about the Prophet Muhammad from whom. He began his studies in Termez and continued in Khorasan, Iraq and the Hijaz. His collection, Al-Jamiʿ, became one of the six major Sunni collections of hadith.\nHakim al-Tirmidhi explored the Sufi understanding of sainthood. How does a person draw close to God? That question offers a way into his writings."
+      }
+    },
+    {
+      "slug": "bozor",
+      "districts": [
+        "termiz-tumani"
+      ],
+      "sites": [
+        "eski-termiz"
+      ],
+      "people": [],
+      "sources": [
+        "city",
+        "river"
+      ],
+      "period": {
+        "uz": "X asr",
+        "uz_cyrl": "X аср",
+        "ru": "X век",
+        "en": "10th century"
+      },
+      "title": {
+        "uz": "Termiz sovuni nimasi bilan esda qolgan?",
+        "uz_cyrl": "Термиз совуни нимаси билан эсда қолган?",
+        "ru": "Чем запомнилось термезское мыло?",
+        "en": "Why mention the soap?"
+      },
+      "lead": {
+        "uz": "Örta asrlarda Termiz haqida yozgan jöğroflar bozor va masjidni ta’riflaş bilan çeklanişmagan. Ular mahalliy sovunni ham maqtaşgan.",
+        "uz_cyrl": "Ўрта асрларда Термиз ҳақида ёзган жўғрофлар бозор ва масжидни таърифлаш билан чекланишмаган. Улар маҳаллий совунни ҳам мақташган.",
+        "ru": "Средневековые географы, описывая Термез, упоминали рынок и мечеть. Нашлось место и для похвалы местному мылу.",
+        "en": "Medieval geographers describing Termez made room for the market and the mosque. They also took care to praise the local soap."
+      },
+      "body": {
+        "uz": "Öşa davr manbalarida devor bilan öralgan şahar, köp köçalariga yotqizilgan ğişt va gavjum savdo yöllari tilga olinadi. Daryoda baliqçilarning qayiqlari ham, savdo kemalari ham qatnagan. Hindistonga boradigan karvon yöli şu yerdan ötgan.\nSovunni kim tayyorlagan? Ustalarning nomini bu qisqa ta’riflardan topolmaymiz. Lekin ular yasagan buyumning sifati olisdagi öquvçiga şaharni tanitişga arzigulik deb topilgan.",
+        "uz_cyrl": "Ўша давр манбаларида девор билан ўралган шаҳар, кўп кўчаларига ётқизилган ғишт ва гавжум савдо йўллари тилга олинади. Дарёда балиқчиларнинг қайиқлари ҳам, савдо кемалари ҳам қатнаган. Ҳиндистонга борадиган карвон йўли шу ердан ўтган.\nСовунни ким тайёрлаган? Усталарнинг номини бу қисқа таърифлардан тополмаймиз. Лекин улар ясаган буюмнинг сифати олисдаги ўқувчига шаҳарни танитишга арзигулик деб топилган.",
+        "ru": "В описаниях того времени город окружён стеной, многие улицы вымощены кирпичом. По реке ходили рыбацкие лодки и торговые суда. Через Термез проходил караванный путь в Индию.\nКто варил мыло? В кратких описаниях города имён мастеров мы не найдём. Но качество их работы показалось географам достаточно важным, чтобы рассказать о нём далёкому читателю.",
+        "en": "Their accounts describe a walled city with many streets paved in brick. Fishing boats shared the river with trading vessels. Caravans bound for India passed through town.\nWho made the soap? These brief accounts leave the workers unnamed. But the quality of an everyday product struck the writers as something a reader far away ought to know about Termez."
+      }
+    },
+    {
+      "slug": "chagoniyon",
+      "districts": [
+        "denov"
+      ],
+      "sites": [
+        "budrach"
+      ],
+      "people": [
+        "farrukhi-sistani",
+        "daqiqi"
+      ],
+      "sources": [
+        "river",
+        "court"
+      ],
+      "period": {
+        "uz": "X–XI asrlar",
+        "uz_cyrl": "X–XI асрлар",
+        "ru": "X–XI века",
+        "en": "10th–11th centuries"
+      },
+      "title": {
+        "uz": "Şoir otlar orasida nima qilgan?",
+        "uz_cyrl": "Шоир отлар орасида нима қилган?",
+        "ru": "Что делал поэт среди лошадей?",
+        "en": "A poet among the horses"
+      },
+      "lead": {
+        "uz": "Farruxiy Sistoniy Çağoniyon amiridan homiylik istab yölga çiqqan. Keyinçalik bu safar haqida hikoya qilgan muallif voqeani saroydan taşqarida tasvirlaydi.",
+        "uz_cyrl": "Фаррухий Систоний Чағониён амиридан ҳомийлик истаб йўлга чиққан. Кейинчалик бу сафар ҳақида ҳикоя қилган муаллиф воқеани саройдан ташқарида тасвирлайди.",
+        "ru": "Фаррухи Систани отправился в Чаганиан в поисках покровительства эмира. В дошедшем до нас рассказе решающая встреча происходит за пределами дворца.",
+        "en": "Farrukhi Sistani travelled to Chaghaniyan hoping to win the emir’s support. In the story that survives, his chance came far from the audience hall."
+      },
+      "body": {
+        "uz": "Bugun Denovdan quyida Surxondaryo deb ataladigan daryo örta asrlarda Çağoniyon mulkidan oqib ötgan. Bu yerning hukmdorlari forsiy tilda ijod qilgan şoirlarga homiylik qilişgan.\nNizomiy Aruziyning hikoya qilişiça, Farruxiy amirning otlariga tamğa bosiladigan joyda qasida töqib, amirning e’tiborini qozongan.\nBu hikoya bizga keyingi avlod muallifi orqali yetib kelgan. Unda şoirning tirikçiligi nimalarga boğliq bölganini ham köramiz. Iste’dodini munosib paytda namoyiş eta olgan şoir homiy topişi mumkin edi.",
+        "uz_cyrl": "Бугун Деновдан қуйида Сурхондарё деб аталадиган дарё ўрта асрларда Чағониён мулкидан оқиб ўтган. Бу ернинг ҳукмдорлари форсий тилда ижод қилган шоирларга ҳомийлик қилишган.\nНизомий Арузийнинг ҳикоя қилишича, Фаррухий амирнинг отларига тамға босиладиган жойда қасида тўқиб, амирнинг эътиборини қозонган.\nБу ҳикоя бизга кейинги авлод муаллифи орқали етиб келган. Унда шоирнинг тирикчилиги нималарга боғлиқ бўлганини ҳам кўрамиз. Истеъдодини муносиб пайтда намойиш эта олган шоир ҳомий топиши мумкин эди.",
+        "ru": "Река, которую ниже Денау мы называем Сурхандарьёй, в Средние века протекала через владения Чаганиана. Здешние правители покровительствовали персоязычным поэтам.\nПо рассказу Низами Арузи, Фаррухи сочинил хвалебную оду там, где клеймили лошадей эмира. Стихи принесли ему расположение правителя.\nЭту историю записал автор более позднего времени. В ней видно и то, как поэт зарабатывал на жизнь. Вовремя показав своё мастерство, он мог обрести покровителя.",
+        "en": "The river we know as the Surkhandarya below Denov flowed through the medieval principality of Chaghaniyan. Its rulers supported poets who wrote in Persian.\nAccording to the later writer Nizami Aruzi, Farrukhi composed an ode where the emir’s horses were being branded. The poem won him the ruler’s favour.\nThe story comes to us at a distance of generations. It also offers a glimpse of how a poet could earn a living. A well-timed performance might secure a patron."
+      }
+    },
+    {
+      "slug": "eski-termiz",
+      "districts": [
+        "termiz-tumani",
+        "termiz-shahri"
+      ],
+      "sites": [
+        "eski-termiz"
+      ],
+      "people": [],
+      "sources": [
+        "old",
+        "city"
+      ],
+      "period": {
+        "uz": "1220–1407",
+        "uz_cyrl": "1220–1407",
+        "ru": "1220–1407",
+        "en": "1220–1407"
+      },
+      "title": {
+        "uz": "Termiz vayron bölgaç, nomi qanday saqlanib qoldi?",
+        "uz_cyrl": "Термиз вайрон бўлгач, номи қандай сақланиб қолди?",
+        "ru": "Как имя города пережило его разрушение?",
+        "en": "How did the name survive the destruction of Termez?"
+      },
+      "lead": {
+        "uz": "Bugungi Termiz markazidan qadimgi şaharga boriş uçun şimoli-ğarbga yöl olasiz. Bir nom xaritadagi ikki joyni boğlab turadi.",
+        "uz_cyrl": "Бугунги Термиз марказидан қадимги шаҳарга бориш учун шимоли-ғарбга йўл оласиз. Бир ном харитадаги икки жойни боғлаб туради.",
+        "ru": "Из центра современного Термеза к древнему городу едут на северо-запад. Одно имя связывает две точки на карте.",
+        "en": "To reach the ancient city from the centre of modern Termez, you head northwest. One name connects two places on the map."
+      },
+      "body": {
+        "uz": "1220 yili Çingizxon boşçiligidagi möğul qöşini Termizni vayron qildi. Şahar aholisining qarşiligi xotirasi «Madinat ur-rijol», ya’ni «Mardlar şahri» degan nomda saqlanib qoldi.\nOradan qariyb ikki asr ötgaç, 1407 yili Amir Temurning nabirasi Xalil Sulton Şohrux bilan kuraşda Termiz mudofaasini mustahkamladi. Amudaryodan ötiş mumkin bölgan joyni nazorat qiliş hali ham muhim edi.\nIkki sana orasida şahar ahli qanday kun keçirganini biliş uçun esa harbiy yurişlar tarixidan taşqari uy-joylar va ustaxonalar izlarini ham örganiş kerak.",
+        "uz_cyrl": "1220 йили Чингизхон бошчилигидаги мўғул қўшини Термизни вайрон қилди. Шаҳар аҳолисининг қаршилиги хотираси «Мадинат ур-рижол», яъни «Мардлар шаҳри» деган номда сақланиб қолди.\nОрадан қарийб икки аср ўтгач, 1407 йили Амир Темурнинг набираси Халил Султон Шоҳрух билан курашда Термиз мудофаасини мустаҳкамлади. Амударёдан ўтиш мумкин бўлган жойни назорат қилиш ҳали ҳам муҳим эди.\nИкки сана орасида шаҳар аҳли қандай кун кечирганини билиш учун эса ҳарбий юришлар тарихидан ташқари уй-жойлар ва устахоналар изларини ҳам ўрганиш керак.",
+        "ru": "В 1220 году монгольское войско во главе с Чингисханом разрушило Термез. Память о сопротивлении горожан сохранилась в почётном названии «Мадинат ар-риджал» — «Город мужей».\nПочти два века спустя, в 1407 году, внук Тимура Халиль-Султан укрепил Термез во время борьбы с Шахрухом. Контроль над переправой через Амударью по-прежнему имел значение.\nА чтобы узнать, как жили горожане между этими датами, стоит искать и другие свидетельства — следы жилищ и мастерских.",
+        "en": "In 1220, the Mongol army under Chinggis Khan devastated Termez. The resistance of its inhabitants was remembered in an honorific, Madinat al-Rijal, the City of Men.\nNearly two centuries later, in 1407, Timur’s grandson Khalil Sultan strengthened the defences of Termez during his struggle with Shah Rukh. Control of a crossing on the Amu Darya still mattered.\nTo learn how families lived between those dates, we need a different kind of record. What traces did their homes and workshops leave behind?"
+      }
+    },
+    {
+      "slug": "pattakesar",
+      "districts": [
+        "termiz-shahri",
+        "termiz-tumani"
+      ],
+      "sites": [
+        "eski-termiz"
+      ],
+      "people": [],
+      "sources": [
+        "city",
+        "rail"
+      ],
+      "period": {
+        "uz": "XVI–XIX asrlar",
+        "uz_cyrl": "XVI–XIX асрлар",
+        "ru": "XVI–XIX века",
+        "en": "16th–19th centuries"
+      },
+      "title": {
+        "uz": "Yangi Termiz qayerdan boşlangan?",
+        "uz_cyrl": "Янги Термиз қаердан бошланган?",
+        "ru": "Где начался современный Термез?",
+        "en": "Where did modern Termez begin?"
+      },
+      "lead": {
+        "uz": "Bugungi şaharning ildizlarini izlasak, yölimiz Pattakesar qişloğiga tuşadi.",
+        "uz_cyrl": "Бугунги шаҳарнинг илдизларини изласак, йўлимиз Паттакесар қишлоғига тушади.",
+        "ru": "В поисках истоков сегодняшнего города мы приходим к селению Паттакесар.",
+        "en": "The search for the origins of today’s city leads to a village called Pattakesar."
+      },
+      "body": {
+        "uz": "XVI asrda Termiz şayboniylar qöliga ötdi. 1646 yili şaharni boburiylar egalladi. 1758 yili Muhammad Rahimxon Termizni qayta qurdirdi. Keyingi içki uruşlar şahar va uning atrofiga yana katta zarar yetkazdi.\nXIX asr oxirida Rossiya imperiyasi Pattakesar yaqinida harbiy istehkom qurdi. Hozirgi Termiz şu istehkom atrofida ösib bordi.\nŞuning uçun «Termizga qaçon asos solingan?» degan savolga javob berişdan avval qaysi Termizni nazarda tutayotganimizni aniqlab oliş kerak.",
+        "uz_cyrl": "XVI асрда Термиз шайбонийлар қўлига ўтди. 1646 йили шаҳарни бобурийлар эгаллади. 1758 йили Муҳаммад Раҳимхон Термизни қайта қурдирди. Кейинги ички урушлар шаҳар ва унинг атрофига яна катта зарар етказди.\nXIX аср охирида Россия империяси Паттакесар яқинида ҳарбий истеҳком қурди. Ҳозирги Термиз шу истеҳком атрофида ўсиб борди.\nШунинг учун «Термизга қачон асос солинган?» деган саволга жавоб беришдан аввал қайси Термизни назарда тутаётганимизни аниқлаб олиш керак.",
+        "ru": "В XVI веке Термез перешёл под власть Шейбанидов. В 1646 году его заняли Великие Моголы. В 1758 году Мухаммад Рахим-хан отстроил город, но внутренние войны вновь разорили его и окрестности.\nВ конце XIX века Российская империя возвела военное укрепление у Паттакесара. Вокруг него вырос современный Термез.\nПоэтому на вопрос о дате основания города стоит ответить встречным вопросом. О каком Термезе идёт речь?",
+        "en": "The Shaybanids took control of Termez in the sixteenth century. The Mughals occupied it in 1646. Muhammad Rahim Khan had the town rebuilt in 1758, but internal wars again devastated the town and its surroundings.\nIn the late nineteenth century the Russian Empire built a military post near Pattakesar. Modern Termez grew around that post.\nSo when someone asks how old Termez is, a useful first question is which Termez they have in mind."
+      }
+    },
+    {
+      "slug": "temir-yol",
+      "districts": [
+        "termiz-shahri",
+        "jarqorgon"
+      ],
+      "sites": [
+        "dostlik-koprigi-hayraton"
+      ],
+      "people": [],
+      "sources": [
+        "rail",
+        "city"
+      ],
+      "period": {
+        "uz": "XX asr",
+        "uz_cyrl": "XX аср",
+        "ru": "XX век",
+        "en": "20th century"
+      },
+      "title": {
+        "uz": "Jarqörğonga poyezdda",
+        "uz_cyrl": "Жарқўрғонга поездда",
+        "ru": "Поездом в Джаркурган",
+        "en": "By train to Jarqo‘rg‘on"
+      },
+      "lead": {
+        "uz": "1927 yili Termiz bilan Jarqörğon örtasida poyezdlar qatnay boşladi. Endi ikki manzil orasidagi masofani temir yöl jadvaliga qarab ham çamalaş mumkin edi.",
+        "uz_cyrl": "1927 йили Термиз билан Жарқўрғон ўртасида поездлар қатнай бошлади. Энди икки манзил орасидаги масофани темир йўл жадвалига қараб ҳам чамалаш мумкин эди.",
+        "ru": "В 1927 году между Термезом и Джаркурганом пошли поезда. Теперь время в пути можно было узнать по железнодорожному расписанию.",
+        "en": "In 1927 trains began running between Termez and Jarqo‘rg‘on. Journey times between the two towns could now be looked up in a railway timetable."
+      },
+      "body": {
+        "uz": "Bir yil oldin Samsonovo bilan Termiz örtasidagi temir yölda qatnov yölga qöyilgan edi. Sovet davrida qurilgan bu yöllarni xaritada birlaştirsangiz, Termizga kelgan yukni voha içkarisiga qanday yetkaziş mumkin bölganini körasiz.\nTermizdan Hayratonga olib ötadigan köprikda esa temir yöl Amudaryoni kesib ötadi. Bir paytlar qayiqlarni bir-biriga ulab ötişgan daryodan endi poyezd ötadi.",
+        "uz_cyrl": "Бир йил олдин Самсоново билан Термиз ўртасидаги темир йўлда қатнов йўлга қўйилган эди. Совет даврида қурилган бу йўлларни харитада бирлаштирсангиз, Термизга келган юкни воҳа ичкарисига қандай етказиш мумкин бўлганини кўрасиз.\nТермиздан Ҳайратонга олиб ўтадиган кўприкда эса темир йўл Амударёни кесиб ўтади. Бир пайтлар қайиқларни бир-бирига улаб ўтишган дарёдан энди поезд ўтади.",
+        "ru": "Годом ранее открылось движение на линии Самсоново — Термез. Соедините эти два участка советской железной дороги на карте. Станет видно, как грузы, прибывавшие в Термез, могли продолжать путь в глубь оазиса.\nНа мосту из Термеза в Хайратон рельсы пересекают Амударью. Реку, через которую когда-то наводили мост из лодок, теперь пересекают поезда.",
+        "en": "A year earlier, trains had begun running on the line from Samsonovo to Termez. Join the two Soviet rail lines on a map and you can follow the route a consignment of goods could take from Termez into the valley.\nAt the bridge from Termez to Hairatan, the railway crosses the Amu Darya itself. A river once spanned by a bridge of boats now carries trains across it."
+      }
+    },
+    {
+      "slug": "viloyat",
+      "districts": [
+        "termiz-shahri",
+        "boysun",
+        "denov",
+        "jarqorgon",
+        "sariosiyo",
+        "termiz-tumani",
+        "sherobod",
+        "shorchi"
+      ],
+      "sites": [],
+      "people": [],
+      "sources": [
+        "province"
+      ],
+      "period": {
+        "uz": "1941–1964",
+        "uz_cyrl": "1941–1964",
+        "ru": "1941–1964",
+        "en": "1941–1964"
+      },
+      "title": {
+        "uz": "Viloyat taşkil topganda neçta tuman bor edi?",
+        "uz_cyrl": "Вилоят ташкил топганда нечта туман бор эди?",
+        "ru": "Сколько районов было в новой области?",
+        "en": "How many districts did the new region have?"
+      },
+      "lead": {
+        "uz": "1941 yilgi röyxatda Termiz nomi ikki marta uçraydi. Biri şahar, ikkinçisi tuman.",
+        "uz_cyrl": "1941 йилги рўйхатда Термиз номи икки марта учрайди. Бири шаҳар, иккинчиси туман.",
+        "ru": "В списке 1941 года Термез встречается дважды. В одном случае это город, в другом — район.",
+        "en": "Termez appears twice in the 1941 list. One entry is a city. The other is a district."
+      },
+      "body": {
+        "uz": "1941 yil 6 martda Surxondaryo viloyati taşkil etilganida uning tarkibida Termiz şahri va yettita tuman bor edi. Ular Boysun, Denov, Jarqörğon, Sariosiyo, Termiz, Şerobod va Şörçi tumanlari edi.\n1960 yil 25 yanvarda Surxondaryo va Qaşqadaryo viloyatlari birlaştirildi. 1964 yil fevralida yana alohida viloyatlarga ajratildi.\nOilaviy hujjatingizda qişloq nomi tanişu, tuman nomi boşqaçami? Avvalo hujjat sanasiga qarang. Odamlar köçmasa ham, manzilning rasmiy yozilişi özgarişi mumkin.",
+        "uz_cyrl": "1941 йил 6 мартда Сурхондарё вилояти ташкил этилганида унинг таркибида Термиз шаҳри ва еттита туман бор эди. Улар Бойсун, Денов, Жарқўрғон, Сариосиё, Термиз, Шеробод ва Шўрчи туманлари эди.\n1960 йил 25 январда Сурхондарё ва Қашқадарё вилоятлари бирлаштирилди. 1964 йил февралида яна алоҳида вилоятларга ажратилди.\nОилавий ҳужжатингизда қишлоқ номи танишу, туман номи бошқачами? Аввало ҳужжат санасига қаранг. Одамлар кўчмаса ҳам, манзилнинг расмий ёзилиши ўзгариши мумкин.",
+        "ru": "6 марта 1941 года в новую Сурхандарьинскую область вошли город Термез и семь районов — Байсунский, Денауский, Джаркурганский, Сариасийский, Термезский, Шерабадский и Шурчинский.\n25 января 1960 года Сурхандарьинскую и Кашкадарьинскую области объединили. В феврале 1964 года их вновь разделили.\nВ семейных документах знакомое село оказалось в непривычном районе? Проверьте дату. Иногда официальный адрес менялся, хотя семья никуда не переезжала.",
+        "en": "On 6 March 1941, the new Surkhandarya Region comprised the city of Termez and seven districts. They were Boysun, Denov, Jarqo‘rg‘on, Sariosiyo, Termez, Sherobod and Sho‘rchi.\nOn 25 January 1960, Surkhandarya and Kashkadarya were merged. They became separate regions again in February 1964.\nDoes a family document put a familiar village in an unfamiliar district? Check the date first. A family’s official address could change without anyone moving house."
+      }
+    },
+    {
+      "slug": "boysun",
+      "districts": [
+        "boysun"
+      ],
+      "sites": [],
+      "people": [],
+      "sources": [
+        "living"
+      ],
+      "period": {
+        "uz": "2001–2008",
+        "uz_cyrl": "2001–2008",
+        "ru": "2001–2008",
+        "en": "2001–2008"
+      },
+      "title": {
+        "uz": "Qöşiqni qanday asrab qoliş mumkin?",
+        "uz_cyrl": "Қўшиқни қандай асраб қолиш мумкин?",
+        "ru": "Как сохранить песню?",
+        "en": "How do you preserve a song?"
+      },
+      "lead": {
+        "uz": "Boysundagi «Şalola» ansambli xalq qöşiqlarini yiğiş bilan birga sozlar va kiyim-keçaklarni ham röyxatga olgan. Qöşiqni tuşuniş uçun yana nimani biliş kerak?",
+        "uz_cyrl": "Бойсундаги «Шалола» ансамбли халқ қўшиқларини йиғиш билан бирга созлар ва кийим-кечакларни ҳам рўйхатга олган. Қўшиқни тушуниш учун яна нимани билиш керак?",
+        "ru": "Байсунский ансамбль «Шалола» собирал народные песни, составлял описи инструментов и одежды. Что ещё нужно знать, чтобы понять песню?",
+        "en": "In Boysun, the Shalola ensemble collected folk songs and catalogued instruments and clothing. What else would you need to understand a song?"
+      },
+      "body": {
+        "uz": "Uni kim aytgan? Qaysi marosimda? Qanday soz jör bölgan? Boysunda Navröz arafasidagi uruğ sepiş marosimi, töylar va oilaviy udumlar haqidagi xotiralar kuy-qöşiqqa özgaça ma’no beradi.\n2001 yili UNESCO Boysun madaniy muhitini insoniyat oğzaki va nomoddiy merosi durdonalaridan biri deb e’tirof etdi. 2008 yili u insoniyat nomoddiy madaniy merosining reprezentativ röyxatiga kiritildi.\nSiz bolaligingizda eşitgan qöşiqni eslaysizmi? Uni kimdan eşitganingiz va öşa kuni xonadonda qanday voqea bölgani ham oilangiz tarixining bir qismi.",
+        "uz_cyrl": "Уни ким айтган? Қайси маросимда? Қандай соз жўр бўлган? Бойсунда Наврўз арафасидаги уруғ сепиш маросими, тўйлар ва оилавий удумлар ҳақидаги хотиралар куй-қўшиққа ўзгача маъно беради.\n2001 йили ЮНЕСКО Бойсун маданий муҳитини инсоният оғзаки ва номоддий мероси дурдоналаридан бири деб эътироф этди. 2008 йили у инсоният номоддий маданий меросининг репрезентатив рўйхатига киритилди.\nСиз болалигингизда эшитган қўшиқни эслайсизми? Уни кимдан эшитганингиз ва ўша куни хонадонда қандай воқеа бўлгани ҳам оилангиз тарихининг бир қисми.",
+        "ru": "Кто её пел? По какому случаю? Какой инструмент сопровождал голос? В Байсуне воспоминания о севе накануне Навруза, свадьбах и семейных обрядах помогают понять, что значила музыка для её исполнителей.\nВ 2001 году ЮНЕСКО провозгласила культурное пространство Байсуна шедевром устного и нематериального наследия человечества. В 2008 году оно вошло в Репрезентативный список нематериального культурного наследия человечества.\nВспомните песню из своего детства. Кто её пел и что в тот день происходило дома? С этих подробностей начинается история вашей семьи.",
+        "en": "Who sang it? On what occasion? Which instrument accompanied the voice? In Boysun, memories of sowing rituals on the eve of Navruz, weddings and family ceremonies help explain what music meant to the people who performed it.\nIn 2001 UNESCO proclaimed the cultural space of Boysun a Masterpiece of the Oral and Intangible Heritage of Humanity. In 2008 it joined the Representative List of the Intangible Cultural Heritage of Humanity.\nThink of a song you heard as a child. Who sang it, and what was happening at home that day? Those details belong to your family’s history, too."
+      }
+    }
+  ]
+}
