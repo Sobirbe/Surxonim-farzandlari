@@ -48,5 +48,17 @@ gov.uz extraction test blocked (403) - retry via approved route.
 - Preview: `python3 -m http.server -d dist 8765`
 
 ## Next task
-Wave-3 integration, then Sobir's
-deployment decision (GitHub Pages new repo vs keep local until ~30 profiles).
+Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, English removed at owner request, Hissa qo'shish contribution section via GitHub issues). LIVE 2026-12-27 at https://sobirbe.github.io/Surxonim-farzandlari/ (workflow added via signed-in browser at Sobir's instruction, Pages source=GitHub Actions, first run failed on timing, second deploy verified 200 on home/xarita/tarixiy-siymolar/hissa/hudud/mahalla/ru/uz-cyrl). Hissa contact: GitHub issue, sobirbek@gmail.com (Sobir approved publishing), or text download. Bandixon still zero. 2026-12-27 later: 104 atlas + 13 historical live, Surxon hikoyalari (13 stories), Tarixiy yodgorliklar (23 monuments), 23 Commons photos, Hissa qo'shish. Wave 7 + historical expansion running.
+
+## Phase 2.0 (2026-12-27)
+- 2.1 audit: reports/data_integrity_audit.md + geographic_coverage.json. 168 = 165 mapped + 3 region-only; historical 24 separate.
+- 2.2 design tokens: ivory/emerald/bronze palette in style.css.
+- 2.3/2.4 choropleth map: emerald scale, name+count labels, legend, mahalla off by default, 3-column layout, district panel (occupations + people), hover/click, hash share.
+- 2.5 homepage: search, supporting sentence, Bugungi siymo daily rotation.
+- 2.6 district occupation bars. 2.7 Telegram/copy share.
+- 2.11 localization: main chrome en/ru/cyrl; audit in research/localization-audit.md; content summaries mostly Uzbek (labelled fallback) — remaining.
+- Is'hoq Abdulla: candidate, insufficient recognition.
+- Remaining: full summary translation, universal search grouping, Surxondan dunyoga world map, performance/Lighthouse, automated source checks workflow (proposed file), 250 milestone research.
+
+## 2026-12-28 afternoon
+368 approved (345 atlas + 23 historical), 58 sights (39 photos), 37 stories. Illustrated pastel map with photo pins + highways; districts background-only there. Colour photos. Declutter: dropdowns/filters/counts/Bugungi siymo/maskans removed. Mahalla Leaflet maps (thin, zoom, satellite) + Aholi/Hududi; district Aholi/Hududi under map. Museum exhibit links on 15 monuments (facts+links only; permission draft for photos). Kun.uz sweep; Polvonzoda published; Töda ğori added. Interactive discovery: Davrlar (century filter), Surxon raqamlarda (district×profession filter), Yo'nalishlar routes, Zamondoshlari, homepage discovery tiles, catalogue breakdown. Wave 22 +12 (Angor/Oltinsoy/Qumqo'rg'on; Bandixon/Qiziriq/Muzrabot honest zero). Photos wave2 +13 people, +8 monuments. Monthly auto-update cron (5th, auto-approve, report after).
