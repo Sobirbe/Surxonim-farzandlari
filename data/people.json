@@ -9057,7 +9057,9 @@
   "death_year": null,
   "occupation_id": "media",
   "summary": {
-   "uz": "Jurnalistika fakulteti talabasi bölgan shoir; she'riy toplami nashr etilgan."
+   "uz": "Jurnalistika fakulteti talabasi bölgan shoir; she'riy toplami nashr etilgan.",
+   "en": "A poet who studied at the Faculty of Journalism; his poetry collection has been published.",
+   "ru": "Поэт, учившийся на факультете журналистики; опубликован его поэтический сборник."
   },
   "achievements": [
    "«Ko'nglim ko'zgusi» she'riy toplami muallifi"
@@ -9503,7 +9505,8 @@
   },
   "summary": {
    "uz": "Uzun tumanida tuğilgan qishloq xöjaligi olimi, fan doktori va professor; 20 ga yaqin ekin navi hamda 16 ixtiro muallifi, Ekologik partiya yetakçisi.",
-   "ru": "Учёный-аграрий, доктор наук и профессор, родившийся в Узунском районе; автор около 20 сортов сельскохозяйственных культур и 16 изобретений, лидер Экологической партии."
+   "ru": "Учёный-аграрник, родившийся в Узунском районе, доктор наук и профессор; автор около 20 сортов сельскохозяйственных культур и 16 изобретений, лидер Экологической партии.",
+   "en": "An agricultural scientist born in Uzun district, doctor of sciences and professor; author of about 20 crop varieties and 16 inventions, and a leader of the Ecological Party."
   }
  },
  {
@@ -9535,7 +9538,8 @@
   },
   "summary": {
    "uz": "Termiz şahrida tuğilgan sovet harbiy arbobi; general-mayor darajasiga yetgan, Ikkinçi jahon uruşida diviziya va armiyaga qömondonlik qilgan, keyingi yillarda harbiy okruglarni boşqargan.",
-   "ru": "Советский военачальник, родившийся в городе Термезе; дослужился до генерал-майора, во время Второй мировой войны командовал дивизией и армией, в последующие годы возглавлял военные округа."
+   "ru": "Советский военный деятель, родившийся в городе Термезе; дослужился до генерал-майора, командовал дивизией и армией во Второй мировой войне, позднее возглавлял военные округа.",
+   "en": "A Soviet military figure born in the city of Termiz; he rose to major general, commanded a division and an army in the Second World War, and later headed military districts."
   }
  },
  {
@@ -9570,7 +9574,8 @@
   },
   "summary": {
    "uz": "Termiz tumanida tuğilgan muhandis va davlat arbobi; Oliy Majlis Qonunçilik palatasining ikki çaqiriğida deputat bölgan.",
-   "ru": "Инженер и государственный деятель, родившийся в Термезском районе; был депутатом Законодательной палаты Олий Мажлиса двух созывов."
+   "ru": "Инженер и государственный деятель, родившийся в Термезском районе; был депутатом Законодательной палаты Олий Мажлиса двух созывов.",
+   "en": "An engineer and statesman born in Termiz district; he served as a deputy of the Legislative Chamber of the Oliy Majlis for two convocations."
   }
  },
  {
@@ -9600,7 +9605,8 @@
   },
   "summary": {
    "uz": "Uzun tumanida tuğilgan futbolçi, himoyaçi; Özbekiston milliy terma jamoasida 6 ta öyin ötkazgan (2020).",
-   "ru": "Футболист, защитник, родившийся в Узунском районе; провёл 6 матчей за национальную сборную Узбекистана (2020)."
+   "ru": "Футболист, защитник, родившийся в Узунском районе; провёл 6 матчей за национальную сборную Узбекистана (2020).",
+   "en": "A footballer and defender born in Uzun district; he played 6 matches for the Uzbekistan national team (2020)."
   }
  },
  {
@@ -9634,7 +9640,8 @@
   },
   "summary": {
    "uz": "Termiz şahrida tuğilgan bokşçi, ikki karra Özbekiston çempioni; Osiyo yoşlar çempionati kumuş medali sovrindori.",
-   "ru": "Боксёр, родившийся в городе Термезе, двукратный чемпион Узбекистана; серебряный призёр чемпионата Азии среди молодёжи."
+   "ru": "Боксёр, родившийся в городе Термезе, двукратный чемпион Узбекистана; серебряный призёр чемпионата Азии среди молодёжи.",
+   "en": "A boxer born in the city of Termiz, two-time champion of Uzbekistan; silver medallist at the Asian Youth Championships."
   }
  },
  {
@@ -9665,7 +9672,8 @@
   },
   "summary": {
    "uz": "Termiz tumanida tuğilgan pedagog va davlat arbobi; maktab direktori va tuman hokimi örinbosari bölgan, Oliy Majlis Qonunçilik palatasi deputati etib saylangan.",
-   "ru": "Педагог и государственный деятель, родившаяся в Термезском районе; была директором школы и заместителем хокима района, избиралась депутатом Законодательной палаты Олий Мажлиса."
+   "ru": "Педагог и государственный деятель, родившаяся в Термезском районе; была директором школы и заместителем хокима района, избиралась депутатом Законодательной палаты Олий Мажлиса.",
+   "en": "A teacher and stateswoman born in Termiz district; she was a school director and deputy district hokim, and was elected a deputy of the Legislative Chamber of the Oliy Majlis."
   }
  },
  {
@@ -9698,7 +9706,8 @@
   },
   "summary": {
    "uz": "Şerobod tumanida tuğilgan adabiyotşunos olim; 1920-yillar özbek şeʼriyati böyiça dissertatsiya himoya qilgan, Termiz davlat universitetida dekan va prorektor bölgan.",
-   "ru": "Учёный-литературовед, родившийся в Шерабадском районе; защитил диссертацию по узбекской поэзии 1920-х годов, был деканом и проректором Термезского государственного университета."
+   "ru": "Литературовед, родившийся в Шерабадском районе; защитил диссертацию об узбекской поэзии 1920-х годов, был деканом и проректором Термезского государственного университета.",
+   "en": "A literary scholar born in Sherobod district; he defended a dissertation on Uzbek poetry of the 1920s and served as dean and vice-rector at Termiz State University."
   }
  },
  {
@@ -9732,7 +9741,8 @@
   },
   "summary": {
    "uz": "Qumqörğon tumanida tuğilgan davlat arbobi; Oliy Majlis deputati bölgan, 2012–2013-yillarda Surxondaryo viloyati hokimi lavozimida işlagan.",
-   "ru": "Государственный деятель, родившийся в Кумкурганском районе; был депутатом Олий Мажлиса, в 2012–2013 годах занимал должность хокима Сурхандарьинской области."
+   "ru": "Государственный деятель, родившийся в Кумкурганском районе; был депутатом Олий Мажлиса, в 2012–2013 годах занимал должность хокима Сурхандарьинской области.",
+   "en": "A statesman born in Qumqorgon district; he was a deputy of the Oliy Majlis and served as hokim of Surkhandarya Region in 2012–2013."
   }
  },
  {
@@ -9770,7 +9780,8 @@
   },
   "summary": {
    "uz": "Jarqoʻrğon tumanida tuğilgan dzyudoçi, Pekin 2008 Olimpiadasi iştirökçisi; Osiyo öyinlari va Osiyo çempionatlari bronza medallari sovrindori.",
-   "ru": "Дзюдоист, родившийся в Джаркурганском районе, участник Олимпиады в Пекине 2008 года; бронзовый призёр Азиатских игр и чемпионатов Азии."
+   "ru": "Дзюдоист, родившийся в Джаркурганском районе, участник Олимпиады в Пекине 2008 года; бронзовый призёр Азиатских игр и чемпионатов Азии.",
+   "en": "A judoka born in Jarqorgon district, participant in the Beijing 2008 Olympics; bronze medallist at the Asian Games and Asian Championships."
   }
  },
  {
@@ -9803,7 +9814,8 @@
   },
   "summary": {
    "uz": "Termiz şahrida tuğilgan samboçi, SSSR xalqaro toifadagi sport ustasi; SSSR çempionatlari va Yevropa çempionatlari sovrindori.",
-   "ru": "Самбист, родившийся в городе Термезе, мастер спорта СССР международного класса; призёр чемпионатов СССР и чемпионатов Европы."
+   "ru": "Самбист, родившийся в городе Термезе, мастер спорта СССР международного класса; призёр чемпионатов СССР и Европы.",
+   "en": "A sambist born in the city of Termiz, Master of Sport of the USSR of international class; medallist at USSR and European championships."
   }
  },
  {
@@ -9835,7 +9847,8 @@
   },
   "summary": {
    "uz": "Termiz şahrida tuğilgan tarixçi; tarix fanlari doktori va professor bölgan, 1986–1991-yillarda Özbekiston Fanlar akademiyasi Tarix institutini boşqargan, Turkiston va Özbekistonning XX asr tarixi böyiça yirik tadqiqotlar yozgan.",
-   "ru": "Историк, родившаяся в городе Термезе; доктор исторических наук и профессор, в 1986–1991 годах возглавляла Институт истории Академии наук Узбекистана, автор крупных исследований по истории Туркестана и Узбекистана XX века."
+   "ru": "Историк, родившаяся в городе Термезе; доктор исторических наук и профессор, в 1986–1991 годах возглавляла Институт истории Академии наук Узбекистана, автор крупных исследований по истории Туркестана и Узбекистана XX века.",
+   "en": "A historian born in the city of Termiz; doctor of historical sciences and professor, she headed the Institute of History of the Academy of Sciences of Uzbekistan in 1986–1991 and wrote major studies on the twentieth-century history of Turkestan and Uzbekistan."
   }
  },
  {
@@ -9866,7 +9879,8 @@
   },
   "summary": {
    "uz": "Boysun tumanida tuğilgan pedagog, Özbekiston Respublikasi xalq öqituvçisi (2004); öz mablagʻi hisobidan 180 örinli maktab binosi qurdirgan.",
-   "ru": "Педагог, родившийся в Бойсунском районе, народный учитель Республики Узбекистан (2004); на собственные средства построил здание школы на 180 мест."
+   "ru": "Педагог, родившийся в Байсунском районе, народный учитель Республики Узбекистан (2004); на собственные средства построил здание школы на 180 мест.",
+   "en": "A teacher born in Boysun district, People's Teacher of the Republic of Uzbekistan (2004); he built a 180-place school building at his own expense."
   }
  },
  {
@@ -9899,7 +9913,8 @@
   },
   "summary": {
    "uz": "Boysun tumanida tuğilgan texnika fanlari doktori, professor; 280 dan ortiq ilmiy ish, darslik va ixtiro patentlari muallifi, Samarqand iqtisodiyot va servis institutida professorlik qiladi.",
-   "ru": "Доктор технических наук, профессор, родившийся в Бойсунском районе; автор более 280 научных работ, учебников и патентов на изобретения, профессор Самаркандского института экономики и сервиса."
+   "ru": "Доктор технических наук, профессор, родившийся в Байсунском районе; автор более 280 научных работ, учебников и патентов на изобретения, профессор Самаркандского института экономики и сервиса.",
+   "en": "A doctor of technical sciences and professor born in Boysun district; author of more than 280 scholarly works, textbooks and invention patents, he is a professor at the Samarkand Institute of Economics and Service."
   }
  },
  {
@@ -9932,7 +9947,8 @@
   },
   "summary": {
    "uz": "Muzrabot tumanida tuğilgan din arbobi, Toşkent şahri boş imom-xatibi bölgan (2021–2023); «Yil imomi» tanlovi mutlaq ğolibi va 8 kitob muallifi.",
-   "ru": "Религиозный деятель, родившийся в Музрабатском районе, главный имам-хатиб города Ташкента (2021–2023); абсолютный победитель конкурса «Имам года» и автор 8 книг."
+   "ru": "Религиозный деятель, родившийся в Музрабадском районе, бывший главный имам-хатиб Ташкента (2021–2023); абсолютный победитель конкурса «Имам года», автор 8 книг.",
+   "en": "A religious figure born in Muzrabot district, former chief imam-khatib of Tashkent (2021–2023); overall winner of the 'Imam of the Year' contest and author of 8 books."
   }
  },
  {
@@ -9978,7 +9994,8 @@
   },
   "summary": {
    "uz": "Sariosiyo tumanining Özgarish qishlogʻida tuğilgan klarnetçi; Carnegie Hallda çiqiş qilgan, zamonaviy özbek klarnet repertuarining ilk tijoriy albomini çiqargan (2026).",
-   "ru": "Кларнетист, родившийся в кишлаке Узгариш Сарыасийского района; выступал в Карнеги-холле, выпустил первый коммерческий альбом современного узбекского кларнетного репертуара (2026)."
+   "ru": "Кларнетист, родившийся в селе Узгариш Сариасийского района; выступал в Карнеги-холле, выпустил первый коммерческий альбом современного узбекского кларнетного репертуара (2026).",
+   "en": "A clarinettist born in the village of Ozgarish in Sariosiyo district; he has performed at Carnegie Hall and released the first commercial album of contemporary Uzbek clarinet repertoire (2026)."
   }
  },
  {
@@ -10010,7 +10027,8 @@
   },
   "summary": {
    "uz": "Jarqoʻrğon tumanida tuğilgan harbiy arbob, general-polkovnik; Rossiya Mudofaa vazirligi 12-Boş boşqarmasini boşqargan (2005–2010).",
-   "ru": "Военачальник, генерал-полковник, родившийся в Джаркурганском районе; возглавлял 12-е Главное управление Министерства обороны России (2005–2010)."
+   "ru": "Военный деятель, родившийся в Джаркурганском районе, генерал-полковник; возглавлял 12-е Главное управление Министерства обороны России (2005–2010).",
+   "en": "A military figure born in Jarqorgon district, colonel general; he headed the 12th Main Directorate of Russia's Ministry of Defence (2005–2010)."
   }
  },
  {
@@ -10047,7 +10065,8 @@
   },
   "summary": {
    "uz": "Termiz şahrida tuğilgan fizik olim; Moskva davlat universitetida öqigan, 1971–2020-yillarda IZMIRANda işlab, plazma kinetik nazariyasi va termodinamika böyicha tadqiqotlar olib borgan, 1991-yilda Rossiya Federatsiyasi ilmiy mukofotiga sazovor bölgan.",
-   "ru": "Учёный-физик, родившийся в городе Термезе; учился в Московском государственном университете, в 1971–2020 годах работал в ИЗМИРАН, занимался исследованиями в области кинетической теории плазмы и термодинамики, в 1991 году удостоен научной премии Российской Федерации."
+   "ru": "Физик, родившийся в городе Термезе; учился в Московском государственном университете, в 1971–2020 годах работал в ИЗМИРАН, занимался кинетической теорией плазмы и термодинамикой, в 1991 году удостоен научной премии Российской Федерации.",
+   "en": "A physicist born in the city of Termiz; he studied at Moscow State University and worked at IZMIRAN in 1971–2020, researching plasma kinetic theory and thermodynamics, and received a Russian Federation scientific prize in 1991."
   }
  },
  {
@@ -10062,7 +10081,9 @@
   "occupation_id": "falsafa",
   "birthplace_wording": "Nasiba Abdullayeva 1969-yili Surxondaryo viloyatining Boysun tumanida tug‘ilgan.",
   "summary": {
-   "uz": "Boysun tumanida tuğilgan falsafa olimasi va yozuvchi; falsafa fanlari nomzodi, Özbekiston Milliy Universitetida işlagan, 50 dan ortiq ilmiy maqola, hikoya va hajviya muallifi."
+   "uz": "Boysun tumanida tuğilgan falsafa olimasi va yozuvchi; falsafa fanlari nomzodi, Özbekiston Milliy Universitetida işlagan, 50 dan ortiq ilmiy maqola, hikoya va hajviya muallifi.",
+   "en": "A philosopher and writer born in Boysun district; candidate of philosophical sciences, she worked at the National University of Uzbekistan and authored more than 50 scholarly articles, stories and satirical pieces.",
+   "ru": "Философ и писательница, родившаяся в Байсунском районе; кандидат философских наук, работала в Национальном университете Узбекистана, автор более 50 научных статей, рассказов и сатирических произведений."
   },
   "achievements": [
    "Falsafa fanlari nomzodi; Özbekiston Milliy Universiteti falsafa fakultetida işlagan",
@@ -10088,7 +10109,9 @@
   "occupation_id": "adabiyot",
   "birthplace_wording": "Jörabek Ramazonov 1983 yil Surxondaryo viloyatining Boysun şahrida tuğilgan.",
   "summary": {
-   "uz": "Boysun şahrida tuğilgan şoir; üçta şe'riy töplami çiqqan, «Boysun» gazetasida adabiy bölim muharriri bölib işlagan, 2014 yilda vafot etgan."
+   "uz": "Boysun şahrida tuğilgan şoir; üçta şe'riy töplami çiqqan, «Boysun» gazetasida adabiy bölim muharriri bölib işlagan, 2014 yilda vafot etgan.",
+   "en": "A poet born in the town of Boysun; three of his poetry collections were published, he worked as editor of the literary section of the newspaper Boysun, and died in 2014.",
+   "ru": "Поэт, родившийся в городе Байсуне; вышли три его поэтических сборника, работал редактором литературного отдела газеты «Байсун», умер в 2014 году."
   },
   "achievements": [
    "«Tavallo» (2003), «Bugun» (2008), «Yur, qoçib ketamiz» (2011) şe'riy töplamlari naşr etilgan",
@@ -10119,7 +10142,9 @@
   "occupation_id": "adabiyot",
   "birthplace_wording": "Jörabek Jahon 1987 yili Surxondaryo viloyati, Jarqörğon tumanida tuğilgan.",
   "summary": {
-   "uz": "Jarqörğon tumanida tuğilgan şoir; «Tuyğular şaharchasi» (2014) töplami Yozuvçilar uyuşmasi tavsiyasi bilan çiqqan."
+   "uz": "Jarqörğon tumanida tuğilgan şoir; «Tuyğular şaharchasi» (2014) töplami Yozuvçilar uyuşmasi tavsiyasi bilan çiqqan.",
+   "en": "A poet born in Jarqorgon district; his collection Tuygular shaharchasi (2014) was published on the recommendation of the Writers' Union.",
+   "ru": "Поэт, родившийся в Джаркурганском районе; его сборник «Туйғулар шаҳарчаси» (2014) вышел по рекомендации Союза писателей."
   },
   "achievements": [
    "«Tuyğular şaharchasi» şe'riy töplami (Toshkent, «ADIB», 2014) — Özbekiston Yozuvçilar uyuşmasi tavsiyasi bilan, «Ijod» fondi homiyligida naşr etilgan; mas'ul muharrir Sirojiddin Sayyid",
@@ -10149,7 +10174,9 @@
   "occupation_id": "adabiyot",
   "birthplace_wording": "Zokir Xudoyşukur 1971 yilda Surxondaryo viloyati, Boysun tumani, Kofrun qişloğida tuğilgan.",
   "summary": {
-   "uz": "Boysun tumanining Kofrun qişloğida tuğilgan şoir va jurnalist; beşta töplami naşr etilgan, radio va gazetalarda muharrir bölib işlagan."
+   "uz": "Boysun tumanining Kofrun qişloğida tuğilgan şoir va jurnalist; beşta töplami naşr etilgan, radio va gazetalarda muharrir bölib işlagan.",
+   "en": "A poet and journalist born in the village of Kofrun in Boysun district; five of his collections were published, and he worked as an editor in radio and newspapers.",
+   "ru": "Поэт и журналист, родившийся в селе Кофрун Байсунского района; опубликованы пять его сборников, работал редактором на радио и в газетах."
   },
   "achievements": [
    "Beşta nazmiy va nasriy töplam muallifi: «Dil asrori» (1997), «Suyukli ma'vo» (2002), «Vafodor» (2005), «Sönggi ov» (2011), «Tuzoq» (2019)",
@@ -10175,7 +10202,9 @@
   "occupation_id": "adabiyot",
   "birthplace_wording": "Yahyoxon Fayoz 1988 yil Boysun tumanida tuğilgan.",
   "summary": {
-   "uz": "Boysun tumanida tuğilgan şoir; «Baxtimizning zar tumorlari» şe'riy kitobi muallifi."
+   "uz": "Boysun tumanida tuğilgan şoir; «Baxtimizning zar tumorlari» şe'riy kitobi muallifi.",
+   "en": "A poet born in Boysun district; author of the poetry book Baxtimizning zar tumorlari.",
+   "ru": "Поэт, родившийся в Байсунском районе; автор поэтической книги «Бахтимизнинг зар туморлари»."
   },
   "achievements": [
    "«Baxtimizning zar tumorlari» şe'riy kitobi naşr etilgan",
@@ -10201,7 +10230,9 @@
   "occupation_id": "tibbiyot",
   "birthplace_wording": "Safar Kokilov 1952-yil 15-noyabr kuni Surxondaryo viloyati Uzun tumanidagi Kichik Jonchekka qishlog‘ida tug‘ilgan.",
   "summary": {
-   "uz": "Uzun tumanining Kichik Jonchekka qişloğida tuğilgan bolalar şifokori va yozuvchi; tibbiy qöllanmalar hamda hikoya-qissalar töplamlari, ikki jildlik «Saylanma» muallifi."
+   "uz": "Uzun tumanining Kichik Jonchekka qişloğida tuğilgan bolalar şifokori va yozuvchi; tibbiy qöllanmalar hamda hikoya-qissalar töplamlari, ikki jildlik «Saylanma» muallifi.",
+   "en": "A paediatrician and writer born in the village of Kichik Jonchekka in Uzun district; author of medical guides, collections of stories and novellas, and a two-volume Selected Works.",
+   "ru": "Детский врач и писатель, родившийся в селе Кичик Жончекка Узунского района; автор медицинских пособий, сборников рассказов и повестей, а также двухтомного «Избранного»."
   },
   "achievements": [
    "Oliy toifali bolalar şifokori; Uzun tumani tibbiyot birlaşmasi şoşilinch tibbiy yordam markazida işlagan",
@@ -10227,7 +10258,9 @@
   "occupation_id": "sanat",
   "birthplace_wording": "1928-yilda Boysun qishlog'ida tug'ilgan",
   "summary": {
-   "uz": "Tatar bastakori va pedagogi; Qozonda yashab ijod qilgan, opera, simfonik va bayan uchun asarlar yozgan."
+   "uz": "Tatar bastakori va pedagogi; Qozonda yashab ijod qilgan, opera, simfonik va bayan uchun asarlar yozgan.",
+   "en": "A Tatar composer and teacher; he lived and worked in Kazan and wrote operas, symphonic works and pieces for bayan.",
+   "ru": "Татарский композитор и педагог; жил и творил в Казани, писал оперы, симфонические произведения и сочинения для баяна."
   },
   "achievements": [
    "Tatariston ASSRda xizmat ko'rsatgan san'at arbobi (1977)",
@@ -10258,7 +10291,9 @@
   "occupation_id": "adabiyot",
   "birthplace_wording": "1946-yilda Boysun tumanidagi Pasurx qishlog'ida tug'ilgan",
   "summary": {
-   "uz": "Tojik yozuvchisi va tarjimoni; «Kamon-i Rustam» romani va «Se ro'z-i yak bahor» asari bilan tanilgan, asarlari 20 dan ortiq tilga tarjima qilingan."
+   "uz": "Tojik yozuvchisi va tarjimoni; «Kamon-i Rustam» romani va «Se ro'z-i yak bahor» asari bilan tanilgan, asarlari 20 dan ortiq tilga tarjima qilingan.",
+   "en": "A Tajik writer and translator; known for the novel Kamon-i Rustam and the work Se roz-i yak bahor, his writings have been translated into more than 20 languages.",
+   "ru": "Таджикский писатель и переводчик; известен романом «Камон-и Рустам» и произведением «Се рӯз-и як баҳор», его сочинения переведены более чем на 20 языков."
   },
   "achievements": [
    "Tojikiston xalq yozuvchisi (1998)",
@@ -10293,7 +10328,9 @@
   "occupation_id": "sanat",
   "birthplace_wording": "1960-yilda Denov shahrida tug'ilgan",
   "summary": {
-   "uz": "Teatr va kino aktyori; Moskvadagi Mayakovskiy teatrida, so'ng 30 yildan ortiq Sankt-Peterburgdagi Fontanka yoshlar teatrida ishlagan."
+   "uz": "Teatr va kino aktyori; Moskvadagi Mayakovskiy teatrida, so'ng 30 yildan ortiq Sankt-Peterburgdagi Fontanka yoshlar teatrida ishlagan.",
+   "en": "A theatre and film actor; he worked at Moscow's Mayakovsky Theatre and then for more than 30 years at the Fontanka Youth Theatre in St Petersburg.",
+   "ru": "Актёр театра и кино; работал в московском Театре имени Маяковского, затем более 30 лет — в петербургском Молодёжном театре на Фонтанке."
   },
   "achievements": [
    "GITIS bitiruvchisi (1981)",
@@ -10332,7 +10369,9 @@
   "occupation_id": "sport",
   "birthplace_wording": "1993-yilda Denovda tug'ilgan",
   "summary": {
-   "uz": "Futbolchi, hujumchi; O'zbekiston Superligasida «Surxon», «Lokomotiv» va boshqa klublarda o'ynagan."
+   "uz": "Futbolchi, hujumchi; O'zbekiston Superligasida «Surxon», «Lokomotiv» va boshqa klublarda o'ynagan.",
+   "en": "A footballer and forward; he played in the Uzbekistan Super League for Surkhon, Lokomotiv and other clubs.",
+   "ru": "Футболист, нападающий; играл в Суперлиге Узбекистана за «Сурхан», «Локомотив» и другие клубы."
   },
   "achievements": [
    "O'zbekiston Superligasida muntazam o'yinlar («Surxon», «Lokomotiv»)",
@@ -10363,7 +10402,9 @@
   "occupation_id": "davlat",
   "birthplace_wording": "1959-yilda Denov shahrida tug'ilgan",
   "summary": {
-   "uz": "Rossiya siyosatchisi, matematik o'qituvchi; Kareliya parlamentida bir necha chaqiriq deputat bo'lgan."
+   "uz": "Rossiya siyosatchisi, matematik o'qituvchi; Kareliya parlamentida bir necha chaqiriq deputat bo'lgan.",
+   "en": "A Russian politician and mathematics teacher; she served as a deputy in the Parliament of Karelia for several convocations.",
+   "ru": "Российский политик, учитель математики; несколько созывов была депутатом парламента Карелии."
   },
   "achievements": [
    "Kareliya Qonunchilik majlisi deputati (1998–2006, 2011–2021), vitse-spiker",
@@ -10402,7 +10443,9 @@
   "occupation_id": "media",
   "birthplace_wording": "Denov tumanida tug'ilgan",
   "summary": {
-   "uz": "O'zbekcha Vikipediya administratori va faol muharriri; WikiStipendiya marafoni g'oliblaridan, 25 mingdan ortiq tahrir qilgan."
+   "uz": "O'zbekcha Vikipediya administratori va faol muharriri; WikiStipendiya marafoni g'oliblaridan, 25 mingdan ortiq tahrir qilgan.",
+   "en": "An administrator and active editor of the Uzbek Wikipedia; one of the winners of the WikiStipendiya marathon, he has made more than 25,000 edits.",
+   "ru": "Администратор и активный редактор узбекской Википедии; один из победителей марафона WikiStipendiya, сделал более 25 тысяч правок."
   },
   "achievements": [
    "O'zbekcha Vikipediya administratori (2023)",
@@ -10441,7 +10484,9 @@
   "occupation_id": "sport",
   "birthplace_wording": "2000-yilda Denovda tug'ilgan",
   "summary": {
-   "uz": "Futbolchi, hujumchi; O'zbekiston ayollar terma jamoasida o'ynagan, yoshlar termalarida ko'p gol urgan."
+   "uz": "Futbolchi, hujumchi; O'zbekiston ayollar terma jamoasida o'ynagan, yoshlar termalarida ko'p gol urgan.",
+   "en": "Footballer, forward; played for the Uzbekistan women's national team and scored many goals for youth national teams.",
+   "ru": "Футболистка, нападающая; играла за женскую сборную Узбекистана, забивала много голов за молодёжные сборные."
   },
   "achievements": [
    "O'zbekiston ayollar milliy terma jamoasi a'zosi (2018, 2 gol)",
@@ -10476,7 +10521,9 @@
   "occupation_id": "falsafa",
   "birthplace_wording": "1956-yilda Jarqo'rg'on posyolkasida tug'ilgan",
   "summary": {
-   "uz": "Belarus sotsiologi va faylasufi; mustaqil sotsiologik tadqiqotlar (NOVAK laboratoriyasi) asoschisi, Varshava universiteti professori."
+   "uz": "Belarus sotsiologi va faylasufi; mustaqil sotsiologik tadqiqotlar (NOVAK laboratoriyasi) asoschisi, Varshava universiteti professori.",
+   "en": "Belarusian sociologist and philosopher; founder of independent sociological research (the NOVAK laboratory), professor at the University of Warsaw.",
+   "ru": "Белорусский социолог и философ; основатель независимых социологических исследований (лаборатория НОВАК), профессор Варшавского университета."
   },
   "achievements": [
    "Sotsiologiya fanlari doktori (1992)",
@@ -10507,7 +10554,9 @@
   "occupation_id": "sanat",
   "birthplace_wording": "Jarqo'rg'on tumanidagi Makedon (Surxon) qishlog'ida tug'ilgan",
   "summary": {
-   "uz": "Rassom, kandakor va foto san'ati ustasi; O'zbekiston Badiiy akademiyasi raisi va madaniyat vaziri bo'lgan."
+   "uz": "Rassom, kandakor va foto san'ati ustasi; O'zbekiston Badiiy akademiyasi raisi va madaniyat vaziri bo'lgan.",
+   "en": "Artist, metal engraver and master of photographic art; served as chairman of the Academy of Arts of Uzbekistan and minister of culture.",
+   "ru": "Художник, мастер чеканки и фотоискусства; был председателем Академии художеств Узбекистана и министром культуры."
   },
   "achievements": [
    "O'zbekiston Respublikasi san'at arbobi, «Do'stlik» ordeni sohibi",
@@ -10547,7 +10596,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "1954-yilda Sariosiyo tumanida tug'ilgan",
   "summary": {
-   "uz": "Biolog olim, bog'dorchilik mutaxassisi; Tojikiston agrar universiteti professori, sitrus yetishtirish bo'yicha tadqiqotchi."
+   "uz": "Biolog olim, bog'dorchilik mutaxassisi; Tojikiston agrar universiteti professori, sitrus yetishtirish bo'yicha tadqiqotchi.",
+   "en": "Biologist and horticulture specialist; professor at the Tajik Agrarian University, researcher in citrus cultivation.",
+   "ru": "Учёный-биолог, специалист по садоводству; профессор Таджикского аграрного университета, исследователь выращивания цитрусовых."
   },
   "achievements": [
    "Biologiya fanlari doktori (1998), professor (2001)",
@@ -10590,7 +10641,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "1945-yilda Sariosiyo tumanida tug'ilgan",
   "summary": {
-   "uz": "Psixolog va pedagog; chet tili o'qitish metodikasi mutaxassisi, Dushanbedagi pedagogika universiteti professori."
+   "uz": "Psixolog va pedagog; chet tili o'qitish metodikasi mutaxassisi, Dushanbedagi pedagogika universiteti professori.",
+   "en": "Psychologist and pedagogue; specialist in foreign-language teaching methodology, professor at the pedagogical university in Dushanbe.",
+   "ru": "Психолог и педагог; специалист по методике преподавания иностранных языков, профессор педагогического университета в Душанбе."
   },
   "achievements": [
    "Pedagogika fanlari doktori (2009), professor (2010)",
@@ -10621,7 +10674,9 @@
   "occupation_id": "davlat",
   "birthplace_wording": "1971-yilda Sariosiyo tumanidagi Sharg'un posyolkasida tug'ilgan",
   "summary": {
-   "uz": "Tadbirkor va siyosatchi; 2014-yilda o'zini «Lugansk xalq respublikasi» deb e'lon qilgan tuzilmaning birinchi «bosh vaziri» bo'lgan, xalqaro sanksiyalar ro'yxatiga kiritilgan."
+   "uz": "Tadbirkor va siyosatchi; 2014-yilda o'zini «Lugansk xalq respublikasi» deb e'lon qilgan tuzilmaning birinchi «bosh vaziri» bo'lgan, xalqaro sanksiyalar ro'yxatiga kiritilgan.",
+   "en": "Entrepreneur and politician; in 2014 became the first 'prime minister' of the self-proclaimed 'Luhansk People's Republic' entity and was placed on international sanctions lists.",
+   "ru": "Предприниматель и политик; в 2014 году стал первым «премьер-министром» самопровозглашённого образования «Луганская народная республика», включён в международные санкционные списки."
   },
   "achievements": [
    "«LXR» birinchi bosh vaziri (2014-yil may–iyul)",
@@ -10659,7 +10714,9 @@
   "occupation_id": "sanat",
   "birthplace_wording": "1927-yilda Sherobod shahrida tug'ilgan",
   "summary": {
-   "uz": "Opera xonandasi (lirik-koloratura soprano); Qozondagi Tatar opera va balet teatrining yetakchi solisti bo'lgan."
+   "uz": "Opera xonandasi (lirik-koloratura soprano); Qozondagi Tatar opera va balet teatrining yetakchi solisti bo'lgan.",
+   "en": "Opera singer (lyric coloratura soprano); leading soloist of the Tatar Opera and Ballet Theatre in Kazan.",
+   "ru": "Оперная певица (лирико-колоратурное сопрано); ведущая солистка Татарского театра оперы и балета в Казани."
   },
   "achievements": [
    "Tatariston ASSR xalq artisti (1964)",
@@ -10690,7 +10747,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "Sariosiyo tumani",
   "summary": {
-   "uz": "Musiqa madaniyati tarixchisi, tarix fanlari doktori va professor. Tojik va boshqa Sharq xalqlari musiqa tarixi hamda Shashmaqom merosini oʻrganib keladi, Tojikiston Milliy fanlar akademiyasi Tarix institutida sanʼat tarixi boʻlimini boshqaradi."
+   "uz": "Musiqa madaniyati tarixchisi, tarix fanlari doktori va professor. Tojik va boshqa Sharq xalqlari musiqa tarixi hamda Shashmaqom merosini oʻrganib keladi, Tojikiston Milliy fanlar akademiyasi Tarix institutida sanʼat tarixi boʻlimini boshqaradi.",
+   "en": "Historian of musical culture, doctor of historical sciences and professor. He studies the music history of Tajik and other Eastern peoples and the Shashmaqom heritage, and heads the art history department at the Institute of History of the National Academy of Sciences of Tajikistan.",
+   "ru": "Историк музыкальной культуры, доктор исторических наук, профессор. Изучает историю музыки таджикского и других восточных народов и наследие Шашмакома, возглавляет отдел истории искусства Института истории Национальной академии наук Таджикистана."
   },
   "achievements": [
    "Tarix fanlari doktori (1994), professor (1999)",
@@ -10734,7 +10793,9 @@
   "occupation_id": "texnologiya",
   "birthplace_wording": "Termiz shahri, Surxondaryo viloyati",
   "summary": {
-   "uz": "Belaruslik meʼmor; Belarus politexnika institutini tugatib, «Belgosproyekt»da katta meʼmor boʻlib ishlagan. Mualliflar jamoasi tarkibida yirik oʻquv va sanoat binolari loyihalarida qatnashgan."
+   "uz": "Belaruslik meʼmor; Belarus politexnika institutini tugatib, «Belgosproyekt»da katta meʼmor boʻlib ishlagan. Mualliflar jamoasi tarkibida yirik oʻquv va sanoat binolari loyihalarida qatnashgan.",
+   "en": "Belarusian architect; graduated from the Belarusian Polytechnic Institute and worked as a senior architect at Belgosproyekt. As part of author teams she took part in designing major educational and industrial buildings.",
+   "ru": "Белорусский архитектор; окончила Белорусский политехнический институт, работала старшим архитектором в «Белгоспроекте». В составе авторских коллективов участвовала в проектировании крупных учебных и промышленных зданий."
   },
   "achievements": [
    "Belarus politexnika instituti 11-oʻquv-laboratoriya korpusi (1970–1980, jamoa tarkibida)",
@@ -10762,7 +10823,9 @@
   "occupation_id": "davlat",
   "birthplace_wording": "Termiz shahri, Surxondaryo viloyati",
   "summary": {
-   "uz": "Ukraina Qurolli kuchlari askari; Chernivtsida oʻsib, 81-alohida aeromobil brigada tarkibida jang qilgan va 2016-yilda Avdiyivka yaqinida halok boʻlgan."
+   "uz": "Ukraina Qurolli kuchlari askari; Chernivtsida oʻsib, 81-alohida aeromobil brigada tarkibida jang qilgan va 2016-yilda Avdiyivka yaqinida halok boʻlgan.",
+   "en": "Soldier of the Armed Forces of Ukraine; raised in Chernivtsi, fought in the 81st Separate Airmobile Brigade and was killed near Avdiivka in 2016.",
+   "ru": "Военнослужащий Вооружённых сил Украины; вырос в Черновцах, воевал в составе 81-й отдельной аэромобильной бригады и погиб под Авдеевкой в 2016 году."
   },
   "achievements": [
    "Ukraina Prezidenti farmoni bilan vafotidan keyin «Jasorat uchun» ordeni III darajasi (2016)",
@@ -10796,7 +10859,9 @@
   "occupation_id": "sport",
   "birthplace_wording": "Termiz shahri",
   "summary": {
-   "uz": "Yarim himoyachi va murabbiy; «Surxon», «Paxtakor» va ayniqsa Fargʻonaning «Neftchi» jamoasida oʻynab, Oʻzbekiston terma jamoasi bilan 1994-yilgi Osiyo oʻyinlarida oltin medal yutgan."
+   "uz": "Yarim himoyachi va murabbiy; «Surxon», «Paxtakor» va ayniqsa Fargʻonaning «Neftchi» jamoasida oʻynab, Oʻzbekiston terma jamoasi bilan 1994-yilgi Osiyo oʻyinlarida oltin medal yutgan.",
+   "en": "Midfielder and coach; played for Surkhon, Pakhtakor and especially Neftchi Fergana, winning the gold medal at the 1994 Asian Games with the Uzbekistan national team.",
+   "ru": "Полузащитник и тренер; играл за «Сурхон», «Пахтакор» и особенно за ферганский «Нефтчи», в составе сборной Узбекистана выиграл золото Азиатских игр 1994 года."
   },
   "achievements": [
    "1994-yilgi Osiyo oʻyinlari oltin medali (finalda Xitoyga qarshi toʻliq oʻyin)",
@@ -10832,7 +10897,9 @@
   "occupation_id": "sport",
   "birthplace_wording": "Azizxon Isoqov 2000-yil 23-dekabrda Termizda tuğilgan.",
   "summary": {
-   "uz": "Termizda tuğilgan darvozabon; «Surxon» va «Qöqon-1912» safida Özbekiston Superligasida öynagan, Özbekiston olimpiya terma jamoasi yığınlariga çaqirilgan."
+   "uz": "Termizda tuğilgan darvozabon; «Surxon» va «Qöqon-1912» safida Özbekiston Superligasida öynagan, Özbekiston olimpiya terma jamoasi yığınlariga çaqirilgan.",
+   "en": "Goalkeeper born in Termiz; played in the Uzbekistan Super League for Surkhon and Kokand-1912 and was called up to Uzbekistan Olympic team training camps.",
+   "ru": "Вратарь, родившийся в Термезе; играл в Суперлиге Узбекистана за «Сурхон» и «Коканд-1912», вызывался на сборы олимпийской сборной Узбекистана."
   },
   "achievements": [
    "«Surxon» safida 13, «Qöqon-1912» safida 51 liga öyini (2026-yil iyul holatiga)",
@@ -10862,7 +10929,9 @@
   "occupation_id": "sport",
   "birthplace_wording": "Dmitriy Jukovskiy 1973-yil 2-aprelda Termiz şahrida tuğilgan.",
   "summary": {
-   "uz": "Termizda tuğilgan himoyaçi va yarim himoyaçi; Andijonning «Navröz» jamoasida Özbekiston çempionatida, keyin Vladimirning «Torpedo»sida öynagan, faoliyatidan söng hakamlik qilgan."
+   "uz": "Termizda tuğilgan himoyaçi va yarim himoyaçi; Andijonning «Navröz» jamoasida Özbekiston çempionatida, keyin Vladimirning «Torpedo»sida öynagan, faoliyatidan söng hakamlik qilgan.",
+   "en": "Defender and midfielder born in Termiz; played in the Uzbekistan championship for Navroz Andijan, then for Torpedo Vladimir, and worked as a referee after his career.",
+   "ru": "Защитник и полузащитник, родившийся в Термезе; играл в чемпионате Узбекистана за андижанский «Навруз», затем за владимирское «Торпедо», после карьеры работал арбитром."
   },
   "achievements": [
    "1993-yilda «Navröz» (Andijon) safida Özbekiston oliy ligasida 26 öyin",
@@ -10897,7 +10966,9 @@
   "occupation_id": "sport",
   "birthplace_wording": "Farid Alyukov 1957-yil 10-oktabrda Termizda tuğilgan.",
   "summary": {
-   "uz": "Termizda tuğilgan sovet futbolçisi, himoyaçi va yarim himoyaçi; SSSR ösmirlar terma jamoasi bilan 1976-yilgi UEFA ösmirlar turnirida ğolib bölgan, asosan Termizning «Avtomobilist»/«Surxon» jamoasida öynagan."
+   "uz": "Termizda tuğilgan sovet futbolçisi, himoyaçi va yarim himoyaçi; SSSR ösmirlar terma jamoasi bilan 1976-yilgi UEFA ösmirlar turnirida ğolib bölgan, asosan Termizning «Avtomobilist»/«Surxon» jamoasida öynagan.",
+   "en": "Soviet footballer born in Termiz, defender and midfielder; won the 1976 UEFA youth tournament with the USSR youth national team and played mainly for Termiz's Avtomobilist/Surkhon.",
+   "ru": "Советский футболист, родившийся в Термезе, защитник и полузащитник; с юношеской сборной СССР выиграл юношеский турнир УЕФА 1976 года, играл в основном за термезский «Автомобилист»/«Сурхон»."
   },
   "achievements": [
    "1976-yilgi UEFA ösmirlar turniri ğolibi (SSSR ösmirlar terma jamoasi)",
@@ -10931,7 +11002,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "Lev Petroviç Olexnoviç 1940-yil 14-avgustda Termizda tuğilgan.",
   "summary": {
-   "uz": "Termizda tuğilgan kimyogar olim, kimyo fanlari doktori; organik kimyoda asilotropiya hodisasining kaşfiyotçilaridan biri."
+   "uz": "Termizda tuğilgan kimyogar olim, kimyo fanlari doktori; organik kimyoda asilotropiya hodisasining kaşfiyotçilaridan biri.",
+   "en": "Chemist born in Termiz, doctor of chemical sciences; one of the discoverers of the acylotropy phenomenon in organic chemistry.",
+   "ru": "Учёный-химик, родившийся в Термезе, доктор химических наук; один из первооткрывателей явления ацилотропии в органической химии."
   },
   "achievements": [
    "1974-yilda V. I. Minkin va Yu. A. Jdanov bilan asilotropiya hodisasini kaşf etgan (kaşfiyot diplomi № 146)",
@@ -10962,7 +11035,9 @@
   "occupation_id": "sport",
   "birthplace_wording": "Muhammadali Abdurahmonov 2000-yil 5-oktabrda Termizda tuğilgan.",
   "summary": {
-   "uz": "Termizda tuğilgan hujumçi; «Surxon»ning asosiy öyinçilaridan biri bölgan, Superligada muntazam gol urib keladi."
+   "uz": "Termizda tuğilgan hujumçi; «Surxon»ning asosiy öyinçilaridan biri bölgan, Superligada muntazam gol urib keladi.",
+   "en": "Forward born in Termiz; one of Surkhon's key players, regularly scoring in the Super League.",
+   "ru": "Нападающий, родившийся в Термезе; один из ключевых игроков «Сурхона», регулярно забивает в Суперлиге."
   },
   "achievements": [
    "«Surxon» safida Superligada köp mavsum, 2025-yilda 31 öyinda 8 gol (Tribuna)",
@@ -11000,7 +11075,9 @@
   "occupation_id": "sport",
   "birthplace_wording": "Nina Ivanovna Maslova 1949-yil 27-dekabrda Termiz şahrida tuğilgan.",
   "summary": {
-   "uz": "Termizda tuğilgan öq otiş sportçisi va murabbiy; SSSR sport ustasi, Ukrainada xizmat körsatgan murabbiy, Xersonda köp yillar murabbiylik qilgan."
+   "uz": "Termizda tuğilgan öq otiş sportçisi va murabbiy; SSSR sport ustasi, Ukrainada xizmat körsatgan murabbiy, Xersonda köp yillar murabbiylik qilgan.",
+   "en": "Shooting athlete and coach born in Termiz; Master of Sport of the USSR and Honoured Coach of Ukraine, she coached in Kherson for many years.",
+   "ru": "Спортсменка и тренер по пулевой стрельбе, родившаяся в Термезе; мастер спорта СССР, заслуженный тренер Украины, много лет тренировала в Херсоне."
   },
   "achievements": [
    "Öq otiş böyiça SSSR sport ustasi",
@@ -11036,7 +11113,9 @@
   "occupation_id": "sport",
   "birthplace_wording": "Ravshan Durmonov 1971-yil 4-martda Termizda tuğilgan.",
   "summary": {
-   "uz": "Termizda tuğilgan hujumçi, Durmonovlar futbol sulolasining kenja vakili; oliy ligada 72 gol urgan, keyin Termizda yoshlar murabbiyi bölgan."
+   "uz": "Termizda tuğilgan hujumçi, Durmonovlar futbol sulolasining kenja vakili; oliy ligada 72 gol urgan, keyin Termizda yoshlar murabbiyi bölgan.",
+   "en": "Forward born in Termiz, the youngest of the Durmonov football dynasty; scored 72 goals in the top league and later coached youth teams in Termiz.",
+   "ru": "Нападающий, родившийся в Термезе, младший представитель футбольной династии Дурмоновых; забил 72 гола в высшей лиге, затем тренировал юношей в Термезе."
   },
   "achievements": [
    "Özbekiston oliy ligasida 72 gol (RSSSF all-time topscorers)",
@@ -11071,7 +11150,9 @@
   "occupation_id": "sport",
   "birthplace_wording": "Rinat Aitov 1972-yil 10-avgustda Surxondaryo viloyatining Uzun tumanida tuğilgan.",
   "summary": {
-   "uz": "Uzun tumanida tuğilgan himoyaçi va murabbiy; Qozogiston oliy ligasida öynagan, keyin Ulyanovskning «Volga» jamoasini boşqargan, viloyat futbol federatsiyasi prezidenti bölgan."
+   "uz": "Uzun tumanida tuğilgan himoyaçi va murabbiy; Qozogiston oliy ligasida öynagan, keyin Ulyanovskning «Volga» jamoasini boşqargan, viloyat futbol federatsiyasi prezidenti bölgan.",
+   "en": "Defender and coach born in Uzun district; played in Kazakhstan's top league, later managed Volga Ulyanovsk and served as president of the regional football federation.",
+   "ru": "Защитник и тренер, родившийся в Узунском районе; играл в высшей лиге Казахстана, затем возглавлял ульяновскую «Волгу» и был президентом областной федерации футбола."
   },
   "achievements": [
    "1993-yilda «Uralets-ARMA» safida Qozogiston oliy ligasida 10 öyin, 3 gol",
@@ -11102,7 +11183,9 @@
   "occupation_id": "mehnat",
   "birthplace_wording": "Sapar Murataliyev 1904-yilda Buxoro amirligining Kalif bekligidagi Mengli qişloğida, hozirgi Jarqörğon tumani hududida tuğilgan.",
   "summary": {
-   "uz": "Hozirgi Jarqörğon tumani hududidagi Mengli qişloğida tuğilgan paxtakor. Tojikiston SSR Şahrtuz tumanidagi Stalin nomli kolxozda paxta zvenosi başliği bölgan; 1947-yilda zvenosi beş gektarning har gektaridan örtacha 60,2 sentner Misr paxtasi olgan. 1948-yilda Sotsialistik Mehnat Qahramoni unvoniga sazovor bölgan."
+   "uz": "Hozirgi Jarqörğon tumani hududidagi Mengli qişloğida tuğilgan paxtakor. Tojikiston SSR Şahrtuz tumanidagi Stalin nomli kolxozda paxta zvenosi başliği bölgan; 1947-yilda zvenosi beş gektarning har gektaridan örtacha 60,2 sentner Misr paxtasi olgan. 1948-yilda Sotsialistik Mehnat Qahramoni unvoniga sazovor bölgan.",
+   "en": "Cotton grower born in the village of Mengli, in present-day Jarqorgon district. He led a cotton team at the Stalin collective farm in Shahritus district of the Tajik SSR; in 1947 his team averaged 60.2 centners of Egyptian cotton per hectare over five hectares. He was awarded the title Hero of Socialist Labour in 1948.",
+   "ru": "Хлопкороб, родившийся в кишлаке Менгли на территории нынешнего Джаркурганского района. Возглавлял хлопководческое звено в колхозе имени Сталина Шахритусского района Таджикской ССР; в 1947 году звено получило в среднем по 60,2 центнера египетского хлопка с гектара на пяти гектарах. В 1948 году удостоен звания Героя Социалистического Труда."
   },
   "achievements": [
    "Sotsialistik Mehnat Qahramoni (1-mart 1948)",
@@ -11130,7 +11213,9 @@
   "occupation_id": "adabiyot",
   "birthplace_wording": "Dilrabo Sheraliyevna Norxulova 1993-yil 8-oktyabrda Surxondaryo viloyatining Denov şahrida tuğilgan.",
   "summary": {
-   "uz": "Denov şahrida tuğilgan şoira; 2012-yili adabiyot yōnalişida Zulfiya nomidagi Davlat mukofotiga sazovor bōlgan, bir neça şe'riy kitobi çap etilgan."
+   "uz": "Denov şahrida tuğilgan şoira; 2012-yili adabiyot yōnalişida Zulfiya nomidagi Davlat mukofotiga sazovor bōlgan, bir neça şe'riy kitobi çap etilgan.",
+   "en": "Poet born in the city of Denov; received the Zulfiya State Prize in literature in 2012 and has published several poetry collections.",
+   "ru": "Поэтесса, родившаяся в городе Денау; в 2012 году получила Государственную премию имени Зульфии в области литературы, автор нескольких поэтических сборников."
   },
   "achievements": [
    "2012-yili adabiyot yōnalişida Zulfiya nomidagi Davlat mukofoti laureati",
@@ -11157,7 +11242,9 @@
   "occupation_id": "adabiyot",
   "birthplace_wording": "Men Iroda O'rozova Surxondaryo viloyatining Qiziriq tumanida tug'ilganman (ÖzA suhbatida öz sözlari).",
   "summary": {
-   "uz": "Qiziriq tumanida tuğilgan yoş şoira; şaşka böyiça respublika musobaqalarida ikki marta ğolib bölgan, 2019 yilda Moskvadagi «Central Asia's Got Talent» körsatuvida öz şe'rini öqigan."
+   "uz": "Qiziriq tumanida tuğilgan yoş şoira; şaşka böyiça respublika musobaqalarida ikki marta ğolib bölgan, 2019 yilda Moskvadagi «Central Asia's Got Talent» körsatuvida öz şe'rini öqigan.",
+   "en": "Young poet born in Qiziriq district; twice won republican draughts competitions and read her own poem on the 'Central Asia's Got Talent' show in Moscow in 2019.",
+   "ru": "Юная поэтесса, родившаяся в Кизирикском районе; дважды побеждала на республиканских соревнованиях по шашкам, в 2019 году читала своё стихотворение на шоу «Central Asia's Got Talent» в Москве."
   },
   "achievements": [
    "Şaşka sport turi böyiça ötkazilgan respublika musobaqalarida 2 marta ğoliblikni qölga kiritgan (ÖzA, 2021)",
@@ -11188,7 +11275,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "O‘rol Ahmedov 1978 yil Surxondaryo viloyatida tug‘ilgan. 2000 yilda Termiz davlat universiteti va 2002 yilda O‘zbekiston Milliy universitetini tamomlagan. Kimyo fanlari nomzodi, dotsent.",
   "summary": {
-   "uz": "Surxondaryo viloyatida tuğilgan kimyogar olim, kimyo fanlari nomzodi, dotsent. Toşkent davlat texnika universiteti Termiz filiali direktori (2021), keyin Termiz muhandislik-texnologiya instituti rektori (2022) lavozimlarida işlagan."
+   "uz": "Surxondaryo viloyatida tuğilgan kimyogar olim, kimyo fanlari nomzodi, dotsent. Toşkent davlat texnika universiteti Termiz filiali direktori (2021), keyin Termiz muhandislik-texnologiya instituti rektori (2022) lavozimlarida işlagan.",
+   "en": "Chemist born in Surkhandarya region, candidate of chemical sciences, associate professor. He served as director of the Termiz branch of Tashkent State Technical University (2021) and then rector of the Termiz Institute of Engineering and Technology (2022).",
+   "ru": "Учёный-химик, родившийся в Сурхандарьинской области, кандидат химических наук, доцент. Работал директором Термезского филиала Ташкентского государственного технического университета (2021), затем ректором Термезского инженерно-технологического института (2022)."
   },
   "achievements": [
    "Kimyo fanlari nomzodi, dotsent",
@@ -11223,7 +11312,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "Abdimumin Ibraximovich Qurbonnazarov — O‘zbekistonlik matematik va tadqiqotchi. 1974-yil 14-sentabrda Surxondaryo viloyati Boysun tumanida tug‘ilgan.",
   "summary": {
-   "uz": "Boysun tumanida tuğilgan matematik, fizika-matematika fanlari böyiça falsafa doktori (PhD), dotsent. Hisoblaş matematikası, optimal kvadratura formulalari va kompyuter tomografiyasida tasvirni tiklaş masalalari bilan şuğullanadi."
+   "uz": "Boysun tumanida tuğilgan matematik, fizika-matematika fanlari böyiça falsafa doktori (PhD), dotsent. Hisoblaş matematikası, optimal kvadratura formulalari va kompyuter tomografiyasida tasvirni tiklaş masalalari bilan şuğullanadi.",
+   "en": "Mathematician born in Boysun district, PhD in physical and mathematical sciences, associate professor. He works on computational mathematics, optimal quadrature formulas and image reconstruction in computed tomography.",
+   "ru": "Математик, родившийся в Байсунском районе, доктор философии (PhD) по физико-математическим наукам, доцент. Занимается вычислительной математикой, оптимальными квадратурными формулами и восстановлением изображений в компьютерной томографии."
   },
   "achievements": [
    "Termiz davlat universiteti fizika-matematika fakultetini bitirgan (1998)",
@@ -11255,7 +11346,9 @@
   "occupation_id": "adabiyot",
   "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1985, Sariosiyo» (1-jadval, 2001-yilgi mukofot qatori).",
   "summary": {
-   "uz": "Sariosiyoda tuğilgan; 2001-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Mukofot paytida Sariosiyo tumanidagi 4-maktabning 11-sinf öquvçisi bölgan."
+   "uz": "Sariosiyoda tuğilgan; 2001-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Mukofot paytida Sariosiyo tumanidagi 4-maktabning 11-sinf öquvçisi bölgan.",
+   "en": "Born in Sariosiyo; received the Zulfiya State Prize in literature in 2001, when she was an 11th-grade pupil at school No. 4 in Sariosiyo district.",
+   "ru": "Родилась в Сариасие; в 2001 году получила Государственную премию имени Зульфии в области литературы, будучи ученицей 11 класса школы № 4 Сариасийского района."
   },
   "achievements": [
    "2001-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
@@ -11280,7 +11373,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1986, Termiz sh.» (1-jadval, 2002-yilgi mukofot qatori).",
   "summary": {
-   "uz": "Termiz şahrida tuğilgan; 2002-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Keyinçalik Termiz davlat universitetida öqituvçi, falsafa doktori (PhD) bölgan."
+   "uz": "Termiz şahrida tuğilgan; 2002-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Keyinçalik Termiz davlat universitetida öqituvçi, falsafa doktori (PhD) bölgan.",
+   "en": "Born in the city of Termiz; received the Zulfiya State Prize in literature in 2002. She later became a lecturer at Termiz State University and earned a PhD.",
+   "ru": "Родилась в городе Термезе; в 2002 году получила Государственную премию имени Зульфии в области литературы. Позднее стала преподавателем Термезского государственного университета, доктор философии (PhD)."
   },
   "achievements": [
    "2002-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati",
@@ -11310,7 +11405,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1986, Termiz sh.» (1-jadval, 2003-yilgi mukofot qatori).",
   "summary": {
-   "uz": "Termiz şahrida tuğilgan filolog; 2003-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Termiz davlat universiteti özbek tili va adabiyoti kafedrasi öqituvçisi, falsafa doktori (PhD)."
+   "uz": "Termiz şahrida tuğilgan filolog; 2003-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Termiz davlat universiteti özbek tili va adabiyoti kafedrasi öqituvçisi, falsafa doktori (PhD).",
+   "en": "Philologist born in the city of Termiz; received the Zulfiya State Prize in literature in 2003. Lecturer at the Uzbek language and literature department of Termiz State University, PhD.",
+   "ru": "Филолог, родившаяся в городе Термезе; в 2003 году получила Государственную премию имени Зульфии в области литературы. Преподаватель кафедры узбекского языка и литературы Термезского государственного университета, доктор философии (PhD)."
   },
   "achievements": [
    "2003-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati",
@@ -11340,7 +11437,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1986, Sariosiyo» (1-jadval, 2004-yilgi mukofot qatori).",
   "summary": {
-   "uz": "Sariosiyoda tuğilgan; 2004-yili ta'lim yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Mukofot paytida Denov tumanidagi 84-maktabning 11-sinf öquvçisi bölgan."
+   "uz": "Sariosiyoda tuğilgan; 2004-yili ta'lim yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Mukofot paytida Denov tumanidagi 84-maktabning 11-sinf öquvçisi bölgan.",
+   "en": "Born in Sariosiyo; received the Zulfiya State Prize in education in 2004, when she was an 11th-grade pupil at school No. 84 in Denov district.",
+   "ru": "Родилась в Сариасие; в 2004 году получила Государственную премию имени Зульфии в области образования, будучи ученицей 11 класса школы № 84 Денауского района."
   },
   "achievements": [
    "2004-yili ta'lim yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
@@ -11369,7 +11468,9 @@
   "occupation_id": "adabiyot",
   "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1988, Denov» (1-jadval, 2005-yilgi mukofot qatori).",
   "summary": {
-   "uz": "Denovda tuğilgan şoira; 2005-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan."
+   "uz": "Denovda tuğilgan şoira; 2005-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan.",
+   "en": "Poet born in Denov; received the Zulfiya State Prize in literature in 2005.",
+   "ru": "Поэтесса, родившаяся в Денау; в 2005 году получила Государственную премию имени Зульфии в области литературы."
   },
   "achievements": [
    "2005-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
@@ -11398,7 +11499,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1988, Termiz sh.» (1-jadval, 2006-yilgi mukofot qatori).",
   "summary": {
-   "uz": "Termiz şahrida tuğilgan; 2006-yili ta'lim yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Keyinçalik Özbekiston jurnalistika va ommaviy kommunikatsiyalar universiteti öqituvçisi, filologiya böyiça falsafa doktori (PhD) bölgan."
+   "uz": "Termiz şahrida tuğilgan; 2006-yili ta'lim yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Keyinçalik Özbekiston jurnalistika va ommaviy kommunikatsiyalar universiteti öqituvçisi, filologiya böyiça falsafa doktori (PhD) bölgan.",
+   "en": "Born in the city of Termiz; received the Zulfiya State Prize in education in 2006. She later became a lecturer at the University of Journalism and Mass Communications of Uzbekistan and earned a PhD in philology.",
+   "ru": "Родилась в городе Термезе; в 2006 году получила Государственную премию имени Зульфии в области образования. Позднее стала преподавателем Университета журналистики и массовых коммуникаций Узбекистана, доктор философии (PhD) по филологии."
   },
   "achievements": [
    "2006-yili ta'lim yönalişida Zulfiya nomidagi Davlat mukofoti laureati",
@@ -11428,7 +11531,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1989, Termiz sh.» (1-jadval, 2008-yilgi mukofot qatori).",
   "summary": {
-   "uz": "Termiz şahrida tuğilgan; 2008-yili fan (tarix) yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Mukofot paytida Termiz davlat universiteti qöşidagi litsey öquvçisi bölgan."
+   "uz": "Termiz şahrida tuğilgan; 2008-yili fan (tarix) yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Mukofot paytida Termiz davlat universiteti qöşidagi litsey öquvçisi bölgan.",
+   "en": "Born in Termiz; received the Zulfiya State Prize in science (history) in 2008. At the time of the award she was a pupil at the lyceum attached to Termiz State University.",
+   "ru": "Родилась в Термезе; в 2008 году удостоена Государственной премии имени Зульфии в области науки (история). На момент вручения премии училась в лицее при Термезском государственном университете."
   },
   "achievements": [
    "2008-yili fan (tarix) yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
@@ -11453,7 +11558,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1990, Jarqo'rg'on» (1-jadval, 2009-yilgi mukofot qatori).",
   "summary": {
-   "uz": "Jarqörğonda tuğilgan; 2009-yili ta'lim (huquq) yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. 2011-yili vafot etgan."
+   "uz": "Jarqörğonda tuğilgan; 2009-yili ta'lim (huquq) yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. 2011-yili vafot etgan.",
+   "en": "Born in Jarqo'rg'on; received the Zulfiya State Prize in education (law) in 2009. She died in 2011.",
+   "ru": "Родилась в Джаркургане; в 2009 году удостоена Государственной премии имени Зульфии в области образования (право). Скончалась в 2011 году."
   },
   "achievements": [
    "2009-yili ta'lim (huquq) yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
@@ -11478,7 +11585,9 @@
   "occupation_id": "sport",
   "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1996, Termiz t.» (1-jadval, 2014-yilgi mukofot qatori).",
   "summary": {
-   "uz": "Termiz tumanida tuğilgan karateçi; 2014-yili sport (karate-do) yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan."
+   "uz": "Termiz tumanida tuğilgan karateçi; 2014-yili sport (karate-do) yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan.",
+   "en": "Karateka born in Termiz district; received the Zulfiya State Prize in sport (karate-do) in 2014.",
+   "ru": "Каратистка, родилась в Термезском районе; в 2014 году удостоена Государственной премии имени Зульфии в области спорта (каратэ-до)."
   },
   "achievements": [
    "2014-yili sport (karate-do) yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
@@ -11503,7 +11612,9 @@
   "occupation_id": "adabiyot",
   "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1997, Sariosiyo» (1-jadval, 2015-yilgi mukofot qatori).",
   "summary": {
-   "uz": "Sariosiyoda tuğilgan; 2015-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Keyinçalik Özbekiston xalqaro islom akademiyasida öqiğan va işlagan."
+   "uz": "Sariosiyoda tuğilgan; 2015-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Keyinçalik Özbekiston xalqaro islom akademiyasida öqiğan va işlagan.",
+   "en": "Born in Sariosiyo; received the Zulfiya State Prize in literature in 2015. She later studied and worked at the International Islamic Academy of Uzbekistan.",
+   "ru": "Родилась в Сариасие; в 2015 году удостоена Государственной премии имени Зульфии в области литературы. Впоследствии училась и работала в Международной исламской академии Узбекистана."
   },
   "achievements": [
    "2015-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
@@ -11536,7 +11647,9 @@
   "occupation_id": "adabiyot",
   "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1998, Sho'rchi» (1-jadval, 2016-yilgi mukofot qatori).",
   "summary": {
-   "uz": "Şörçida tuğilgan; 2016-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Mukofot paytida Termiz davlat universiteti qöşidagi litsey öquvçisi bölgan."
+   "uz": "Şörçida tuğilgan; 2016-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Mukofot paytida Termiz davlat universiteti qöşidagi litsey öquvçisi bölgan.",
+   "en": "Born in Sho'rchi; received the Zulfiya State Prize in literature in 2016. At the time of the award she was a pupil at the lyceum attached to Termiz State University.",
+   "ru": "Родилась в Шурчи; в 2016 году удостоена Государственной премии имени Зульфии в области литературы. На момент вручения премии училась в лицее при Термезском государственном университете."
   },
   "achievements": [
    "2016-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
@@ -11561,7 +11674,9 @@
   "occupation_id": "adabiyot",
   "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «1998, Termiz t.» (1-jadval, 2017-yilgi mukofot qatori).",
   "summary": {
-   "uz": "Termiz tumanida tuğilgan; 2017-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Keyinçalik Surxondaryo televideniyesida muxbir bölgan, publitsistik maqolalari çap etilgan."
+   "uz": "Termiz tumanida tuğilgan; 2017-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Keyinçalik Surxondaryo televideniyesida muxbir bölgan, publitsistik maqolalari çap etilgan.",
+   "en": "Born in Termiz district; received the Zulfiya State Prize in literature in 2017. She later became a correspondent for Surkhandarya television and published journalistic articles.",
+   "ru": "Родилась в Термезском районе; в 2017 году удостоена Государственной премии имени Зульфии в области литературы. Впоследствии стала корреспондентом Сурхандарьинского телевидения, публиковала публицистические статьи."
   },
   "achievements": [
    "2017-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
@@ -11594,7 +11709,9 @@
   "occupation_id": "sport",
   "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «2002, Denov» (1-jadval, 2019-yilgi mukofot qatori).",
   "summary": {
-   "uz": "Denovda tuğilgan karateçi; 2019-yili sport (karate) yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. 2018-yili Buenos-Ayres ösmirlar Olimpiadasida bronza, 2021-yili MDH öyinlarida oltin medal olgan."
+   "uz": "Denovda tuğilgan karateçi; 2019-yili sport (karate) yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. 2018-yili Buenos-Ayres ösmirlar Olimpiadasida bronza, 2021-yili MDH öyinlarida oltin medal olgan.",
+   "en": "Karateka born in Denov; received the Zulfiya State Prize in sport (karate) in 2019. She won bronze at the 2018 Buenos Aires Youth Olympic Games and gold at the 2021 CIS Games.",
+   "ru": "Каратистка, родилась в Денау; в 2019 году удостоена Государственной премии имени Зульфии в области спорта (каратэ). Завоевала бронзу на юношеской Олимпиаде 2018 года в Буэнос-Айресе и золото на Играх СНГ 2021 года."
   },
   "achievements": [
    "2019-yili sport (karate) yönalişida Zulfiya nomidagi Davlat mukofoti laureati",
@@ -11629,7 +11746,9 @@
   "occupation_id": "adabiyot",
   "birthplace_wording": "Jurnal jadvalining «tug'ilgan yili/joyi» ustunida: «2005, Termiz sh.» (1-jadval, 2020-yilgi mukofot qatori).",
   "summary": {
-   "uz": "Termiz şahrida tuğilgan; 2020-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Mukofot paytida Termiz şahrida 4-ixtisoslaşgan maktab-internat öquvçisi bölgan."
+   "uz": "Termiz şahrida tuğilgan; 2020-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofotiga sazovor bölgan. Mukofot paytida Termiz şahrida 4-ixtisoslaşgan maktab-internat öquvçisi bölgan.",
+   "en": "Born in Termiz; received the Zulfiya State Prize in literature in 2020. At the time of the award she was a pupil at Specialised Boarding School No. 4 in Termiz.",
+   "ru": "Родилась в Термезе; в 2020 году удостоена Государственной премии имени Зульфии в области литературы. На момент вручения премии училась в специализированной школе-интернате № 4 в Термезе."
   },
   "achievements": [
    "2020-yili adabiyot yönalişida Zulfiya nomidagi Davlat mukofoti laureati"
@@ -11662,7 +11781,9 @@
   "occupation_id": "sport",
   "birthplace_wording": "Saymatov Sadriddin Sirojiddin öğli 1997 yil 28-iyulda Surxondaryo viloyati Şerabod tumanida tuğilgan. (Sports.uz; manbada tuman nomi «Şerabod» deb yozilgan)",
   "summary": {
-   "uz": "Şerobod tumanida tuğilgan karate (WKF) ustasi, Özbekiston terma jamoasi a'zosi. Osiyo öyinlari bronza sovrindori, Islom birdamlik öyinlari va Osiyo çempionati ğolibi, köp karra Özbekiston çempioni."
+   "uz": "Şerobod tumanida tuğilgan karate (WKF) ustasi, Özbekiston terma jamoasi a'zosi. Osiyo öyinlari bronza sovrindori, Islom birdamlik öyinlari va Osiyo çempionati ğolibi, köp karra Özbekiston çempioni.",
+   "en": "WKF karate master born in Sherobod district and a member of the Uzbekistan national team. Asian Games bronze medallist, winner of the Islamic Solidarity Games and the Asian Championships, and multiple champion of Uzbekistan.",
+   "ru": "Мастер каратэ WKF, родился в Шерабадском районе, член сборной Узбекистана. Бронзовый призёр Азиатских игр, победитель Игр исламской солидарности и чемпионата Азии, многократный чемпион Узбекистана."
   },
   "achievements": [
    "Osiyo öyinlari bronza medali, Jakarta-2018, kumite -60 kg",
@@ -11699,7 +11820,9 @@
   "occupation_id": "sport",
   "birthplace_wording": "O'zim 1996 yil Surxondaryo viloyatining Termiz shahrida tug'ilganman. (Championat.asia suhbatida öz sözlari; Stadion.uz: 1996 yil Termiz shahrida tug'ilgan)",
   "summary": {
-   "uz": "Termiz şahrida tuğilgan professional futbolçi, yarim himoyaçi. Özbekiston Superligasida uzoq yillar öynagan, «Söğdiyona» bilan 2021-yilda Superliga kumuş sovrindori bölgan va OFK kubogida iştirok etgan."
+   "uz": "Termiz şahrida tuğilgan professional futbolçi, yarim himoyaçi. Özbekiston Superligasida uzoq yillar öynagan, «Söğdiyona» bilan 2021-yilda Superliga kumuş sovrindori bölgan va OFK kubogida iştirok etgan.",
+   "en": "Professional footballer and midfielder born in Termiz. He played for many years in the Uzbekistan Super League, was a Super League runner-up with Sogdiana in 2021 and played in the AFC Cup.",
+   "ru": "Профессиональный футболист, полузащитник, родился в Термезе. Много лет играл в Суперлиге Узбекистана, в 2021 году стал серебряным призёром Суперлиги с «Согдианой» и выступал в Кубке АФК."
   },
   "achievements": [
    "Özbekiston Superligasi kumuş medali, «Söğdiyona» tarkibida, 2021-yil",
@@ -11732,7 +11855,9 @@
   "occupation_id": "sanat",
   "birthplace_wording": "Родился 20 января 1957 года в городе Термезе (Узбекистан)",
   "summary": {
-   "uz": "Termiz şahrida tuğilgan haykaltaroş va grafik rassom; keyingi ijodi asosan Rossiyaning Omsk şahri bilan boğliq."
+   "uz": "Termiz şahrida tuğilgan haykaltaroş va grafik rassom; keyingi ijodi asosan Rossiyaning Omsk şahri bilan boğliq.",
+   "en": "Sculptor and graphic artist born in Termiz; his later work is associated mainly with Omsk, Russia.",
+   "ru": "Скульптор и художник-график, родился в Термезе; его позднее творчество связано главным образом с Омском (Россия)."
   },
   "achievements": [
    "Rassomlar uyuşmasi a'zosi (1995-yildan)",
@@ -11765,7 +11890,9 @@
   "occupation_id": "sanat",
   "birthplace_wording": "1945-yil 9-may kuni Surxondaryo viloyati Boysun tumani Katarguzar qishlog'ida tavallud topgan",
   "summary": {
-   "uz": "Boysun tumanining Katarguzar qişloğida tuğilgan xonanda, folklorşunos va dramaturg; Boysun folklorini saqlaş va tarğib qilişga katta hissa qoşgan."
+   "uz": "Boysun tumanining Katarguzar qişloğida tuğilgan xonanda, folklorşunos va dramaturg; Boysun folklorini saqlaş va tarğib qilişga katta hissa qoşgan.",
+   "en": "Singer, folklorist and playwright born in Katarguzar village, Boysun district; he made a major contribution to preserving and promoting Boysun folklore.",
+   "ru": "Певец, фольклорист и драматург, родился в селе Катаргузар Байсунского района; внёс большой вклад в сохранение и популяризацию байсунского фольклора."
   },
   "achievements": [
    "Özbekistonda xizmat körsatgan madaniyat xodimi",
@@ -11801,7 +11928,9 @@
   "occupation_id": "sanat",
   "birthplace_wording": "Хайрулло Насриддинов 1 ноябри соли 1949 дар деҳаи Пусурхии ноҳияи Бойсуни вилояти Сурхондарёи Узбакистон ба дунё омадааст",
   "summary": {
-   "uz": "Boysun tumanining Pusurxii qişloğida tuğilgan tojik xonandasi va aktyori; ijodi Tojikiston hamda Surxon vohasi bilan boğliq."
+   "uz": "Boysun tumanining Pusurxii qişloğida tuğilgan tojik xonandasi va aktyori; ijodi Tojikiston hamda Surxon vohasi bilan boğliq.",
+   "en": "Tajik singer and actor born in Pusurxii village, Boysun district; his work is associated with Tajikistan and the Surkhan valley.",
+   "ru": "Таджикский певец и актёр, родился в селе Пусурхии Байсунского района; его творчество связано с Таджикистаном и Сурханской долиной."
   },
   "achievements": [
    "Tojikistonda xizmat körsatgan artist (2008)",
@@ -11830,7 +11959,9 @@
   "occupation_id": "media",
   "birthplace_wording": "1980-yilda Termiz şahrida tuğilgan (Daryo.uz sud xabari).",
   "summary": {
-   "uz": "Termiz şahrida tuğilgan mustaqil bloger va fuqarolik jurnalisti; «Xalq Fikri» YouTube va Telegram kanallari orqali mahalliy muammolarni yoritib kelgan. 2021-yilda tovlamachilik va tuhmat ayblovlari bilan 6 yil 6 oyga ozodlikdan mahrum etilgan; BMTning Özboshimçalik bilan qamoqqa oliş böyiça işçi guruhi uning hibsga olinişi söz erkinligidan foydalaniş bilan boğliq degan xulosaga kelgan. 2024-yil fevralida jazo axloq tuzatiş işlariga almashtirilib, ozodlikka çiqarilgan."
+   "uz": "Termiz şahrida tuğilgan mustaqil bloger va fuqarolik jurnalisti; «Xalq Fikri» YouTube va Telegram kanallari orqali mahalliy muammolarni yoritib kelgan. 2021-yilda tovlamachilik va tuhmat ayblovlari bilan 6 yil 6 oyga ozodlikdan mahrum etilgan; BMTning Özboshimçalik bilan qamoqqa oliş böyiça işçi guruhi uning hibsga olinişi söz erkinligidan foydalaniş bilan boğliq degan xulosaga kelgan. 2024-yil fevralida jazo axloq tuzatiş işlariga almashtirilib, ozodlikka çiqarilgan.",
+   "en": "Independent blogger and citizen journalist born in Termiz; he covered local problems through the Xalq Fikri YouTube and Telegram channels. In 2021 he was sentenced to six years and six months' imprisonment on charges of extortion and defamation; the UN Working Group on Arbitrary Detention concluded that his detention was linked to his exercise of freedom of expression. In February 2024 his sentence was commuted to corrective labour and he was released.",
+   "ru": "Независимый блогер и гражданский журналист, родился в Термезе; освещал местные проблемы через каналы «Xalq Fikri» на YouTube и в Telegram. В 2021 году приговорён к шести годам и шести месяцам лишения свободы по обвинениям в вымогательстве и клевете; Рабочая группа ООН по произвольным задержаниям пришла к выводу, что его задержание было связано с осуществлением свободы выражения мнений. В феврале 2024 года наказание заменено исправительными работами, он был освобождён."
   },
   "achievements": [
    "«Xalq Fikri» blogi asosçisi (YouTube/Telegram)",
@@ -11873,7 +12004,9 @@
   "occupation_id": "adabiyot",
   "birthplace_wording": "Ehtimol Xurosondan; Chag'oniyon Muhtojiylar saroyida faoliyat yuritgani aytiladi.",
   "summary": {
-   "uz": "X-XI asr fors shoiri; Chag'oniyon va G'aznaviylar saroylarida ijod qilgan, taxminan 200 misrasi saqlangan."
+   "uz": "X-XI asr fors shoiri; Chag'oniyon va G'aznaviylar saroylarida ijod qilgan, taxminan 200 misrasi saqlangan.",
+   "en": "10th–11th-century Persian poet; he worked at the courts of Chaghaniyan and the Ghaznavids, and about 200 of his verses survive.",
+   "ru": "Персидский поэт X–XI веков; творил при дворах Чаганиана и Газневидов, сохранилось около 200 его бейтов."
   },
   "achievements": [
    "Saqlangan she'riy parchalar; Farruxiyga marsiyasi"
@@ -11900,7 +12033,9 @@
   "occupation_id": "falsafa",
   "birthplace_wording": "Shahristonda (Xuroson) tug'ilgan; 1132-yildan keyin Termizga kelib naqib Majdiddin Ali ibn Ja'far xizmatida bo'lgan.",
   "summary": {
-   "uz": "Dinlar tarixchisi va faylasuf; Kitob al-Milal va-n-Nihal muallifi, asarini Termiz naqibiga taqdim etgan."
+   "uz": "Dinlar tarixchisi va faylasuf; Kitob al-Milal va-n-Nihal muallifi, asarini Termiz naqibiga taqdim etgan.",
+   "en": "Historian of religions and philosopher; author of Kitab al-Milal wa-n-Nihal, which he presented to the naqib of Termiz.",
+   "ru": "Историк религий и философ; автор «Китаб аль-Милал ва-н-Нихал», преподнёс свой труд накибу Термеза."
   },
   "achievements": [
    "Kitob al-Milal va-n-Nihal",
@@ -11928,7 +12063,9 @@
   "occupation_id": "davlat",
   "birthplace_wording": "865-yilda Balxdan Termizga ko'chib kelgan; Termiz sayyidlari sulolasi asoschisi deb hisoblanadi.",
   "summary": {
-   "uz": "IX asr Termiz sayyidlari sulolasi asoschisi; avlodlari asrlar davomida shahar naqiblari bo'lgan."
+   "uz": "IX asr Termiz sayyidlari sulolasi asoschisi; avlodlari asrlar davomida shahar naqiblari bo'lgan.",
+   "en": "Founder of the 9th-century dynasty of Termiz sayyids; his descendants served as naqibs of the city for centuries.",
+   "ru": "Основатель династии термезских сейидов IX века; его потомки на протяжении столетий были накибами города."
   },
   "achievements": [
    "Termiz sayyidlari (Sulton Saodat) sulolasiga asos solgan"
@@ -11955,7 +12092,9 @@
   "occupation_id": "adabiyot",
   "birthplace_wording": "XIX asrda Boysun tog'laridagi Nazariy qishlog'ida tug'ilgan deb qayd etiladi.",
   "summary": {
-   "uz": "Boysunlik shoir va xattot; Buxoro madrasalarida o'qigan, Ra'no va Zebo dostoni muallifi."
+   "uz": "Boysunlik shoir va xattot; Buxoro madrasalarida o'qigan, Ra'no va Zebo dostoni muallifi.",
+   "en": "Poet and calligrapher from Boysun; he studied at Bukhara madrasas and authored the epic Ra'no va Zebo.",
+   "ru": "Поэт и каллиграф из Байсуна; учился в бухарских медресе, автор дастана «Раъно ва Зебо»."
   },
   "achievements": [
    "Ra'no va Zebo dostoni"
@@ -11982,7 +12121,9 @@
   "occupation_id": "davlat",
   "birthplace_wording": "1970-yilda Surxondaryo viloyatida tug'ilgan (tuman aniqlanmadi; Angor tumanidagi 18-maktabda o'qigani tug'ilgan joy emas).",
   "summary": {
-   "uz": "To'ra Abdiyevich Bobolov — iqtisodchi va davlat arbobi. Uzoq yillar Surxondaryo viloyatida tadbirkorlik va iqtisodiyot sohasida rahbarlik qilgan, 2019–2022-yillarda viloyat hokimi bo'lgan. Shu davrda Oliy Majlis Senati a'zosi etib saylangan. 2023-yildan Toshkent viloyati Oqqo'rg'on tumani hokimi."
+   "uz": "To'ra Abdiyevich Bobolov — iqtisodchi va davlat arbobi. Uzoq yillar Surxondaryo viloyatida tadbirkorlik va iqtisodiyot sohasida rahbarlik qilgan, 2019–2022-yillarda viloyat hokimi bo'lgan. Shu davrda Oliy Majlis Senati a'zosi etib saylangan. 2023-yildan Toshkent viloyati Oqqo'rg'on tumani hokimi.",
+   "en": "To'ra Abdiyevich Bobolov is an economist and statesman. He long held leadership roles in entrepreneurship and the economy in Surkhandarya Region and served as regional hokim in 2019–2022. During that period he was elected to the Senate of the Oliy Majlis. Since 2023 he has been hokim of Oqqo'rg'on district, Tashkent Region.",
+   "ru": "Тура Абдиевич Боболов — экономист и государственный деятель. Долгие годы занимал руководящие должности в сфере предпринимательства и экономики Сурхандарьинской области, в 2019–2022 годах был хокимом области. В этот период избран в Сенат Олий Мажлиса. С 2023 года — хоким Аккурганского района Ташкентской области."
   },
   "achievements": [
    "Surxondaryo viloyati hokimi (2019–2022)",
@@ -12015,7 +12156,9 @@
   "occupation_id": "davlat",
   "birthplace_wording": "Boysun tumanida tug'ilgan (Prezident Xalq qabulxonasi rasmiy e'lonida ko'rsatilgan).",
   "summary": {
-   "uz": "Dilbar Nabiyevna Suvonova — pedagog va davlat arbobi, Boysun tumanida tug'ilgan. 1992-yilda Termiz davlat pedagogika institutini tugatgan, ta'lim tizimida va Termiz davlat universitetida ishlagan. 2024-yilda Surxondaryo viloyatidan Oliy Majlis Senati a'zosi etib saylangan, Prezidentning viloyatdagi Xalq qabulxonasi rahbariyatida ishlaydi."
+   "uz": "Dilbar Nabiyevna Suvonova — pedagog va davlat arbobi, Boysun tumanida tug'ilgan. 1992-yilda Termiz davlat pedagogika institutini tugatgan, ta'lim tizimida va Termiz davlat universitetida ishlagan. 2024-yilda Surxondaryo viloyatidan Oliy Majlis Senati a'zosi etib saylangan, Prezidentning viloyatdagi Xalq qabulxonasi rahbariyatida ishlaydi.",
+   "en": "Dilbar Nabiyevna Suvonova is a teacher and stateswoman born in Boysun district. She graduated from Termiz State Pedagogical Institute in 1992 and worked in the education system and at Termiz State University. In 2024 she was elected to the Senate of the Oliy Majlis from Surkhandarya Region and works in the leadership of the President's People's Reception Office in the region.",
+   "ru": "Дилбар Набиевна Сувонова — педагог и государственный деятель, родилась в Байсунском районе. В 1992 году окончила Термезский государственный педагогический институт, работала в системе образования и в Термезском государственном университете. В 2024 году избрана в Сенат Олий Мажлиса от Сурхандарьинской области, работает в руководстве Народной приёмной Президента в области."
   },
   "achievements": [
    "Oliy Majlis Senati a'zosi, V chaqiriq (2024-yildan)",
@@ -12048,7 +12191,9 @@
   "occupation_id": "davlat",
   "birthplace_wording": "1974-yilda Boysun tumanida tug'ilgan (viloyat hokimligi tayinlov e'lonida ko'rsatilgan).",
   "summary": {
-   "uz": "Davron Xurramovich Tangirov — Boysun tumanida tug'ilgan, 1997-yilda Termiz davlat universitetining kimyo fakultetini tugatgan. Surxondaryo viloyati tabiatni muhofaza qilish qo'mitasiga raislik qilgan, Oliy Majlis Qonunchilik palatasi deputati bo'lgan. Keyinchalik o'simliklar karantini va himoyasi sohasida rahbarlik qilgan."
+   "uz": "Davron Xurramovich Tangirov — Boysun tumanida tug'ilgan, 1997-yilda Termiz davlat universitetining kimyo fakultetini tugatgan. Surxondaryo viloyati tabiatni muhofaza qilish qo'mitasiga raislik qilgan, Oliy Majlis Qonunchilik palatasi deputati bo'lgan. Keyinchalik o'simliklar karantini va himoyasi sohasida rahbarlik qilgan.",
+   "en": "Davron Xurramovich Tangirov was born in Boysun district and graduated from the chemistry faculty of Termiz State University in 1997. He chaired the Surkhandarya regional nature-protection committee and served as a deputy of the Legislative Chamber of the Oliy Majlis. He later held leadership roles in plant quarantine and protection.",
+   "ru": "Даврон Хуррамович Тангиров родился в Байсунском районе, в 1997 году окончил химический факультет Термезского государственного университета. Возглавлял Сурхандарьинский областной комитет по охране природы, был депутатом Законодательной палаты Олий Мажлиса. Впоследствии занимал руководящие должности в сфере карантина и защиты растений."
   },
   "achievements": [
    "Oliy Majlis Qonunchilik palatasi deputati, III chaqiriq (2015–2020), Ekologiya qo'mitasi a'zosi",
@@ -12078,7 +12223,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "1968-yil 25-oktyabrda Surxandaryo viloyati Termiz tumanida tavallud topgan (O'zbekiston Fanlar akademiyasi sahifasi).",
   "summary": {
-   "uz": "Fizika-matematika fanlari doktori, professor; 2017-yildan O'zbekiston Respublikasi Fanlar akademiyasining fizika-matematika va texnika fanlari bo'yicha vitse-prezidenti. Suyuqliklar molekulyar akustikasi, ko'p komponentli eritmalarda kritik hodisalar va nanosuyuqliklar issiqlik-fizik xossalari bo'yicha tadqiqot olib boradi."
+   "uz": "Fizika-matematika fanlari doktori, professor; 2017-yildan O'zbekiston Respublikasi Fanlar akademiyasining fizika-matematika va texnika fanlari bo'yicha vitse-prezidenti. Suyuqliklar molekulyar akustikasi, ko'p komponentli eritmalarda kritik hodisalar va nanosuyuqliklar issiqlik-fizik xossalari bo'yicha tadqiqot olib boradi.",
+   "en": "Doctor of physical and mathematical sciences and professor; since 2017, vice-president of the Academy of Sciences of the Republic of Uzbekistan for physical-mathematical and technical sciences. He researches molecular acoustics of liquids, critical phenomena in multicomponent solutions and the thermophysical properties of nanofluids.",
+   "ru": "Доктор физико-математических наук, профессор; с 2017 года — вице-президент Академии наук Республики Узбекистан по физико-математическим и техническим наукам. Исследует молекулярную акустику жидкостей, критические явления в многокомпонентных растворах и теплофизические свойства наножидкостей."
   },
   "achievements": [
    "O'zbekiston Fanlar akademiyasi vitse-prezidenti (2017-yildan)",
@@ -12115,7 +12262,9 @@
   "occupation_id": "davlat",
   "birthplace_wording": "Orif Aliboyevich Butayev 1983-yilda Surxondaryo viloyatida tug‘ilgan (tuman ko‘rsatilmagan).",
   "summary": {
-   "uz": "Surxondaryo viloyatida tug‘ilgan davlat va bank arbobi. Markaziy bankda ishlagan, Mikrokreditbank boshqaruvi raisi bo‘lgan, 2026-yilda qishloq xo‘jaligi vaziri o‘rinbosari — Chorvachilik va yaylov xo‘jaligini rivojlantirish agentligi direktori etib tayinlangan."
+   "uz": "Surxondaryo viloyatida tug‘ilgan davlat va bank arbobi. Markaziy bankda ishlagan, Mikrokreditbank boshqaruvi raisi bo‘lgan, 2026-yilda qishloq xo‘jaligi vaziri o‘rinbosari — Chorvachilik va yaylov xo‘jaligini rivojlantirish agentligi direktori etib tayinlangan.",
+   "en": "Statesman and banking figure born in Surkhandarya Region. He worked at the Central Bank, chaired the board of Mikrokreditbank, and in 2026 was appointed deputy minister of agriculture and director of the Agency for Livestock and Pasture Development.",
+   "ru": "Государственный и банковский деятель, родился в Сурхандарьинской области. Работал в Центральном банке, был председателем правления «Микрокредитбанка», в 2026 году назначен заместителем министра сельского хозяйства — директором Агентства по развитию животноводства и пастбищного хозяйства."
   },
   "achievements": [
    "2006–2019-yillarda Markaziy bankda ishlagan",
@@ -12152,7 +12301,9 @@
   "occupation_id": "davlat",
   "birthplace_wording": "O‘tkir Qodirov 1984-yilda Surxondaryo viloyatida tug‘ilgan (tuman ko‘rsatilmagan). Toshkentda tug‘ilgan sozanda O‘tkir Qodirov (1964) bilan adashtirmaslik kerak.",
   "summary": {
-   "uz": "Surxondaryo viloyatida tug‘ilgan davlat arbobi. Tashqi ishlar vazirligi va boshqa davlat idoralarida mas’ul lavozimlarda ishlagan, 2021–2022-yillarda Davlat bojxona qo‘mitasi raisining o‘rinbosari bo‘lgan."
+   "uz": "Surxondaryo viloyatida tug‘ilgan davlat arbobi. Tashqi ishlar vazirligi va boshqa davlat idoralarida mas’ul lavozimlarda ishlagan, 2021–2022-yillarda Davlat bojxona qo‘mitasi raisining o‘rinbosari bo‘lgan.",
+   "en": "Statesman born in Surkhandarya Region. He held senior posts at the Ministry of Foreign Affairs and other state bodies and served as deputy chairman of the State Customs Committee in 2021–2022.",
+   "ru": "Государственный деятель, родился в Сурхандарьинской области. Занимал ответственные должности в Министерстве иностранных дел и других государственных органах, в 2021–2022 годах был заместителем председателя Государственного таможенного комитета."
   },
   "achievements": [
    "Tashqi ishlar vazirligi, Prezident Administratsiyasi, Strategik va mintaqalararo tadqiqotlar instituti va Tashqi savdo vazirligida mas’ul lavozimlarda ishlagan",
@@ -12179,7 +12330,9 @@
   "occupation_id": "davlat",
   "birthplace_wording": "Bahodir Turobov 1972-yil Surxondaryo viloyatida tug‘ilgan (tuman ko‘rsatilmagan).",
   "summary": {
-   "uz": "Surxondaryo viloyatida tug‘ilgan davlat arbobi. Moliya vazirligi va Davlat soliq qo‘mitasida rahbar lavozimlarda ishlagan, 2020-yildan Hisob palatasi raisining birinchi o‘rinbosari."
+   "uz": "Surxondaryo viloyatida tug‘ilgan davlat arbobi. Moliya vazirligi va Davlat soliq qo‘mitasida rahbar lavozimlarda ishlagan, 2020-yildan Hisob palatasi raisining birinchi o‘rinbosari.",
+   "en": "Statesman born in Surkhandarya Region. He held leadership posts at the Ministry of Finance and the State Tax Committee and has been first deputy chairman of the Chamber of Accounts since 2020.",
+   "ru": "Государственный деятель, родился в Сурхандарьинской области. Занимал руководящие должности в Министерстве финансов и Государственном налоговом комитете, с 2020 года — первый заместитель председателя Счётной палаты."
   },
   "achievements": [
    "2011–2015-yillarda Moliya vazirligi boshqarma va Bosh boshqarma boshlig‘i",
@@ -12216,7 +12369,9 @@
   "occupation_id": "davlat",
   "birthplace_wording": "U 1974 yilda Surxondaryo viloyati, Sherobod tumanida tug‘ilgan.",
   "summary": {
-   "uz": "Sherobod tumanida tug‘ilgan davlat arbobi. «O‘zbekipaksanoat» uyushmasi boshqaruvi raisi bo‘lgan, 2022–2023-yillarda Ipakchilik va jun sanoatini rivojlantirish qo‘mitasiga rahbarlik qilgan."
+   "uz": "Sherobod tumanida tug‘ilgan davlat arbobi. «O‘zbekipaksanoat» uyushmasi boshqaruvi raisi bo‘lgan, 2022–2023-yillarda Ipakchilik va jun sanoatini rivojlantirish qo‘mitasiga rahbarlik qilgan.",
+   "en": "Statesman born in Sherobod district. He chaired the board of the O'zbekipaksanoat association and headed the Committee for the Development of Sericulture and the Wool Industry in 2022–2023.",
+   "ru": "Государственный деятель, родился в Шерабадском районе. Был председателем правления ассоциации «Узбекипаксаноат», в 2022–2023 годах возглавлял Комитет по развитию шелководства и шерстяной промышленности."
   },
   "achievements": [
    "Termiz shahar va Surxondaryo viloyati «Kamolot» jamg‘armasida turli lavozimlarda, viloyat hokimi yordamchisi bo‘lib ishlagan",
@@ -12248,7 +12403,9 @@
   "occupation_id": "davlat",
   "birthplace_wording": "Boxadir Shukurov 1973 yil 1 yanvarda Boysun tumanida tug‘ilgan.",
   "summary": {
-   "uz": "Boysun tumanida tug‘ilgan davlat arbobi, fizik va huquqshunos. Ekologiya davlat qo‘mitasi, Vazirlar Mahkamasi va Senatda ishlagan, 2023-yildan Boysun tumani hokimi."
+   "uz": "Boysun tumanida tug‘ilgan davlat arbobi, fizik va huquqshunos. Ekologiya davlat qo‘mitasi, Vazirlar Mahkamasi va Senatda ishlagan, 2023-yildan Boysun tumani hokimi.",
+   "en": "Statesman, physicist and lawyer born in Boysun district. He worked at the State Committee for Ecology, the Cabinet of Ministers and the Senate, and has been hokim of Boysun district since 2023.",
+   "ru": "Государственный деятель, физик и юрист, родился в Байсунском районе. Работал в Государственном комитете по экологии, Кабинете Министров и Сенате, с 2023 года — хоким Байсунского района."
   },
   "achievements": [
    "1994–2022-yillarda Ekologiya davlat qo‘mitasi, Vazirlar Mahkamasi va Oliy Majlis Senatida turli lavozimlarda ishlagan",
@@ -12275,7 +12432,9 @@
   "occupation_id": "davlat",
   "birthplace_wording": "Odiljon Ataullayev 1980-yilda Surxondaryo viloyati Denov tumanida tug‘ilgan.",
   "summary": {
-   "uz": "Denov tumanida tug‘ilgan davlat arbobi. Nurafshon shahrida kambag‘allikni qisqartirish va bandlik bo‘limiga rahbarlik qilgan, 2023–2026-yillarda Toshkent viloyati Yangiyo‘l tumani hokimi bo‘lgan."
+   "uz": "Denov tumanida tug‘ilgan davlat arbobi. Nurafshon shahrida kambag‘allikni qisqartirish va bandlik bo‘limiga rahbarlik qilgan, 2023–2026-yillarda Toshkent viloyati Yangiyo‘l tumani hokimi bo‘lgan.",
+   "en": "Statesman born in Denov district. He headed the poverty-reduction and employment department in Nurafshon and served as hokim of Yangiyo'l district, Tashkent Region, in 2023–2026.",
+   "ru": "Государственный деятель, родился в Денауском районе. Возглавлял отдел по сокращению бедности и занятости в Нурафшане, в 2023–2026 годах был хокимом Янгиюльского района Ташкентской области."
   },
   "achievements": [
    "Nurafshon shahri kambag‘allikni qisqartirish va bandlikka ko‘maklashish bo‘limi rahbari",
