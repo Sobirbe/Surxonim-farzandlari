@@ -627,7 +627,6 @@ map.fitBounds(layer.getBounds());}});}})();</script></section>
                          + "".join(self.person_row(lang, p) for p in undated) + "</ul></section>")
         body = f"""
 <h1 class="centre">{esc(UI['historical'][lang])}</h1>
-<p class="centre lede">{len(people)}</p>
 <ul class="people">{rows}</ul>
 <p class="empty centre" id="no-results" hidden>{esc(UI['none_yet'][lang])}</p>
 <h2 class="centre">Asrlar bo'yicha</h2>{timeline}"""
