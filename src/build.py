@@ -15,7 +15,7 @@ DATA, DIST, ASSETS = ROOT / "data", ROOT / "dist", ROOT / "assets"
 
 LANGS = ["uz", "uz_cyrl", "ru", "en"]  # English restored 2026-12-27 for tourists
 LANG_PREFIX = {"uz": "", "uz_cyrl": "uz-cyrl/", "ru": "ru/", "en": "en/"}
-LANG_LABEL = {"uz": "Özbekça", "uz_cyrl": "Ўзбекча", "ru": "Русский", "en": "English"}
+LANG_LABEL = {"uz": "Özbekça", "uz_cyrl": "Ўзбекча", "ru": "Русский", "en": "English (beta)"}
 # Single source of truth for choropleth fills AND legend swatches (review 2026-12-28:
 # legend had drifted from map fills). (upper bound inclusive or None, colour, label)
 CHOROPLETH = [(0, "#ECEEEB", "0"), (4, "#DCEFE8", "1–4"), (9, "#B4DCCE", "5–9"),
@@ -112,6 +112,9 @@ def validate(territories, occupations, people):
         if p.get("occupation_id") and p["occupation_id"] not in oids:
             errors.append(f"{p['id']}: unknown occupation {p['occupation_id']}")
         if p.get("status") == "approved":
+            urls = [s.get("url") for s in p.get("sources", []) if s.get("url")]
+            if len(urls) != len(set(urls)):
+                errors.append(f"{p['id']}: duplicate citation URL")
             if not p.get("sources"): errors.append(f"{p['id']}: approved without sources")
             if p.get("collection") == "historical":
                 if not p.get("association_type"):
@@ -157,6 +160,7 @@ def mfield(m,field,lang):
 
 class Site:
     def __init__(self):
+        self.translations = load("achievement_translations.json")
         self.territories = load("territories.json")
         self.territory_info = load("territory_info.json") if (DATA / "territory_info.json").exists() else {}
         self.mahallas = load("mahallas.json") if (DATA / "mahallas.json").exists() else []
@@ -197,7 +201,7 @@ class Site:
         c = Counter(p["territory_id"] for p in self.atlas if p.get("territory_id"))
         return c
 
-    def nav(self, lang, current=""):
+    def nav(self, lang, current="", path=""):
         def t(uz,cy,ru,en): return self.L(lang,uz,cy,ru,en)
         groups=[
          (t("Şaxslar","Шахслар","Личности","People"),
@@ -215,7 +219,7 @@ class Site:
             sub="".join(f'<a href="{self.url(lang,pth)}"{" aria-current=page" if pth==current else ""}>{esc(txt)}</a>' for pth,txt in items)
             links+=f'<details class="nav-group"{cur}><summary>{esc(label)}</summary><div class="nav-menu">{sub}</div></details>'
         links+=f'<a href="{self.url(lang,"hissa/")}"{" aria-current=page" if current=="hissa/" else ""}>{esc(t("Hissa qöşiş","Ҳисса қўшиш","Предложить","Contribute"))}</a>'
-        lang_links="".join(f'<a href="{self.url(l,current)}" lang="{l.replace("_","-")}"{" aria-current=true" if l==lang else ""}>{esc(LANG_LABEL[l])}</a>' for l in LANGS)
+        lang_links="".join(f'<a href="{self.url(l,path)}" lang="{l.replace("_","-")}"{" aria-current=true" if l==lang else ""}>{esc(LANG_LABEL[l])}</a>' for l in LANGS)
         return (f'<header class="top"><div class="wrap"><a class="wordmark" href="{self.url(lang)}">{esc(UI["site"][lang])}</a>'
                 f'<nav aria-label="main">{links}</nav><div class="langs">{lang_links}</div></div></header>')
 
@@ -238,7 +242,7 @@ class Site:
 <meta name="twitter:card" content="summary_large_image">
 {canonical}{hreflang}
 <link rel="stylesheet" href="{BASE}/assets/style.css"></head>
-<body>{self.nav(lang, current)}
+<body>{self.nav(lang, current, path)}
 <main class="wrap">{body}{goup}</main>
 <footer><div class="wrap footer-grid">
 <div><strong>{esc(UI["site"][lang])}</strong><p class="small">{self.L(lang,"Surxon vohasining tarixi, tabiati, madaniyati va siymolari haqida raqamli ensiklopediya.","Сурхон воҳасининг тарихи, табиати, маданияти ва сиймолари ҳақида рақамли энциклопедия.","Цифровая энциклопедия об истории, природе, культуре и людях Сурханской долины.","A digital encyclopedia of the history, nature, culture and people of the Surkhan Valley.")}</p></div>
@@ -275,12 +279,12 @@ class Site:
         occ_name = occ.get("name", {}).get(lang, "")
         color = occ.get("color", "#888")
         terr = self.tmap.get(p.get("territory_id"), {})
-        terr_name = terr.get("name", {}).get(lang, "")
+        terr_name = self.association(lang,p) if p.get("association_type") else terr.get("name", {}).get(lang, "")
         summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz_cyrl" else (p.get("summary") or {}).get("uz", ""))
         contemporaries=[q for q in self.atlas if q['id']!=p['id'] and p.get('birth_year') and q.get('birth_year') and abs(q['birth_year']-p['birth_year'])<=10]
         initials = "".join(w[0] for w in name_of(p, "uz").split()[:2]).upper()
         avatar = self.photo_img(p) or f'<span class="avatar" style="--c:{color}" aria-hidden="true">{esc(initials)}</span>'
-        return (f'<li class="person" data-search="{esc(normalize(name_of(p, lang) + " " + " ".join(p.get("aliases", [])) + " " + terr_name + " " + occ_name))}" '
+        return (f'<li class="person" data-search="{esc(normalize(name_of(p, lang) + " " + " ".join(p.get("aliases", [])) + " " + terr_name + " " + " ".join(terr.get("aliases", [])) + " " + occ_name))}" '
                 f'data-territory="{esc(p.get("territory_id") or "")}" data-occupation="{esc(p.get("occupation_id") or "")}">'
                 f'{avatar}'
                 f'<span class="p-main"><a href="{self.person_url(lang, p)}">{esc(name_of(p, lang))}</a>'
@@ -335,20 +339,19 @@ class Site:
         (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_ORIGIN}{BASE}/sitemap.xml\n", encoding="utf-8")
         print(f"built {len(set(self.pages))} pages; atlas={len(self.atlas)} historical={len(self.historical)}")
 
+    def totals(self, lang):
+        labels = [self.L(lang,"Tarjimai hollar","Таржимаи ҳоллар","Биографии","Biographies"),
+                  UI["historical"][lang], UI["territories"][lang]]
+        return "".join(f'<a href="{self.url(lang, path)}"><strong>{len(items)}</strong> {esc(label)}</a>'
+                       for path, items, label in zip(("katalog/", "tarixiy-siymolar/", "xarita/"),
+                                                      (self.atlas, self.historical, self.territories), labels))
+
     def home(self, lang):
-        counts = self.counts_by_territory()
-        rows = "".join(
-            f'<li><a href="{self.url(lang, "hudud/" + t["id"] + "/")}">{esc(t["name"][lang])}</a>'
-            f'<span class="count">{counts.get(t["id"], 0)}</span></li>' for t in self.territories)
-        import datetime as _dt
-        pool = sorted(self.atlas, key=lambda p: p["slug"])
-        today = pool[_dt.date.today().toordinal() % len(pool)] if pool else None
-        featured = "".join(self.person_row(lang, p) for p in
-                           sorted(self.atlas, key=lambda p: name_of(p, lang))[:8])
-        hist = "".join(self.person_row(lang, p) for p in
-                       sorted(self.historical, key=lambda p: p.get("birth_year") or ((p.get("death_year") or 9999) - 60))[:6])
+        picks = ("bahodir-jalolov", "usmon-azim", "guljanoy-naimova", "eldor-shomurodov")
+        by_id = {p["id"]: p for p in self.atlas}
+        featured = "".join(self.person_row(lang, by_id[k]) for k in picks if k in by_id)
         import json as _json
-        hero_pool = [{"name": m["name_uz"], "url": m["photo"]["url"].replace("width=800", "width=1600"),
+        hero_pool = [{"name": mname(m,lang), "url": m["photo"]["url"].replace("width=800", "width=1600"),
                       "author": m["photo"].get("author", ""), "license": m["photo"].get("license", "")}
                      for m in self.monuments if m.get("photo")]
         hero_m = next((m for m in self.monuments if m["slug"] == "darband-darasi-temir-darvoza"), None)
@@ -356,9 +359,9 @@ class Site:
         if hero_m and hero_m.get("photo"):
             ph = hero_m["photo"]
             hero = (f'<div class="hero"><img src="{esc(ph["url"].replace("width=800", "width=1600"))}" '
-                    f'alt="{esc(hero_m["name_uz"])}">'
+                    f'alt="{esc(mname(hero_m,lang))}">'
                     f'<div class="hero-overlay"><h1>{esc(UI["tagline"][lang])}</h1>'
-                    f'</div><p class="hero-credit">{esc(hero_m["name_uz"])} · {esc(ph.get("author",""))}, {esc(ph.get("license",""))}</p></div>'
+                    f'</div><p class="hero-credit">{esc(mname(hero_m,lang))} · {esc(ph.get("author",""))}, {esc(ph.get("license",""))}</p></div>'
                     f'<script>window.HERO_POOL={_json.dumps(hero_pool, ensure_ascii=False)};</script>')
         body = f"""
 {hero}
@@ -372,6 +375,13 @@ class Site:
 <a class="cat-tile" href="{self.url(lang, 'yonalishlar/')}">{self.L(lang,"Yönalişlar","Йўналишлар","Маршруты","Routes")}</a>
 <a class="cat-tile" href="{self.url(lang, 'hikoyalar/')}">{self.L(lang,"Hikoyalar","Ҳикоялар","Истории","Stories")}</a>
 <a class="cat-tile" href="{self.url(lang, 'sayyohlik/')}">{self.L(lang,"Sayyohlik","Сайёҳлик","Туризм","Tourism")}</a></div>
+<div class="totals">{self.totals(lang)}</div>
+<div class="discover">
+<section><h2><a href="{self.url(lang,'xarita/')}">{self.L(lang,"Xaritadan izlang","Харитадан изланг","Поиск по карте","Explore the map")} →</a></h2>
+{self.bw_map(lang, mahallas=False)}
+<p class="small">{self.L(lang,"Sonlar hudud böyiça tarjimai hollar sonini körsatadi.","Сонлар ҳудуд бўйича таржимаи ҳоллар сонини кўрсатади.","Числа показывают количество биографий по территориям.","Numbers show biographies by area.")}</p></section>
+<section><h2>{self.L(lang,"Vohadan çiqqan şaxslar","Воҳадан чиққан шахслар","Люди долины","People of the valley")}</h2><ul class="people">{featured}</ul></section>
+</div>
 """
         self.page(lang, "", UI["tagline"][lang], body, current="")
 
@@ -386,8 +396,12 @@ class Site:
                 x0=min(m["bbox"][0] for m in ms); y0=min(m["bbox"][1] for m in ms)
                 x1=max(m["bbox"][2] for m in ms); y1=max(m["bbox"][3] for m in ms)
                 vb = f"{x0-15:.0f} {y0-15:.0f} {x1-x0+30:.0f} {y1-y0+30:.0f}"
+        else:
+            x, y, w, h = map(float, vb.split())
+            vb = f"{x:g} {y:g} {w:g} {h+24:g}"
+        label = self.L(lang,"Surxondaryo xaritasi","Сурхондарё харитаси","Карта Сурхандарьи","Map of Surkhandarya")
         parts = [f'<svg class="bwmap" viewBox="{vb}" role="img" '
-                 f'aria-label="Surxondaryo xaritasi">']
+                 f'aria-label="{label}">']
         for t in self.territories:
             if highlight and t["id"] != highlight: continue
             d = self.geometry["paths"].get(t["id"], "")
@@ -414,8 +428,9 @@ class Site:
                 cx = sum((m["bbox"][0] + m["bbox"][2]) / 2 for m in ms) / len(ms)
                 cy = sum((m["bbox"][1] + m["bbox"][3]) / 2 for m in ms) / len(ms)
                 dy = -10 if t["id"] == "termiz-tumani" else (16 if t["id"] == "termiz-shahri" else 0)
+                short = t["name"][lang] if t["id"]=="termiz-shahri" else t["name"][lang].split()[0]
                 dark = counts.get(t["id"], 0) >= 15
-                parts.append(f'<text class="bw-label{" light" if dark else ""}" x="{cx:.0f}" y="{cy+dy:.0f}">{esc(t["short_uz"])}</text>')
+                parts.append(f'<text class="bw-label{" light" if dark else ""}" x="{cx:.0f}" y="{cy+dy:.0f}">{esc(short)}</text>')
                 parts.append(f'<text class="bw-count{" light" if dark else ""}" x="{cx:.0f}" y="{cy+dy+15:.0f}">{counts.get(t["id"], 0)}</text>')
         parts.append("</svg>")
         return "".join(parts)
@@ -442,8 +457,10 @@ class Site:
                 if o: occ_counts[o] = occ_counts.get(o, 0) + 1
             panel_data[t["id"]] = {
                 "name": t["name"][lang], "count": len(people),
+                "total": self.L(lang, "Tarjimai hollar", "Таржимаи ҳоллар", "Биографии", "Biographies"),
+                "preview": self.L(lang,"Körsatildi","Кўрсатилди","Показано","Showing"),
                 "url": self.url(lang, "hudud/" + t["id"] + "/"),
-                "occ": sorted(occ_counts.items(), key=lambda x: -x[1])[:5],
+                "occ": sorted(occ_counts.items(), key=lambda x: -x[1]),
                 "people": [{"name": name_of(p, lang), "url": self.person_url(lang, p),
                             "meta": years(p)} for p in people[:6]]}
         body = f"""
@@ -456,8 +473,9 @@ class Site:
  <aside class="map-right" id="district-panel" aria-live="polite"></aside>
 </div>
 <script>window.DISTRICT_DATA={_json.dumps(panel_data, ensure_ascii=False)};window.VIEW_ALL="{L[4]}";</script>
-<p class="small centre">Tuman çegaralari: OpenStreetMap (ODbL) + HDX COD-AB (CC BY-IGO);
-mahalla çegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi, hudud salohiyatini emas.</p>"""
+<p class="small centre">{self.L(lang,"Tuman çegaralari","Туман чегаралари","Границы районов","District boundaries")}: OpenStreetMap (ODbL) + HDX COD-AB (CC BY-IGO) ·
+{self.L(lang,"Mahalla çegaralari","Маҳалла чегаралари","Границы махаллей","Mahalla boundaries")}: pdlpad/SOATO (CC BY 4.0).
+{self.L(lang,"Ranglar baza qamrovini bildiradi, hudud salohiyatini emas.","Ранглар маълумотлар қамровини кўрсатади.","Цвет отражает количество опубликованных биографий.","Shading reflects the number of published biographies.")}</p>"""
         self.page(lang, "xarita/", L[0], body)
 
     def info_cards(self, lang, tid):
@@ -486,12 +504,13 @@ mahalla çegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
         d = self.geometry["paths"].get(t["id"], "")
         if d: parts.append(f'<path class="bw-district" fill="none" stroke="#164E43" stroke-width="3" d="{d}"></path>')
         parts.append(f'<path class="mahalla hl" d="{m["path"]}"></path></svg>')
+        title = self.L(lang,f"{m['name']} mahallasi",f"{m['name']} маҳалласи",f"Махалля {m['name']}",f"{m['name']} mahalla")
         lang_code = {"uz": "uz", "uz_cyrl": "uzc", "ru": "ru", "en": "en"}[lang]
         body = f"""
 <p class="crumb"><a href="{self.url(lang, 'hudud/' + t['id'] + '/')}">{esc(t['name'][lang])}</a> / {esc(m['name'])}</p>
-<h1 class="centre">{esc(m['name'])} mahallasi</h1>
-<p class="centre lede">{esc(t['name'][lang])}, Surxondaryo</p>
-<p class="centre">Aholi: {f"{m['population_2026']:,}".replace(',',' ') if m.get('population_2026') else '—'} kişi · 2026 · Hududi: {m.get('area_km2','—')} km²</p>
+<h1 class="centre">{esc(title)}</h1>
+<p class="centre lede">{esc(t['name'][lang])}, {self.L(lang,"Surxondaryo","Сурхондарё","Сурхандарья","Surkhandarya")}</p>
+<p class="centre">{self.L(lang,"Aholi","Аҳоли","Население","Population")}: {f"{m['population_2026']:,}".replace(',',' ') if m.get('population_2026') else '—'} (2026) · {self.L(lang,"Hududi","Ҳудуди","Площадь","Area")}: {m.get('area_km2','—')} km²</p>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <div id="mahalla-map" class="district-map" style="height:560px"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -499,14 +518,14 @@ mahalla çegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
 var topo=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{{z}}/{{y}}/{{x}}',{{attribution:'Esri'}});
 var sat=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{{z}}/{{y}}/{{x}}',{{attribution:'Esri'}});
 sat.addTo(map);
-fetç('{BASE}/assets/geo/{t["soato"]}.json').then(function(r){{return r.json()}}).then(function(g){{
+fetch('{BASE}/assets/geo/{t["soato"]}.json').then(function(r){{return r.json()}}).then(function(g){{
 var layer=L.geoJSON(g,{{style:function(f){{return f.properties.id=='{m["id"]}'?{{color:'#164E43',weight:1.5,fillColor:'#2E7D64',fillOpacity:.35}}:{{color:'#888',weight:.7,fillOpacity:.05}}}}}}).addTo(map);
 layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBounds(l.getBounds());}});
 }});}})();</script>
-<p class="centre">Mahalla çegarasi: pdlpad/SOATO (CC BY 4.0), rasmiy kadastr emas.</p>
-<p class="centre"><a href="https://ochiq-mahalla.fly.dev/mahalla/{esc(m['id'])}?lang={lang_code}">Ochiq Mahallada batafsil →</a></p>
+<p class="centre">{self.L(lang,"Mahalla çegarasi rasmiy kadastr emas.","Маҳалла чегараси расмий кадастр эмас.","Граница махалли не является официальной кадастровой границей.","The mahalla boundary is indicative only.")} · pdlpad/SOATO (CC BY 4.0)</p>
+<p class="centre"><a href="https://ochiq-mahalla.fly.dev/mahalla/{esc(m['id'])}?lang={lang_code}">{self.L(lang,"Ochiq Mahallada batafsil","Очиқ Маҳаллада батафсил","Подробнее в Ochiq Mahalla","Explore on Ochiq Mahalla")} →</a></p>
 """
-        self.page(lang, f"mahalla/{m['id']}/", f"{m['name']} mahallasi", body, current="xarita/")
+        self.page(lang, f"mahalla/{m['id']}/", title, body, current="xarita/")
 
     def territories_index(self, lang):
         counts = self.counts_by_territory()
@@ -529,11 +548,11 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         body = f"""
 <p class="crumb"><a href="{self.url(lang, 'hududlar/')}">{esc(UI['territories'][lang])}</a> / {esc(t['name'][lang])}</p>
 <h1 class="centre">{esc(heading)}</h1>
-<div class="place-grid"><section></section>
+<div class="place-grid"><section>{self.bw_map(lang, highlight=t["id"], mahallas=False, link=False, labels=False)}{self.info_cards(lang,t["id"])}</section>
 <section><div class="chips" style="flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start">{chips}</div>
 <h2 class="centre">{esc(UI['born_here'][lang])}</h2>
 <ul class="people">{rows or f'<li class="empty">{esc(UI["none_yet"][lang])}</li>'}</ul></section></div>
-<h2 class="centre">Mahallalar ({len([m for m in self.mahallas if m['district_id'] == t['id']])})</h2>
+<h2 class="centre">{self.L(lang,"Mahallalar","Маҳаллалар","Махалли","Mahallas")} ({len([m for m in self.mahallas if m['district_id'] == t['id']])})</h2>
 <ul class="mahalla-list">{''.join(f'<li><a href="{self.url(lang, "mahalla/" + m["id"] + "/")}">{esc(m["name"])}</a></li>' for m in sorted([m for m in self.mahallas if m['district_id'] == t['id']], key=lambda m: m['name']))}</ul>"""
         self.page(lang, f"hudud/{t['id']}/", heading, body, current="hududlar/")
 
@@ -559,7 +578,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 <label>{esc(UI['occupations'][lang])}<select id="f-occupation"><option value="">—</option>{occ_opts}</select></label>
 <button type="button" id="f-clear">{esc(UI['clear'][lang])}</button>
 </form>
-<p class="centre small">{len(self.atlas)} tarjimai hol · {len(self.historical)} tarixiy siymo · {len(self.monuments)} maskan · {len(self.territories)} hudud</p>
+<div class="totals">{self.totals(lang)}</div>
 <p class="centre" id="result-count" aria-live="polite"></p>
 <ul class="people" id="directory-list">{rows}</ul>
 <p class="empty centre" id="no-results" hidden>{esc(UI['none_yet'][lang])}</p>"""
@@ -587,17 +606,88 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 <h2 class="centre">{esc(UI['territories'][lang])}</h2><ul class="plain centre">{dist}</ul>"""
         self.page(lang, f"soha/{o['id']}/", o["name"][lang], body, current="sohalar/")
 
-    def sources_html(self, lang, p):
-        items = "".join(
-            f'<li><a href="{esc(s["url"])}" rel="noopener">{esc(s.get("title") or s["url"])}</a></li>'
-            for s in p.get("sources", []) if s.get("url"))
-        return f'<h2 class="centre">{esc(UI["sources"][lang])}</h2><ul class="sources">{items}</ul>' if items else ""
+    def association(self, lang, p):
+        kind = p.get("association_type", "")
+        return {
+            "Tuğilgan joyi tasdiqlangan": self.L(lang, kind, "Туғилган жойи тасдиқланган", "Место рождения подтверждено", "Confirmed birthplace"),
+            "Tuğilgan joyi ehtimoliy": self.L(lang, kind, "Эҳтимолий туғилган жойи", "Предполагаемое место рождения", "Probable birthplace"),
+            "Yaşagan / faoliyat yuritgan": self.L(lang, kind, "Яшаган ёки фаолият юритган", "Жизнь или деятельность", "Lived or worked here"),
+            "Dafn etilgan / maqbarasi": self.L(lang, kind, "Дафн этилган ёки мақбараси бор", "Захоронение или мавзолей", "Burial site or mausoleum"),
+        }.get(kind, kind)
 
+    def original(self, lang, body, source_lang):
+        label = self.L(lang, "Asl matn", "Асл матн", "Оригинал", "Original text")
+        language = {"uz": "Özbekça", "en": "English"}.get(source_lang, "")
+        return (f'<details class="original-note"><summary>{label} · {language}</summary>'
+                f'<div lang="{source_lang}">{body}</div></details>')
+
+    def birthplace(self, lang, p):
+        text = p.get("birthplace_wording", "")
+        if lang == "uz":
+            return esc(text)
+        translated = p.get("birthplace_translations", {}).get(lang)
+        if translated:
+            return esc(translated) + self.original(lang, esc(text), "uz")
+        label = self.L(lang, "Manbadagi matn", "Манбадаги матн", "Сведения из источника", "Birthplace evidence")
+        return f'<details class="original-note"><summary>{label}</summary>{esc(text)}</details>'
+
+    def achievement_section(self, lang, p):
+        primary = p.get("achievement_language", "en" if p.get("collection") == "historical" else "uz")
+        translated, pending = [], []
+        for text in p.get("achievements", []):
+            value = text if lang == primary else self.translations.get(text, {}).get(lang)
+            if primary == "uz" and lang == "uz_cyrl" and not value:
+                value = to_cyrl(text)
+            (translated if value else pending).append(f'<li>{esc(value or text)}</li>')
+        if not translated and not pending:
+            return ""
+        result = f'<h2 class="centre">{esc(UI["achievements"][lang])}</h2>'
+        if translated:
+            result += '<ul>' + "".join(translated) + '</ul>'
+        if pending:
+            result += self.original(lang, '<ul>' + "".join(pending) + '</ul>', primary)
+        return result
+
+    def sources_html(self, lang, p):
+        from urllib.parse import urlsplit
+        sources = {s["url"]:s for s in p.get("sources", []) if s.get("url")}
+        if not sources:
+            return ""
+        labels = {
+            "Tuğilgan joy manbasi": self.L(lang,"Tuğilgan joy manbasi","Туғилган жой ҳақидаги манба","Место рождения","Birthplace"),
+            "Yutuq manbasi": self.L(lang,"Yutuq manbasi","Ютуқлар ҳақидаги манба","Достижения","Achievements"),
+            "Qöşimça manba": self.L(lang,"Qöşimça manba","Қўшимча манба","Дополнительный источник","Further reading"),
+        }
+        items = []
+        for url, src in sources.items():
+            domain = urlsplit(url).hostname or url
+            title = src.get("title") or domain
+            if title in labels:
+                title = labels[title] + " · " + domain
+            note = esc(src.get("bibliography", ""))
+            if note:
+                note = '<br><small>' + self.L(lang,"Manbada keltirilgan","Манбада келтирилган","В источнике упоминается","Cited by this source") + ": " + note + "</small>"
+            if src.get("unavailable_on"):
+                label = self.L(lang,"Havola oçilmadi","Ҳавола очилмади","Ссылка была недоступна","Link unavailable when checked")
+                items.append(f'<li>{esc(title)} · {esc(domain)} <small>({label}, {esc(src["unavailable_on"])})</small>{note}</li>')
+            else:
+                items.append(f'<li><a href="{esc(url)}" rel="noopener">{esc(title)}</a>{note}</li>')
+        caution = ""
+        if sum(not s.get("unavailable_on") for s in sources.values()) == 1:
+            caution = self.L(lang,"Hozirça bitta manba keltirilgan. Ayrim tafsilotlar qöşimça tasdiq talab qilişi mumkin.",
+                "Ҳозирча битта манба келтирилган. Айрим тафсилотлар қўшимча тасдиқ талаб қилиши мумкин.",
+                "Пока указан один источник. Отдельные сведения могут требовать дополнительного подтверждения.",
+                "This entry has one active reference. Some details may need independent confirmation.")
+        elif all((urlsplit(url).hostname or "").endswith(".wikipedia.org") for url in sources):
+            caution = self.L(lang,"Manbalar faqat Vikipediyadan olingan.","Манбалар фақат Википедиядан олинган.",
+                             "Указаны только статьи Википедии.","All listed references are Wikipedia articles.")
+        notice = f'<p class="source-note">{caution}</p>' if caution else ""
+        return f'<h2 class="centre">{esc(UI["sources"][lang])}</h2>{notice}<ul class="sources">{"".join(items)}</ul>'
 
     def photo_link(self, lang, p):
         if p.get("photo"):
             return ""
-        src = next((x for x in p.get("sources", []) if x.get("url")), None)
+        src = next((x for x in p.get("sources", []) if x.get("url") and not x.get("unavailable_on")), None)
         if not src:
             return ""
         label = self.L(lang, "Suratini manbada köriş", "Суръатини манбада кўриш",
@@ -609,8 +699,8 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         occ = self.omap.get(p.get("occupation_id"), {})
         terr = self.tmap.get(p.get("territory_id"), {})
         summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz_cyrl" else (p.get("summary") or {}).get("uz", ""))
-        fallback = f'<p class="small centre">{esc(UI["fallback"][lang])}</p>' if lang != "uz" and not (p.get("summary") or {}).get(lang) else ""
-        ach = "".join(f"<li>{esc(a)}</li>" for a in p.get("achievements", []))
+        fallback = f'<p class="small centre">{esc(UI["fallback"][lang])}</p>' if lang not in ("uz","uz_cyrl") and not (p.get("summary") or {}).get(lang) else ""
+        ach = self.achievement_section(lang, p)
         tl = "".join(f'<li><strong>{esc(e.get("year", ""))}</strong> {esc(e.get("text", ""))}</li>'
                      for e in p.get("timeline", []))
         works = "".join(f"<li>{esc(w if isinstance(w, str) else w.get('title', ''))}</li>" for w in p.get("works", []))
@@ -626,23 +716,23 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
  <aside>{self.photo_img(p, 'avatar big') or ''}{self.photo_credit(p)}{self.photo_link(lang, p)}
  <dl>
   <dt>{esc(UI['birthplace'][lang])}</dt>
-  <dd>{f'<a href="{self.url(lang, "hudud/" + terr["id"] + "/")}">{esc(terr["name"][lang])}</a>' if terr else '—'}
-  <span class="small">{esc(p.get('birthplace_wording') or '')}</span></dd>
+  <dd>{f'<a href="{self.url(lang, "hudud/" + terr["id"] + "/")}">{esc(terr["name"][lang])}</a>' if terr else self.L(lang,"Surxondaryo viloyati","Сурхондарё вилояти","Сурхандарьинская область","Surkhandarya Region")}
+  <div class="small">{self.birthplace(lang,p)}</div></dd>
   <dt>{esc(UI['occupations'][lang])}</dt>
   <dd>{f'<a href="{self.url(lang, "soha/" + occ["id"] + "/")}">{esc(occ["name"][lang])}</a>' if occ else '—'}</dd>
  </dl></aside>
  <section>{fallback}<p class="intro">{esc(summary)}</p>
- {f'<h2 class="centre">{esc(UI["achievements"][lang])}</h2><ul>{ach}</ul>' if ach else ''}
+ {ach}
  {f'<h2 class="centre">{esc(UI["life"][lang])}</h2><ul class="timeline">{tl}</ul>' if tl else ''}
  {f'<h2 class="centre">{esc(UI["works"][lang])}</h2><ul>{works}</ul>' if works else ''}
  {self.sources_html(lang, p)}
  <p class="share"><a href="https://t.me/share/url?url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Telegram</a>
- <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href)">Havolani nusxalash</button></p>
+ <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href)">{self.L(lang,"Havolani nusxalaş","Ҳаволани нусхалаш","Скопировать ссылку","Copy link")}</button></p>
  </section>
 </div>
 {f'<h2 class="centre">{esc(UI["same_place"][lang])}</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in same_place[:6]) + '</ul>' if same_place else ''}
 {f'<h2 class="centre">{esc(UI["same_field"][lang])}</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in same_field[:6]) + '</ul>' if same_field else ''}
-{f'<h2 class="centre">Zamondoşlari</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in contemporaries[:6]) + '</ul>' if contemporaries else ''}"""
+{f'<h2 class="centre">{self.L(lang,"Zamondoşlari","Замондошлари","Современники","Contemporaries")}</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in contemporaries[:6]) + '</ul>' if contemporaries else ''}"""
         self.page(lang, f"shaxs/{p['slug']}/", name_of(p, lang), body, current="katalog/",
                   description=summary[:160])
 
@@ -657,31 +747,35 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         timeline = ""
         for c in sorted(by_century):
             rows = "".join(self.person_row(lang, p) for p in by_century[c])
-            timeline += f'<section><h3 class="centre">{c}-asr</h3><ul class="people">{rows}</ul></section>'
+            timeline += f'<section><h3 class="centre">{self.century(lang,c)}</h3><ul class="people">{rows}</ul></section>'
         disciplines = sorted({p.get("discipline") for p in people if p.get("discipline")})
         disc_opts = "".join(f'<option value="{esc(d)}">{esc(d)}</option>' for d in disciplines)
-        rows = "".join(self.person_row(lang, p) for p in people)
+        birth = [p for p in people if p["association_type"].startswith("Tuğilgan")]
+        other = [p for p in people if p not in birth]
+        groups = [(self.L(lang,"Vohada tuğilgan yoki tuğilgan deb taxmin qilinadi","Воҳада туғилган ёки туғилган деб тахмин қилинади","Родившиеся или предположительно родившиеся в долине","Confirmed or probable births in the valley"),birth),
+                  (self.L(lang,"Voha bilan boğliq siymolar","Воҳа билан боғлиқ сиймолар","Связанные с долиной","Other connections to the valley"),other)]
+        rows = "".join(f'<h2>{label}</h2><ul class="people">' + "".join(self.person_row(lang,p) for p in group) + '</ul>' for label,group in groups if group)
         undated = [p for p in people if not (p.get("birth_year") or p.get("death_year"))]
         if undated:
             timeline += ('<section><h3 class="centre">Sanasi aniq emas</h3><ul class="people">'
                          + "".join(self.person_row(lang, p) for p in undated) + "</ul></section>")
         body = f"""
 <h1 class="centre">{esc(UI['historical'][lang])}</h1>
-<ul class="people">{rows}</ul>
+{rows}
 <p class="empty centre" id="no-results" hidden>{esc(UI['none_yet'][lang])}</p>
-<h2 class="centre">Asrlar böyiça</h2>{timeline}"""
+<h2 class="centre">{self.L(lang,"Asrlar böyiça","Асрлар бўйича","По векам","By century")}</h2>{timeline}"""
         self.page(lang, "tarixiy-siymolar/", UI["historical"][lang], body)
 
     def historical_page(self, lang, p):
         occ = self.omap.get(p.get("occupation_id"), {})
         summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz_cyrl" else (p.get("summary") or {}).get("uz", ""))
-        ach = "".join(f"<li>{esc(a)}</li>" for a in p.get("achievements", []))
+        ach = self.achievement_section(lang, p)
         works = "".join(f"<li>{esc(w if isinstance(w, str) else w.get('title', ''))}</li>" for w in p.get("works", []))
         related = [q for q in self.historical if q["id"] != p["id"] and
                    (q.get("occupation_id") == p.get("occupation_id") or q.get("tradition") == p.get("tradition"))]
         hijri = ""
         if p.get("birth_hijri") or p.get("death_hijri"):
-            hijri = f" · {p.get('birth_hijri') or '?'}–{p.get('death_hijri') or '?'} hijriy"
+            hijri = f" · {p.get('birth_hijri') or '?'}–{p.get('death_hijri') or '?'} {self.L(lang,'hijriy','ҳижрий','г. х.','AH')}"
         contemporaries=[q for q in self.atlas if q['id']!=p['id'] and p.get('birth_year') and q.get('birth_year') and abs(q['birth_year']-p['birth_year'])<=10]
         initials = "".join(w[0] for w in name_of(p, "uz").split()[:2]).upper()
         body = f"""
@@ -692,22 +786,22 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 <div class="profile-grid">
  <aside>{self.photo_img(p, 'avatar big') or ''}{self.photo_credit(p)}{self.photo_link(lang, p)}
  <dl>
-  <dt>{esc(UI['birthplace'][lang])}</dt>
-  <dd>{esc(p.get('association_type') or '')}<span class="small">{esc(p.get('association_note') or '')}</span></dd>
-  {f'<dt>Ustozlari</dt><dd>{esc(", ".join(p["teachers"]))}</dd>' if p.get('teachers') else ''}
-  {f'<dt>Şogirdlari</dt><dd>{esc(", ".join(p["students"]))}</dd>' if p.get('students') else ''}
+  <dt>{self.L(lang,"Voha bilan aloqasi","Воҳа билан алоқаси","Связь с долиной","Connection to the valley")}</dt>
+  <dd>{esc(self.association(lang,p))}<span class="small">{esc(p.get('association_note') or '')}</span></dd>
+  {f'<dt>{self.L(lang,"Ustozlari","Устозлари","Учителя","Teachers")}</dt><dd>{esc(", ".join(p["teachers"]))}</dd>' if p.get('teachers') else ''}
+  {f'<dt>{self.L(lang,"Şogirdlari","Шогирдлари","Ученики","Students")}</dt><dd>{esc(", ".join(p["students"]))}</dd>' if p.get('students') else ''}
   {f'<dt>Yodgorlik</dt><dd>{esc(p["memorial"])}</dd>' if p.get('memorial') else ''}
  </dl></aside>
  <section><p class="intro">{esc(summary)}</p>
- {f'<h2 class="centre">{esc(UI["achievements"][lang])}</h2><ul>{ach}</ul>' if ach else ''}
+ {ach}
  {f'<h2 class="centre">{esc(UI["works"][lang])}</h2><ul>{works}</ul>' if works else ''}
- {f'<h2 class="centre">Merosi</h2><p>{esc(p["legacy"])}</p>' if p.get('legacy') else ''}
+ {f'<h2 class="centre">{self.L(lang,"Merosi","Мероси","Наследие","Legacy")}</h2><p>{esc(p["legacy"])}</p>' if p.get('legacy') else ''}
  {self.sources_html(lang, p)}
  <p class="share"><a href="https://t.me/share/url?url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Telegram</a>
- <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href)">Havolani nusxalash</button></p>
+ <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href)">{self.L(lang,"Havolani nusxalaş","Ҳаволани нусхалаш","Скопировать ссылку","Copy link")}</button></p>
  </section>
 </div>
-{f'<h2 class="centre">Boğliq siymolar</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in related[:6]) + '</ul>' if related else ''}"""
+{f'<h2 class="centre">{self.L(lang,"Boğliq siymolar","Боғлиқ сиймолар","Связанные личности","Related figures")}</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in related[:6]) + '</ul>' if related else ''}"""
         self.page(lang, f"tarixiy-siymolar/{p['slug']}/", name_of(p, lang), body,
                   current="tarixiy-siymolar/", description=summary[:160])
 
@@ -787,12 +881,12 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         body = f"""
 <h1 class="centre">{self.L(lang, "Surxon hikoyalari", "Сурхон ҳикоялари", "Истории Сурхана", "Surkhan Stories")}</h1>
 <div class="story-grid">{cards}</div>"""
-        self.page(lang, "hikoyalar/", "Surxon hikoyalari", body, current="hikoyalar/")
+        self.page(lang, "hikoyalar/", self.L(lang,"Surxon hikoyalari","Сурхон ҳикоялари","Истории Сурхана","Surkhan Stories"), body, current="hikoyalar/")
 
     def story_page(self, lang, st, p):
         terr = self.tmap.get(p.get("territory_id"), {})
         summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz_cyrl" else (p.get("summary") or {}).get("uz", ""))
-        ach = "".join(f"<li>{esc(a)}</li>" for a in p.get("achievements", []))
+        ach = self.achievement_section(lang, p)
         tl = "".join(f'<li><strong>{esc(e.get("year",""))}</strong> {esc(e.get("text",""))}</li>' for e in p.get("timeline", []))
         body = f"""
 <p class="centre eyebrow">{esc(terr["name"][lang]) if terr else ""}</p>
@@ -800,10 +894,10 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 <p class="centre lede">{esc(st.get("dek_"+lang) or st["dek"])}</p>
 <div class="centre">{self.photo_img(p, "story-hero") or ""}{self.photo_credit(p)}</div>
 <p class="intro">{esc(summary)}</p>
-<p>{esc(p.get("birthplace_wording") or "")}</p>
-{f'<h2 class="centre">Muhim bosqiçlar</h2><ul class="timeline">{tl}</ul>' if tl else ""}
-{f'<h2 class="centre">Yutuqlari</h2><ul>{ach}</ul>' if ach else ""}
-<p class="centre"><a href="{self.person_url(lang, p)}">{esc(name_of(p, lang))} — töliq tarjimai hol va manbalar</a></p>
+<div>{self.birthplace(lang,p)}</div>
+{f'<h2 class="centre">{self.L(lang,"Muhim bosqiçlar","Муҳим босқичлар","Вехи жизни","Milestones")}</h2><ul class="timeline">{tl}</ul>' if tl else ""}
+ {ach}
+<p class="centre"><a href="{self.person_url(lang, p)}">{esc(name_of(p, lang))} — {self.L(lang,"töliq tarjimai hol va manbalar","тўлиқ таржимаи ҳол ва манбалар","биография и источники","biography and sources")}</a></p>
 {self.sources_html(lang, p)}"""
         self.page(lang, f"hikoyalar/{st['slug']}/", st["title"], body, current="hikoyalar/")
 
@@ -888,7 +982,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
             ms=[m for m in self.mahallas if m["district_id"]==t["id"]]
             if not ms: continue
             cx=sum((m["bbox"][0]+m["bbox"][2])/2 for m in ms)/len(ms); cy=sum((m["bbox"][1]+m["bbox"][3])/2 for m in ms)/len(ms)
-            parts.append(f'<text class="bw-label" x="{cx:.0f}" y="{cy:.0f}">{esc(t["short_uz"])}</text>')
+            parts.append(f'<text class="bw-label" x="{cx:.0f}" y="{cy:.0f}">{esc(t["name"][lang].split()[0])}</text>')
         parts.append("</g></svg>")
         return "".join(parts)
 
@@ -1011,6 +1105,10 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
         self.page(lang, "sayyohlik/", self.L(lang, "Sayyohlik", "Сайёҳлик", "Туризм", "Sightseeing"), body, current="sayyohlik/")
 
 
+    def century(self, lang, c):
+        suffix = "th" if 11 <= c%100 <= 13 else {1:"st",2:"nd",3:"rd"}.get(c%10,"th")
+        return self.L(lang, f"{c}-asr", f"{c}-аср", f"{c}-й век", f"{c}{suffix} century")
+
     def davrlar(self, lang):
         from collections import defaultdict
         bc=defaultdict(list)
@@ -1019,9 +1117,10 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
             if y: bc[(y-1)//100+1].append(p)
         secs=""
         for c in sorted(bc):
-            secs+=f'<section data-century="{c}"><h2 class="centre">{c}-asr</h2><ul class="people">'+"".join(self.person_row(lang,q) for q in bc[c])+'</ul></section>'
-        chips="".join(f'<button type="button" class="chip" onclick="document.querySelectorAll(\'[data-century]\').forEach(function(x){{x.style.display=(x.dataset.century==\'{c}\'||\'{c}\'==\'all\')?\'\':\'none\'}})">{c}-asr</button>' for c in sorted(bc))
-        self.page(lang,"davrlar/","Davrlar",f'<h1 class="centre">Davrlar</h1><p class="centre">{chips}</p>{secs}')
+            secs+=f'<section data-century="{c}"><h2 class="centre">{self.century(lang,c)}</h2><ul class="people">'+"".join(self.person_row(lang,q) for q in bc[c])+'</ul></section>'
+        chips="".join(f'<button type="button" class="chip" onclick="document.querySelectorAll(\'[data-century]\').forEach(function(x){{x.style.display=(x.dataset.century==\'{c}\'||\'{c}\'==\'all\')?\'\':\'none\'}})">{self.century(lang,c)}</button>' for c in sorted(bc))
+        title = self.L(lang,"Davrlar","Даврлар","Эпохи","Eras")
+        self.page(lang,"davrlar/",title,f'<h1 class="centre">{title}</h1><p class="centre">{chips}</p>{secs}')
 
     def raqamlarda(self, lang):
         counts=self.counts_by_territory(); mx=max(counts.values()) if counts else 1
@@ -1029,21 +1128,23 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
         terr_opts="".join(f'<option value="{t["id"]}">{esc(t["name"][lang])}</option>' for t in self.territories)
         occ_opts="".join(f'<option value="{o["id"]}">{esc(o["name"][lang])}</option>' for o in self.occupations)
         rows="".join(f'<li class="stat-row" data-terr="{p.get("territory_id") or ""}" data-occ="{p.get("occupation_id") or ""}"><a href="{self.url(lang,"shaxs/"+p["slug"]+"/")}">{esc(name_of(p,lang))}</a> · {esc(years(p))}</li>' for p in self.atlas)
-        body=f"""<h1 class="centre">Surxon raqamlarda</h1>
-<p class="centre small">Bu raqamlar e'lon qilingan töplamni tavsiflaydi, tumanlar iste'dodini emas.</p>
-<h2 class="centre">Hududlar</h2>{bars}
-<h2 class="centre">Filtr</h2>
-<form class="filters" onsubmit="return false"><label>Hudud<select id="st-terr"><option value="">—</option>{terr_opts}</select></label>
-<label>Soha<select id="st-occ"><option value="">—</option>{occ_opts}</select></label></form>
+        title=self.L(lang,"Surxon raqamlarda","Сурхон рақамларда","Сурхан в цифрах","Surkhan in numbers")
+        body=f"""<h1 class="centre">{title}</h1>
+<p class="centre small">{self.L(lang,"Raqamlar saytda e’lon qilingan tarjimai hollar sonini bildiradi.","Рақамлар сайтда эълон қилинган таржимаи ҳоллар сонини билдиради.","Числа отражают охват опубликованных биографий.","These figures describe the published collection.")}
+{len(self.atlas)} {self.L(lang,"jami","жами","всего","total")} · {sum(counts.values())} {self.L(lang,"xaritada","харитада","на карте","mapped")} · {len(self.atlas)-sum(counts.values())} {self.L(lang,"tumani aniqlanmagan","тумани аниқланмаган","без привязки к району","without a confirmed district")}</p>
+<h2 class="centre">{UI["territories"][lang]}</h2>{bars}
+<h2 class="centre">{self.L(lang,"Filtr","Саралаш","Фильтры","Filters")}</h2>
+<form class="filters" onsubmit="return false"><label>{self.L(lang,"Hudud","Ҳудуд","Территория","Area")}<select id="st-terr"><option value="">—</option>{terr_opts}</select></label>
+<label>{self.L(lang,"Soha","Соҳа","Сфера","Field")}<select id="st-occ"><option value="">—</option>{occ_opts}</select></label></form>
 <p class="centre" id="st-count"></p><ul class="people" id="st-list">{rows}</ul>
 <script>(function(){{var t=document.getElementById('st-terr'),o=document.getElementById('st-occ');
 function f(){{var n=0;document.querySelectorAll('.stat-row').forEach(function(r){{var ok=(!t.value||r.dataset.terr===t.value)&&(!o.value||r.dataset.occ===o.value);r.style.display=ok?'':'none';if(ok)n++;}});document.getElementById('st-count').textContent=n;}}
 t.onchange=f;o.onchange=f;f();}})();</script>"""
-        self.page(lang,"raqamlarda/","Surxon raqamlarda",body)
+        self.page(lang,"raqamlarda/",title,body)
 
 
     def routes(self, lang):
-        routes=[(self.L(lang,"Termiziylar izidan","Термизийлар изидан","По следам термезских учёных","In the footsteps of the Termez scholars"),["abu-isa-al-tirmidhi","al-hakim-al-tirmidhi","sayyid-rahmatulloh-termiziy"],["sulton-saodat-majmuasi"]),
+        routes=[(self.L(lang,"Termiziylar izidan","Термизийлар изидан","По следам термезских учёных","In the footsteps of the Termiz scholars"),["abu-isa-al-tirmidhi","al-hakim-al-tirmidhi","sayyid-rahmatulloh-termiziy"],["sulton-saodat-majmuasi"]),
         (self.L(lang,"Kuşonlar merosi","Кушонлар мероси","Наследие Кушан","Kushan heritage"),[],["fayoztepa","qoratepa","dalvarzintepa","kampirtepa","ayritom"]),
         (self.L(lang,"Boysun möjizalari","Бойсун мўъжизалари","Чудеса Бойсуна","Wonders of Boysun"),[],["teshiktosh-gori","zarautsoy-qoyatosh-rasmlari","machay-gori","toda-gori"]),
         (self.L(lang,"Qadimgi Baqtriya","Қадимий Бақтрия","Древняя Бактрия","Ancient Bactria"),[],["sopollitepa","xolchayon","bolaliktepa"])]
@@ -1055,7 +1156,8 @@ t.onchange=f;o.onchange=f;f();}})();</script>"""
             if people: secs+='<ul class="people">'+"".join(self.person_row(lang,q) for q in people)+'</ul>'
             if mons: secs+=f'<div class="story-grid">{self.monument_cards(lang,mons)}</div>'
             secs+='</section>'
-        self.page(lang,"yonalishlar/","Mavzuli yönalişlar",f'<h1 class="centre">Mavzuli yönalişlar</h1>{secs}')
+        title = self.L(lang,"Mavzuli yönalişlar","Мавзули йўналишлар","Тематические маршруты","Themed routes")
+        self.page(lang,"yonalishlar/",title,f'<h1 class="centre">{title}</h1>{secs}')
 
     def contribute(self, lang):
         terr_opts = "".join(f'<option>{esc(t["name"][lang])}</option>' for t in self.territories)
@@ -1141,7 +1243,7 @@ if(navigator.clipboard&&navigator.clipboard.writeText){{navigator.clipboard.writ
 matn fayl tayyorlaydi. Uni saqlab, keyin tahririyatga yetkazişingiz mumkin.</p>
 <form class="filters" id="nominate-form">
 <label>Ism<input name="name" required></label>
-<label>Hudud<select name="territory">{''.join(f'<option>{esc(t["name"][lang])}</option>' for t in self.territories)}</select></label>
+<label>{self.L(lang,"Hudud","Ҳудуд","Территория","Area")}<select name="territory">{''.join(f'<option>{esc(t["name"][lang])}</option>' for t in self.territories)}</select></label>
 <label>{self.L(lang,"Soha","Соҳа","Сфера","Field")}<input name="field"></label>
 <label>Manba havolasi<input name="source" type="url"></label>
 <label>Izoh<textarea name="note" rows="4"></textarea></label>

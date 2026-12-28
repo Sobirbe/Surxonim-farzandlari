@@ -28,13 +28,14 @@
    "uz": "Bandixon tumani",
    "uz_cyrl": "Бандихон тумани",
    "ru": "Бандихонский район",
-   "en": "Bandykhan district"
+   "en": "Bandixon district"
   },
   "short_uz": "Bandixon",
   "ablative_uz": "Bandixondan",
   "heading_uz": "Bandixondan kimlar çiqqan?",
   "aliases": [
-   "Bandixon tumani"
+   "Bandixon tumani",
+   "Bandykhan district"
   ],
   "geometry_status": "candidate_not_official",
   "geometry_source": "Ochiq Tuman boundary_source.geojson (OSM ODbL + HDX COD-AB CC BY-IGO + pdlpad/SOATO CC BY 4.0)",
@@ -49,13 +50,14 @@
    "uz": "Boysun tumani",
    "uz_cyrl": "Бойсун тумани",
    "ru": "Байсунский район",
-   "en": "Baysun district"
+   "en": "Boysun district"
   },
   "short_uz": "Boysun",
   "ablative_uz": "Boysundan",
   "heading_uz": "Boysundan kimlar çiqqan?",
   "aliases": [
-   "Boysun tumani"
+   "Boysun tumani",
+   "Baysun district"
   ],
   "geometry_status": "candidate_not_official",
   "geometry_source": "Ochiq Tuman boundary_source.geojson (OSM ODbL + HDX COD-AB CC BY-IGO + pdlpad/SOATO CC BY 4.0)",
@@ -70,13 +72,14 @@
    "uz": "Denov tumani",
    "uz_cyrl": "Денов тумани",
    "ru": "Денауский район",
-   "en": "Denau district"
+   "en": "Denov district"
   },
   "short_uz": "Denov",
   "ablative_uz": "Denovdan",
   "heading_uz": "Denovdan kimlar çiqqan?",
   "aliases": [
-   "Denov tumani"
+   "Denov tumani",
+   "Denau district"
   ],
   "geometry_status": "candidate_not_official",
   "geometry_source": "Ochiq Tuman boundary_source.geojson (OSM ODbL + HDX COD-AB CC BY-IGO + pdlpad/SOATO CC BY 4.0)",
@@ -91,13 +94,14 @@
    "uz": "Jarqörğon tumani",
    "uz_cyrl": "Жарқўрғон тумани",
    "ru": "Джаркурганский район",
-   "en": "Jarkurgan district"
+   "en": "Jarqo‘rg‘on district"
   },
   "short_uz": "Jarqörğon",
   "ablative_uz": "Jarqörğondan",
   "heading_uz": "Jarqörğondan kimlar çiqqan?",
   "aliases": [
-   "Jarqorgon tumani"
+   "Jarqorgon tumani",
+   "Jarkurgan district"
   ],
   "geometry_status": "candidate_not_official",
   "geometry_source": "Ochiq Tuman boundary_source.geojson (OSM ODbL + HDX COD-AB CC BY-IGO + pdlpad/SOATO CC BY 4.0)",
@@ -112,13 +116,14 @@
    "uz": "Muzrabot tumani",
    "uz_cyrl": "Музработ тумани",
    "ru": "Музрабадский район",
-   "en": "Muzrabad district"
+   "en": "Muzrabot district"
   },
   "short_uz": "Muzrabot",
   "ablative_uz": "Muzrabotdan",
   "heading_uz": "Muzrabotdan kimlar çiqqan?",
   "aliases": [
-   "Muzrabot tumani"
+   "Muzrabot tumani",
+   "Muzrabad district"
   ],
   "geometry_status": "candidate_not_official",
   "geometry_source": "Ochiq Tuman boundary_source.geojson (OSM ODbL + HDX COD-AB CC BY-IGO + pdlpad/SOATO CC BY 4.0)",
@@ -133,13 +138,14 @@
    "uz": "Oltinsoy tumani",
    "uz_cyrl": "Олтинсой тумани",
    "ru": "Алтынсайский район",
-   "en": "Altynsay district"
+   "en": "Oltinsoy district"
   },
   "short_uz": "Oltinsoy",
   "ablative_uz": "Oltinsoydan",
   "heading_uz": "Oltinsoydan kimlar çiqqan?",
   "aliases": [
-   "Oltinsoy tumani"
+   "Oltinsoy tumani",
+   "Altynsay district"
   ],
   "geometry_status": "candidate_not_official",
   "geometry_source": "Ochiq Tuman boundary_source.geojson (OSM ODbL + HDX COD-AB CC BY-IGO + pdlpad/SOATO CC BY 4.0)",
@@ -154,13 +160,14 @@
    "uz": "Qiziriq tumani",
    "uz_cyrl": "Қизириқ тумани",
    "ru": "Кизирикский район",
-   "en": "Kizirik district"
+   "en": "Qiziriq district"
   },
   "short_uz": "Qiziriq",
   "ablative_uz": "Qiziriqdan",
   "heading_uz": "Qiziriqdan kimlar çiqqan?",
   "aliases": [
-   "Qiziriq tumani"
+   "Qiziriq tumani",
+   "Kizirik district"
   ],
   "geometry_status": "candidate_not_official",
   "geometry_source": "Ochiq Tuman boundary_source.geojson (OSM ODbL + HDX COD-AB CC BY-IGO + pdlpad/SOATO CC BY 4.0)",
@@ -175,13 +182,14 @@
    "uz": "Qumqörğon tumani",
    "uz_cyrl": "Қумқўрғон тумани",
    "ru": "Кумкурганский район",
-   "en": "Kumkurgan district"
+   "en": "Qumqo‘rg‘on district"
   },
   "short_uz": "Qumqörğon",
   "ablative_uz": "Qumqörğondan",
   "heading_uz": "Qumqörğondan kimlar çiqqan?",
   "aliases": [
-   "Qumqorgon tumani"
+   "Qumqorgon tumani",
+   "Kumkurgan district"
   ],
   "geometry_status": "candidate_not_official",
   "geometry_source": "Ochiq Tuman boundary_source.geojson (OSM ODbL + HDX COD-AB CC BY-IGO + pdlpad/SOATO CC BY 4.0)",
@@ -196,13 +204,14 @@
    "uz": "Sariosiyo tumani",
    "uz_cyrl": "Сариосиё тумани",
    "ru": "Сариасийский  район",
-   "en": "Sariosia district"
+   "en": "Sariosiyo district"
   },
   "short_uz": "Sariosiyo",
   "ablative_uz": "Sariosiyodan",
   "heading_uz": "Sariosiyodan kimlar çiqqan?",
   "aliases": [
-   "Sariosiyo tumani"
+   "Sariosiyo tumani",
+   "Sariosia district"
   ],
   "geometry_status": "candidate_not_official",
   "geometry_source": "Ochiq Tuman boundary_source.geojson (OSM ODbL + HDX COD-AB CC BY-IGO + pdlpad/SOATO CC BY 4.0)",
@@ -217,13 +226,14 @@
    "uz": "Şerobod tumani",
    "uz_cyrl": "Шеробод тумани",
    "ru": "Шерабадский район",
-   "en": "Sherabad district"
+   "en": "Sherobod district"
   },
   "short_uz": "Şerobod",
   "ablative_uz": "Şeroboddan",
   "heading_uz": "Şeroboddan kimlar çiqqan?",
   "aliases": [
-   "Şerobod tumani"
+   "Şerobod tumani",
+   "Sherabad district"
   ],
   "geometry_status": "candidate_not_official",
   "geometry_source": "Ochiq Tuman boundary_source.geojson (OSM ODbL + HDX COD-AB CC BY-IGO + pdlpad/SOATO CC BY 4.0)",
@@ -238,13 +248,14 @@
    "uz": "Şörçi tumani",
    "uz_cyrl": "Шўрчи тумани",
    "ru": "Шурчинский район",
-   "en": "Shurchi district"
+   "en": "Sho‘rchi district"
   },
   "short_uz": "Şörçi",
   "ablative_uz": "Şörçidan",
   "heading_uz": "Şörçidan kimlar çiqqan?",
   "aliases": [
-   "Şorçi tumani"
+   "Şorçi tumani",
+   "Shurchi district"
   ],
   "geometry_status": "candidate_not_official",
   "geometry_source": "Ochiq Tuman boundary_source.geojson (OSM ODbL + HDX COD-AB CC BY-IGO + pdlpad/SOATO CC BY 4.0)",

@@ -115,5 +115,15 @@ check("choropleth legend matches fills",
       [choropleth_fill(n) for n in (0, 1, 5, 10, 15, 20)] == [c for _b, c, _l in CHOROPLETH])
 
 
+# Publication checks for multilingual biographies and evidence.
+check("distinct citation URLs", all(len({s["url"] for s in p["sources"]}) == len(p["sources"]) for p in atlas))
+check("atlas summaries translated", all(p["summary"].get(lang) for p in atlas for lang in ("en", "ru")))
+check("map viewBox leaves room for city count", 'viewBox="0 0 800 644"' in site.bw_map("en"))
+check("all historical association types translated", all(site.association("en",p) != p["association_type"] for p in hist))
+check("single source caution", "one active reference" in site.sources_html("en",{"sources":[{"url":"https://example.org"}]}))
+check("centuries", [site.century("en",c) for c in (11,12,13,21)] == ["11th century","12th century","13th century","21st century"])
+check("Muzrabot profiles translated", all("original-note" not in site.achievement_section(lang,p)
+    for lang in ("en","ru") for p in atlas if p.get("territory_id")=="muzrabot"))
+
 print(f"\n{len(failures)} failures")
 sys.exit(1 if failures else 0)

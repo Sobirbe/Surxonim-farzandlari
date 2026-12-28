@@ -108,7 +108,7 @@ img.photo{object-fit:cover;}
 .bw-district.hl{stroke:#164E43;stroke-width:2.5}
 .mahalla-layer{display:none}
 body.show-mahalla .mahalla-layer{display:block}
-.map-layout{display:grid;grid-template-columns:16% 62% 22%;gap:20px;align-items:start}
+.map-layout{display:grid;grid-template-columns:minmax(170px,1fr) minmax(0,3.6fr) minmax(200px,1.25fr);gap:20px;align-items:start}
 .dist-btn{display:flex;justify-content:space-between;width:100%;background:none;border:none;border-bottom:1px solid var(--rule);padding:8px 4px;font:inherit;cursor:pointer;text-align:left;min-height:44px}
 .dist-btn:hover,.dist-btn.sel{background:#eef4f1;font-weight:600}
 .legend{display:flex;flex-wrap:nowrap;gap:4px 8px;justify-content:center;font-size:clamp(9px,1.6vw,13px);white-space:nowrap;overflow-x:auto}
@@ -193,3 +193,25 @@ table{display:block;max-width:100%;overflow-x:auto}
 .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px}@media(max-width:760px){.footer-grid{grid-template-columns:1fr 1fr}}
 
 #district-panel{font-size:17px;line-height:1.6}
+
+/* Map, directory and home page */
+main.wrap:has(.map-layout){max-width:1560px}
+.map-layout>*,.discover>*,.home-search input{min-width:0}
+.map-layout .legend{white-space:normal;flex-wrap:wrap;font-size:13px}
+.map-layout .lg{white-space:nowrap}
+.map-right{overflow-wrap:anywhere;scroll-margin-top:12px}
+.map-right h2{margin-top:0}
+.totals{display:flex;justify-content:space-evenly;gap:12px;text-align:center;border-block:1px solid var(--rule);padding:18px 0;margin:24px auto}
+.totals a{flex:1;font-size:clamp(13px,1.25vw,17px);overflow-wrap:anywhere}
+.totals strong{display:block;font: bold clamp(26px,3vw,40px) Georgia,serif;color:#164e43}
+.discover{display:grid;grid-template-columns:1.15fr 1fr;gap:32px}
+.discover h2{margin-top:0}
+.source-note,.original-note{font-size:.92em;line-height:1.55;color:#52594f}
+.original-note summary{cursor:pointer;text-decoration:underline}
+@media(max-width:900px){
+ .discover,.map-layout{grid-template-columns:minmax(0,1fr)}
+ .map-centre{grid-row:1}
+ .map-right{grid-row:2}
+ .map-left .terr-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px}
+ .dist-btn{font-size:14px;gap:3px;overflow-wrap:anywhere}
+}

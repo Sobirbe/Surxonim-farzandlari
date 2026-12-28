@@ -60,31 +60,68 @@
     });
   }
 })();
-// Mahalla layer toggle on the B&W map
-(function(){var t=document.getElementById("toggle-mahalla");if(!t)return;
- t.addEventListener("change",function(){document.querySelectorAll(".mahalla-layer").forEach(function(g){g.style.display=t.checked?"":"none";});});})();
-// Map: district panel + mahalla toggle
-(function(){
- var panel=document.getElementById("district-panel");
- var toggle=document.getElementById("toggle-mahalla");
- if(toggle) toggle.addEventListener("change",function(){document.body.classList.toggle("show-mahalla",toggle.checked);});
- if(!panel||!window.DISTRICT_DATA) return;
- function show(id){
-  var d=window.DISTRICT_DATA[id]; if(!d) return;
-  document.querySelectorAll(".dist-btn").forEach(function(b){b.classList.toggle("sel",b.dataset.district===id);});
-  document.querySelectorAll(".bw-district").forEach(function(p){p.classList.toggle("sel",p.dataset.district===id);});
-  var occ=d.occ.map(function(o){return "<li>"+o[0]+" <span class='count'>"+o[1]+"</span></li>";}).join("");
-  var ppl=d.people.map(function(p){return "<li><a href='"+p.url+"'>"+p.name+"</a> <span class='small'>"+p.meta+"</span></li>";}).join("");
-  panel.innerHTML="<h2>"+d.name+"</h2><p class='lede'>"+d.count+" tarjimai hol</p><ul class='terr-list'>"+occ+"</ul><ul class='terr-list'>"+ppl+"</ul><p><a href='"+d.url+"'>"+window.VIEW_ALL+" →</a></p>";
-  history.replaceState(null,"","#"+id);
- }
- document.querySelectorAll(".dist-btn").forEach(function(b){b.addEventListener("click",function(){show(b.dataset.district);});});
- document.querySelectorAll(".bw-district").forEach(function(p){
-  p.addEventListener("click",function(e){e.preventDefault();show(p.dataset.district);});
- });
- window.addEventListener("hashchange",function(){var h=location.hash.slice(1);if(window.DISTRICT_DATA[h]){show(h);panel.scrollIntoView({behavior:"smooth",block:"start"});}});
- var first=location.hash.slice(1);
- show(window.DISTRICT_DATA[first]?first:Object.keys(window.DISTRICT_DATA).sort(function(a,b){return window.DISTRICT_DATA[b].count-window.DISTRICT_DATA[a].count;})[0]);
+// Keep explicit deep links and user selections in sync without scrolling default visits.
+(function () {
+  const panel = document.getElementById("district-panel");
+  const data = window.DISTRICT_DATA;
+  if (!panel || !data) return;
+  const toggle = document.getElementById("toggle-mahalla");
+  if (toggle) toggle.addEventListener("change", () => document.body.classList.toggle("show-mahalla", toggle.checked));
+  const controls = document.querySelectorAll(".dist-btn, .bw-district");
+  const mobile = matchMedia("(max-width:900px)");
+  function element(tag, text, cls) {
+    const el = document.createElement(tag);
+    if (text != null) el.textContent = text;
+    if (cls) el.className = cls;
+    return el;
+  }
+  function show(id, scroll) {
+    if (!Object.prototype.hasOwnProperty.call(data, id)) return false;
+    const d = data[id];
+    controls.forEach(el => {
+      const active = el.dataset.district === id;
+      el.classList.toggle("sel", active);
+      if (el.matches("button")) el.setAttribute("aria-pressed", String(active));
+    });
+    panel.replaceChildren(element("h2", d.name), element("p", d.total + ": " + d.count, "lede"));
+    const fields = element("ul", null, "terr-list");
+    d.occ.forEach(([field, count]) => {
+      const item = element("li", field + " ");
+      item.append(element("span", count, "count"));
+      fields.append(item);
+    });
+    panel.append(fields);
+    if (d.count > d.people.length)
+      panel.append(element("p", d.preview + " " + d.people.length + " / " + d.count, "small"));
+    const people = element("ul", null, "terr-list");
+    d.people.forEach(person => {
+      const item = element("li");
+      const link = element("a", person.name);
+      link.href = person.url;
+      item.append(link, " ", element("span", person.meta, "small"));
+      people.append(item);
+    });
+    const more = element("a", window.VIEW_ALL + " →");
+    more.href = d.url;
+    panel.append(people, more);
+    if (scroll) requestAnimationFrame(() => panel.scrollIntoView({block:"start", behavior:"instant"}));
+    return true;
+  }
+  controls.forEach(el => {
+    const target = el.closest("a") || el;
+    target.addEventListener("click", event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const id = el.dataset.district;
+      if (show(id, mobile.matches)) history.replaceState(null, "", "#" + id);
+    });
+  });
+  const fallback = Object.keys(data).sort((a,b) => data[b].count - data[a].count)[0];
+  function fromHash() {
+    if (!show(location.hash.slice(1), mobile.matches)) show(fallback, false);
+  }
+  window.addEventListener("hashchange", fromHash);
+  fromHash();
 })();
 // Sightseeing discovery filters
 (function(){

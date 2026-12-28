@@ -62,3 +62,10 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 
 ## 2026-12-28 afternoon
 368 approved (345 atlas + 23 historical), 58 sights (39 photos), 37 stories. Illustrated pastel map with photo pins + highways; districts background-only there. Colour photos. Declutter: dropdowns/filters/counts/Bugungi siymo/maskans removed. Mahalla Leaflet maps (thin, zoom, satellite) + Aholi/Hududi; district Aholi/Hududi under map. Museum exhibit links on 15 monuments (facts+links only; permission draft for photos). Kun.uz sweep; Polvonzoda published; Töda ğori added. Interactive discovery: Davrlar (century filter), Surxon raqamlarda (district×profession filter), Yo'nalishlar routes, Zamondoshlari, homepage discovery tiles, catalogue breakdown. Wave 22 +12 (Angor/Oltinsoy/Qumqo'rg'on; Bandixon/Qiziriq/Muzrabot honest zero). Photos wave2 +13 people, +8 monuments. Monthly auto-update cron (5th, auto-approve, report after).
+
+## 2026-12-28 — Localization and evidence
+- Based on 9dbc15f. 342 atlas records (326 mapped) and 23 historical figures. All atlas summaries have EN and RU text. English marked beta.
+- Four-language homepage, map, eras, statistics, routes, profile controls and association labels. Preserved profile paths across language changes. Fixed mahalla fetch and explicit mobile district links.
+- Merged six repeated URLs, preserved bibliographic notes, added sources and marked four unavailable references. One-source cautions reflect listed links, not independent verification.
+- Achievement translations in data/achievement_translations.json cover 20 full atlas profiles in EN/RU. Remaining 322 need editorial translations. Original text remains expandable. Continue birthplace, historical detail, story and place copy review, link replacement and claim verification.
+- Local tests and Pages build (4,936 pages). Chromium checks at 320, 390, 768 and 1440 px.
