@@ -241,13 +241,12 @@ class Site:
 <link rel="stylesheet" href="{BASE}/assets/style.css"></head>
 <body>{self.nav(lang, current)}
 <main class="wrap">{body}</main>
-<footer><div class="wrap">
-<p class="small"><a href="{self.url(lang, 'hissa/')}">{self.L(lang, "Hissa qo'shish", "Ҳисса қўшиш", "Предложить", "Contribute")}</a> ·
-<a href="{self.url(lang, 'metodologiya/')}">{esc(UI['method'][lang])}</a> ·
-<a href="{self.url(lang, 'nomzod/')}">{esc(UI['nominate'][lang])}</a> ·
-<a href="{self.url(lang, 'nomzod/')}">{esc(UI['report_error'][lang])}</a> ·
-<a href="{self.url(lang, 'davrlar/')}">{self.L(lang,"Davrlar","Даврлар","Эпохи","Eras")}</a> · <a href="{self.url(lang, 'raqamlarda/')}">{self.L(lang,"Surxon raqamlarda","Сурхон рақамларда","Сурхан в цифрах","Surkhan in numbers")}</a> · <a href="{self.url(lang, 'yonalishlar/')}">{self.L(lang,"Yo'nalishlar","Йўналишлар","Маршруты","Routes")}</a></p>
-</div></footer>
+<footer><div class="wrap footer-grid">
+<div><strong>{esc(UI["site"][lang])}</strong><p class="small">{self.L(lang,"Surxon vohasining tarixi, tabiati, madaniyati va siymolari haqida raqamli ensiklopediya.","Сурхон воҳасининг тарихи, табиати, маданияти ва сиймолари ҳақида рақамли энциклопедия.","Цифровая энциклопедия об истории, природе, культуре и людях Сурханской долины.","A digital encyclopedia of the history, nature, culture and people of the Surkhan Valley.")}</p></div>
+<div><strong>{self.L(lang,"Hududlar","Ҳудудлар","Территории","Places")}</strong><p class="small"><a href="{self.url(lang, 'xarita/')}">{self.L(lang,"Xarita","Харита","Карта","Map")}</a><br><a href="{self.url(lang, 'hududlar/')}">{esc(UI['territories'][lang])}</a><br><a href="{self.url(lang, 'sayyohlik/')}">{self.L(lang,"Sayyohlik","Сайёҳлик","Туризм","Sightseeing")}</a></p></div>
+<div><strong>{self.L(lang,"Shaxslar","Шахслар","Личности","People")}</strong><p class="small"><a href="{self.url(lang, 'katalog/')}">{esc(UI['directory'][lang])}</a><br><a href="{self.url(lang, 'tarixiy-siymolar/')}">{esc(UI['historical'][lang])}</a><br><a href="{self.url(lang, 'davrlar/')}">{self.L(lang,"Davrlar","Даврлар","Эпохи","Eras")}</a></p></div>
+<div><strong>{self.L(lang,"Yordam","Ёрдам","Помощь","Help")}</strong><p class="small"><a href="{self.url(lang, 'hissa/')}">{self.L(lang,"Hissa qo'shish","Ўз ҳиссангизни қўшинг","Внести вклад","Contribute")}</a><br><a href="{self.url(lang, 'metodologiya/')}">{esc(UI['method'][lang])}</a><br><a href="{self.url(lang, 'nomzod/')}">{esc(UI['report_error'][lang])}</a></p></div>
+</div><div class="wrap"><p class="small">© 2026 {esc(UI["site"][lang])}</p></div></footer>
 <script src="{BASE}/assets/app.js" defer></script></body></html>"""
         out = DIST / LANG_PREFIX[lang] / path / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
