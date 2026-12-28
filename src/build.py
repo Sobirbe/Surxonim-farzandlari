@@ -839,7 +839,7 @@ map.fitBounds(layer.getBounds());}});}})();</script>{self.info_cards(lang, t['id
         body = f"""
 <h1 class="centre">{self.L(lang, "Tarixiy yodgorliklar", "Тарихий ёдгорликлар", "Исторические памятники", "Historical Monuments")}</h1>
 <p class="centre lede">Surxon vohasining moddiy merosi — buddaviy Termizdan Sulton Saodatgacha</p>
-{self.md_lite(self.monuments_intro.get(lang) or self.monuments_intro.get("uz",""))}
+{self.md_lite(self.monuments_intro.get(lang) or (to_cyrl(self.monuments_intro.get("uz","")) if lang=="uz-cyrl" else self.monuments_intro.get("uz","")))}
 {self.illustrated_map(lang)}
 <div class="story-grid">{cards}</div>"""
         self.page(lang, "yodgorliklar/", "Tarixiy yodgorliklar", body, current="yodgorliklar/")
