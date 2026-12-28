@@ -192,4 +192,4 @@ table{display:block;max-width:100%;overflow-x:auto}
 
 .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px}@media(max-width:760px){.footer-grid{grid-template-columns:1fr 1fr}}
 
-#district-panel{font-size:15px;line-height:1.5}
+#district-panel{font-size:17px;line-height:1.6}
