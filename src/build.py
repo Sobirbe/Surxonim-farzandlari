@@ -249,7 +249,7 @@ class Site:
         color = occ.get("color", "#888")
         terr = self.tmap.get(p.get("territory_id"), {})
         terr_name = terr.get("name", {}).get(lang, "")
-        summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz-cyrl" else (p.get("summary") or {}).get("uz", ""))
+        summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz_cyrl" else (p.get("summary") or {}).get("uz", ""))
         contemporaries=[q for q in self.atlas if q['id']!=p['id'] and p.get('birth_year') and q.get('birth_year') and abs(q['birth_year']-p['birth_year'])<=10]
         initials = "".join(w[0] for w in name_of(p, "uz").split()[:2]).upper()
         avatar = self.photo_img(p) or f'<span class="avatar" style="--c:{color}" aria-hidden="true">{esc(initials)}</span>'
@@ -601,7 +601,7 @@ map.fitBounds(layer.getBounds());}});}})();</script>{self.info_cards(lang, t['id
     def person_page(self, lang, p):
         occ = self.omap.get(p.get("occupation_id"), {})
         terr = self.tmap.get(p.get("territory_id"), {})
-        summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz-cyrl" else (p.get("summary") or {}).get("uz", ""))
+        summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz_cyrl" else (p.get("summary") or {}).get("uz", ""))
         fallback = f'<p class="small centre">{esc(UI["fallback"][lang])}</p>' if lang != "uz" and not (p.get("summary") or {}).get(lang) else ""
         ach = "".join(f"<li>{esc(a)}</li>" for a in p.get("achievements", []))
         tl = "".join(f'<li><strong>{esc(e.get("year", ""))}</strong> {esc(e.get("text", ""))}</li>'
@@ -667,7 +667,7 @@ map.fitBounds(layer.getBounds());}});}})();</script>{self.info_cards(lang, t['id
 
     def historical_page(self, lang, p):
         occ = self.omap.get(p.get("occupation_id"), {})
-        summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz-cyrl" else (p.get("summary") or {}).get("uz", ""))
+        summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz_cyrl" else (p.get("summary") or {}).get("uz", ""))
         ach = "".join(f"<li>{esc(a)}</li>" for a in p.get("achievements", []))
         works = "".join(f"<li>{esc(w if isinstance(w, str) else w.get('title', ''))}</li>" for w in p.get("works", []))
         related = [q for q in self.historical if q["id"] != p["id"] and
@@ -772,7 +772,7 @@ map.fitBounds(layer.getBounds());}});}})();</script>{self.info_cards(lang, t['id
 
     def story_page(self, lang, st, p):
         terr = self.tmap.get(p.get("territory_id"), {})
-        summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz-cyrl" else (p.get("summary") or {}).get("uz", ""))
+        summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz_cyrl" else (p.get("summary") or {}).get("uz", ""))
         ach = "".join(f"<li>{esc(a)}</li>" for a in p.get("achievements", []))
         tl = "".join(f'<li><strong>{esc(e.get("year",""))}</strong> {esc(e.get("text",""))}</li>' for e in p.get("timeline", []))
         body = f"""
@@ -838,8 +838,8 @@ map.fitBounds(layer.getBounds());}});}})();</script>{self.info_cards(lang, t['id
             self.monument_page(lang, m)
         body = f"""
 <h1 class="centre">{self.L(lang, "Tarixiy yodgorliklar", "Тарихий ёдгорликлар", "Исторические памятники", "Historical Monuments")}</h1>
-<p class="centre lede">Surxon vohasining moddiy merosi — buddaviy Termizdan Sulton Saodatgacha</p>
-{self.md_lite(self.monuments_intro.get(lang) or (to_cyrl(self.monuments_intro.get("uz","")) if lang=="uz-cyrl" else self.monuments_intro.get("uz","")))}
+<p class="centre lede">{self.L(lang,"Surxon vohasining moddiy merosi — buddaviy Termizdan Sulton Saodatgacha","Сурхон воҳасининг моддий мероси — буддавий Термиздан Султон Саодатгача","Материальное наследие Сурханской долины — от буддийского Термеза до Султан-Саадата","The material heritage of the Surkhan Valley — from Buddhist Termez to Sultan Saodat")}</p>
+{self.md_lite(self.monuments_intro.get(lang) or (to_cyrl(self.monuments_intro.get("uz","")) if lang=="uz_cyrl" else self.monuments_intro.get("uz","")))}
 {self.illustrated_map(lang)}
 <div class="story-grid">{cards}</div>"""
         self.page(lang, "yodgorliklar/", "Tarixiy yodgorliklar", body, current="yodgorliklar/")
@@ -924,9 +924,9 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
 <p class="centre lede">{esc(m.get("era",""))} · {esc(m.get("centuries",""))}</p>
 <div class="centre">{self.monument_img(m, "story-hero")}
 <p class="small centre"><strong>{self.L(lang, "Manzil", "Манзил", "Адрес", "Address")}:</strong> {esc(terr["name"][lang]) if terr else ""}, {self.L(lang, "Surxondaryo viloyati", "Сурхондарё вилояти", "Сурхандарьинская область", "Surkhandarya region")}{coords}</p>{credit}</div>
-<p class="intro">{esc(m.get("description_en","") if lang=="en" and m.get("description_en") else m.get("description_uz",""))}</p>
-{f'<p class="fact"><strong>{"Interesting fact" if lang=="en" else "Qiziqarli fakt"}:</strong> {esc(m.get("fact_en") if lang=="en" else m.get("fact_uz"))}</p>' if m.get("fact_uz") else ""}
-{f'<h2 class="centre">Rivoyat</h2><p>{esc(m["tradition_uz"])}</p>' if m.get("tradition_uz") else ""}
+<p class="intro">{esc(m.get("description_"+lang) or (to_cyrl(m.get("description_uz","")) if lang=="uz_cyrl" else m.get("description_uz","")))}</p>
+{f'<p class="fact"><strong>{self.L(lang,"Qiziqarli fakt","Қизиқарли факт","Интересный факт","Interesting fact")}:</strong> {esc(m.get("fact_"+lang) or (to_cyrl(m.get("fact_uz","")) if lang=="uz_cyrl" else m.get("fact_uz","")))}</p>' if m.get("fact_uz") else ""}
+{f'<h2 class="centre">{self.L(lang,"Rivoyat","Ривоят","Предание","Tradition")}</h2><p>{esc(m.get("tradition_"+lang) or (to_cyrl(m.get("tradition_uz","")) if lang=="uz_cyrl" else m.get("tradition_uz","")))}</p>' if m.get("tradition_uz") else ""}
 {f'<h2 class="centre">Manbalar</h2><ul>{srcs}</ul>' if srcs else ""}
 {self.related_monuments(lang, m)}"""
         self.page(lang, f"yodgorliklar/{m['slug']}/", m["name_uz"], body, current="yodgorliklar/")

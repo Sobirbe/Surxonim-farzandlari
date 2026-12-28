@@ -57,7 +57,9 @@
     "period": "Milodiy II–III asr",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
-  ]
+  ],
+  "description_ru": "Буддийский храмово-монастырский комплекс к северо-западу от руин Старого Термеза, примерно в 1 км к северо-востоку от Кара-тепе. В центре находился храм вокруг колонного двора, к северо-западу — кельи монахов, к юго-востоку — хозяйственные постройки; ступа выделяется тем, что расположена отдельно, за пределами комплекса. Комплекс обнаружен в 1968 году, раскапывался в 1968–1976 годах под руководством Л. И. Альбаума; оригинал знаменитого рельефа с Буддой и двумя монахами под деревом Бодхи хранится в Государственном музее истории Узбекистана в Ташкенте.",
+  "fact_ru": "Название Фаязтепа дано в честь директора Термезского музея, археолога Р. Фаязова; он внёс большой вклад в раскопки памятника."
  },
  {
   "centuries": "I–IV asrlar (V asrda tanazzul)",
@@ -107,7 +109,9 @@
     "period": "Kushan davri",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
-  ]
+  ],
+  "description_ru": "Буддийский комплекс на трёх холмах у северо-западной окраины Старого Термеза, где вырубленные в песчанике пещерные помещения сочетались с наземными постройками из пахсы и сырцового кирпича. Считается, что его основа восходит к I веку, в III–IV веках, в кушанский период, он достиг расцвета, а около V века пришёл в упадок. При раскопках найдены статуи Будды, настенные росписи и надписи письмом брахми; поскольку территория находится в пограничной зоне, доступ туда может быть ограничен.",
+  "fact_ru": "В надписях Кара-тепе сохранились названия некоторых монастырей, в том числе монастыря Подшо, а также имена монахов, таких как Буддхашир, Буддхамитра и Дживананда."
  },
  {
   "centuries": "I–II asrlar",
@@ -157,7 +161,9 @@
     "period": "Milodiy I–II asr",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
-  ]
+  ],
+  "description_ru": "Сохранившееся ядро огромной буддийской ступы, стоящей среди полей в Термезском районе, к юго-востоку от Старого Термеза. Диаметр цилиндрического тела из сырцового кирпича на четырёхугольном основании (22×16 м) составляет около 14,5 м, нынешняя высота — около 13 м; первоначальная общая высота оценивается более чем в 16 м. Считается, что ступа построена в I или II веке, в кушанский период, и её называют одним из древнейших сооружений Узбекистана, всё ещё стоящих на месте.",
+  "fact_ru": "По подсчётам Г. А. Пугаченковой, для строительства башни Зурмала потребовалось заготовить более 1,2 миллиона сырцовых кирпичей."
  },
  {
   "centuries": "X–XVII asrlar",
@@ -200,7 +206,10 @@
   "uncertainty_notes": null,
   "fact_uz": "Majmuada taxminan 20 maqbara va 170 tagaça qabr bor; Termiz sayyidlari oilalari a'zolari bu yerga XI asrdan XIX asrgaça dafn etilgan.",
   "fact_en": "The complex contains about 20 mausoleums and up to 170 graves; members of the Termez sayyid families were buried here from the 11th to the 19th century.",
-  "description_en": "The family burial ground of the Termez sayyids, about 3 km north-east of the city of Termez, on the right bank of the Surkhandarya. The complex took shape over several centuries: the two oldest large domed mausoleums are attributed to the 10th century (in some studies, the 11th), joined by a 15th-century iwan, with further mausoleums, a mosque and khanqahs built around them later. The complex, stretching about 70 m from west to east, is said to contain about twenty mausoleums in total."
+  "description_en": "The family burial ground of the Termez sayyids, about 3 km north-east of the city of Termez, on the right bank of the Surkhandarya. The complex took shape over several centuries: the two oldest large domed mausoleums are attributed to the 10th century (in some studies, the 11th), joined by a 15th-century iwan, with further mausoleums, a mosque and khanqahs built around them later. The complex, stretching about 70 m from west to east, is said to contain about twenty mausoleums in total.",
+  "description_ru": "Семейная усыпальница термезских саййидов, расположенная примерно в 3 км к северо-востоку от города Термеза, на правом берегу Сурхандарьи. Комплекс формировался на протяжении нескольких веков: два самых древних больших купольных мавзолея относят к X веку (в некоторых исследованиях — к XI веку), они соединены айваном XV века, а вокруг позднее были построены ещё мавзолеи, мечеть и ханаки. Говорят, что в комплексе, вытянувшемся с запада на восток примерно на 70 м, всего около двадцати мавзолеев.",
+  "fact_ru": "В комплексе около 20 мавзолеев и до 170 могил; членов семей термезских саййидов хоронили здесь с XI по XIX век.",
+  "tradition_ru": "По традиции, похороненные здесь термезские саййиды считаются потомками Пророка; существует также предание, что «Султан Саодат» (султан саййидов), с которым связано название комплекса, — это Саййид Али Акбар Термизи, — однако эти атрибуции не имеют строгого исторического подтверждения."
  },
  {
   "centuries": "IX–XV asrlar",
@@ -243,7 +252,10 @@
   "uncertainty_notes": null,
   "fact_uz": "Hakim at-Termiziyga 400 dan ortiq asar nisbat beriladi, biroq ulardan taxminan 60 tasigina bizgaça yetib kelgan.",
   "fact_en": "More than 400 works are attributed to Hakim at-Termizi, but only about 60 of them have come down to us.",
-  "description_en": "A complex at the edge of the ruins of Old Termez, on the bank of the Amu Darya, which formed around the grave of the 9th-century Sufi thinker Abu Abdullah Muhammad al-Hakim at-Termizi (c. 750–760–869). It includes his mausoleum, the 10th-century mausoleum of his son al-Hakim Abdullah, a three-domed mosque of the 11th–12th centuries and a khanqah built at the beginning of the 15th century (1405–1409); the complex measures about 28×29 m. It is also known among the people as 'Termiz ota' and is an active place of pilgrimage."
+  "description_en": "A complex at the edge of the ruins of Old Termez, on the bank of the Amu Darya, which formed around the grave of the 9th-century Sufi thinker Abu Abdullah Muhammad al-Hakim at-Termizi (c. 750–760–869). It includes his mausoleum, the 10th-century mausoleum of his son al-Hakim Abdullah, a three-domed mosque of the 11th–12th centuries and a khanqah built at the beginning of the 15th century (1405–1409); the complex measures about 28×29 m. It is also known among the people as 'Termiz ota' and is an active place of pilgrimage.",
+  "description_ru": "Комплекс у окраины руин Старого Термеза, на берегу Амударьи, связан с суфийским мыслителем IX века Абу Абдуллахом Мухаммадом аль-Хакимом ат-Термизи (родился примерно в 820-е годы, умер примерно в 910-е годы; даты 750–869 приводятся в местной традиции и не подтверждаются научными источниками). В его состав входят мавзолей, мавзолей X века его сына аль-Хакима Абдуллаха, трёхкупольная мечеть XI–XII веков и ханака, построенная в начале XV века (1405–1409); размеры комплекса — примерно 28×29 м. В народе он известен также как «Термиз-ота» и является действующим местом паломничества.",
+  "fact_ru": "Аль-Хакиму ат-Термизи приписывают более 400 произведений, однако до нас дошло лишь около 60 из них.",
+  "tradition_ru": "В преданиях говорится, что аль-Хаким ат-Термизи был задушен врагами у городских ворот; по другому преданию, Чингисхан, увидев красоту комплекса, приказал не разрушать его, — оба рассказа рассматриваются как легенды."
  },
  {
   "centuries": "IX–X asrlar (sanasi bahsli; keyingi asrlarda qayta qurilgan)",
@@ -286,7 +298,10 @@
   "uncertainty_notes": null,
   "fact_uz": "Binoda jami 54 xona bor; arxeologlar ikkinçi bölim oşxona bölganini u yerdan topilgan tandir, idişlar va öçoqlar asosida aniqlagan.",
   "fact_en": "The building has 54 rooms in total; archaeologists identified the second section as a kitchen from the tandoor, bowls and cooking hearths found there.",
-  "description_en": "A mud-brick building, almost square in plan (53.3×54.8 m), near Namuna village in Termez district, outside the walls of medieval Termez, with towers at its corners, entrances from four sides, a courtyard/hall in the centre and more than 50 rooms. Most researchers think it was built in the 9th–10th centuries under the Samanids and rebuilt several times up to the 15th century, although alternative dates in the 6th–7th, 8th–9th and 14th–15th centuries have also been proposed. Its function is also unclear: interpretations include a country palace, a khanqah, a caravanserai and a fortress-outpost."
+  "description_en": "A mud-brick building, almost square in plan (53.3×54.8 m), near Namuna village in Termez district, outside the walls of medieval Termez, with towers at its corners, entrances from four sides, a courtyard/hall in the centre and more than 50 rooms. Most researchers think it was built in the 9th–10th centuries under the Samanids and rebuilt several times up to the 15th century, although alternative dates in the 6th–7th, 8th–9th and 14th–15th centuries have also been proposed. Its function is also unclear: interpretations include a country palace, a khanqah, a caravanserai and a fortress-outpost.",
+  "description_ru": "Здание из сырцового кирпича, почти квадратное в плане (53,3×54,8 м), расположенное близ села Намуна в Термезском районе, за пределами средневековых стен Термеза; по углам — башни, входы с четырёх сторон, в центре — двор/зал, число помещений — более 50. Большинство исследователей считают, что оно построено в IX–X веках, в саманидский период, и несколько раз перестраивалось вплоть до XV века, однако предлагались и альтернативные датировки — VI–VII, VIII–IX и XIV–XV века. Его назначение также неясно: существуют толкования как загородного дворца, ханаки, караван-сарая или крепости-аванпоста.",
+  "fact_ru": "Всего в здании 54 помещения; археологи установили, что второй блок был кухней, на основании найденных там тандыра, посуды и очагов.",
+  "tradition_ru": "Название означает «сорок девушек». В предании говорится, что отважная Гулоим и её 40 подруг жили здесь и отразили нападение врага; по местной традиции, здание было первой академией/медресе для девушек, а по другому преданию, сюда были сосланы 40 жён правителя, — всё это легенды."
  },
  {
   "centuries": "miloddan avvalgi IV – milodiy II asrlar",
@@ -336,7 +351,10 @@
     "period": "Mil. avv. 329 yildan, Yunon-Baqtriya davri",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
-  ]
+  ],
+  "description_ru": "Руины древнего укреплённого города на холме на правом берегу Амударьи, в Музрабадском районе, близ села Шороб, примерно в 30 км к западу от Термеза. Его строительство проходило в три этапа — эллинистический, сако-парфянский и кушанский периоды; самая древняя часть восходит к IV веку до н. э., а большинство видимых сейчас укреплений относится к кушанскому периоду I–II веков. Город обнаружен в 1972 году Э. Ртвеладзе; считается, что жители покинули это место после того, как изменилось русло реки.",
+  "fact_ru": "Кампыртепа — город из сырцового кирпича на искусственной платформе, расположенный над речным портом на Амударье; на краю порта был маяк для направления судов.",
+  "tradition_ru": "Некоторые исследователи, в том числе руководитель раскопок Э. Ртвеладзе, утверждают, что Кампыртепа — это упоминаемый Птолемеем город Александрия на Оксе (Амударье); эта идентификация спорна, и то же название приписывали также Ай-Ханум в Афганистане."
  },
  {
   "centuries": "XXI asr (2002-yilda ochilgan)",
@@ -379,7 +397,9 @@
   "uncertainty_notes": null,
   "fact_uz": "Muzey 2002-yilda 27 247 ta buyum bilan oçilgan bölsa, 2020-yilga kelib kolleksiya 111 000 taga yetgan, ulardan 1 806 tasi zallarda körsatilgan.",
   "fact_en": "The museum opened in 2002 with 27,247 items, but by 2020 the collection had reached 111,000, of which 1,806 were on display in the halls.",
-  "description_en": "An archaeology museum in the city of Termez, at 29A at-Termizi Street; it was established in October 2001 and opened on 2 April 2002 for the 2,500th anniversary of Termez. Its collection consists mainly of finds from excavations in Surkhandarya, with Greco-Bactrian and Kushan-period objects — sculpture, coins, fragments of wall paintings and models of ancient towns — holding a special place. This is a modern building, not a historical monument; it is included as context for understanding the ancient sites around it."
+  "description_en": "An archaeology museum in the city of Termez, at 29A at-Termizi Street; it was established in October 2001 and opened on 2 April 2002 for the 2,500th anniversary of Termez. Its collection consists mainly of finds from excavations in Surkhandarya, with Greco-Bactrian and Kushan-period objects — sculpture, coins, fragments of wall paintings and models of ancient towns — holding a special place. This is a modern building, not a historical monument; it is included as context for understanding the ancient sites around it.",
+  "description_ru": "Археологический музей в городе Термезе по адресу улица Ат-Термизи, 29А; учреждён в октябре 2001 года и открыт 2 апреля 2002 года по случаю 2500-летия Термеза. Его коллекция состоит в основном из находок раскопок в Сурхандарье, особое место занимают предметы греко-бактрийского и кушанского периодов — скульптура, монеты, фрагменты настенных росписей и макеты древних городов. Это современное здание, а не исторический памятник; оно приводится как контекст для понимания окружающих древних объектов.",
+  "fact_ru": "Музей открылся в 2002 году с 27 247 предметами, а к 2020 году коллекция достигла 111 000, из которых 1 806 были выставлены в залах."
  },
  {
   "slug": "dalvarzintepa",
@@ -444,7 +464,10 @@
     "period": "Kushan davri",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
-  ]
+  ],
+  "description_ru": "Дальверзинтепа — руины древнего города площадью около 47 гектаров в Шурчинском районе, примерно в 10 км к северо-востоку от Шурчи. Начавшись в греко-бактрийский период как небольшое укреплённое поселение, в кушанский период (I–III века) он превратился в крупный город; здесь найдены буддийские храмы. Обнаруженный в 1972 году золотой клад I века общим весом около 36 кг считается одним из крупнейших золотых кладов Центральной Азии.",
+  "fact_ru": "На многих золотых слитках из клада есть надписи письмом кхароштхи: в них указаны вес слитка и имя Митры, покровителя договоров, что связывает их с кушанской денежной системой.",
+  "tradition_ru": "В местном предании говорится, что здесь когда-то был процветающий город, но из-за пролитой крови люди не решались селиться здесь вновь, и город превратился в холм (предание, записанное TRIDM)."
  },
  {
   "slug": "xolchayon",
@@ -494,7 +517,9 @@
     "period": "Kushan davri",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
-  ]
+  ],
+  "description_ru": "Халчаян — археологический памятник близ Денау, в долине реки Сурхан; здесь раскопано здание, которое считается небольшим дворцом или приёмным залом правителей юэчжи (ранних кушан). При раскопках Галины Пугаченковой в 1959–1963 годах найдены относящиеся к середине I века до н. э. почти в человеческий рост раскрашенные глиняные статуи и настенные росписи. Статуи изображают правителей, воинов и божеств-покровителей и сейчас хранятся в музеях Ташкента и Термеза.",
+  "fact_ru": "Статуи Халчаяна были одними из самых заметных экспонатов выставки, посвящённой оазисам Узбекистана, проходившей в 2022–2023 годах в Лувре в Париже."
  },
  {
   "slug": "bolaliktepa",
@@ -542,7 +567,9 @@
     "period": "Ilk o'rta asrlar, IV–VIII asr",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
-  ]
+  ],
+  "description_ru": "Балалыктепа — археологический памятник в Ангорском районе, где раскопаны остатки небольшого укреплённого замка, который считается принадлежавшим знатной семье. Настенные росписи главного зала замка изображают сцены пира — мужчин и женщин в изящной одежде и украшениях. Росписи, найденные при раскопках Л. И. Альбаума в 1950-е годы, считаются важным образцом искусства Тохаристана.",
+  "fact_ru": "Тема росписей Балалыктепы — почти исключительно пир: в отличие от буддийских росписей Тохаристана, они не носят религиозного характера."
  },
  {
   "slug": "abu-iso-at-termiziy-maqbarasi",
@@ -585,7 +612,10 @@
   "uncertainty_notes": "Century given as X–XI (termizi.uz/TRIDM) vs XI–XII (Wikipedia). Must not be confused with Hakim at-Termizi mausoleum near Termez. Commons photos by Jonibek Qo'zimurodov CC BY-SA 4.0 are credited by maskanlar but exact file title not verified, so photo=null. Maskanlar coordinates for the Sherobod shrine. WARNING: en.wikipedia 'Termiziy Mausoleum' gives 37.244, 67.284 (near Termez, i.e. Hakim at-Termizi complex) and 'Hakim at-Termizi Mausoleum' gives Sherobod-area coordinates — the two articles appear to swap/confuse the two different Termizis. Do not use Wikipedia coordinates here.",
   "fact_uz": "Abu Iso at-Termiziyning «al-Jome'» asari sunniy islomning olti işonçli hadis töplamidan biri; uni ajratib turadigan jihati — har bir hadisning işonçlilik darajasi baholab berilgani.",
   "fact_en": "Abu Isa at-Termizi's al-Jami' is one of the six canonical hadith collections of Sunni Islam; what sets it apart is that he graded the reliability of each hadith.",
-  "description_en": "The mausoleum of Abu Isa at-Termizi, near Yakhtiyol village in Sherobod district, is an architectural monument built over the grave of the famous hadith scholar Abu Isa Muhammad at-Termizi (824–892). The building consists of four rooms connected by arched passages, the southern room being the gurkhana (burial chamber). The complex was restored in 1990, 2000–2001 and 2016–2017, and a mosque was built beside it."
+  "description_en": "The mausoleum of Abu Isa at-Termizi, near Yakhtiyol village in Sherobod district, is an architectural monument built over the grave of the famous hadith scholar Abu Isa Muhammad at-Termizi (824–892). The building consists of four rooms connected by arched passages, the southern room being the gurkhana (burial chamber). The complex was restored in 1990, 2000–2001 and 2016–2017, and a mosque was built beside it.",
+  "description_ru": "Мавзолей Абу Исы ат-Термизи — архитектурный памятник близ села Яхтиёл в Шерабадском районе, построенный над могилой знаменитого мухаддиса Абу Исы Мухаммада ат-Термизи (824–892). Здание состоит из четырёх помещений, соединённых арочными переходами, южное помещение — гурхана (погребальная камера). Комплекс ремонтировался в 1990, 2000–2001 и 2016–2017 годах, рядом построена мечеть.",
+  "fact_ru": "«Аль-Джами» Абу Исы ат-Термизи — один из шести достоверных сборников хадисов суннитского ислама; его отличает то, что для каждого хадиса дана оценка степени достоверности.",
+  "tradition_ru": "Паломники приходят сюда помолиться, попросить о ребёнке, здоровье и успехе в делах; среда отмечена как особый день (полевые данные TRIDM)."
  },
  {
   "slug": "zarautsoy-qoyatosh-rasmlari",
@@ -634,7 +664,9 @@
     "period": "Mezolit/neolit konteksti",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
-  ]
+  ],
+  "description_ru": "Наскальные рисунки Зараутсоя сохранились в пещере Зараут-Камар в Шерабадском районе, на юго-восточном склоне гор Кугитанг, примерно в 30 км к северо-западу от Шерабада. Более 200 изображений, выполненных красной охрой, показывают диких быков, собак, горных козлов и сцены охоты. Рисунки обнаружены в 1939 году, в 2008 году включены в Предварительный список (Tentative List) ЮНЕСКО; территория входит в состав Сурханского государственного заповедника.",
+  "fact_ru": "По толкованию исследователей, птицеподобные человеческие фигуры вокруг большого быка изображают охотников, переодетых в дрофу или страуса либо одетых в широкие плащи."
  },
  {
   "slug": "kokildor-ota-xonaqohi",
@@ -676,7 +708,10 @@
   "uncertainty_notes": "Building date disputed (11th–12th vs 13th/15th rebuild vs 16th c. Shaybanid). Identity/marriage tradition unconfirmed. District boundary city vs district ambiguous in sources. Maskanlar coordinates; TRIDM address wavers between Termez city and Termez district — Commons file description and maskanlar say Termiz tumani, Namuna MFY, hence district_id=termiz-tumani.",
   "fact_uz": "2019-yilgi dala tadqiqotida ziyoratçilar bu yerga farzand va bolalar salomatligi uçun kelişi, bolalarining kokilini şu yerda kestirişi qayd etilgan.",
   "fact_en": "Field research in 2019 recorded that pilgrims come here to pray for children and for their children's health, and have their children's kokil (lock of hair) cut here.",
-  "description_en": "The Kokildor Ota khanqah is a portal-and-dome, five-room architectural monument in Namuna mahalla, Termez district, near the Sultan Saodat complex. Several tombstones survive in the central domed hall, including the largest, attributed to Kokildor Ota. The building was restored in 2001–2002 for the 2,500th anniversary of Termez."
+  "description_en": "The Kokildor Ota khanqah is a portal-and-dome, five-room architectural monument in Namuna mahalla, Termez district, near the Sultan Saodat complex. Several tombstones survive in the central domed hall, including the largest, attributed to Kokildor Ota. The building was restored in 2001–2002 for the 2,500th anniversary of Termez.",
+  "description_ru": "Ханака Кокильдор-ота — архитектурный памятник с пештаком и куполом, состоящий из пяти помещений, расположенный в махалле Намуна Термезского района, близ комплекса Султан Саодат. В центральном купольном зале сохранилось несколько надгробий, в том числе самое большое, приписываемое Кокильдор-оте. Здание отремонтировано в 2001–2002 годах по случаю 2500-летия Термеза.",
+  "fact_ru": "В полевом исследовании 2019 года отмечено, что паломники приходят сюда ради рождения ребёнка и здоровья детей и срезают здесь детские кокили (локоны).",
+  "tradition_ru": "В местном предании говорится, что Кокильдор-ота был учёным X века Самоном Ашуром Хамзаи Хофизом и зятем аль-Хакима ат-Термизи, однако это не подтверждено историческими источниками. Название связано с обычаем срезать кокиль у тех, кто дал обет; в полевом исследовании 2019 года отмечено, что паломники приходят сюда ради рождения ребёнка и здоровья детей."
  },
  {
   "slug": "xojaipok-ota-ziyoratgohi",
@@ -717,7 +752,10 @@
   "uncertainty_notes": "No dated historic building verified; shrine/spring/sanatorium complex. Healing claims are local belief/official promotion, not medical fact. Commons photo by Shuhrataxmedov CC BY-SA 3.0 credited by AroundCA but file title unverified, so photo=null. No reliably sourced coordinates found; do not pin.",
   "fact_uz": "Rivoyatda qabr Abdurahmon ibn Avfga nisbat beriladi, biroq tadqiqotçilar Xöjaipok ismli tarixiy şaxs haqida manbalarda ma'lumot topmaganini va qabr ramziy bölişi mumkinligini yozadi.",
   "fact_en": "Tradition attributes the grave to Abdurrahman ibn Awf, but researchers write that they found no information in the sources about a historical person named Khojaipok and that the grave may be symbolic.",
-  "description_en": "The Khojaipok Ota shrine in Oltinsoy district stands beside a sulphurous spring flowing from a cave at the foot of the mountains. The spring water is considered healing, and a sanatorium operates in the district on its basis. This is not the same place as Khojaipok mahalla in Bandikhon district; that mahalla is a settlement where no monument has been recorded."
+  "description_en": "The Khojaipok Ota shrine in Oltinsoy district stands beside a sulphurous spring flowing from a cave at the foot of the mountains. The spring water is considered healing, and a sanatorium operates in the district on its basis. This is not the same place as Khojaipok mahalla in Bandikhon district; that mahalla is a settlement where no monument has been recorded.",
+  "description_ru": "Святилище Ходжаипок-ота расположено в Алтынсайском районе, у сернистого источника, вытекающего из пещеры у подножия гор. Вода источника считается целебной, и на его основе в районе действует санаторий. Это не то же место, что махалля Ходжаипок в Бандиханском районе; та махалля — населённый пункт, и памятника там не зафиксировано.",
+  "fact_ru": "В предании могила приписывается Абдуррахману ибн Ауфу, однако исследователи пишут, что не нашли в источниках сведений об исторической личности по имени Ходжаипок и что могила может быть символической.",
+  "tradition_ru": "По местному преданию, могила здесь считается принадлежащей одному из сподвижников Пророка, Абдуррахману ибн Ауфу; эта атрибуция исторически не доказана и должна приводиться как предание."
  },
  {
   "slug": "sayrob-chinori",
@@ -760,7 +798,10 @@
   "uncertainty_notes": "Age estimate varies 900/950/~1000 years; trunk girth reported 16.5 m (root) vs 21 m in different sources — do not publish both as same measure. Yes: it is a protected natural monument, so include under monuments with type=natural. Maskanlar coordinates for Sayrob village plane tree.",
   "fact_uz": "Çinor kovagi bir vaqtlar yigirma öquvçi va ularning öqituvçisi sigadigan kiçik maktabni öziga siğdirgan; hozir u yerda kiçik muzey joylaşgan.",
   "fact_en": "The plane tree's hollow once housed a small school for twenty pupils and their teacher; today a small museum is located inside it.",
-  "description_en": "The Sayrob plane trees are two huge oriental plane trees in Sayrob village, Boysun district; the most famous is about 26 metres tall and its age is estimated at around 900–950 years. The tree's hollow, about 7 metres high, at various times housed a school, the village council office, a library and a shop, and now contains a small museum. The plane tree has been taken under state protection as a natural monument."
+  "description_en": "The Sayrob plane trees are two huge oriental plane trees in Sayrob village, Boysun district; the most famous is about 26 metres tall and its age is estimated at around 900–950 years. The tree's hollow, about 7 metres high, at various times housed a school, the village council office, a library and a shop, and now contains a small museum. The plane tree has been taken under state protection as a natural monument.",
+  "description_ru": "Сайрабские чинары — две огромные восточные чинары в селе Сайраб Байсунского района; высота самой известной из них составляет около 26 метров, а её возраст оценивается в 900–950 лет. Дупло дерева, расположенное на высоте около 7 метров, в разные периоды служило школой, помещением сельского совета, библиотекой и магазином, а сейчас в нём находится небольшой музей. Чинара взята под государственную охрану как памятник природы.",
+  "fact_ru": "В дупле чинары когда-то помещалась небольшая школа, в которой могли разместиться двадцать учеников и их учитель; сейчас там находится небольшой музей.",
+  "tradition_ru": "По преданию, один хан приказал срубить чинары, но деревья пустили новые побеги и уцелели; две чинары также называют «домом Алпамыша» и «домом Барчин»."
  },
  {
   "slug": "teshiktosh-gori",
@@ -820,7 +861,9 @@
     "period": "Paleolit",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
-  ]
+  ],
+  "description_ru": "Тешик-Таш — пещера-грот в Байсунских горах на высоте около 1500 м над уровнем моря (длина около 21 м, вход 20×7 м). В 1938–1939 годах А. П. Окладников нашёл здесь мустьерские каменные орудия и останки неандертальского ребёнка в возрасте 8–11 лет; кости были восстановлены примерно из 150 фрагментов. Анализ митохондриальной ДНК подтвердил, что ребёнок был неандертальцем, однако прямая радиоуглеродная датировка костей не определена.",
+  "fact_ru": "Исследование митохондриальной ДНК 2007 года показало, что тешикташский ребёнок был неандертальцем, и установило, что ареал неандертальцев простирался как минимум на 2 000 км восточнее, чем считалось ранее."
  },
  {
   "slug": "darband-darasi-temir-darvoza",
@@ -863,7 +906,10 @@
   "uncertainty_notes": "Darbandda qoya rasmlari (petrogliflar) borligi tasdiqlanmadi: mashhur qoya rasmlari Zarautsoyda (Köhitang, Sherobod tomoni), Darband bilan adashtirmaslik kerak. Aniq 'Temir darvoza' joylashuvi bahsli, koordinatalar manbalarda farq qiladi (38.222,67.028 va 38.222,66.907 kabi), shuning uchun lat/lon qöyilmadi. Zamonaviy M39 ötdigan Darband darasi bilan eski karvon yölidagi tor dara bir xil emasligi ayrim manbalarda ta'kidlanadi.",
   "fact_uz": "630-yilda Syuan-tszan bu ötiş joyini temir bilan qoplangan, qöngiroqlar osilgan qöş tabaqali darvoza bilan tasvirlagan.",
   "fact_en": "In 630 Xuanzang described this pass as closed by a double-leaf gate covered with iron and hung with bells.",
-  "description_en": "Darband is a narrow mountain gorge in Boysun district through which the most convenient road between Bactria and Sogdiana once ran; the Persian name Darband, the Turkic Temir Qapigh and the Chinese Tiemen all mean 'iron gate'. In 630 Xuanzang described a fortified pass here with an iron-clad double-leaf gate, and in 1404 Clavijo recorded a customs post here. Remains of a Kushan-period defensive wall and ancient settlements have been found around Darband; there is also a conclusion that 'Iron Gate' is not a single point but the general name of a defensive complex stretching from the Buzghalakhona gorge to the present village of Darband (E. Rtveladze)."
+  "description_en": "Darband is a narrow mountain gorge in Boysun district through which the most convenient road between Bactria and Sogdiana once ran; the Persian name Darband, the Turkic Temir Qapigh and the Chinese Tiemen all mean 'iron gate'. In 630 Xuanzang described a fortified pass here with an iron-clad double-leaf gate, and in 1404 Clavijo recorded a customs post here. Remains of a Kushan-period defensive wall and ancient settlements have been found around Darband; there is also a conclusion that 'Iron Gate' is not a single point but the general name of a defensive complex stretching from the Buzghalakhona gorge to the present village of Darband (E. Rtveladze).",
+  "description_ru": "Дербентское ущелье — узкое горное ущелье в Байсунском районе; в древности здесь проходила самая удобная дорога между Бактрией и Согдом, а персидское название Дарбанд, тюркское Темир Капыг и китайское Темень означают «железные ворота». В 630 году Сюаньцзан описал здесь укреплённый проход с двустворчатыми воротами, обитыми железом, а в 1404 году Клавихо отметил здесь таможенный пост. В окрестностях Дербента найдены остатки оборонительной стены кушанского периода и древних поселений; существует также вывод, что «Железные ворота» — это не одна точка, а общее название оборонительного комплекса от ущелья Бузгалахона до нынешнего села Дарбанд (Э. Ртвеладзе).",
+  "fact_ru": "В 630 году Сюаньцзан описал этот проход как двустворчатые ворота, обитые железом и увешанные колокольчиками.",
+  "tradition_ru": "В преданиях ворота связывают с Искандером Зулькарнайном и отцом его жены Роксаны Оксиартом, а также с легендами о стене, остановившей Яджуджа и Маджуджа; всё это следует приводить как предание, а не как историческое свидетельство."
  },
  {
   "slug": "omonxona-bulogi",
@@ -898,7 +944,10 @@
   "uncertainty_notes": "Ziyoratgoh/mozorning qurilish sanasi va Xöja Sulton Valiy shaxsi ishonchli manbalarda aniqlanmadi, shuning uchun centuries=null. Masofa 16 km (uz.wikipedia) va taxminan 20 km (boshqa manbalar) deb farq qiladi. Bu obyekt tarixiy me'moriy yodgorlikdan köra tabiiy-ziyorat maskani; saytda shu tarzda belgilash tavsiya etiladi.",
   "fact_uz": "Omonxona buloği suvi qoyadan taxminan 13 °C haroratda çiqadi — iyulda ham sovuq qoladi; oilalar uni idişlarga quyib uyga olib ketadi.",
   "fact_en": "The Omonkhona spring water emerges from the rock at about 13 °C, cold even in July; families fill bottles there and take the water home.",
-  "description_en": "The Omonkhona spring is in Omonkhona village, about 16–20 km from the centre of Boysun district, among juniper groves; silicic acid, iron, aluminium and other trace elements have been found in its water. On the rock above the spring is the mazar of Khoja Sultan Vali, and nearby the Omonkhona cave, 3.5 m high and 60 m² in area, has also been recorded. The sanatorium beside the spring has been under 'Uzbekistan Railways' JSC since 2014, and the water has been bottled since 2018."
+  "description_en": "The Omonkhona spring is in Omonkhona village, about 16–20 km from the centre of Boysun district, among juniper groves; silicic acid, iron, aluminium and other trace elements have been found in its water. On the rock above the spring is the mazar of Khoja Sultan Vali, and nearby the Omonkhona cave, 3.5 m high and 60 m² in area, has also been recorded. The sanatorium beside the spring has been under 'Uzbekistan Railways' JSC since 2014, and the water has been bottled since 2018.",
+  "description_ru": "Родник Аманхана расположен в селе Аманхана, примерно в 16–20 км от центра Байсунского района, среди арчовых лесов; в его воде обнаружены кремниевая кислота, железо, алюминий и другие микроэлементы. На скале над родником находится мазар Ходжа Султан Вали, а поблизости отмечена также пещера Аманхана высотой 3,5 м и площадью 60 м². Санаторий у родника с 2014 года находится в ведении АО «Узбекистан темир йуллари», а с 2018 года воду разливают в бутылки.",
+  "fact_ru": "Вода родника Аманхана выходит из скалы при температуре около 13 °C и остаётся холодной даже в июле; семьи набирают её в ёмкости и увозят домой.",
+  "tradition_ru": "В местных преданиях вода родника считается целебной, а его историю рассказывают в связи с войском Амира Темура; утверждения о лечебных свойствах воды в данном исследовании медицински не подтверждены."
  },
  {
   "slug": "jarqorgon-minorasi",
@@ -941,7 +990,9 @@
   "uncertainty_notes": "Me'mor nomi ayrim manbalarda 'Muhammad bin Ali al-Saraxsiy' tartibida beriladi. Dastlabki balandlik baholari 40–50 m oralig'ida farq qiladi. Koordinata Wikimedia Commons kategoriyasidagi 37°28′35.76″N 67°23′46.32″E dan olindi. Commonsda Jonibek Qözimurodov (CC BY-SA 4.0) va Panpanchik (CC BY-SA 4.0) fotolari borligi ikkilamchi manbalarda körindi, lekin aniq fayl sarlavhasi tekshirilmagani uchun photo=null.",
   "fact_uz": "Minoranning yuqori qismida ğiştlar orasiga kufiy yozuvda «Bismillahir rahmanir rahim» va Tavba surasining 18-oyati bitilgan. Şuning uçun u nafaqat me'moriy, balki muqaddas ma'naviy maskan sifatida ham qaralgan.",
   "fact_en": "At the top of the minaret, the phrase “Bismillahir Rahmanir Rahim” and verse 18 of Surah At-Tawba are inscribed in Kufic script between the bricks. It was therefore regarded not only as an architectural monument but also as a sacred spiritual place.",
-  "description_en": "The Jarqörğon minaret is located in Minor village in Jarqörğon district and was built in 1108–1109, during the reign of Sultan Sanjar, by the architect Ali ibn Muhammad as-Saraxsiy, whose name is preserved in Kufic script. Its body, standing on an octagonal base, consists of 16 half-columns, and its bricks are laid in a “fir-tree” pattern, forming a gofr (corrugated) surface. Its surviving height today is 21.6 m and its base diameter is 5.4 m; the adjoining congregational mosque has not survived, and the original height is estimated at approximately 40 m or more."
+  "description_en": "The Jarqörğon minaret is located in Minor village in Jarqörğon district and was built in 1108–1109, during the reign of Sultan Sanjar, by the architect Ali ibn Muhammad as-Saraxsiy, whose name is preserved in Kufic script. Its body, standing on an octagonal base, consists of 16 half-columns, and its bricks are laid in a “fir-tree” pattern, forming a gofr (corrugated) surface. Its surviving height today is 21.6 m and its base diameter is 5.4 m; the adjoining congregational mosque has not survived, and the original height is estimated at approximately 40 m or more.",
+  "description_ru": "Джаркурганский минарет расположен в селе Минар Джаркурганского района и был построен в 1108–1109 годах, в правление султана Санджара, зодчим Али ибн Мухаммадом ас-Сарахси, имя которого сохранилось в куфической надписи. Ствол минарета на восьмигранном основании состоит из 16 полуколонн, а кирпичи уложены «ёлочкой», образуя гофрированную (складчатую) поверхность. Сохранившаяся высота составляет 21,6 м, диаметр основания — 5,4 м; стоявшая рядом соборная мечеть не сохранилась, а первоначальная высота оценивается примерно в 40 м и более.",
+  "fact_ru": "В верхней части минарета между кирпичами куфическим письмом выведены слова «Бисмиллахир рахманир рахим» и 18-й аят суры «Ат-Тауба». Поэтому его воспринимали не только как архитектурный памятник, но и как священное духовное место."
  },
  {
   "slug": "sopollitepa",
@@ -984,7 +1035,9 @@
     "period": "Bronza davri, mil. avv. III–I ming yillik 2-yarmi",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
-  ]
+  ],
+  "description_ru": "Сапаллитепе — поселение бронзового века в Музрабадском районе, в Шерабадской степи; его обнаружил в 1968 году Л. Альбаум, а в 1969–1974 годах полностью раскопал и изучил А. Аскаров. В центре территории площадью около 3 гектаров находилась квадратная крепость 82×82 м, а вокруг неё выявлены жилища, гончарные мастерские и кладбище. По имени этого памятника земледельческая культура бронзового века Северной Бактрии называется сапаллинской культурой.",
+  "fact_ru": "Жители Сапаллитепе покинули поселение не из-за внешнего давления, а потому, что Уланбулаксай, снабжавший его водой, изменил русло. После этого земледельческие общины переселились на берега Бустансая."
  },
  {
   "slug": "zartepa",
@@ -1019,7 +1072,9 @@
   "uncertainty_notes": "Tuman mansubligi manbalarda farq qiladi: milliy röyxatga tayangan uz.wikipedia Angor tumani deydi, Wikidata asosidagi ayrim saytlar Jarqörğon tumani deb beradi; koordinata va 'Angordan 4 km janubda' tavsifi Angor variantini qöllaydi. Koordinata Vici.org (Uz-SD-223: 37.410511, 67.153656) dan olindi.",
   "fact_uz": "Zartepadan taxminan 250 metr şarqda joylaşgan Qatlamantepadagi buddaviy stupaning ğişt terimi içidan keç Kuşon podşohlarining 500 dan ortiq mis tangasi solingan xazina topilgan.",
   "fact_en": "Inside the brickwork of the Buddhist stupa at Qatlamantepa, about 250 metres east of Zartepa, a cache containing more than 500 copper coins of the late Kushan kings was found.",
-  "description_en": "Zartepa is an ancient city approximately 4 km south of Angor and about 25–26 km north-west of Termiz, square in shape with each side measuring approximately 400 m. The city flourished in the Kushan period, had a separately fortified citadel in its north-eastern corner, and its walls were rebuilt several times. A Buddhist stupa and a hoard of late Kushan coins were found at nearby Qatlamantepa; the site was entered in the national register in 2019 and taken under state protection."
+  "description_en": "Zartepa is an ancient city approximately 4 km south of Angor and about 25–26 km north-west of Termiz, square in shape with each side measuring approximately 400 m. The city flourished in the Kushan period, had a separately fortified citadel in its north-eastern corner, and its walls were rebuilt several times. A Buddhist stupa and a hoard of late Kushan coins were found at nearby Qatlamantepa; the site was entered in the national register in 2019 and taken under state protection.",
+  "description_ru": "Зартепе — древний город квадратной формы со стороной около 400 м, расположенный примерно в 4 км к югу от Ангора и в 25–26 км к северо-западу от Термеза. Город процветал в кушанский период, в его северо-восточном углу находилась отдельно укреплённая крепость (цитадель), а стены несколько раз перестраивались. В соседнем Катламантепе найдены буддийская ступа и клад позднекушанских монет; в 2019 году памятник был включён в национальный реестр и взят под государственную охрану.",
+  "fact_ru": "В кирпичной кладке буддийской ступы в Катламантепе, примерно в 250 метрах к востоку от Зартепе, был найден клад, в котором было более 500 медных монет поздних кушанских царей."
  },
  {
   "slug": "oqostona-bobo-maqbarasi",
@@ -1054,7 +1109,10 @@
   "uncertainty_notes": "Tuman mansubligi: uz.wikipedia va UzA Uzun tumani deydi (Telpakchinor Uzun tumanidagi qishloq fuqarolar yiğini), en.wikipedia va eski UNESCO tavsiflari Sariosiyo tumani deb beradi — bu Uzun tumani 1991-yilda qayta tuzilishidan oldingi holat bölishi mumkin; saytda Uzun deb olib, eski manbalardagi Sariosiyo yozuvini izohda qoldirish tavsiya etiladi. Koordinata uz.wikipedia infoboksidan olindi.",
   "fact_uz": "Rivoyatga köra, maqbara Payğambar sahobalaridan Abu Hurayra şarafiga qurilgan va u şu yerda dafn etilgan. Bu an'ana tarixiy jihatdan isbotlangan emas, şuning uçun rivoyat sifatida beriladi.",
   "fact_en": "According to tradition, the mausoleum was built in honour of Abu Hurayra, a companion of the Prophet, who is said to be buried here. This tradition has not been historically proven and is therefore presented as a legend.",
-  "description_en": "The Oqostona bobo mausoleum, located near Telpakchinor village, is an architectural monument dating to the late 10th–early 11th century. The mausoleum has a chorsi (four-room) plan, measures 9×8.7 m externally and 5.65×5.80 m internally, is crowned with guldasta turrets and a conical dome, and its façades are decorated with patterned brickwork. The mausoleum was entered on UNESCO's World Heritage Tentative List on 1 June 1996."
+  "description_en": "The Oqostona bobo mausoleum, located near Telpakchinor village, is an architectural monument dating to the late 10th–early 11th century. The mausoleum has a chorsi (four-room) plan, measures 9×8.7 m externally and 5.65×5.80 m internally, is crowned with guldasta turrets and a conical dome, and its façades are decorated with patterned brickwork. The mausoleum was entered on UNESCO's World Heritage Tentative List on 1 June 1996.",
+  "description_ru": "Мавзолей Ак-Астана-баба, расположенный близ села Тельпакчинар, — архитектурный памятник конца X — начала XI века. Мавзолей имеет планировку чорси (четырёхкомнатную), внешние размеры 9×8,7 м и внутренние 5,65×5,80 м, завершён башенками-гульдаста и коническим куполом, а его фасады украшены узорной кирпичной кладкой. 1 июня 1996 года мавзолей был включён в предварительный список Всемирного наследия ЮНЕСКО (Tentative List).",
+  "fact_ru": "По преданию, мавзолей был построен в честь Абу Хурайры, сподвижника Пророка, и он похоронен в этом месте. Эта традиция исторически не доказана, поэтому приводится как предание.",
+  "tradition_ru": "По преданию, здесь похоронен Абу Хурайра, сподвижник Пророка; эта традиция исторически не доказана и должна приводиться как предание."
  },
  {
   "slug": "sangardak-sharsharasi",
@@ -1093,7 +1151,10 @@
   ],
   "fact_uz": "Sangardak şarşarasi qişda qisman muzlaydi, 2023-yilgi anomal sovuqda esa butkul muzlab qolgan. Yozda suvi köpaygani uçun uni tomoşa qiliş uçun eng qulay mavsum may–sentabr hisoblanadi.",
   "fact_en": "The Sangardak waterfall partly freezes in winter, and during the anomalous cold of 2023 it froze completely. Because its flow increases in summer, May to September is considered the best season to visit it.",
-  "description_en": "The waterfall, located near Sangardak village in Sariosiyo district at the foot of the Hisor range, is formed not by a mountain river but by karst waters and springs inside the rocks. It pours down a steep cliff in numerous streams and is considered one of the highest waterfalls in Uzbekistan."
+  "description_en": "The waterfall, located near Sangardak village in Sariosiyo district at the foot of the Hisor range, is formed not by a mountain river but by karst waters and springs inside the rocks. It pours down a steep cliff in numerous streams and is considered one of the highest waterfalls in Uzbekistan.",
+  "description_ru": "Водопад у села Сангардак в Сариасийском районе, у подножия Гиссарского хребта, образуется не горной рекой, а карстовыми водами и родниками внутри скал. Он низвергается по отвесной скале множеством потоков и считается одним из самых высоких водопадов Узбекистана.",
+  "fact_ru": "Водопад Сангардак зимой частично замерзает, а во время аномальных холодов 2023 года замёрз полностью. Летом воды становится больше, поэтому самым удобным сезоном для его посещения считается период с мая по сентябрь.",
+  "tradition_ru": "Местные жители называют его также Шаршарамазор или Шарракмазор; говорят, что поблизости находятся места паломничества Ходжайилгор и Шаршарамазор."
  },
  {
   "slug": "xojaikon-tuz-gori",
@@ -1127,7 +1188,9 @@
   ],
   "fact_uz": "Ğor içidagi beşta muolaja kamerasining har biri harorati, namligi, bosimi va mikroelementlar tarkibi bilan bir-biridan farq qiladi. Devorlar esa qalinligi bir santimetrdan üç santimetrgaça bölgan tuz qatlami bilan qoplangan.",
   "fact_en": "Each of the five treatment chambers inside the cave differs from the others in temperature, humidity, pressure and trace-element composition. The walls are coated with a layer of salt between one and three centimetres thick.",
-  "description_en": "The natural salt cave, located in Sherobod district on the south-eastern slope of the Köhitang foothills at an altitude of approximately 1,200 metres above sea level, consists of a system of galleries inside a large salt monolith. Its walls are covered with a thin layer of salt, there is a spring of salty water inside, and it is used for speleotherapy for respiratory diseases."
+  "description_en": "The natural salt cave, located in Sherobod district on the south-eastern slope of the Köhitang foothills at an altitude of approximately 1,200 metres above sea level, consists of a system of galleries inside a large salt monolith. Its walls are covered with a thin layer of salt, there is a spring of salty water inside, and it is used for speleotherapy for respiratory diseases.",
+  "description_ru": "Природная соляная пещера на юго-восточном склоне предгорий хребта Кугитанг в Шерабадском районе, на высоте около 1200 метров над уровнем моря, представляет собой систему галерей в большом соляном монолите. Её стены покрыты тонким слоем соли, внутри есть источник солёной воды, а пещера используется для спелеотерапии при заболеваниях дыхательных путей.",
+  "fact_ru": "Каждая из пяти лечебных камер внутри пещеры отличается от других температурой, влажностью, давлением и составом микроэлементов. Стены же покрыты слоем соли толщиной от одного до трёх сантиметров."
  },
  {
   "slug": "topalang-suv-ombori",
@@ -1161,7 +1224,9 @@
   ],
   "fact_uz": "Bir izohga köra, «Töpolon» sözi «ğala-ğovur, şovqin» degan ma'noni bildiradi, u yana «çang va yomğir, kuçli şamol; qöylarning halokati» deb ham talqin qilingan. Daryo vodiysidagi çuqur jarliklarga qöylar tuşib ketib, yoqolganligi aytiladi.",
   "fact_en": "According to one explanation, the word “Töpolon” means “commotion, noise”; it has also been interpreted as “dust and rain, a strong wind; the perishing of sheep”. Sheep are said to have fallen into the deep ravines in the river valley and been lost.",
-  "description_en": "The reservoir, located in Sariosiyo district on the Töpalangdaryo riverbed between the southern spurs of the Surxontov and Hisor ranges, serves irrigation, hydropower and drinking-water supply. This narrow mountain basin, approximately 25 kilometres long with a volume of around 500 million cubic metres, stands out for its surrounding rocky slopes."
+  "description_en": "The reservoir, located in Sariosiyo district on the Töpalangdaryo riverbed between the southern spurs of the Surxontov and Hisor ranges, serves irrigation, hydropower and drinking-water supply. This narrow mountain basin, approximately 25 kilometres long with a volume of around 500 million cubic metres, stands out for its surrounding rocky slopes.",
+  "description_ru": "Водохранилище в русле Тупалангдарьи в Сариасийском районе, между Сурхантау и южными отрогами Гиссарского хребта, служит для орошения, гидроэнергетики и питьевого водоснабжения. Это узкое горное водохранилище длиной около 25 километров и объёмом около 500 миллионов кубических метров выделяется окружающими его скалистыми склонами.",
+  "fact_ru": "По одному объяснению, слово «Тополон» означает «шум, гам», а также его толкуют как «пыль и дождь, сильный ветер; гибель овец». Говорят, что овцы падали в глубокие овраги в долине реки и пропадали."
  },
  {
   "slug": "surxon-suv-ombori",
@@ -1189,7 +1254,9 @@
   ],
   "fact_uz": "2025-yilda «Janubiy Surxon» nomining «Surxon» deb özgartirilişi mamlakat böylab 130 ta suv obyekti nomini davlat tili qoidalariga muvofiqlaştiriş doirasida amalga oşirilgan.",
   "fact_en": "The renaming of “Janubiy Surxon” (Southern Surxon) to “Surxon” in 2025 was carried out as part of bringing the names of 130 water bodies across the country into line with the rules of the state language.",
-  "description_en": "The large reservoir, located in Qumqörğon district on the middle course of the Surxondaryo, was built for seasonal water regulation to irrigate cropland in the southern areas. This basin, formerly called Janubiy Surxon, was renamed Surxon in 2025, and ecotourism opportunities on its shore are now being discussed."
+  "description_en": "The large reservoir, located in Qumqörğon district on the middle course of the Surxondaryo, was built for seasonal water regulation to irrigate cropland in the southern areas. This basin, formerly called Janubiy Surxon, was renamed Surxon in 2025, and ecotourism opportunities on its shore are now being discussed.",
+  "description_ru": "Крупное водохранилище в среднем течении Сурхандарьи в Кумкурганском районе было построено для сезонного регулирования воды в целях орошения посевных площадей в южных районах. Этот водоём, прежде называвшийся Южно-Сурханским, в 2025 году был переименован в Сурханское, и сейчас обсуждаются возможности экотуризма на его берегу.",
+  "fact_ru": "В 2025 году переименование «Южно-Сурханского» в «Сурханское» было осуществлено в рамках приведения названий 130 водных объектов по всей стране в соответствие с правилами государственного языка."
  },
  {
   "slug": "machay-gori",
@@ -1217,7 +1284,9 @@
   ],
   "fact_uz": "Maçay ğorida toşdan yasaş juda qiyin bölgan yangi qurol şakllari — közi bor ignalar, ponasimon va tişli qurollar paydo bölgan. Bu topilmalar ğor aholisining suyakni ham mohirona qayta işlaganini körsatadi.",
   "fact_en": "New tool forms that are very hard to make from stone — eyed needles and wedge-shaped and toothed tools — appeared at Maçay Cave. These finds show that the cave's inhabitants also worked bone skilfully.",
-  "description_en": "The small cave, located in Boysun district near Pas-Maçay village on the right bank of the Maçaydaryo, was a dwelling place of ancient people. Two cultural layers belonging to the Mesolithic and the Late Mesolithic–Early Neolithic, stone tools and the bones of wild animals were found in it."
+  "description_en": "The small cave, located in Boysun district near Pas-Maçay village on the right bank of the Maçaydaryo, was a dwelling place of ancient people. Two cultural layers belonging to the Mesolithic and the Late Mesolithic–Early Neolithic, stone tools and the bones of wild animals were found in it.",
+  "description_ru": "Небольшая пещера на правом берегу Мачайдарьи близ села Пас-Мачай в Байсунском районе была стоянкой древних людей. В ней найдены два культурных слоя, относящиеся к мезолиту и позднему мезолиту — раннему неолиту, каменные орудия и кости диких животных.",
+  "fact_ru": "В Мачайской пещере появились новые формы орудий, которые очень трудно изготовить из камня, — иглы с ушком, клиновидные и зубчатые орудия. Эти находки показывают, что обитатели пещеры искусно обрабатывали и кость."
  },
  {
   "slug": "boybuloq-gori",
@@ -1253,7 +1322,9 @@
   ],
   "fact_uz": "Boybuloq aksariyat ohaktoş ğorlaridan farqli ölaroq suvning yer sirtidan singişi natijasida emas, kondensatsiya yolu bilan hosil bölgan, çunki eriydigan jins erimaydigan qatlamlar bilan qoplangan. Şuning uçun ğor asosan juda tor meandrlardan iborat bölib, ötib bölmaydigan sifon bilan tugaydi.",
   "fact_en": "Unlike most limestone caves, Boybuloq was formed not by water penetrating from the surface but by condensation, because the soluble rock is covered by insoluble layers. The cave therefore consists mainly of very narrow meanders and ends in an impassable siphon.",
-  "description_en": "Boybuloq, opening on the Surxontov range plateau near Dehibolo village in Boysun district, is considered the deepest cave in Central Asia. This complex karst system, whose entrance lies at 2,647 metres above sea level, is intended only for experienced speleologists."
+  "description_en": "Boybuloq, opening on the Surxontov range plateau near Dehibolo village in Boysun district, is considered the deepest cave in Central Asia. This complex karst system, whose entrance lies at 2,647 metres above sea level, is intended only for experienced speleologists.",
+  "description_ru": "Бой-Булок, открывающийся на плато хребта Сурхантау близ села Дехиболо в Байсунском районе, считается самой глубокой пещерой Центральной Азии. Эта сложная карстовая система, вход в которую расположен на высоте 2647 метров над уровнем моря, предназначена только для опытных спелеологов.",
+  "fact_ru": "В отличие от большинства известняковых пещер, Бой-Булок образовался не в результате просачивания воды с поверхности земли, а путём конденсации, поскольку растворимая порода перекрыта нерастворимыми слоями. Поэтому пещера состоит в основном из очень узких меандров и заканчивается непроходимым сифоном."
  },
  {
   "slug": "qizil-kanon",
@@ -1281,7 +1352,9 @@
   ],
   "fact_uz": "Qizil kanonning yopiq ekotizimi bir neça ming yillik davomida şakllangan: suv va şamol qattiq toş çölida öz izlarini qoldirib, toş labirintlar, yuzlab daralar va jarliklarni hosil qilgan.",
   "fact_en": "The Qizil Canyon's enclosed ecosystem took shape over several millennia: water and wind left their marks on the harsh stone desert, forming stone labyrinths, hundreds of gorges and cliffs.",
-  "description_en": "The Qizil Canyon, located near Boysun, consists of reddish rocks, gorges and stone labyrinths stretching for approximately 30 kilometres. In spring its surface is covered with grasses and medicinal plants, and its highest point is shown as the 1,218-metre Böritaxt mountain."
+  "description_en": "The Qizil Canyon, located near Boysun, consists of reddish rocks, gorges and stone labyrinths stretching for approximately 30 kilometres. In spring its surface is covered with grasses and medicinal plants, and its highest point is shown as the 1,218-metre Böritaxt mountain.",
+  "description_ru": "Каньон Кызыл, расположенный близ Байсуна, состоит из красноватых скал, ущелий и каменных лабиринтов, протянувшихся примерно на 30 километров. Весной его поверхность покрывается травами и лекарственными растениями, а самой высокой точкой указывается гора Буритахт высотой 1218 метров.",
+  "fact_ru": "Замкнутая экосистема каньона Кызыл формировалась на протяжении нескольких тысяч лет: вода и ветер оставили свои следы в твёрдой каменистой пустыне, образовав каменные лабиринты, сотни ущелий и оврагов."
  },
  {
   "slug": "xoja-gur-gur-ota",
@@ -1317,7 +1390,10 @@
   ],
   "fact_uz": "Rivoyatga köra, solih Xumajoy ota tuşida körgan joyga hassasini urganida baliqqa töla buloq otilib çiqqan va u umrining oxirigaça şu buloqni qöriqlagan. Ğordan oqib çiquvçi suv tabiat yaratgan toş hovuzga quyiladi, unda marinka balığı ham borligi aytiladi.",
   "fact_en": "According to tradition, when the righteous Xumajoy ota struck his staff at the place he had seen in a dream, a spring full of fish gushed out, and he guarded it for the rest of his life. The water flowing from the cave enters a stone pool created by nature, in which marinka fish are also said to live.",
-  "description_en": "The Xöja Ğur-Ğur ota massif in the Boysun mountains is famous for its approximately 500-metre sheer rock wall, deep canyons and numerous cave entrances. The official tourism description mentions ancient animal tracks and the burial place of Xumajoy ota here."
+  "description_en": "The Xöja Ğur-Ğur ota massif in the Boysun mountains is famous for its approximately 500-metre sheer rock wall, deep canyons and numerous cave entrances. The official tourism description mentions ancient animal tracks and the burial place of Xumajoy ota here.",
+  "description_ru": "Массив Ходжа Гур-Гур-ота в Байсунских горах известен примерно 500-метровой отвесной скальной стеной, глубокими каньонами и множеством входов в пещеры. В официальном туристическом описании здесь упоминаются следы древних животных и место захоронения Хумаджой-ота.",
+  "fact_ru": "По преданию, когда праведный Хумаджой-ота ударил посохом по месту, увиденному им во сне, забил источник, полный рыбы, и он до конца жизни охранял этот источник. Вода, вытекающая из пещеры, впадает в созданный природой каменный водоём, в котором, как говорят, водится и рыба маринка.",
+  "tradition_ru": "По преданию, когда праведный Хумаджой-ота ударил посохом по месту, увиденному им во сне, забил источник, и он до конца жизни охранял этот источник."
  },
  {
   "slug": "surxon-davlat-qoriqxonasi",
@@ -1353,7 +1429,9 @@
   ],
   "fact_uz": "Surxon davlat qöriqxonasi 1986-yilda Köhitang va Payğambar oroli qöriqxonalarini birlaştiş yolu bilan taşkil etilgan. U Şerobod va Termiz tumanlarida joylaşgan ikki alohida qismdan iborat bölib, unda 130 dan ortiq quş turi qayd etilgan.",
   "fact_en": "The Surxon State Reserve was established in 1986 by merging the Köhitang and Payğambar oroli reserves. It consists of two separate parts in Sherobod and Termiz districts, and more than 130 bird species have been recorded in it.",
-  "description_en": "The reserve, located in Sherobod district on the eastern slopes of the Köhitang range, was established in 1986 to preserve mountain ecosystems, forests and rare plant and animal species. It is an area under a strict protection regime, is not open to free tourism, and forms a single landscape with the natural complex of Köhitang on the Turkmenistan side."
+  "description_en": "The reserve, located in Sherobod district on the eastern slopes of the Köhitang range, was established in 1986 to preserve mountain ecosystems, forests and rare plant and animal species. It is an area under a strict protection regime, is not open to free tourism, and forms a single landscape with the natural complex of Köhitang on the Turkmenistan side.",
+  "description_ru": "Заповедник, расположенный в Шерабадском районе, на восточных склонах хребта Кугитанг, был создан в 1986 году для сохранения горных экосистем, лесов и редких видов растений и животных. Это территория со строгим режимом охраны, не открытая для свободного туризма, и она образует единый ландшафт с природным комплексом Кугитанга на туркменской стороне.",
+  "fact_ru": "Сурханский государственный заповедник был создан в 1986 году путём объединения Кугитангского и Арал-Пайгамбарского заповедников. Он состоит из двух отдельных частей, расположенных в Шерабадском и Термезском районах, и в нём зарегистрировано более 130 видов птиц."
  },
  {
   "slug": "paygambar-oroli",
@@ -1393,7 +1471,10 @@
   ],
   "fact_uz": "Orolda 150 tur ösimlik, 21 tur sutemizuvçi, 143 tur quş, 25 tur sudralib yuruvçi va taxminan 35 tur baliq qayd etilgan. Ular orasida katta va kiçik Amudaryo kurakburuni, burgut, qora laylak va Osiyo qunduzi kabi kamyob turlar bor.",
   "fact_en": "150 plant species, 21 mammal species, 143 bird species, 25 reptile species and about 35 fish species have been recorded on the island. Among them are rare species such as the large and small Amu Darya shovelnose, the golden eagle, the black stork and the Asian otter.",
-  "description_en": "Payğambar oroli, in the Amudaryo riverbed within Termiz district, is covered with reed beds, sand and tugai forests where turanga poplar and oleaster grow. It was set aside as a reserve to protect a unique population of Bukhara deer and the floodplain tugai ecosystem, and access is restricted because it is a border area."
+  "description_en": "Payğambar oroli, in the Amudaryo riverbed within Termiz district, is covered with reed beds, sand and tugai forests where turanga poplar and oleaster grow. It was set aside as a reserve to protect a unique population of Bukhara deer and the floodplain tugai ecosystem, and access is restricted because it is a border area.",
+  "description_ru": "Остров Арал-Пайгамбар в русле Амударьи на территории Термезского района покрыт камышовыми зарослями, песками и тугайными лесами, где растут туранга и джида. Он выделен как заповедник для охраны уникальной популяции бухарского оленя и пойменной тугайной экосистемы, а доступ ограничен из-за приграничной территории.",
+  "fact_ru": "На острове зарегистрировано 150 видов растений, 21 вид млекопитающих, 143 вида птиц, 25 видов пресмыкающихся и около 35 видов рыб. Среди них такие редкие виды, как большой и малый амударьинские лопатоносы, орёл, чёрный аист и среднеазиатская выдра.",
+  "tradition_ru": "По преданию, лодка с телом Зуль-Кифля остановилась посреди Амударьи, и остров возник на этом месте; мавзолей на острове связывается с этой традицией."
  },
  {
   "slug": "bobotog",
@@ -1429,7 +1510,9 @@
   ],
   "fact_uz": "Özbekistonda kobralar faqat Bobotoğda, Hisor tizmasi toğlarida va Surxondaryo vodiysida köproq uçraydi. Bobotoğda zaharli ilonlar köp bölib, şu hudud uçun endemik hisoblangan çarxilon ham uçraydi.",
   "fact_en": "In Uzbekistan, cobras are found mainly only in Bobotoğ, in the mountains of the Hisor range and in the Surxondaryo valley. Venomous snakes are numerous in Bobotoğ, including the çarxilon, which is considered endemic to this area.",
-  "description_en": "Bobotoğ, stretching along the Uzbekistan–Tajikistan border in the east of Surxondaryo region between the Surxondaryo and Kofarnihon rivers, is a dry mountain range approximately 125 kilometres long. Its highest peak is the 2,290-metre Zarkosa, and dry streams, pistachio groves and wild mountain goats are found on its slopes."
+  "description_en": "Bobotoğ, stretching along the Uzbekistan–Tajikistan border in the east of Surxondaryo region between the Surxondaryo and Kofarnihon rivers, is a dry mountain range approximately 125 kilometres long. Its highest peak is the 2,290-metre Zarkosa, and dry streams, pistachio groves and wild mountain goats are found on its slopes.",
+  "description_ru": "Бабатаг, протянувшийся на востоке Сурхандарьинской области вдоль узбекско-таджикской границы между реками Сурхандарья и Кафирниган, — сухой горный хребет длиной около 125 километров. Его высшая вершина — Заркоса высотой 2290 метров, а на склонах встречаются сухие саи, фисташковые заросли и дикие горные козлы.",
+  "fact_ru": "В Узбекистане кобры чаще встречаются только на Бабатаге, в горах Гиссарского хребта и в долине Сурхандарьи. На Бабатаге много ядовитых змей, встречается и песчаная эфа, считающаяся эндемиком этой территории."
  },
  {
   "slug": "kattaqum",
@@ -1463,7 +1546,9 @@
   ],
   "fact_uz": "Kattaqumda qum böranlari va «afğon şamoli» ta'sirini kamaytiş uçun saksovul köçatlari ekilib, uruği sepilib, «yaşil qalqon» barpo etilmoqda. Massiv Termiz, Angor va Jarqörğon tumanlari tutaşgan hududda joylaşgan.",
   "fact_en": "In Kattaqum, saxaul seedlings are being planted and seed sown to create a “green shield” reducing the impact of sandstorms and the “Afghan wind”. The massif lies where Termiz, Angor and Jarqörğon districts meet.",
-  "description_en": "Kattaqum, in the Lower Surxon plain, is a desert massif of barkhan sands and sandy slopes and belongs to the system of uplands separating the Sherobod steppe from the Surxondaryo valley. Here saxaul groves are being expanded to reduce sand movement and the impact of the “Afghan wind”."
+  "description_en": "Kattaqum, in the Lower Surxon plain, is a desert massif of barkhan sands and sandy slopes and belongs to the system of uplands separating the Sherobod steppe from the Surxondaryo valley. Here saxaul groves are being expanded to reduce sand movement and the impact of the “Afghan wind”.",
+  "description_ru": "Каттакум в Нижнесурханской равнине — пустынный массив из барханных песков и песчаных склонов, входящий в систему возвышенностей, отделяющих Шерабадскую пустыню от долины Сурхандарьи. Здесь расширяются саксауловые насаждения, чтобы уменьшить перенос песка и воздействие «афганского ветра».",
+  "fact_ru": "В Каттакуме высаживают саженцы саксаула и сеют его семена, создавая «зелёный щит», чтобы уменьшить воздействие песчаных бурь и «афганского ветра». Массив расположен на территории, где сходятся Термезский, Ангорский и Джаркурганский районы."
  },
  {
   "slug": "eski-termiz",
@@ -1521,7 +1606,10 @@
     "period": "Ilk o'rta asrlar",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
-  ]
+  ],
+  "description_ru": "Руины древнего города общей площадью около 500 гектаров, расположенные примерно в 5 км к северо-западу от современного Термеза, на берегу Амударьи, состоят из арка (цитадели), двух шахристанов и рабада. Город, в кушанский период бывший крупным административным и идеологическим центром Северной Бактрии, был разрушен монголами в 1220 году и впоследствии лишь частично возродился.",
+  "fact_ru": "Толщина культурных слоёв в арке Старого Термеза достигает от 2 до 19 метров. Это показывает, что жизнь города тысячелетиями сохранялась слой за слоем на одном и том же месте.",
+  "tradition_ru": "В документе ЮНЕСКО говорится, что в эллинистический период город назывался Деметрией, а в кушанский — Тармитом; эти идентификации следует рассматривать как научные предположения, а не как точно доказанные названия."
  },
  {
   "slug": "ayritom",
@@ -1570,7 +1658,9 @@
     "period": "Kushan davri",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
-  ]
+  ],
+  "description_ru": "Руины древнего города площадью около 90 гектаров, расположенные в 18 км к востоку от Термеза, на крутом берегу Амударьи, рядом с древней переправой. На греко-бактрийском укреплении в кушанский период был построен буддийский храмовый комплекс, а знаменитый Айртамский фриз с изображениями музыкантов, найденный в 1932–1933 годах, сейчас хранится в Государственном Эрмитаже в Санкт-Петербурге.",
+  "fact_ru": "В Айртаме в 1933 году были проведены первые раскопки, но дневники экспедиции и чертежи сгорели. Несмотря на это, остатки поздних сооружений позволили установить, что здесь были укрепление греко-бактрийского периода и буддийский комплекс кушанского периода."
  },
  {
   "slug": "jarqoton",
@@ -1605,7 +1695,10 @@
     "period": "Mil. avv. II ming yillik",
     "url": "https://arxeologiya-muzeyi.uz/exhibits"
    }
-  ]
+  ],
+  "description_ru": "Протогород бронзового века площадью более 100 гектаров, расположенный к юго-западу от Шерабада, в старом русле Бустансая, состоит из арка, дворцово-храмового комплекса, квартала гончаров и большого некрополя. На памятнике, открытом в 1973 году Пидаевым и Пилипко, изучено более 2000 погребений бронзового века, и он считается одним из крупнейших центров Сапаллинской культуры.",
+  "fact_ru": "Железные заклёпки и кольцо, найденные в слоях Джаркутана, считаются древнейшими известными образцами железа в Центральной Азии. Это показывает, что жители этого города бронзового века были передовыми в обработке металла.",
+  "tradition_ru": "Некоторые исследователи связывают Джаркутан с ранними формами зороастризма; это научная гипотеза, и её не следует подавать как доказанный факт."
  },
  {
   "slug": "qiziltepa-shorchi",
@@ -1640,7 +1733,9 @@
     "period": "Ilk temir davri / Ahamoniylar davri",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
-  ]
+  ],
+  "description_ru": "Руины древнего города прямоугольного плана (420×360 м) и площадью около 16 гектаров, расположенные в Шурчинском районе, на правом берегу реки Кызылсу. Город, окружённый толстыми стенами из пахсы и сырцового кирпича, башнями, бойницами для стрельбы из лука и рвом, считается центром оазиса Миршади.",
+  "fact_ru": "Раскопки показали, что Кызылтепа первоначально была построена как зороастрийский храм огня; в ней был большой алтарь огня из сырцового кирпича. Когда храм закрыли, перед главной дверью вертикально поставили зелёный песчаник — исследователи толкуют это как знак символической «смерти» священного места."
  },
  {
   "slug": "hayitobodtepa",
@@ -1668,7 +1763,10 @@
   ],
   "fact_uz": "Mahalliy rivoyatga köra devor içidagi 12 ta qörğon «Oqqörğonlar» deb atalgan va joy Hayitbek ismli kişiga qaragan. Bu xalq an'anasi bölib, tarixiy sana sifatida tasdiqlanmagan.",
   "fact_en": "According to local tradition, the 12 mounds inside the walls were called the “Oqqorghonlar” (White Mounds) and the place belonged to a man named Hayitbek. This is folk tradition, not a confirmed historical date.",
-  "description_en": "An ancient walled settlement in the middle course of the Surkhandarya, about 7 km north of Jarqorghon, considered one of the political centres of the Surkhan oasis in the Early Iron Age. A Czech–Uzbek archaeological mission has systematically studied the farmland around it since 2021, and finds show life continuing from the Achaemenid period to the Middle Ages."
+  "description_en": "An ancient walled settlement in the middle course of the Surkhandarya, about 7 km north of Jarqorghon, considered one of the political centres of the Surkhan oasis in the Early Iron Age. A Czech–Uzbek archaeological mission has systematically studied the farmland around it since 2021, and finds show life continuing from the Achaemenid period to the Middle Ages.",
+  "description_ru": "Древнее поселение, окружённое стеной, расположенное примерно в 7 км к северу от Джаркургана, в среднем течении Сурхандарьи, считается одним из политических центров Сурханского оазиса в раннем железном веке. Чешско-узбекская археологическая миссия с 2021 года систематически изучает окружающую его сельскохозяйственную территорию, и находки свидетельствуют о жизни, продолжавшейся от ахеменидского периода до средневековья.",
+  "fact_ru": "По местному преданию, 12 курганов внутри стены назывались «Аккурганами», а место принадлежало человеку по имени Хайитбек. Это народная традиция, не подтверждённая как историческая дата.",
+  "tradition_ru": "В местных преданиях говорится, что 12 курганов внутри стены назывались «Аккурганами», а место принадлежало человеку по имени Хайитбек; это народное предание, а не историческая дата."
  },
  {
   "slug": "hayrabodtepa",
@@ -1700,7 +1798,9 @@
   ],
   "fact_uz": "Qazişmalarda Rim imperatori Neronning tangasi topilgan. Bunday topilma Çağoniyon qal'asini Rim davri tangalari aylanib yurgan keng savdo dunyosi bilan boğlaydi.",
   "fact_en": "Excavations uncovered a coin of the Roman emperor Nero. Such a find links the Chaghaniyan fortress to the wider trading world in which Roman-era coins circulated.",
-  "description_en": "Ruins of an ancient Chaghaniyan city-fortress in Angor district, north of Termez, about 1.5 hectares in area and 150×100 m in plan. Excavations found structures dating from the 3rd–1st centuries BC to the 5th–7th centuries AD, including a coin of the Roman emperor Nero."
+  "description_en": "Ruins of an ancient Chaghaniyan city-fortress in Angor district, north of Termez, about 1.5 hectares in area and 150×100 m in plan. Excavations found structures dating from the 3rd–1st centuries BC to the 5th–7th centuries AD, including a coin of the Roman emperor Nero.",
+  "description_ru": "Руины древнего города-крепости Чаганиана площадью около 1,5 гектара и планом 150×100 м, расположенные в Ангорском районе, к северу от Термеза. При раскопках найдены сооружения от III–I веков до н. э. до V–VII веков н. э., в том числе монета римского императора Нерона.",
+  "fact_ru": "При раскопках найдена монета римского императора Нерона. Такая находка связывает крепость Чаганиана с широким торговым миром, в котором обращались монеты римского периода."
  },
  {
   "slug": "kuchuktepa",
@@ -1732,7 +1832,9 @@
   ],
   "fact_uz": "Radiokarbon sanalari Kuçuk madaniyati xronologiyasini qayta körişga majbur qildi: Kuçuk I–II taxminan miloddan avvalgi 1400–1000, Kuçuk III esa 1000–800 yillarga qöyiladi. Şunday qilib manzilgoh eski darsliklardagi sanalardan ança qadimgiroq bölub çiqdi.",
   "fact_en": "Radiocarbon dates forced a revision of the Kuchuk culture chronology: Kuchuk I–II is now placed at about 1400–1000 BC and Kuchuk III at 1000–800 BC. The settlement thus turned out considerably older than in older textbooks.",
-  "description_en": "Ruins of a Late Bronze Age and Early Iron Age fortified settlement, circular in shape and about 8 m high, in Muzrabot district on the southern slope of the Kohitang mountains, by the Ulanbuloqsoy stream. Identified by Albaum in 1962, it is the type site of the Kuchuk culture, and its layers are central to establishing the Early Iron Age chronology of the Surkhan–Sherabad valley."
+  "description_en": "Ruins of a Late Bronze Age and Early Iron Age fortified settlement, circular in shape and about 8 m high, in Muzrabot district on the southern slope of the Kohitang mountains, by the Ulanbuloqsoy stream. Identified by Albaum in 1962, it is the type site of the Kuchuk culture, and its layers are central to establishing the Early Iron Age chronology of the Surkhan–Sherabad valley.",
+  "description_ru": "Руины кургана позднего бронзового и раннего железного веков круглой формы и высотой около 8 м, расположенные в Музрабадском районе, на южном склоне горы Кугитанг, на берегу Уланбулак-сая. Памятник, выявленный в 1962 году Альбаумом, — опорное поселение Кучукской культуры, и его слои занимают ключевое место в определении хронологии раннего железного века Сурхан-Шерабадской долины.",
+  "fact_ru": "Радиоуглеродные даты заставили пересмотреть хронологию Кучукской культуры: Кучук I–II относят примерно к 1400–1000 годам до н. э., а Кучук III — к 1000–800 годам. Таким образом, поселение оказалось значительно древнее дат в старых учебниках."
  },
  {
   "slug": "jondavlattepa",
@@ -1764,7 +1866,9 @@
   ],
   "fact_uz": "Jondavlattepa qadimgi Branxidlar şahri bölgan bölüşi mumkin degan taxmin bor. Bu hali isbotlanmagan ilmiy faraz bölib, yodgorlikning qadimgi nomi aniq belgilanmagan.",
   "fact_en": "Jondavlattepa has been proposed as a candidate for the ancient city of Branchides. This remains an unproven scholarly hypothesis, and the site's ancient name has not been firmly established.",
-  "description_en": "Polygonal city ruins of about 8 hectares north-east of Sherobod, with two gates strengthened by towers and a high citadel in the north-western corner. It is considered the largest fortified settlement of the Sherobod oasis, flourished in the Kushan period and was excavated by a Czech–Uzbek expedition in 2002–2006."
+  "description_en": "Polygonal city ruins of about 8 hectares north-east of Sherobod, with two gates strengthened by towers and a high citadel in the north-western corner. It is considered the largest fortified settlement of the Sherobod oasis, flourished in the Kushan period and was excavated by a Czech–Uzbek expedition in 2002–2006.",
+  "description_ru": "Руины многоугольного города площадью около 8 гектаров, расположенные к северо-востоку от Шерабада; двое его ворот были укреплены башнями, а в северо-западном углу находился высокий арк. Он считается крупнейшим укреплённым поселением Шерабадского оазиса, процветал в кушанский период и раскапывался в 2002–2006 годах чешско-узбекской экспедицией.",
+  "fact_ru": "Существует предположение, что Джандавлаттепа могла быть древним городом Бранхидов. Это пока недоказанная научная гипотеза, и древнее название памятника точно не установлено."
  },
  {
   "slug": "budrach",
@@ -1796,7 +1900,10 @@
   ],
   "fact_uz": "1987-yilda Budraçda XI asr örtasiga oid katta bronza buyumlar xazinasi topildi. U Çağoniyon nafaqat poytaxt, balki bronza metallga işlov beriş markazi bölganini körsatadi.",
   "fact_en": "In 1987 a large hoard of bronze objects dating to the mid-11th century was found at Budrach. It shows that Chaghaniyan was not only a capital but also a centre of bronze metalworking.",
-  "description_en": "City ruins 6 km south-east of Denov, where the Qizilsuv flows into the Surkhandarya, identified with the medieval capital of Chaghaniyan (Saghaniyan). The citadel and the roughly 50-hectare shahristan were surrounded by a wall and moat, and 10th–11th-century rooms were excavated in the Dunyotepa part."
+  "description_en": "City ruins 6 km south-east of Denov, where the Qizilsuv flows into the Surkhandarya, identified with the medieval capital of Chaghaniyan (Saghaniyan). The citadel and the roughly 50-hectare shahristan were surrounded by a wall and moat, and 10th–11th-century rooms were excavated in the Dunyotepa part.",
+  "description_ru": "Руины города, расположенные в 6 км к юго-востоку от Денау, у впадения Кызылсу в Сурхандарью, отождествляются со средневековой столицей Чаганиана (Саганиана). Арк и шахристан площадью около 50 гектаров окружены стеной и рвом, а в части Дуньётепа раскопаны помещения X–XI веков.",
+  "fact_ru": "В 1987 году в Будраче был найден большой клад бронзовых изделий, относящийся к середине XI века. Он показывает, что Чаганиан был не только столицей, но и центром обработки бронзового металла.",
+  "tradition_ru": "Название «Будрач» иногда объясняют, связывая его с буддизмом; в научной литературе оно приводится и как имя человека (вождя племени ябаку), поэтому этимология неясна."
  },
  {
   "slug": "bandixontepa-2",
@@ -1824,7 +1931,9 @@
   ],
   "fact_uz": "Topilmalar orasida dengiz çiğanoqlari ham bor — içki Baqtriya şahri uzoq aloqalarga ega bölgan. Hozirça taxminan 10 000 kvadrat metr maydonning atigi 300 kvadrat metri qazilgan.",
   "fact_en": "The finds include seashells — this inland Bactrian town had far-reaching contacts. So far only about 300 of its estimated 10,000 square metres have been excavated.",
-  "description_en": "Early Iron Age city ruins in the Bandixon oasis, identified in 1969 and excavated since 2023 by a joint Chinese–Uzbek expedition. An eastern defensive wall, adjoining rooms, pottery characteristic of the Yaz culture and stone grain-grinding tools have been found."
+  "description_en": "Early Iron Age city ruins in the Bandixon oasis, identified in 1969 and excavated since 2023 by a joint Chinese–Uzbek expedition. An eastern defensive wall, adjoining rooms, pottery characteristic of the Yaz culture and stone grain-grinding tools have been found.",
+  "description_ru": "Руины города раннего железного века в Бандиханском оазисе, выявленные в 1969 году и с 2023 года раскапываемые китайско-узбекской совместной экспедицией. Найдены восточная оборонительная стена и примыкающие друг к другу помещения, керамические сосуды, характерные для культуры Яз, и каменные орудия для измельчения зерна.",
+  "fact_ru": "Среди находок есть и морские раковины — город внутренней Бактрии имел дальние связи. Пока раскопано лишь 300 квадратных метров из площади около 10 000 квадратных метров."
  },
  {
   "slug": "uzundara",
@@ -1862,7 +1971,9 @@
   ],
   "fact_uz": "Qal'ada Yevtidem I tangalari, Iskandar turidagi tanga va temir qalqonning parçasi topilgan. Bu topilmalar Uzundaraning ellinistik hukmdorlar almasişgan davrda ham çegara qal'asi bölib qolganini körsatadi.",
   "fact_en": "Coins of Euthydemus I, a coin of Alexander type and a fragment of an iron shield boss were found in the fortress. These finds show Uzundara remained a border fortress as Hellenistic rulers succeeded one another.",
-  "description_en": "A Hellenistic fortress of about 2 hectares on top of Susiztog in the Boysun mountains, with stone walls nearly a kilometre long and 13 rectangular towers. It formed part of the system of fortifications protecting Bactria's northern borders from nomad attacks and was identified by Rtveladze in 1991."
+  "description_en": "A Hellenistic fortress of about 2 hectares on top of Susiztog in the Boysun mountains, with stone walls nearly a kilometre long and 13 rectangular towers. It formed part of the system of fortifications protecting Bactria's northern borders from nomad attacks and was identified by Rtveladze in 1991.",
+  "description_ru": "Крепость эллинистического периода в Байсунских горах, на вершине Сусизтага, площадью около 2 гектаров, с каменными стенами длиной почти километр и 13 четырёхугольными башнями. Крепость входила в систему укреплений, защищавших северные границы Бактрии от набегов кочевников, и была выявлена Ртвеладзе в 1991 году.",
+  "fact_ru": "В крепости найдены монеты Евтидема I, монета типа Александра и фрагмент железного щита. Эти находки показывают, что Узундара оставалась пограничной крепостью и в период смены эллинистических правителей."
  },
  {
   "slug": "molalitepa",
@@ -1901,7 +2012,9 @@
     "period": "Bronza davri",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
-  ]
+  ],
+  "description_ru": "Поселение позднего бронзового века в махалле «Карсаген» Алтынсайского района; этап Молали сапаллинской культуры назван по этому памятнику. При раскопках обнаружены крупное круглое сооружение, гончарная печь и отходы производства; значительная часть памятника осталась под современным селом и частично разрушена.",
+  "fact_ru": "В Молали за пределами жилой территории найдены две гончарные печи, а анализы показали, что изящная керамика, изготовленная на гончарном круге, производилась на месте. Значит, у этого поселения был собственный гончарный центр."
  },
  {
   "slug": "takiya-ota-ziyoratgohi",
@@ -1933,7 +2046,10 @@
   ],
   "fact_uz": "Rivoyatga köra bu yerda söfiy avliyo Hazrati Xöja Qutbiddin dafn etilgan va xonaqoh yonidagi çillaxonada söfiylar qirq kun çilla ötirgan. Dafn etilgan şaxsning nomi hujjat bilan tasdiqlanmagan, şu bois bu an'ana sifatida beriladi.",
   "fact_en": "Tradition holds that the Sufi saint Hazrati Khoja Qutbiddin is buried here and that Sufis spent forty days in retreat in the chillakhana beside the khanqah. The buried person's name is not documented, so this is given as tradition.",
-  "description_en": "A five-domed mausoleum in Takiya mahalla, Qiziriq district, consisting of two rooms and an open iwan, with four graves inside. In 2003 it was included by a Cabinet of Ministers resolution in the list of shrines transferred to the Muslim Board of Uzbekistan."
+  "description_en": "A five-domed mausoleum in Takiya mahalla, Qiziriq district, consisting of two rooms and an open iwan, with four graves inside. In 2003 it was included by a Cabinet of Ministers resolution in the list of shrines transferred to the Muslim Board of Uzbekistan.",
+  "description_ru": "Пятикупольный мавзолей в махалле Такия Кызырыкского района, состоящий из двух помещений и открытого айвана; внутри четыре могилы. В 2003 году постановлением Кабинета Министров он был включён в список святынь, переданных в ведение Управления мусульман Узбекистана.",
+  "fact_ru": "По преданию, здесь похоронен суфийский святой Хазрат Ходжа Кутбиддин, а в чилляхане рядом с ханакой суфии проводили сорокадневное уединение — чиллю. Имя похороненного документально не подтверждено, поэтому это приводится как предание.",
+  "tradition_ru": "По преданию, здесь похоронен суфийский святой Хазрат Ходжа Кутбиддин, а в чилляхане рядом с ханакой суфии проводили сорокадневное уединение — чиллю; имя похороненного документально не подтверждено."
  },
  {
   "slug": "sayyid-jamoliddin-kamoliddin-majmuasi",
@@ -1961,7 +2077,10 @@
   ],
   "fact_uz": "Mahalliy ma'lumotga köra Sayyid Kamoliddin kulolçilik maktabi asosçisi, Sayyid Jamoliddin esa diniy ilmlar bilan birga astronomiya va tabiiy fanlar bilimdoni bölgan. Bu tarjimai hol tafsilotlari mustaqil manba bilan tasdiqlanmagan.",
   "fact_en": "According to local accounts, Sayyid Kamoliddin founded a pottery school, while Sayyid Jamoliddin was versed in astronomy and the natural sciences as well as religious learning. These biographical details have not been confirmed by an independent source.",
-  "description_en": "A three-domed baked-brick mausoleum complex in Qumqorghon district, designated a state-protected 19th-century architectural monument. In the 2021 pilgrimage-tourism resolution it was listed as a site in the district's Kakaydi village."
+  "description_en": "A three-domed baked-brick mausoleum complex in Qumqorghon district, designated a state-protected 19th-century architectural monument. In the 2021 pilgrimage-tourism resolution it was listed as a site in the district's Kakaydi village.",
+  "description_ru": "Комплекс трёхкупольного мавзолея из обожжённого кирпича в Кумкурганском районе, обозначенный как архитектурный памятник XIX века, находящийся под государственной охраной. В постановлении 2021 года о паломническом туризме он включён в список как объект, расположенный в селе Какайды этого района.",
+  "fact_ru": "По местным сведениям, Саййид Камолиддин был основателем школы гончарства, а Саййид Джамолиддин наряду с религиозными науками знал астрономию и естественные науки. Эти биографические подробности не подтверждены независимым источником.",
+  "tradition_ru": "По местным сведениям, в комплексе похоронены религиозный учёный и основатель школы гончарства Саййид Камолиддин, а также знаток религиозных наук, астрономии и естественных наук Саййид Джамолиддин; эти биографические подробности не были подтверждены независимым источником."
  },
  {
   "slug": "said-otaliq-madrasasi",
@@ -2000,7 +2119,9 @@
   ],
   "fact_uz": "Madrasa sanasi bahsli: rasmiy meros röyxati uni XVI asrga qöyadi, «Fathnomayi sultoniy»ga tayangan manbalar esa XIX asrda Amir Haydarning qaynotasi Said otaliq homiyligida, me'mor Ahmad Mamat Buxoriy tomonidan qurilgan deydi. Ikki sana orasida üç asr farq bor.",
   "fact_en": "The madrasa's date is disputed: the official heritage list places it in the 16th century, while sources citing the “Fathnomayi sultoniy” say it was built in the 19th century under Said otaliq, father-in-law of Amir Haydar, by architect Ahmad Mamat Bukhariy. Three centuries separate the two datings.",
-  "description_en": "A two-storey madrasa on Mustaqillik Street in the centre of Denov, standing out as a large Bukhara-style madrasa in Surkhandarya. The building was entered in the republican cultural heritage list in 2019, but reports from 2018–2020 described it as being in a deplorable condition."
+  "description_en": "A two-storey madrasa on Mustaqillik Street in the centre of Denov, standing out as a large Bukhara-style madrasa in Surkhandarya. The building was entered in the republican cultural heritage list in 2019, but reports from 2018–2020 described it as being in a deplorable condition.",
+  "description_ru": "Двухэтажное медресе в центре города Денау, на улице Мустакиллик, выделяющееся как крупное медресе Сурхандарьи в бухарском стиле. В 2019 году здание включено в список объектов культурного наследия республиканского значения, однако в сообщениях 2018–2020 годов говорилось о его плачевном состоянии.",
+  "fact_ru": "Дата медресе спорна: официальный список наследия относит его к XVI веку, а источники, опирающиеся на «Фатхнаме-и султани», утверждают, что оно было построено в XIX веке под покровительством Саид аталыка, тестя эмира Хайдара, архитектором Ахмадом Маматом Бухари. Между двумя датировками — три века."
  },
  {
   "slug": "xoja-alouddin-attor-valiy-ziyoratgohi",
@@ -2040,7 +2161,10 @@
   ],
   "fact_uz": "«Attor» — atirfuruş degani: oila bu laqabni otasi xöşböy moddalar bilan savdo qilgani uçun olgan. Alouddin Attor Bahouddin Naqşbandning muridi, kuyovi va ikki halifasidan biri bölgan.",
   "fact_en": "“Attor” means perfumer: the family took the name because his father traded in fragrances. Alouddin Attor was a disciple, son-in-law and one of the two successors of Bahauddin Naqshband.",
-  "description_en": "A shrine in the Sarmozorota cemetery in Namozgoh mahalla, Denov district, considered the burial place of the Naqshbandi shaykh Khoja Alouddin Attor. A new mausoleum was built on the site of the old one in 2019–2020, and the site was entered in the national heritage list in 2019."
+  "description_en": "A shrine in the Sarmozorota cemetery in Namozgoh mahalla, Denov district, considered the burial place of the Naqshbandi shaykh Khoja Alouddin Attor. A new mausoleum was built on the site of the old one in 2019–2020, and the site was entered in the national heritage list in 2019.",
+  "description_ru": "Святыня на кладбище Сармазор-ота в махалле Намазгох Денауского района, считающаяся местом захоронения накшбандийского шейха Ходжи Алауддина Аттара. На месте старого мавзолея в 2019–2020 годах построен новый мавзолей, а объект в 2019 году включён в национальный список наследия.",
+  "fact_ru": "«Аттар» означает торговец благовониями: семья получила это прозвище потому, что его отец торговал ароматическими веществами. Алауддин Аттар был мюридом Бахауддина Накшбанда, его зятем и одним из двух его халифов.",
+  "tradition_ru": "В источниках Алауддин Аттар упоминается как мюрид Бахауддина Накшбанда, его зять и один из двух его халифов; в народе это место также называют Шейх Аттар Вали или Остона-бува."
  },
  {
   "slug": "sofi-olloyor-majmuasi",
@@ -2080,7 +2204,10 @@
   ],
   "fact_uz": "Rivoyatga köra qişloq avval ilonlar makoni bölüb, «Vaxşimor» — ilonlar vodiysi deb atalgan, Söfi Olloyor esa ilonlarni haydab yuborgan. Yana aytilişiça, uning hassasi tekkan joydan suv çiqqan; bular an'ana sifatida beriladi.",
   "fact_en": "Tradition says the village was once a haunt of snakes, called “Vakhshimor” — valley of snakes — and that Sufi Olloyor drove the snakes away. Water is also said to have sprung up where his staff touched the ground; these are given as tradition.",
-  "description_en": "A complex combining a mosque and mausoleum in Katta Vakhshivor village, Oltinsoy district, on the bank of the Vakhshivor stream. The poet and Sufi figure Sufi Olloyor spent the last years of his life in this village, died and was buried here."
+  "description_en": "A complex combining a mosque and mausoleum in Katta Vakhshivor village, Oltinsoy district, on the bank of the Vakhshivor stream. The poet and Sufi figure Sufi Olloyor spent the last years of his life in this village, died and was buried here.",
+  "description_ru": "Комплекс в селе Катта Вахшивор Алтынсайского района, на берегу сая Вахшивор, объединяет мечеть и мавзолей. Поэт и деятель тариката Суфи Аллаяр провёл последние годы жизни в этом селе, здесь умер и был похоронен.",
+  "fact_ru": "По преданию, село прежде было местом обитания змей и называлось «Вахшимар» — долина змей, а Суфи Аллаяр прогнал змей. Рассказывают также, что там, где коснулся земли его посох, забила вода; всё это приводится как предание.",
+  "tradition_ru": "В местных преданиях рассказывается, как Аллаяр привёл в село воду и благоустроил его, а также написал письмо царю змей; всё это приводится как предание."
  },
  {
   "slug": "otoulla-said-vaqqos-maqbarasi",
@@ -2108,7 +2235,10 @@
   ],
   "fact_uz": "Maqbara laşkarboşi Otoulla eşon Mir Haydar nomi bilan boğlanadi, ammo bu nisbatning hujjatli asosi aniqlaştiŗilmagan. Şu bois u an'ana sifatida beriladi, isbotlangan fakt sifatida emas.",
   "fact_en": "The mausoleum is linked with the name of the military commander Otoulla eshon Mir Haydar, but the documentary basis for this attribution has not been established. It is therefore given as tradition, not proven fact.",
-  "description_en": "A single-room, undecorated mausoleum with a conical dome in Sherobod district, built of mudbrick. Its overall plan is recorded as 6.80×6.40 metres and its inner chamber as 5.25×4.75 metres."
+  "description_en": "A single-room, undecorated mausoleum with a conical dome in Sherobod district, built of mudbrick. Its overall plan is recorded as 6.80×6.40 metres and its inner chamber as 5.25×4.75 metres.",
+  "description_ru": "Однокамерный мавзолей без украшений, с кулохообразным куполом, в Шерабадском районе, построенный из сырцового кирпича. Его общий план зафиксирован как 6,80×6,40 метра, внутреннее помещение — 5,25×4,75 метра.",
+  "fact_ru": "Мавзолей связывают с именем военачальника Отоулла-ишана Мир Хайдара, однако документальная основа этого отождествления не выяснена. Поэтому оно приводится как предание, а не как доказанный факт.",
+  "tradition_ru": "Мавзолей связывали с именем военачальника Отоулла-ишана Мир Хайдара; документальная основа этого отождествления не была выяснена."
  },
  {
   "slug": "zulkifl-maqbarasi",
@@ -2148,7 +2278,10 @@
   ],
   "fact_uz": "Rivoyatga köra Zulkiflning tobuti Amudaryoga qöyib yuborilgan va oqimga qarşi suzib, töxtagan joyida kömilgan — orol şundan «Payğambar oroli» deb atalgan. Bu dafn tarixiy fakt sifatida tasdiqlanmagan.",
   "fact_en": "Legend says Zulkifl's coffin was set afloat on the Amu Darya, swam against the current, and was buried where it stopped — hence the island's name, “Prophet's Island”. This burial is not confirmed as historical fact.",
-  "description_en": "A complex in the southern part of Paygambar Island in the Amu Darya, consisting of a domed mosque, a burial chamber and two additional rooms. Because the island lies within the Surkhan State Reserve and the state border zone, it is not open to ordinary pilgrimage visits."
+  "description_en": "A complex in the southern part of Paygambar Island in the Amu Darya, consisting of a domed mosque, a burial chamber and two additional rooms. Because the island lies within the Surkhan State Reserve and the state border zone, it is not open to ordinary pilgrimage visits.",
+  "description_ru": "Комплекс в южной части острова Пайгамбар на Амударье состоит из купольной мечети, гурханы и двух дополнительных помещений. Поскольку остров находится на территории Сурханского государственного заповедника и государственной границы, он не открыт для обычного паломничества.",
+  "fact_ru": "По преданию, гроб Зу-ль-кифля пустили по Амударье, и он поплыл против течения, а там, где остановился, его похоронили — оттого остров и назвали «островом Пайгамбар». Это захоронение не подтверждено как исторический факт.",
+  "tradition_ru": "По преданию, здесь похоронен пророк Зу-ль-кифль, и рассказывают, что его гроб пустили по Амударье и похоронили там, где он остановился; это захоронение не подтверждено как исторический факт."
  },
  {
   "slug": "dostlik-koprigi-hayraton",
@@ -2183,7 +2316,9 @@
   ],
   "fact_uz": "Bu köprik Afğoniston–Özbekiston çegarasidagi yagona qat'iy aloqa yöli hisoblanadi. Sovet qoşinlarining Afğonistondan songgi bölünmalari 1989-yil 15-fevralda aynan şu köprikdan ötib qaytgan.",
   "fact_en": "This bridge is the only fixed link across the Afghanistan–Uzbekistan border. The last Soviet forces withdrew from Afghanistan across this very bridge on 15 February 1989.",
-  "description_en": "A steel truss bridge over the Amu Darya linking Uzbekistan with the Afghan town of Hairatan, about 816 metres long, carrying both road and rail traffic on a single deck. It opened on 12 May 1982, was closed in 1997 and reopened in December 2001."
+  "description_en": "A steel truss bridge over the Amu Darya linking Uzbekistan with the Afghan town of Hairatan, about 816 metres long, carrying both road and rail traffic on a single deck. It opened on 12 May 1982, was closed in 1997 and reopened in December 2001.",
+  "description_ru": "Стальной ферменный мост через Амударью, соединяющий Узбекистан с афганским городком Хайратон, длиной около 816 метров; по одной полосе по нему проходят и автомобильное, и железнодорожное движение. Он открыт 12 мая 1982 года, закрыт в 1997 году и вновь открыт в декабре 2001 года.",
+  "fact_ru": "Этот мост считается единственным постоянным путём сообщения на афгано-узбекской границе. Последние подразделения советских войск вернулись из Афганистана именно по этому мосту 15 февраля 1989 года."
  },
  {
   "slug": "alpomish-haykali-termiz",
@@ -2223,7 +2358,10 @@
   ],
   "fact_uz": "Haykal tarixiy şaxsga emas, doston qahramoniga qöyilgan: Alpomiş — xalq dostoni an'anasining ramziy obrazi. U dostonning ming yilligi tantanalarida, 1999-yil 6-noyabrda oçilgan.",
   "fact_en": "The statue honours not a historical person but an epic hero: Alpomish is a symbolic figure of the folk epic tradition. It was unveiled on 6 November 1999, during the celebrations of the epic's millennium.",
-  "description_en": "A monumental statue in a park in the centre of Termez, unveiled on 6 November 1999 during the celebrations of the millennium of the “Alpomish” epic. The complex around the statue was later redeveloped together with the Palace of Arts and Memorial Square."
+  "description_en": "A monumental statue in a park in the centre of Termez, unveiled on 6 November 1999 during the celebrations of the millennium of the “Alpomish” epic. The complex around the statue was later redeveloped together with the Palace of Arts and Memorial Square.",
+  "description_ru": "Монументальный памятник в парке в центре города Термеза, открытый 6 ноября 1999 года во время торжеств по случаю тысячелетия эпоса «Алпамыш». Комплекс вокруг памятника в последующие годы был заново благоустроен вместе с Дворцом искусств и площадью Памяти.",
+  "fact_ru": "Памятник поставлен не исторической личности, а герою эпоса: Алпамыш — символический образ народной эпической традиции. Он был открыт во время торжеств по случаю тысячелетия эпоса, 6 ноября 1999 года.",
+  "tradition_ru": "Алпамыш — герой эпоса, а не историческая личность; памятник — символический монумент эпической традиции."
  },
  {
   "slug": "termiz-hayvonot-bogi",
@@ -2259,7 +2397,9 @@
   ],
   "fact_uz": "Uruş yillarida boğ 1942-yilda yopilib, hayvonlari Toşkent hayvonot boğiga köçirilgan. U 1947-yil 1-mayda qayta oçilgan.",
   "fact_en": "During the war years the zoo closed in 1942 and its animals were moved to Tashkent Zoo. It reopened on 1 May 1947.",
-  "description_en": "A scientific and educational institution in Termez, considered Uzbekistan's second zoo, opened on 1 September 1938. It closed during the war years, resumed work in 1947, and was rebuilt to international standards in 2001."
+  "description_en": "A scientific and educational institution in Termez, considered Uzbekistan's second zoo, opened on 1 September 1938. It closed during the war years, resumed work in 1947, and was rebuilt to international standards in 2001.",
+  "description_ru": "Научно-просветительское учреждение в городе Термезе, считающееся вторым зоопарком Узбекистана и открытое 1 сентября 1938 года. В годы войны он закрывался, в 1947 году возобновил работу, а в 2001 году был перестроен в соответствии с международными требованиями.",
+  "fact_ru": "В годы войны зоопарк был закрыт в 1942 году, а его животных перевезли в Ташкентский зоопарк. Он вновь открылся 1 мая 1947 года."
  },
  {
   "slug": "toda-gori",
@@ -2283,6 +2423,8 @@
   ],
   "fact_uz": "Töda ğoridagi don qayta işlaş izlari dehqonçilik bu hududda juda qadimdan boshlanganini körsatadi.",
   "fact_en": "Grain-processing traces at Toda Cave show farming began very early in this region.",
-  "description_en": "Excavations in Toda Cave in the Boysun mountains found tools and wild-grain processing traces about 9,200 years old, important evidence for early farming in the region."
+  "description_en": "Excavations in Toda Cave in the Boysun mountains found tools and wild-grain processing traces about 9,200 years old, important evidence for early farming in the region.",
+  "description_ru": "При раскопках в пещере Тода в Байсунских горах найдены орудия труда возрастом около 9 200 лет и следы переработки дикого зерна. Эти находки считаются важным свидетельством появления раннего земледелия в регионе.",
+  "fact_ru": "Следы переработки зерна в пещере Тода показывают, что земледелие в этой местности началось очень давно."
  }
 ]
