@@ -198,7 +198,7 @@ class Site:
         return c
 
     def nav(self, lang, current=""):
-        items = [("xarita/", {"uz": "Xarita", "uz_cyrl": "Харита", "ru": "Карта", "en": "Map"}[lang]),
+        items = [("hududlar/", UI["territories"][lang]), ("xarita/", {"uz": "Xarita", "uz_cyrl": "Харита", "ru": "Карта", "en": "Map"}[lang]),
                  ("katalog/", UI["directory"][lang]),                  ("tarixiy-siymolar/", UI["historical"][lang]),
                  ("yodgorliklar/", {"uz": "Tarixiy yodgorliklar", "uz_cyrl": "Тарихий ёдгорликлар", "ru": "Памятники", "en": "Monuments"}[lang]),
                  ("hikoyalar/", {"uz": "Surxon hikoyalari", "uz_cyrl": "Сурхон ҳикоялари", "ru": "Истории Сурхана", "en": "Surkhan Stories"}[lang]),
