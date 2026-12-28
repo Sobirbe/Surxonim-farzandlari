@@ -200,8 +200,6 @@ class Site:
     def nav(self, lang, current=""):
         def t(uz,cy,ru,en): return self.L(lang,uz,cy,ru,en)
         groups=[
-         (t("Hududlar","Ҳудудлар","Территории","Places"),
-          [("xarita/",t("Xarita","Харита","Карта","Map"))]),
          (t("Şaxslar","Шахслар","Личности","People"),
           [("katalog/",UI["directory"][lang]),("tarixiy-siymolar/",UI["historical"][lang]),("sohalar/",UI["occupations"][lang])]),
          (t("Tarix","Тарих","История","History"),
@@ -211,7 +209,7 @@ class Site:
          (t("Sayohat","Саёҳат","Путешествие","Travel"),
           [("sayyohlik/",t("Sayyohlik","Сайёҳлик","Туризм","Sightseeing")),("yonalishlar/",t("Yönalişlar","Йўналишлар","Маршруты","Routes"))]),
         ]
-        links=""
+        links=f'<a href="{self.url(lang,"xarita/")}">{esc(t("Xarita","Харита","Карта","Map"))}</a>'
         for label,items in groups:
             cur=' class="cur"' if any(pth==current for pth,_ in items) else ""
             sub="".join(f'<a href="{self.url(lang,pth)}"{" aria-current=page" if pth==current else ""}>{esc(txt)}</a>' for pth,txt in items)
