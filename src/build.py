@@ -1086,11 +1086,9 @@ t.onchange=f;o.onchange=f;f();}})();</script>"""
 <label>{tr("Qisqacha ma’lumot","Қисқача маълумот","Краткое описание","Brief description")} *<textarea name="biography" rows="6" required></textarea></label>
 <label>{tr("Manba","Манба","Источник","Source")} *<textarea name="sources" rows="3" required></textarea></label>
 <label>{tr("Ismingiz (ixtiyoriy)","Исмингиз (ихтиёрий)","Ваше имя (необязательно)","Your name (optional)")}<input name="suggester"></label>
-<button type="submit">{self.L(lang,"GitHub orqali yuborish","GitHub орқали юбориш","Отправить через GitHub","Send via GitHub")}</button>
-<button type="button" id="contrib-email">{self.L(lang,"Email orqali yuborish","Email орқали юбориш","Отправить по email","Send by email")}</button>
-<button type="button" id="contrib-download">{self.L(lang,"Matn faylini yuklab olish","Матн файлини юклаб олиш","Скачать текстовый файл","Download text file")}</button>
+<button type="submit" id="contrib-email">{tr("Elektron pochta orqali yuborish","Электрон почта орқали юбориш","Отправить по электронной почте","Send by email")}</button>
 </form>
-<p class="small centre">{tr("GitHub’da taklifingiz hammaga ko‘rinadi. Shaxsiy ma’lumotlarni kiritmang. Taklifingizni elektron pochta orqali ham yuborishingiz mumkin.","GitHub’да таклифингиз ҳаммага кўринади. Шахсий маълумотларни киритманг. Таклифингизни электрон почта орқали ҳам юборишингиз мумкин.","Предложения в GitHub публичны. Не указывайте личные данные. Можно также написать по электронной почте.","GitHub submissions are public. Leave out private details. You can also email us.")} <a href="mailto:sobirbek@gmail.com">sobirbek@gmail.com</a></p>"""
+<p class="small centre">{tr("Tugmani bossangiz, xat pochta ilovangizda ochiladi. Xatni o‘sha yerdan yuboring. Ilova ochilmasa, bizga bevosita yozing.","Тугмани боссангиз, хат почта иловасида очилади. Хатни ўша ердан юборинг. Илова очилмаса, бизга бевосита ёзинг.","Отправьте письмо в открывшемся почтовом приложении. Если оно не открылось, напишите нам напрямую.","Send the draft from your email app. If it doesn’t open, email us directly.")} <a href="mailto:sobirbek@gmail.com">sobirbek@gmail.com</a></p>"""
         self.page(lang, "hissa/", title, body)
 
     def nominate(self, lang):
