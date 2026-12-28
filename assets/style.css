@@ -118,7 +118,7 @@ body.show-mahalla .mahalla-layer{display:block}
 .home-search{display:flex;gap:8px;justify-content:center;margin:18px auto;max-width:560px}
 .home-search input{flex:1;padding:12px 14px;border:1px solid var(--rule);border-radius:8px;font:inherit}
 .home-search button{padding:12px 20px;background:var(--accent);color:#fff;border:none;border-radius:8px;cursor:pointer}
-.occ-bar{display:grid;grid-template-columns:1fr 120px 32px;gap:10px;align-items:center;padding:6px 0;color:var(--ink)}
+.occ-bar{display:inline-flex;gap:6px;align-items:center;padding:3px 8px;color:var(--ink);font-size:12px;white-space:nowrap}.occ-bar .bar{width:44px}
 .occ-bar .bar{background:#e7ede9;height:10px;border-radius:5px;overflow:hidden}
 .occ-bar .bar i{display:block;height:100%;background:#287664}
 .share{display:flex;gap:14px;align-items:center}

@@ -534,7 +534,6 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         body = f"""
 <p class="crumb"><a href="{self.url(lang, 'hududlar/')}">{esc(UI['territories'][lang])}</a> / {esc(t['name'][lang])}</p>
 <h1 class="centre">{esc(heading)}</h1>
-<p class="centre lede">{esc(UI['published'][lang])}: <strong>{len(people)}</strong> / {len(self.atlas)}</p>
 <div class="place-grid"><section><div id="district-map" class="district-map" data-soato="{t['soato']}" data-base="{BASE}"></div>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -546,7 +545,7 @@ fetch(el.dataset.base+'/assets/geo/'+el.dataset.soato+'.json').then(function(r){
 var layer=L.geoJSON(g,{{style:{{color:'#164E43',weight:1.4,fillColor:'#164E43',fillOpacity:.08}},
 onEachFeature:function(f,l){{l.bindTooltip(f.properties.name+' mahallasi');l.on('click',function(){{location.href=el.dataset.base+'/mahalla/'+f.properties.id+'/';}});}}}}).addTo(map);
 map.fitBounds(layer.getBounds());}});}})();</script>{self.info_cards(lang, t['id'])}</section>
-<section><div class="chips">{chips}</div>
+<section><div class="chips" style="flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start">{chips}</div>
 <h2 class="centre">{esc(UI['born_here'][lang])}</h2>
 <ul class="people">{rows or f'<li class="empty">{esc(UI["none_yet"][lang])}</li>'}</ul></section></div>
 <h2 class="centre">Mahallalar ({len([m for m in self.mahallas if m['district_id'] == t['id']])})</h2>
