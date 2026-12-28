@@ -1072,14 +1072,9 @@ t.onchange=f;o.onchange=f;f();}})();</script>"""
 <label>{self.L(lang,"Asosiy yutuqlari","Асосий ютуқлари","Основные достижения","Main achievements")} *<textarea name="achievements" rows="3" required></textarea></label>
 <label>{self.L(lang,"Manbalar (havolalar)","Манбалар (ҳаволалар)","Источники (ссылки)","Sources (links)")} *<textarea name="sources" rows="3" required></textarea></label>
 <label>{self.L(lang,"Ismingiz (ixtiyoriy)","Исмингиз (ихтиёрий)","Ваше имя (необязательно)","Your name (optional)")}<input name="suggester"></label>
-<button type="submit">{self.L(lang,"GitHub orqali yuborish","GitHub орқали юбориш","Отправить через GitHub","Send via GitHub")}</button>
 <button type="button" id="contrib-email">{self.L(lang,"Email orqali yuborish","Email орқали юбориш","Отправить по email","Send by email")}</button>
-<button type="button" id="contrib-download">{self.L(lang,"Matn faylini yuklab olish","Матн файлини юклаб олиш","Скачать текстовый файл","Download text file")}</button>
 </form>
-<p class="small centre">«GitHub orqali yuborish» tayyor matn bilan loyiha sahifasini ochadi —
-u yerda «Submit new issue» tugmasini bosasiz. Yoki taklifni
-<a href="mailto:sobirbek@gmail.com">sobirbek@gmail.com</a> manziliga email orqali yuboring,
-yoki matn faylini yuklab olib yetkazing.</p>"""
+<p class="small centre">{self.L(lang,"Taklif","Таклиф","Предложение","Suggestion")} <a href="mailto:sobirbek@gmail.com">sobirbek@gmail.com</a></p>"""
         self.page(lang, "hissa/", "Hissa qo'shish", body)
 
     def nominate(self, lang):
