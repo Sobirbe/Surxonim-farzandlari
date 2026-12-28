@@ -817,10 +817,30 @@ shunday deb belgilanadi.</p>
 <h1 class="centre">{self.L(lang, "Tarixiy yodgorliklar", "Тарихий ёдгорликлар", "Исторические памятники", "Historical Monuments")}</h1>
 <p class="centre lede">Surxon vohasining moddiy merosi — buddaviy Termizdan Sulton Saodatgacha</p>
 {self.md_lite(self.monuments_intro.get(lang) or self.monuments_intro.get("uz",""))}
-{self.monuments_map(lang)}
+{self.illustrated_map(lang)}
 <div class="story-grid">{cards}</div>"""
         self.page(lang, "yodgorliklar/", "Tarixiy yodgorliklar", body, current="yodgorliklar/")
 
+
+    def illustrated_map(self, lang):
+        palette=["#F6C6C6","#F9DFB8","#D9EBC0","#BFE3D0","#BFD9EA","#DCCFEE","#F6D3E0","#E8E3B8","#CDE8C5","#F9CFC0","#C5E0E8","#E5D8F0","#D8EBC8","#F3E2B3","#C8DCE8"]
+        parts=[f'<svg class="bwmap illus" viewBox="{self.geometry["viewBox"]}" role="img" aria-label="Surxon maskanlari xaritasi">']
+        for i,t in enumerate(self.territories):
+            d=self.geometry["paths"].get(t["id"],"")
+            if d: parts.append(f'<a href="{self.url(lang,"hudud/"+t["id"]+"/")}"><path class="bw-district" fill="{palette[i%len(palette)]}" d="{d}"><title>{esc(t["name"][lang])}</title></path></a>')
+        # pins: project lat/lon linearly onto viewBox using region bounds
+        vb=[float(x) for x in self.geometry["viewBox"].split()]
+        for m in self.monuments:
+            if not m.get("lat"): continue
+            x=vb[0]+(m["lon"]-66.7)/(68.3-66.7)*vb[2]; y=vb[1]+(38.6-m["lat"])/(38.6-37.1)*vb[3]
+            parts.append(f'<a href="{self.url(lang,"yodgorliklar/"+m["slug"]+"/")}"><circle class="illus-pin" cx="{x:.0f}" cy="{y:.0f}" r="7"><title>{esc(m["name_uz"])}</title></circle></a>')
+        for t in self.territories:
+            ms=[m for m in self.mahallas if m["district_id"]==t["id"]]
+            if not ms: continue
+            cx=sum((m["bbox"][0]+m["bbox"][2])/2 for m in ms)/len(ms); cy=sum((m["bbox"][1]+m["bbox"][3])/2 for m in ms)/len(ms)
+            parts.append(f'<text class="bw-label" x="{cx:.0f}" y="{cy:.0f}">{esc(t["short_uz"])}</text>')
+        parts.append("</svg>")
+        return "".join(parts)
 
     def monuments_map(self, lang):
         import json as _j
@@ -933,7 +953,7 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
 <input type="search" id="sight-q" placeholder="{self.L(lang, "Qayerga sayohat qilmoqchisiz?", "Қаерга саёҳат қилмоқчисиз?", "Куда вы хотите поехать?", "Where would you like to go?")}">
 <select id="sight-district"><option value="">{self.L(lang, "Barcha hududlar", "Барча ҳудудлар", "Все территории", "All areas")}</option>{terr_opts}</select>
 <button type="button" id="sight-random">{self.L(lang, "Tasodifiy maskan", "Тасодифий маскан", "Случайное место", "Random place")}</button></form>
-<div class="cat-tiles">{tiles}</div>{self.monuments_map(lang)}
+<div class="cat-tiles">{tiles}</div>{self.illustrated_map(lang)}
 {f'<h2 class="centre">{self.L(lang, "Bugungi maskan", "Бугунги маскан", "Место дня", "Place of the day")}</h2><div class="story-grid">{self.monument_cards(lang, [today])}</div>' if today else ""}
 <h2 class="centre">{self.L(lang, "Vohaning betakror maskanlari", "Воҳанинг бетакрор масканлари", "Главные места долины", "Featured destinations")}</h2>
 <div class="story-grid">{self.monument_cards(lang, featured)}</div>

@@ -150,3 +150,5 @@ body.show-mahalla .mahalla-layer{display:block}
 .ref-map{width:100%;height:auto;border:1px solid #ddd;border-radius:12px}
 
 [hidden]{display:none!important}
+
+.illus-pin{fill:#D6455B;stroke:#fff;stroke-width:2;cursor:pointer}.illus-pin:hover{fill:#164E43}
