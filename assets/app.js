@@ -66,35 +66,40 @@
 // Contribution form: prefilled GitHub issue or local draft download
 (function(){
  var form=document.getElementById("contrib-form"); if(!form) return;
- function text(){
-  var d=new FormData(form), g=function(k){return String(d.get(k)||"").trim();};
-  return {title:"Taklif: "+g("name"),
-   body:["## Shaxs",g("name")+(g("birth_year")?" ("+g("birth_year")+")":""),"",
-    "## Tug'ilgan joyi",g("territory")+(g("settlement")?", "+g("settlement"):""),"",
-    "## Soha",g("field"),"","## Tarjimayi holi",g("biography"),"",
-    "## Asosiy yutuqlari",g("achievements"),"","## Manbalar",g("sources"),"",
-    g("suggester")?"Taklif qiluvchi: "+g("suggester"):""].join("\n")};
+ var topic=form.elements.topic, details=document.getElementById("person-details");
+ function syncTopic(){
+  details.hidden=topic.selectedIndex!==1;
+  details.querySelectorAll("input, textarea").forEach(function(el){el.disabled=details.hidden;});
  }
- form.addEventListener("submit",function(e){e.preventDefault();var t=text();
+ topic.addEventListener("change",syncTopic);
+ window.addEventListener("pageshow",syncTopic);
+ syncTopic();
+ function draft(){
+  var lines=[];
+  form.querySelectorAll("label").forEach(function(label){
+   var field=label.querySelector("input,select,textarea");
+   if(field && !field.disabled && field.value.trim()){
+    lines.push(label.firstChild.textContent.replace(/\s*\*?\s*$/,"")+": "+field.value.trim());
+   }
+  });
+  return {title:topic.value+" — "+form.elements.name.value.trim(),body:lines.join("\n\n")};
+ }
+ form.addEventListener("submit",function(e){
+  e.preventDefault();var t=draft();
   window.open("https://github.com/Sobirbe/Surxonim-farzandlari/issues/new?title="+
-   encodeURIComponent(t.title)+"&body="+encodeURIComponent(t.body),"_blank");});
- var dl=document.getElementById("contrib-download");
- if(dl) dl.addEventListener("click",function(){var t=text();
-  var blob=new Blob([t.title+"\n\n"+t.body],{type:"text/plain;charset=utf-8"});
+   encodeURIComponent(t.title)+"&body="+encodeURIComponent(t.body),"_blank","noopener");
+ });
+ document.getElementById("contrib-email").addEventListener("click",function(){
+  if(!form.reportValidity()) return;
+  var t=draft();
+  location.href="mailto:sobirbek@gmail.com?subject="+encodeURIComponent(t.title)+"&body="+encodeURIComponent(t.body);
+ });
+ document.getElementById("contrib-download").addEventListener("click",function(){
+  var t=draft(),blob=new Blob([t.body],{type:"text/plain;charset=utf-8"});
   var a=document.createElement("a");a.href=URL.createObjectURL(blob);
-  a.download="taklif.txt";a.click();URL.revokeObjectURL(a.href);});
+  a.download="taklif.txt";a.click();URL.revokeObjectURL(a.href);
+ });
 })();
-// Contribution by email
-(function(){var b=document.getElementById("contrib-email"),form=document.getElementById("contrib-form");
- if(!b||!form) return;
- b.addEventListener("click",function(){var d=new FormData(form),g=function(k){return String(d.get(k)||"").trim();};
-  var body=["Shaxs: "+g("name")+(g("birth_year")?" ("+g("birth_year")+")":""),
-   "Tug'ilgan joyi: "+g("territory")+(g("settlement")?", "+g("settlement"):""),
-   "Soha: "+g("field"),"","Tarjimayi holi:\n"+g("biography"),"",
-   "Asosiy yutuqlari:\n"+g("achievements"),"","Manbalar:\n"+g("sources"),
-   g("suggester")?"\nTaklif qiluvchi: "+g("suggester"):""].join("\n");
-  location.href="mailto:sobirbek@gmail.com?subject="+encodeURIComponent("Taklif: "+g("name"))+
-   "&body="+encodeURIComponent(body);});})();
 // Map: district panel + mahalla toggle
 (function(){
  var panel=document.getElementById("district-panel");
