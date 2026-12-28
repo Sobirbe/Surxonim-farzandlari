@@ -196,8 +196,6 @@ class Site:
 <body>{self.nav(lang, current)}
 <main class="wrap">{body}</main>
 <footer><div class="wrap">
-<p>{esc(UI['published'][lang])}: {len(self.atlas)} · {esc(UI['historical'][lang])}: {len(self.historical)}</p>
-<p class="small">{self.L(lang, "Xarita chegaralari: OpenStreetMap (ODbL), HDX COD-AB (CC BY-IGO), pdlpad/SOATO (CC BY 4.0) — tadqiqot chegaralari, rasmiy emas.", "Харита чегаралари: OpenStreetMap (ODbL), HDX COD-AB (CC BY-IGO), pdlpad/SOATO (CC BY 4.0) — тадқиқот чегаралари, расмий эмас.", "Границы карты: OpenStreetMap (ODbL), HDX COD-AB (CC BY-IGO), pdlpad/SOATO (CC BY 4.0) — исследовательские границы, не официальные.", "Map boundaries: OpenStreetMap (ODbL), HDX COD-AB (CC BY-IGO), pdlpad/SOATO (CC BY 4.0) — research boundaries, not official.")}</p>
 <p class="small"><a href="{self.url(lang, 'hissa/')}">{self.L(lang, "Hissa qo'shish", "Ҳисса қўшиш", "Предложить", "Contribute")}</a> ·
 <a href="{self.url(lang, 'metodologiya/')}">{esc(UI['method'][lang])}</a> ·
 <a href="{self.url(lang, 'nomzod/')}">{esc(UI['nominate'][lang])}</a> ·
