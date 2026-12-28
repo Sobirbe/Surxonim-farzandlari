@@ -959,7 +959,7 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
 <p class="centre lede">{self.L(lang, "Qadimiy tamaddunlar, muqaddas qadamjolar va betakror tabiat maskanlari", "Қадимий тамаддунлар, муқаддас қадамжолар ва бетакрор табиат масканлари", "Древние цивилизации, святыни и уникальная природа", "Ancient civilisations, shrines and unique nature")}</p>
 <form class="home-search" onsubmit="return false">
 <input type="search" id="sight-q" placeholder="{self.L(lang, "Qayerga sayohat qilmoqchisiz?", "Қаерга саёҳат қилмоқчисиз?", "Куда вы хотите поехать?", "Where would you like to go?")}">
-<select id="sight-district"><option value="">{self.L(lang, "Barcha hududlar", "Барча ҳудудлар", "Все территории", "All areas")}</option>{terr_opts}</select>
+
 <button type="button" id="sight-random">{self.L(lang, "Tasodifiy maskan", "Тасодифий маскан", "Случайное место", "Random place")}</button></form>
 <div class="cat-tiles">{tiles}</div>{self.illustrated_map(lang)}
 {f'<h2 class="centre">{self.L(lang, "Bugungi maskan", "Бугунги маскан", "Место дня", "Place of the day")}</h2><div class="story-grid">{self.monument_cards(lang, [today])}</div>' if today else ""}
