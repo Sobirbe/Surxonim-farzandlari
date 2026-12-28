@@ -138,6 +138,14 @@ def to_cyrl(t):
     return t
 
 
+def mname(m,lang):
+    if lang=="uz_cyrl": return to_cyrl(m.get("name_uz",""))
+    return m.get("name_"+lang) or m.get("name_uz","")
+def mfield(m,field,lang):
+    if lang=="uz_cyrl": return to_cyrl(m.get(field+"_uz") or m.get(field) or "")
+    return m.get(field+"_"+lang) or m.get(field+"_uz") or m.get(field) or ""
+
+
 class Site:
     def __init__(self):
         self.territories = load("territories.json")
@@ -538,7 +546,7 @@ map.fitBounds(layer.getBounds());}});}})();</script>{self.info_cards(lang, t['id
         rows += "".join(
             f'<li class="person" data-search="{esc(normalize(m.get("name_uz","") + " " + m.get("name_ru","")))}" data-territory="{esc(m.get("district_id") or "")}" data-occupation="">'
             f'<span class="avatar" style="--c:#164E43">Y</span><span class="p-main">'
-            f'<a href="{self.url(lang, "yodgorliklar/" + m["slug"] + "/")}">{esc(m.get("name_uz",""))}</a>'
+            f'<a href="{self.url(lang, "yodgorliklar/" + m["slug"] + "/")}">{esc(mname(m,lang))}</a>'
             f'<span class="p-meta">{esc(m.get("era_uz",""))}</span></span></li>' for m in self.monuments)
         rows += "".join(
             f'<li class="person" data-search="{esc(normalize(t["name"]["uz"] + " " + t["name"].get("ru","") + " " + t["name"].get("en","")))}" data-territory="{t["id"]}" data-occupation="">'
@@ -832,8 +840,8 @@ map.fitBounds(layer.getBounds());}});}})();</script>{self.info_cards(lang, t['id
         for m in self.monuments:
             terr = self.tmap.get(m.get("district_id"), {})
             cards += (f'<article class="story-card">{self.monument_img(m)}'
-                      f'<h2><a href="{self.url(lang, "yodgorliklar/" + m["slug"] + "/")}">{esc(m["name_uz"])}</a></h2>'
-                      f'<p class="small">{esc(m.get("era",""))} · {esc(m.get("centuries",""))}</p>'
+                      f'<h2><a href="{self.url(lang, "yodgorliklar/" + m["slug"] + "/")}">{esc(mname(m,lang))}</a></h2>'
+                      f'<p class="small">{esc(mfield(m,"era",lang))} · {esc(mfield(m,"centuries",lang))}</p>'
                       f'<p class="small">{esc(terr["name"][lang]) if terr else ""}</p></article>')
             self.monument_page(lang, m)
         body = f"""
@@ -902,8 +910,8 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
                       f'data-district="{esc(m.get("district_id") or "")}" '
                       f'data-search="{esc(normalize(m["name_uz"] + " " + (terr.get("name", {}).get("uz", ""))))}">'
                       f'{self.monument_img(m)}'
-                      f'<h2><a href="{self.url(lang, "yodgorliklar/" + m["slug"] + "/")}">{esc(m["name_uz"])}</a></h2>'
-                      f'<p class="small">{esc(m.get("era",""))} · {esc(m.get("centuries",""))}</p>'
+                      f'<h2><a href="{self.url(lang, "yodgorliklar/" + m["slug"] + "/")}">{esc(mname(m,lang))}</a></h2>'
+                      f'<p class="small">{esc(mfield(m,"era",lang))} · {esc(mfield(m,"centuries",lang))}</p>'
                       f'<p class="small"><strong>{self.L(lang, "Manzil", "Манзил", "Адрес", "Address")}:</strong> '
                       f'{esc(terr["name"][lang]) if terr else ""}</p></article>')
         return cards
@@ -920,8 +928,8 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
                   ) if m.get("lat") and m.get("lon") else ""
         body = f"""
 <p class="centre eyebrow">{esc(terr["name"][lang]) if terr else ""} · {esc(m.get("type",""))}</p>
-<h1 class="centre">{esc(m["name_uz"])}</h1>
-<p class="centre lede">{esc(m.get("era",""))} · {esc(m.get("centuries",""))}</p>
+<h1 class="centre">{esc(mname(m,lang))}</h1>
+<p class="centre lede">{esc(mfield(m,"era",lang))} · {esc(mfield(m,"centuries",lang))}</p>
 <div class="centre">{self.monument_img(m, "story-hero")}
 <p class="small centre"><strong>{self.L(lang, "Manzil", "Манзил", "Адрес", "Address")}:</strong> {esc(terr["name"][lang]) if terr else ""}, {self.L(lang, "Surxondaryo viloyati", "Сурхондарё вилояти", "Сурхандарьинская область", "Surkhandarya region")}{coords}</p>{credit}</div>
 <p class="intro">{esc(m.get("description_"+lang) or (to_cyrl(m.get("description_uz","")) if lang=="uz_cyrl" else m.get("description_uz","")))}</p>
@@ -929,7 +937,7 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
 {f'<h2 class="centre">{self.L(lang,"Rivoyat","Ривоят","Предание","Tradition")}</h2><p>{esc(m.get("tradition_"+lang) or (to_cyrl(m.get("tradition_uz","")) if lang=="uz_cyrl" else m.get("tradition_uz","")))}</p>' if m.get("tradition_uz") else ""}
 {f'<h2 class="centre">Manbalar</h2><ul>{srcs}</ul>' if srcs else ""}
 {self.related_monuments(lang, m)}"""
-        self.page(lang, f"yodgorliklar/{m['slug']}/", m["name_uz"], body, current="yodgorliklar/")
+        self.page(lang, f"yodgorliklar/{m['slug']}/", mname(m,lang), body, current="yodgorliklar/")
 
 
 
