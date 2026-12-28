@@ -232,6 +232,7 @@ class Site:
         terr = self.tmap.get(p.get("territory_id"), {})
         terr_name = terr.get("name", {}).get(lang, "")
         summary = (p.get("summary") or {}).get(lang) or (p.get("summary") or {}).get("uz", "")
+        contemporaries=[q for q in self.atlas if q['id']!=p['id'] and p.get('birth_year') and q.get('birth_year') and abs(q['birth_year']-p['birth_year'])<=10]
         initials = "".join(w[0] for w in name_of(p, "uz").split()[:2]).upper()
         avatar = self.photo_img(p) or f'<span class="avatar" style="--c:{color}" aria-hidden="true">{esc(initials)}</span>'
         return (f'<li class="person" data-search="{esc(normalize(name_of(p, lang) + " " + " ".join(p.get("aliases", [])) + " " + terr_name + " " + occ_name))}" '
@@ -275,7 +276,7 @@ class Site:
             for p in self.atlas: self.person_page(lang, p)
             self.historical_index(lang)
             for p in self.historical: self.historical_page(lang, p)
-            self.literature(lang); self.world(lang); self.methodology(lang); self.nominate(lang); self.contribute(lang); self.stories_index(lang); self.monuments_index(lang); self.tourism(lang)
+            self.literature(lang); self.world(lang); self.methodology(lang); self.nominate(lang); self.contribute(lang); self.stories_index(lang); self.monuments_index(lang); self.tourism(lang); self.davrlar(lang); self.raqamlarda(lang)
         # public JSON (allowlist only)
         public = [{k: p.get(k) for k in PUBLIC_PERSON_FIELDS} for p in self.people]
         (DIST / "data.json").write_text(json.dumps(
@@ -585,6 +586,7 @@ map.fitBounds(layer.getBounds());}});}})();</script></section>
         works = "".join(f"<li>{esc(w if isinstance(w, str) else w.get('title', ''))}</li>" for w in p.get("works", []))
         same_place = [q for q in self.atlas if q["id"] != p["id"] and q.get("territory_id") == p.get("territory_id")]
         same_field = [q for q in self.atlas if q["id"] != p["id"] and q.get("occupation_id") == p.get("occupation_id")]
+        contemporaries=[q for q in self.atlas if q['id']!=p['id'] and p.get('birth_year') and q.get('birth_year') and abs(q['birth_year']-p['birth_year'])<=10]
         initials = "".join(w[0] for w in name_of(p, "uz").split()[:2]).upper()
         body = f"""
 <p class="centre eyebrow">{esc(occ.get('name', {}).get(lang, ''))}</p>
@@ -609,7 +611,8 @@ map.fitBounds(layer.getBounds());}});}})();</script></section>
  </section>
 </div>
 {f'<h2 class="centre">{esc(UI["same_place"][lang])}</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in same_place[:6]) + '</ul>' if same_place else ''}
-{f'<h2 class="centre">{esc(UI["same_field"][lang])}</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in same_field[:6]) + '</ul>' if same_field else ''}"""
+{f'<h2 class="centre">{esc(UI["same_field"][lang])}</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in same_field[:6]) + '</ul>' if same_field else ''}
+{f'<h2 class="centre">Zamondoshlari</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in contemporaries[:6]) + '</ul>' if contemporaries else ''}"""
         self.page(lang, f"shaxs/{p['slug']}/", name_of(p, lang), body, current="katalog/",
                   description=summary[:160])
 
@@ -649,6 +652,7 @@ map.fitBounds(layer.getBounds());}});}})();</script></section>
         hijri = ""
         if p.get("birth_hijri") or p.get("death_hijri"):
             hijri = f" · {p.get('birth_hijri') or '?'}–{p.get('death_hijri') or '?'} hijriy"
+        contemporaries=[q for q in self.atlas if q['id']!=p['id'] and p.get('birth_year') and q.get('birth_year') and abs(q['birth_year']-p['birth_year'])<=10]
         initials = "".join(w[0] for w in name_of(p, "uz").split()[:2]).upper()
         body = f"""
 <p class="centre eyebrow">{esc(p.get('discipline_uz') if lang in ('uz','uz_cyrl') and p.get('discipline_uz') else (p.get('discipline') if lang=='en' else occ.get('name', {}).get(lang, '')))}</p>
@@ -963,6 +967,27 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
 <div class="story-grid" id="sight-grid">{self.monument_cards(lang, self.monuments)}</div>
 <p class="empty centre" id="sight-none" hidden>—</p>"""
         self.page(lang, "sayyohlik/", self.L(lang, "Sayyohlik", "Сайёҳлик", "Туризм", "Sightseeing"), body, current="sayyohlik/")
+
+
+    def davrlar(self, lang):
+        from collections import defaultdict
+        bc=defaultdict(list)
+        for p in self.atlas+self.historical:
+            y=p.get("birth_year") or p.get("death_year")
+            if y: bc[(y-1)//100+1].append(p)
+        secs=""
+        for c in sorted(bc):
+            secs+=f'<section><h2 class="centre">{c}-asr</h2><ul class="people">'+"".join(self.person_row(lang,q) for q in bc[c][:40])+'</ul></section>'
+        self.page(lang,"davrlar/","Davrlar",f'<h1 class="centre">Davrlar</h1>{secs}')
+
+    def raqamlarda(self, lang):
+        counts=self.counts_by_territory(); mx=max(counts.values()) if counts else 1
+        bars="".join(f'<p>{esc(t["name"][lang])} <span class="bar" style="display:inline-block;height:14px;background:#287664;width:{counts.get(t["id"],0)/mx*60:.0f}%"></span> {counts.get(t["id"],0)}</p>' for t in self.territories)
+        occ={}
+        for p in self.atlas: occ[p.get("occupation_id")]=occ.get(p.get("occupation_id"),0)+1
+        obars="".join(f'<p>{esc(self.omap.get(k,{}).get("name",{}).get(lang,k or "—"))} — {v}</p>' for k,v in sorted(occ.items(),key=lambda x:-x[1]))
+        body=f'<h1 class="centre">Surxon raqamlarda</h1><p class="centre small">Bu raqamlar e\'lon qilingan to\'plamni tavsiflaydi, tumanlar iste\'dodini emas.</p><h2 class="centre">Hududlar</h2>{bars}<h2 class="centre">Sohalar</h2>{obars}'
+        self.page(lang,"raqamlarda/","Surxon raqamlarda",body)
 
     def contribute(self, lang):
         terr_opts = "".join(f'<option>{esc(t["name"][lang])}</option>' for t in self.territories)
