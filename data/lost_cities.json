@@ -1,0 +1,237 @@
+{
+  "sources": {
+    "crossing": {
+      "title": "Visit Silk Road · Kampir Tepe",
+      "url": "https://visitsilkroad.org/destination/kampir-tepe/"
+    },
+    "stanco": {
+      "title": "L. Stančo · Southern Uzbekistan · The Graeco-Bactrian and Indo-Greek World · 2021, 249–285 · Ancient place names",
+      "url": "https://doi.org/10.4324/9781315108513-14"
+    },
+    "dig": {
+      "title": "K. Abdullaev, L. Stančo · Excavation of Jandavlattepa · CIAA Newsletter 19 · 2004, 8 · Area 7B",
+      "url": "https://mc.dlib.nyu.edu/files/books/isaw_ciaa000019/isaw_ciaa000019_lo.pdf#page=14"
+    },
+    "survey": {
+      "title": "Charles University · Institute of Classical Archaeology · Uzbekistan",
+      "url": "https://ukar.ff.cuni.cz/en/research/projects/uzbekistan/"
+    },
+    "bronze": {
+      "title": "O‘zbekiston madaniy merosi · XI asr o‘rtalariga tegishli Budrach dafinasi",
+      "url": "https://society.uz/uz/news/detail/news/1450"
+    },
+    "denov": {
+      "title": "Denov tumani hokimligi · Denov va Budroch",
+      "url": "https://gov.uz/oz/denov/pages/about"
+    },
+    "houses": {
+      "title": "Adaptive Dynamics of Settlement Models in the Urban Landscape of Termez · Land 12, 1550 · 2023, 6",
+      "url": "https://zaguan.unizar.es/record/127706/files/texto_completo.pdf#page=6"
+    },
+    "ibn": {
+      "title": "ابن بطوطة · رحلة ابن بطوطة · 269",
+      "url": "https://downloads.hindawi.org/books/30615370.pdf#page=269"
+    }
+  },
+  "stories": [
+    {
+      "slug": "kampirtepa",
+      "title": {
+        "uz": "Daryodan uzoqdagi bandargoh",
+        "uz_cyrl": "Дарёдан узоқдаги бандаргоҳ",
+        "ru": "Как порт оказался вдали от реки?",
+        "en": "How did a port end up so far from the river?"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "Kampirtepa",
+            "uz_cyrl": "Кампиртепа",
+            "ru": "Кампыртепа",
+            "en": "Kampyrtepa"
+          },
+          "text": {
+            "uz": "Kampirtepadan qarasangiz, Amudaryo uzoqda körinadi. Unda nega bandargohni aynan şu yerga qurişgan?\nBir vaqtlar daryo şahar devorlari yonidan oqqan. Qal’a keçuvni qöriqlagan, pastroqda esa odamlar yaşagan. Kuşonlar davrida, milodiy II asrda ham şaharda hayot qaynagan. Amudaryo özanini özgartirgaç, bandargoh suvdan uzoqda qolgan.",
+            "uz_cyrl": "Кампиртепадан қарасангиз, Амударё узоқда кўринади. Унда нега бандаргоҳни айнан шу ерга қуришган?\nБир вақтлар дарё шаҳар деворлари ёнидан оққан. Қалъа кечувни қўриқлаган, пастроқда эса одамлар яшаган. Кушонлар даврида, милодий II асрда ҳам шаҳарда ҳаёт қайнаган. Амударё ўзанини ўзгартиргач, бандаргоҳ сувдан узоқда қолган.",
+            "ru": "С Кампыртепы Амударья видна вдалеке. Зачем было строить здесь пристань?\nКогда-то река проходила у самых стен. Крепость охраняла переправу, а ниже располагались жилые кварталы. Ещё во II веке нашей эры, при Кушанах, здесь был оживлённый город. Со временем Амударья сменила русло, и пристань оказалась вдали от воды.",
+            "en": "From Kampyrtepa the Amu Darya looks distant. Why build a harbour here?\nThe river once ran close to the walls. A fortress guarded the crossing, with homes on the lower ground. The town was still bustling under the Kushans in the second century CE. As the Amu Darya changed course, it left the harbour far from the water."
+          }
+        }
+      ],
+      "refs": [
+        "crossing",
+        "stanco"
+      ],
+      "chapters": [
+        "baqtriya"
+      ],
+      "areas": [
+        "muzrabot"
+      ],
+      "sites": [
+        "kampirtepa"
+      ],
+      "note": {
+        "uz": "Bu Iskandariya bölganmi? Olimlar qadimgi manbalardagi Oks böyidagi Iskandariyani Kampirtepa, Eski Termiz va boşqa yodgorliklar bilan boğlaşgan. Masala hali uzil-kesil hal bölmagan.",
+        "uz_cyrl": "Бу Искандария бўлганми? Олимлар қадимги манбалардаги Окс бўйидаги Искандарияни Кампиртепа, Эски Термиз ва бошқа ёдгорликлар билан боғлашган. Масала ҳали узил-кесил ҳал бўлмаган.",
+        "ru": "Здесь ли находилась Александрия на Оксе? Среди возможных мест исследователи называли Кампыртепу, Старый Термез и другие городища. Единого мнения пока нет.",
+        "en": "Was this Alexandria on the Oxus? Scholars have proposed Kampyrtepa, Old Termez and several other sites. The identification remains open."
+      }
+    },
+    {
+      "slug": "jondavlattepa",
+      "title": {
+        "uz": "Bir xumning siniqlari nega ikki qatlamdan çiqdi?",
+        "uz_cyrl": "Бир хумнинг синиқлари нега икки қатламдан чиқди?",
+        "ru": "Как осколки одного сосуда попали в разные слои?",
+        "en": "One jar, two layers"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "Jondavlattepa",
+            "uz_cyrl": "Жондавлаттепа",
+            "ru": "Джандавлаттепа",
+            "en": "Jondavlattepa"
+          },
+          "text": {
+            "uz": "Şeroboddagi qadimiy şahar örnida özbek va çex arxeologlari katta xumning bir neça bölagini topişdi. Xumning oğziga kiyik tasviri tuşirilgan edi. Şu xumning yana bir bölagi bir metrça yuqoridan çiqdi.\nÖşa joydan avvalroq Yunon-Baqtriya podşosi Demetriyning tangasi ham topilgandi. U ança keyingi davrga, ya’ni Kuşonlar davrining oxiriga oid qatlamda yotgan. Ikki topilma ham bu yerda tuproq qatlamlari aralaşib ketganini körsatdi.",
+            "uz_cyrl": "Шерободдаги қадимий шаҳар ўрнида ўзбек ва чех археологлари катта хумнинг бир неча бўлагини топишди. Хумнинг оғзига кийик тасвири туширилган эди. Шу хумнинг яна бир бўлаги бир метрча юқоридан чиқди.\nЎша жойдан аввалроқ Юнон-Бақтрия подшоси Деметрийнинг тангаси ҳам топилганди. У анча кейинги даврга, яъни Кушонлар даврининг охирига оид қатламда ётган. Икки топилма ҳам бу ерда тупроқ қатламлари аралашиб кетганини кўрсатди.",
+            "ru": "На месте древнего города близ Шерабада узбекские и чешские археологи нашли несколько черепков большого сосуда для припасов. На венчике сохранился оттиск с изображением оленя. Ещё один обломок того же сосуда лежал примерно на метр выше.\nГодом ранее в том же квадрате нашли монету греко-бактрийского царя Деметрия. Она лежала в слое гораздо более позднего времени, конца Кушанской эпохи. Обе находки подсказали археологам, что слои здесь перемешались.",
+            "en": "At the site of an ancient town near Sherobod, Uzbek and Czech archaeologists found pieces of a large storage jar. Its rim bore the stamp of a deer. Another piece of the same jar turned up about a metre higher.\nThe year before, in the same excavation square, the team had found a coin of the Greco-Bactrian king Demetrios. It lay in a much later layer, from the late Kushan period. Both finds told the excavators that the soil layers here had become mixed."
+          }
+        }
+      ],
+      "refs": [
+        "dig",
+        "survey"
+      ],
+      "chapters": [
+        "baqtriya"
+      ],
+      "areas": [
+        "sherobod"
+      ],
+      "sites": [
+        "jondavlattepa"
+      ],
+      "note": null
+    },
+    {
+      "slug": "dalvarzintepa",
+      "title": {
+        "uz": "Devor içidagi qabrlar",
+        "uz_cyrl": "Девор ичидаги қабрлар",
+        "ru": "Могилы в городской стене",
+        "en": "Graves in the town wall"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "Dalvarzintepa",
+            "uz_cyrl": "Далварзинтепа",
+            "ru": "Дальверзинтепа",
+            "en": "Dalverzin Tepe"
+          },
+          "text": {
+            "uz": "Kuşonlar davrida Dalvarzintepaning mudofaa devorlarini qariyb ikki baravar qalinlaştirişgan. Oradan asrlar ötib, V–VI asrlarda şu devorlarga marhumlarni dafn etişgan.\nŞahar devori öz vazifasini ötab bölganida ham bu yerda odamlar yaşardi. VI–VII asrlarda avvalgi ark örnida kiçik bir manzilgoh bölgan. Qazişmalarga rahbarlik qilgan Galina Pugaçenkovaning yozişiça, sönggi aholi VIII asr boşlarida bu yerni tark etgan.",
+            "uz_cyrl": "Кушонлар даврида Далварзинтепанинг мудофаа деворларини қарийб икки баравар қалинлаштиришган. Орадан асрлар ўтиб, V–VI асрларда шу деворларга марҳумларни дафн этишган.\nШаҳар девори ўз вазифасини ўтаб бўлганида ҳам бу ерда одамлар яшарди. VI–VII асрларда аввалги арк ўрнида кичик бир манзилгоҳ бўлган. Қазишмаларга раҳбарлик қилган Галина Пугаченкованинг ёзишича, сўнгги аҳоли VIII аср бошларида бу ерни тарк этган.",
+            "ru": "При Кушанах оборонительные стены Дальверзинтепы стали почти вдвое толще. Спустя несколько столетий, в V–VI веках, в толще этих стен хоронили умерших.\nГородские стены уже утратили прежнее значение, а люди здесь ещё жили. В VI–VII веках на месте цитадели оставалось небольшое поселение. По данным руководителя раскопок Галины Пугаченковой, последние жители покинули его в начале VIII века.",
+            "en": "Under the Kushans the town walls nearly doubled in thickness. Centuries later, in the fifth and sixth centuries CE, people buried their dead in those same walls.\nBy then the defences had outlived their purpose, yet people still lived here. In the sixth and seventh centuries a small settlement occupied the former citadel. Galina Pugachenkova, who directed the excavations, dates the departure of the last inhabitants to the early eighth century."
+          }
+        }
+      ],
+      "refs": [
+        "gold"
+      ],
+      "chapters": [
+        "fayoztepa"
+      ],
+      "areas": [
+        "shorchi"
+      ],
+      "sites": [
+        "dalvarzintepa"
+      ],
+      "note": null
+    },
+    {
+      "slug": "budrach",
+      "title": {
+        "uz": "Çağoniyon şaharmi yoki ölka?",
+        "uz_cyrl": "Чағониён шаҳарми ёки ўлка?",
+        "ru": "Чаганиан — город или целая область?",
+        "en": "Was Chaghaniyan a city or a region?"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "Budraç",
+            "uz_cyrl": "Будрач",
+            "ru": "Будрач",
+            "en": "Budrach"
+          },
+          "text": {
+            "uz": "Ikkalasi ham. Örta asrlarda Çağoniyon deb ham ölkani, ham uning poytaxtini ataşgan. Arxeologlar öşa şahar örnini Denov yaqinidagi Budraç xarobalari bilan boğlaşadi.\n1987 yili bu yerdan XI asr örtalariga oid bronza buyumlar xazinasi topildi. Tadqiqotçilar ularni muzeylardagi öxşaş buyumlar bilan soliştira boşlaşdi. Avval Xurosonda yasalgan deb hisoblangan ayrim buyumlar ham Surxon vohasi ustalarining işi bölişi mumkin ekan.",
+            "uz_cyrl": "Иккаласи ҳам. Ўрта асрларда Чағониён деб ҳам ўлкани, ҳам унинг пойтахтини аташган. Археологлар ўша шаҳар ўрнини Денов яқинидаги Будрач харобалари билан боғлашади.\n1987 йили бу ердан XI аср ўрталарига оид бронза буюмлар хазинаси топилди. Тадқиқотчилар уларни музейлардаги ўхшаш буюмлар билан солиштира бошлашди. Аввал Хуросонда ясалган деб ҳисобланган айрим буюмлар ҳам Сурхон воҳаси усталарининг иши бўлиши мумкин экан.",
+            "ru": "И то и другое. В Средние века Чаганианом называли и область, и её столицу. Археологи связывают этот город с руинами Будрача у Денова.\nВ 1987 году здесь нашли клад бронзовых изделий середины XI века. Исследователи смогли сравнить их с похожими предметами из музейных собраний. Часть вещей, которые прежде считались работой мастеров Хорасана, могли изготовить здесь, в Сурханской долине.",
+            "en": "Both. In the Middle Ages, Chaghaniyan was the name of a region and its capital. Archaeologists identify the ruins of Budrach near Denov with that city.\nIn 1987 a hoard of bronze objects dating to the mid-eleventh century came to light here. The find gave researchers something to compare with similar pieces in museum collections. Some objects once attributed to workshops in Khorasan may have been made here in the Surkhan Valley."
+          }
+        }
+      ],
+      "refs": [
+        "bronze",
+        "denov"
+      ],
+      "chapters": [
+        "chagoniyon"
+      ],
+      "areas": [
+        "denov"
+      ],
+      "sites": [],
+      "note": null
+    },
+    {
+      "slug": "eski-termiz",
+      "title": {
+        "uz": "Şahar köçgaç, kimlar qoldi?",
+        "uz_cyrl": "Шаҳар кўчгач, кимлар қолди?",
+        "ru": "Кто остался, когда город переместился?",
+        "en": "Who stayed behind when Termez moved?"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "Eski Termiz",
+            "uz_cyrl": "Эски Термиз",
+            "ru": "Старый Термез",
+            "en": "Old Termez"
+          },
+          "text": {
+            "uz": "XIV asrda Ibn Battuta borgan Termiz daryodan ança narida edi. Sayyoh eski şahar Jayhun böyida turganini yozadi. Xöş, 1220 yilgi möğullar hujumidan keyin sohilda hayot butunlay töxtaganmidi?\nEski Termiz şahristonining ğarbiy qismida arxeologlar uylar qoldiqlari ustiga qurilgan xumdonlarni topişdi. Ilgari odamlar yaşagan joyda endi kulollar sopol pişirişgan.\nBugungi Termiz esa ança keyin, XIX asr oxirida Pattakesar yaqinida qurilgan harbiy qal’a atrofida ösib bordi. Şaharning örni bir neça bor özgarsa ham, nomi saqlanib qoldi.",
+            "uz_cyrl": "XIV асрда Ибн Баттута борган Термиз дарёдан анча нарида эди. Сайёҳ эски шаҳар Жайҳун бўйида турганини ёзади. Хўш, 1220 йилги мўғуллар ҳужумидан кейин соҳилда ҳаёт бутунлай тўхтаганмиди?\nЭски Термиз шаҳристонининг ғарбий қисмида археологлар уйлар қолдиқлари устига қурилган хумдонларни топишди. Илгари одамлар яшаган жойда энди кулоллар сопол пиширишган.\nБугунги Термиз эса анча кейин, XIX аср охирида Паттакесар яқинида қурилган ҳарбий қалъа атрофида ўсиб борди. Шаҳарнинг ўрни бир неча бор ўзгарса ҳам, номи сақланиб қолди.",
+            "ru": "Термез, где в XIV веке гостил Ибн Баттута, стоял в стороне от реки. Старый город, пишет путешественник, находился на берегу Джейхуна. Неужели после монгольского нашествия 1220 года берег опустел?\nВ западной части шахристана Старого Термеза археологи обнаружили гончарные печи, построенные поверх остатков домов. Там, где раньше жили семьи, теперь обжигали посуду.\nСовременный Термез вырос гораздо позже вокруг военного укрепления, построенного в конце XIX века близ Паттакесара. Город менял место несколько раз, а имя сохранилось.",
+            "en": "The Termez that Ibn Battuta visited in the fourteenth century stood some distance inland. The old city, he wrote, had stood on the bank of the Jayhun. Had everyone left the riverbank after the Mongol attack of 1220?\nIn the western part of the old walled town, archaeologists found pottery kilns built over the remains of houses. Where families once lived, potters later fired their wares.\nModern Termez grew much later around a military post built near Pattakesar in the late nineteenth century. The city changed location more than once and kept its name."
+          }
+        }
+      ],
+      "refs": [
+        "houses",
+        "ibn",
+        "city"
+      ],
+      "chapters": [
+        "eski-termiz",
+        "pattakesar"
+      ],
+      "areas": [
+        "termiz-tumani"
+      ],
+      "sites": [
+        "eski-termiz"
+      ],
+      "note": null
+    }
+  ]
+}

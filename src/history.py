@@ -93,6 +93,19 @@ class History:
             html += f'<p class="chron-note">{escape(chapter["note"][lang])}</p>'
         return html
 
+    def locator(self, lang, active, destinations=None, label=None):
+        site = self.site
+        shapes = []
+        for key, d in site.geometry["paths"].items():
+            place = escape(site.tmap[key]['name'][lang])
+            mark = ' class="lit"' if key in active else ''
+            path = f'<path data-place="{key}"{mark} d="{escape(d)}"><title>{place}</title></path>'
+            if destinations and key in destinations:
+                path = f'<a href="{destinations[key]}" aria-label="{place}">{path}</a>'
+            shapes.append(path)
+        attr = f'role="group" aria-label="{label}"' if destinations else 'aria-hidden="true"'
+        return f'<svg {attr} viewBox="{site.geometry["viewBox"]}">{"".join(shapes)}</svg>'
+
     def build(self, lang, origin):
         site = self.site
         L = lambda *words: site.L(lang, *words)
@@ -106,16 +119,7 @@ class History:
         places = {k: escape(t['name'][lang]) for k,t in site.tmap.items()}
         options = ''.join(f'<option value="{k}">{name}</option>' for k,name in places.items()
                           if any(k in c['districts'] for c in self.chapters))
-        def locator(active, interactive=False):
-            shapes = []
-            for key,d in site.geometry["paths"].items():
-                mark = ' class="lit"' if key in active else ''
-                path = f'<path data-place="{key}"{mark} d="{escape(d)}"><title>{places[key]}</title></path>'
-                if interactive:
-                    path = f'<a href="{self.local_url(lang,key)}" aria-label="{places[key]}">{path}</a>'
-                shapes.append(path)
-            attr = f'role="group" aria-label="{today}"' if interactive else 'aria-hidden="true"'
-            return f'<svg {attr} viewBox="{site.geometry["viewBox"]}">{"".join(shapes)}</svg>'
+        local_links = {k: self.local_url(lang,k) for k in places}
         home = site.url(lang, 'tarix/')
         directory = L('Asrlar böyiça şaxslar','Асрлар бўйича шахслар','Люди по векам','People by century')
         local_home = site.url(lang,'tarix/hudud/')
@@ -145,7 +149,8 @@ class History:
                 prev = self.link(lang, self.chapters[i-1], before='← ') if i else ''
                 nxt = self.link(lang, self.chapters[i+1], after=' →') if i+1 < total else f'<a href="{home}">{title} ↑</a>'
                 footer = f'<nav class="chron-next">{prev}{nxt}</nav>'
-            journeys = site.travellers.related(lang, 'areas', key) if key else site.travellers.related(lang, 'chapters', c['slug'])
+            field, value = ('areas', key) if key else ('chapters', c['slug'])
+            related_readings = ''.join(group.related(lang,field,value) for group in site.readings)
             nearby = ' · '.join(f'<a href="{site.url(lang,"hudud/"+k+"/")}">{places[k]}</a>' for k in active)
             links = []
             for k in c['sites']:
@@ -164,13 +169,13 @@ class History:
 <h1>{heading}</h1><p class="chron-lead">{lead}</p>{paras}{self.evidence(lang,c)}
 <p class="chron-links">{' · '.join(links)}</p>
 <details><summary>{L('Manbalar','Манбалар','Источники','Sources')} ({len(c['sources'])})</summary><ul>{refs}</ul></details>
-{journeys}{footer}</article>
-<aside>{locator(active)}<strong>{today}</strong><p>{nearby}</p>
+{related_readings}{footer}</article>
+<aside>{self.locator(lang,active)}<strong>{today}</strong><p>{nearby}</p>
 <a href="{share}">Telegram ↗</a></aside></div>"""
             site.page(lang, path, heading, page, description=c['lead'][lang])
         index = f'''<div class="chronicle chron-index">
 <header><a href="{home}">← {title}</a><h1>{local_title}</h1></header>
-<aside>{locator([], True)}<strong>{today}</strong></aside>
+<aside>{self.locator(lang,[],local_links,today)}<strong>{today}</strong></aside>
 <ol>{''.join(local_index)}</ol></div>'''
         site.page(lang,'tarix/hudud/',local_title,index)
         html = f"""<div class="chronicle chron-index">
@@ -178,8 +183,9 @@ class History:
 <a class="chron-local" href="{local_home}">{local_title} →</a>
 <a class="chron-local" href="{site.url(lang,site.toponyms.path)}">{site.toponyms.title(lang)} →</a>
 <a class="chron-local" href="{site.url(lang,site.travellers.path)}">{site.travellers.title(lang)} →</a>
+<a class="chron-local" href="{site.url(lang,site.cities.path)}">{site.cities.title(lang)} →</a>
 <a href="{site.url(lang,'davrlar/')}">{directory} →</a></header>
-<aside>{locator([], True)}<label hidden>{today}
+<aside>{self.locator(lang,[],local_links,today)}<label hidden>{today}
 <select><option value="">{all_places}</option>{options}</select>
 <output aria-live="polite"></output></label>
 <div class="chron-picks">{''.join(f'<p data-story="{k}" hidden>{self.local_link(lang,k)}</p>' for k in places)}</div></aside>

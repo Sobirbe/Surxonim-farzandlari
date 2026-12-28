@@ -9,6 +9,7 @@ from pathlib import Path
 from history import History
 from toponyms import Toponyms
 from travellers import Travellers
+from cities import LostCities
 from collections import Counter, defaultdict
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -210,6 +211,8 @@ class Site:
         self.history = History(self, load("history.json"), LANGS, name_of, mname)
         self.toponyms = Toponyms(self, load("toponyms.json"), LANGS)
         self.travellers = Travellers(self, load("travellers.json"), LANGS)
+        self.cities = LostCities(self, load("lost_cities.json"), LANGS)
+        self.readings = (self.travellers, self.cities)
         self.pages = []  # (relative path) for sitemap
 
     # ---------- helpers ----------
@@ -234,7 +237,7 @@ class Site:
          (t("Şaxslar","Шахслар","Личности","People"),
           [("katalog/",UI["directory"][lang]),("tarixiy-siymolar/",UI["historical"][lang]),("sohalar/",UI["occupations"][lang])]),
          (t("Tarix","Тарих","История","History"),
-          [("tarix/",self.history.title(lang)),("tarix/hudud/",self.history.local_title(lang)),(self.toponyms.path,self.toponyms.title(lang)),(self.travellers.path,self.travellers.title(lang)),("yodgorliklar/",t("Tarixiy yodgorliklar","Тарихий ёдгорликлар","Памятники","Monuments")),("davrlar/",t("Asrlar böyiça şaxslar","Асрлар бўйича шахслар","Люди по векам","People by century"))]),
+          [("tarix/",self.history.title(lang)),("tarix/hudud/",self.history.local_title(lang)),(self.toponyms.path,self.toponyms.title(lang)),*((group.path,group.title(lang)) for group in self.readings),("yodgorliklar/",t("Tarixiy yodgorliklar","Тарихий ёдгорликлар","Памятники","Monuments")),("davrlar/",t("Asrlar böyiça şaxslar","Асрлар бўйича шахслар","Люди по векам","People by century"))]),
          (t("Madaniyat","Маданият","Культура","Culture"),
           [("hikoyalar/",t("Surxon hikoyalari","Сурхон ҳикоялари","Истории Сурхана","Surkhan Stories")),("adabiy-meros/",UI["literature"][lang])]),
          (t("Sayohat","Саёҳат","Путешествие","Travel"),
@@ -352,7 +355,8 @@ class Site:
         for lang in LANGS:
             self.history.build(lang, SITE_ORIGIN)
             self.toponyms.build(lang)
-            self.travellers.build(lang)
+            for group in self.readings:
+                group.build(lang)
             self.home(lang); self.map_page(lang); self.territories_index(lang)
             for m in self.mahallas: self.mahalla_page(lang, m)
             for t in self.territories: self.territory_page(lang, t)
@@ -1097,6 +1101,7 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
 {f'<h2 class="centre">{self.L(lang,"Rivoyat","Ривоят","Предание","Tradition")}</h2><p>{esc(m.get("tradition_"+lang) or (to_cyrl(m.get("tradition_uz","")) if lang=="uz_cyrl" else m.get("tradition_uz","")))}</p>' if m.get("tradition_uz") else ""}
 {f'<h2 class="centre">{esc(UI["sources"][lang])}</h2><ul>{srcs}</ul>' if srcs else ""}
 {self.history.related(lang, "sites", m["slug"])}
+{self.cities.related(lang, "sites", m["slug"])}
 {self.related_monuments(lang, m)}"""
         self.page(lang, f"yodgorliklar/{m['slug']}/", mname(m,lang), body, current="yodgorliklar/")
 

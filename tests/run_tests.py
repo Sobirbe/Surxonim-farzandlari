@@ -61,6 +61,18 @@ check("Iron Gates comparison keeps both perspectives and route caveat",
 check("readers can find each travel account from its regional and local histories", all(
     f'/tarix/sayyohlar/#{slug}"' in site.travellers.related("en", field, key)
     for slug, story in travel.items() for field in ("areas", "chapters") for key in story[field]))
+cities = {s["slug"]: s for s in site.cities.stories}
+check("lost cities cover the five published sites",
+      {"kampirtepa", "jondavlattepa", "dalvarzintepa", "budrach", "eski-termiz"} <= cities.keys())
+check("five district map links match the stories", all(
+    site.cities.districts[s["areas"][0]] == "#" + slug for slug, s in cities.items()))
+check("each city has four localized readings", all(
+    len(set(s["parts"][0]["text"].values())) == 4 for s in cities.values()))
+check("Alexandria identification remains qualified in every edition",
+      len(cities["kampirtepa"]["note"]) == 4 and "stanco" in cities["kampirtepa"]["refs"])
+check("city stories link back from corresponding histories and monuments", all(
+    f'/tarix/yoqolgan-shaharlar/#{slug}"' in site.cities.related("en", field, key)
+    for slug, s in cities.items() for field in ("sites", "areas", "chapters") for key in s[field]))
 chapters = site.history.chapters
 check("history spans prehistory to living heritage", {"teshiktosh", "viloyat", "boysun"} <= {c["slug"] for c in chapters})
 check("history covers every present-day territory",
