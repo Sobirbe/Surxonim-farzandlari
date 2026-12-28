@@ -734,24 +734,68 @@ map.fitBounds(layer.getBounds());}});}})();</script>{self.info_cards(lang, t['id
                   f'<h1 class="centre">{esc(UI["world"][lang])}</h1><ul class="people">{rows or f"<li class=empty>{esc(UI[chr(110)+chr(111)+chr(110)+chr(101)+chr(95)+chr(121)+chr(101)+chr(116)][lang])}</li>"}</ul>')
 
     def methodology(self, lang):
-        text = {
-         "uz": """<p>Har bir tarjimai hol tug'ilgan joy va yutuq bo'yicha tekshiriladigan manbaga tayanadi.
-         Familiya, nisba, ish yoki yashash joyidan tug'ilgan joy xulosa qilinmaydi. Tarixiy siymolarda
-         tug'ilgan joy tasdiqlangan, ehtimoliy, tarixiy bog'liqlik, yashash/faoliyat yoki dafn/yodgorlik
-         sifatida alohida belgilanadi. Aniqlanmagan ma'lumot bo'sh qoldiriladi — taxminiy sana yoki
-         koordinata yozilmaydi. Sonlar saytda e'lon qilingan tarjimai hollar soni bo'lib, hududlar
-         iste'dodi bo'yicha reyting emas. Xatolar tuzatiladi, tortishuvli da'volar manbalar bilan
-         birga saqlanadi. Davlat xizmatchilari faqat tug'ilgan joyi hujjatlashtirilgan va lavozimi respublika yoki viloyat darajasida ahamiyatli bo'lganda kiritiladi; mahalliy lavozimning o'zi yetarli emas.</p>""",
-         "en": """<p>Every biography rests on checkable evidence for birthplace and achievement.
-         Birthplace is never inferred from surname, nisba, work or residence. Historical figures are
-         labelled by association type: confirmed birthplace, probable, historical association,
-         residence/activity, or burial/memorial. Unknowns stay blank; no precise dates or coordinates
-         are manufactured. Counts are published biographies, not a ranking of districts. Officials are included only with documented birthplace and republic- or region-level office; local office alone is not enough.</p>""",
-        }
-        body = f'<h1 class="centre">{esc(UI["method"][lang])}</h1>{text.get(lang, text["uz"])}'
-        self.page(lang, "metodologiya/", UI["method"][lang], body)
-
-
+        sections = {
+            "uz": [
+                ("Manbalarni qanday tanlaymiz?",
+                 "Surxon vohasining tarixi, tabiati, madaniyati va insonlari haqida yozishda arxiv hujjatlari, ilmiy nashrlar, muzey ma’lumotlari va rasmiy statistikaga tayanamiz. Rivoyat va shaxsiy xotiralarni alohida belgilaymiz. Manbalar bir-biriga zid bo‘lsa, har bir talqinning manbasini ko‘rsatamiz."),
+                ("Shaxsning voha bilan aloqasi",
+                 "Tug‘ilgan joy va yutuqlarni manbalar asosida tekshiramiz. Familiya, nisba, ish yoki yashash joyining o‘zi tug‘ilgan joyni tasdiqlamaydi. Tarixiy siymolar uchun tasdiqlangan yoki ehtimoliy tug‘ilgan joy, tarixiy aloqa, yashagan va ishlagan joy, dafn etilgan joy yoki yodgorlikni farqlaymiz.",
+                 "Davlat xizmatchilarini lavozimiga ko‘ra kiritish uchun tug‘ilgan joyi hujjat bilan tasdiqlangan, lavozimi esa respublika yoki viloyat miqyosida ahamiyatli bo‘lishi kerak. Mahalliy lavozimning o‘zi yetarli emas."),
+                ("Obidalar, tabiat va sayohat",
+                 "Obida yoki tabiiy maskanning joylashuvi va tarixiga oid ma’lumotlarni manbalardan tekshiramiz. Noma’lum sana va koordinatalarni bo‘sh qoldiramiz. Mavzuli yo‘nalishlar joylarni umumiy mavzu asosida birlashtiradi. Safardan oldin yo‘l holati va tashrif shartlarini aniqlang."),
+                ("Xarita va katalogdagi sonlar nega farq qiladi?",
+                 "Xaritada har bir hududga tegishli asosiy to‘plamdagi tarjimai hollar soni beriladi. Katalogga tarixiy siymolar, maskanlar va hududlar ham kiradi. Bu sonlar saytdagi ma’lumotlar qamrovini bildiradi. Ular asosida hududlarni iste’dod bo‘yicha baholab bo‘lmaydi."),
+                ("Xatoni qanday bildirish mumkin?",
+                 "Sahifa havolasi, taklif etayotgan tuzatishingiz va uni tasdiqlovchi manbani yuboring. Takliflarni e’lon qilishdan oldin tekshiramiz."),
+            ],
+            "uz_cyrl": [
+                ("Манбаларни қандай танлаймиз?",
+                 "Сурхон воҳасининг тарихи, табиати, маданияти ва инсонлари ҳақида ёзишда архив ҳужжатлари, илмий нашрлар, музей маълумотлари ва расмий статистикага таянамиз. Ривоят ва шахсий хотираларни алоҳида белгилаймиз. Манбалар бир-бирига зид бўлса, ҳар бир талқиннинг манбасини кўрсатамиз."),
+                ("Шахснинг воҳа билан алоқаси",
+                 "Туғилган жой ва ютуқларни манбалар асосида текширамиз. Фамилия, нисба, иш ёки яшаш жойининг ўзи туғилган жойни тасдиқламайди. Тарихий сиймолар учун тасдиқланган ёки эҳтимолий туғилган жой, тарихий алоқа, яшаган ва ишлаган жой, дафн этилган жой ёки ёдгорликни фарқлаймиз.",
+                 "Давлат хизматчиларини лавозимига кўра киритиш учун туғилган жойи ҳужжат билан тасдиқланган, лавозими эса республика ёки вилоят миқёсида аҳамиятли бўлиши керак. Маҳаллий лавозимнинг ўзи етарли эмас."),
+                ("Обидалар, табиат ва саёҳат",
+                 "Обида ёки табиий масканнинг жойлашуви ва тарихига оид маълумотларни манбалардан текширамиз. Номаълум сана ва координаталарни бўш қолдирамиз. Мавзули йўналишлар жойларни умумий мавзу асосида бирлаштиради. Сафардан олдин йўл ҳолати ва ташриф шартларини аниқланг."),
+                ("Харита ва каталогдаги сонлар нега фарқ қилади?",
+                 "Харитада ҳар бир ҳудудга тегишли асосий тўпламдаги таржимаи ҳоллар сони берилади. Каталогга тарихий сиймолар, масканлар ва ҳудудлар ҳам киради. Бу сонлар сайтдаги маълумотлар қамровини билдиради. Улар асосида ҳудудларни истеъдод бўйича баҳолаб бўлмайди."),
+                ("Хатони қандай билдириш мумкин?",
+                 "Саҳифа ҳаволаси, таклиф этаётган тузатишингиз ва уни тасдиқловчи манбани юборинг. Таклифларни эълон қилишдан олдин текширамиз."),
+            ],
+            "ru": [
+                ("Как мы выбираем источники",
+                 "В материалах об истории, природе, культуре и людях Сурханской долины мы опираемся на архивные документы, научные публикации, сведения музеев и официальную статистику. Предания и личные воспоминания отмечаем отдельно. Если источники расходятся, указываем источник каждой версии."),
+                ("Связь человека с долиной",
+                 "Мы проверяем сведения о месте рождения и достижениях. Фамилия, нисба, место работы или проживания сами по себе не подтверждают место рождения. Для исторических деятелей различаем подтверждённое и вероятное место рождения, историческую связь, место жизни и работы, захоронение и памятник.",
+                 "Для включения государственного служащего по должности требуются документально подтверждённое место рождения и должность республиканского или областного значения. Одной местной должности недостаточно."),
+                ("Памятники, природа и путешествия",
+                 "Сведения о местоположении и истории объектов проверяем по источникам. Неизвестные даты и координаты оставляем пустыми. Тематические маршруты объединяют места по общей теме. Перед поездкой уточните состояние дорог и условия посещения."),
+                ("Почему цифры на карте и в каталоге различаются?",
+                 "Карта показывает число биографий из основной коллекции по территориям. В каталог также входят исторические деятели, памятники, природные объекты и территории. Числа отражают полноту коллекции и не позволяют судить о талантах жителей разных районов."),
+                ("Как сообщить об ошибке",
+                 "Пришлите ссылку на страницу, предлагаемую поправку и подтверждающий источник. Мы проверяем предложения перед публикацией."),
+            ],
+            "en": [
+                ("How we choose sources",
+                 "We draw on archival records, scholarly publications, museum records and official statistics to describe the Surkhan Valley’s people, history, culture and landscapes. We identify oral traditions and personal memories separately. When accounts differ, we cite the source of each version."),
+                ("How people are connected to the valley",
+                 "We check birthplaces and achievements against sources. A surname, geographic epithet, workplace or residence alone cannot establish a birthplace. For historical figures we distinguish confirmed and probable birthplaces from other historical ties, places of residence or work, burial sites and memorials.",
+                 "To qualify through public office, officials must have a documented birthplace and a position of national or regional significance. Local office alone is insufficient."),
+                ("Heritage, nature and travel",
+                 "We check the location and history of each site against sources and leave unknown dates and coordinates blank. Themed routes group sites by subject. Check road conditions and visitor requirements before travelling."),
+                ("Why do the map and catalogue counts differ?",
+                 "The map counts biographies in the main collection by area. The catalogue also includes historical figures, heritage sites, natural landmarks and areas. These figures describe the collection’s coverage. They cannot tell us which district has more talented people."),
+                ("How to report an error",
+                 "Send the page link, your suggested correction and a supporting source. We review suggestions before publication."),
+            ],
+        }[lang]
+        title = UI["method"][lang]
+        body = f'<h1 class="centre">{esc(title)}</h1>'
+        for heading, *paragraphs in sections:
+            body += f"<h2>{esc(heading)}</h2>"
+            body += "".join(f"<p>{esc(p)}</p>" for p in paragraphs)
+        action = self.L(lang, "Tuzatish taklif qilish", "Тузатиш таклиф қилиш", "Предложить исправление", "Suggest a correction")
+        body += f'<p><a href="{self.url(lang, "hissa/")}">{esc(action)}</a></p>'
+        self.page(lang, "metodologiya/", title, body, description=sections[0][1].split(". ")[0] + ".")
 
     def stories_index(self, lang):
         by = {p["slug"]: p for p in self.atlas}
