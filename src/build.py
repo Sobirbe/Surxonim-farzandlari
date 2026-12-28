@@ -201,7 +201,7 @@ class Site:
         def t(uz,cy,ru,en): return self.L(lang,uz,cy,ru,en)
         groups=[
          (t("Hududlar","Ҳудудлар","Территории","Places"),
-          [("xarita/",t("Xarita","Харита","Карта","Map")),("hududlar/",UI["territories"][lang])]),
+          [("xarita/",t("Xarita","Харита","Карта","Map"))]),
          (t("Şaxslar","Шахслар","Личности","People"),
           [("katalog/",UI["directory"][lang]),("tarixiy-siymolar/",UI["historical"][lang]),("sohalar/",UI["occupations"][lang])]),
          (t("Tarix","Тарих","История","History"),
@@ -244,7 +244,7 @@ class Site:
 <main class="wrap">{body}{goup}</main>
 <footer><div class="wrap footer-grid">
 <div><strong>{esc(UI["site"][lang])}</strong><p class="small">{self.L(lang,"Surxon vohasining tarixi, tabiati, madaniyati va siymolari haqida raqamli ensiklopediya.","Сурхон воҳасининг тарихи, табиати, маданияти ва сиймолари ҳақида рақамли энциклопедия.","Цифровая энциклопедия об истории, природе, культуре и людях Сурханской долины.","A digital encyclopedia of the history, nature, culture and people of the Surkhan Valley.")}</p></div>
-<div><strong>{self.L(lang,"Hududlar","Ҳудудлар","Территории","Places")}</strong><p class="small"><a href="{self.url(lang, 'xarita/')}">{self.L(lang,"Xarita","Харита","Карта","Map")}</a><br><a href="{self.url(lang, 'hududlar/')}">{esc(UI['territories'][lang])}</a><br><a href="{self.url(lang, 'sayyohlik/')}">{self.L(lang,"Sayyohlik","Сайёҳлик","Туризм","Sightseeing")}</a></p></div>
+<div><strong>{self.L(lang,"Hududlar","Ҳудудлар","Территории","Places")}</strong><p class="small"><a href="{self.url(lang, 'xarita/')}">{self.L(lang,"Xarita","Харита","Карта","Map")}</a><br><a href="{self.url(lang, 'sayyohlik/')}">{self.L(lang,"Sayyohlik","Сайёҳлик","Туризм","Sightseeing")}</a></p></div>
 <div><strong>{self.L(lang,"Şaxslar","Шахслар","Личности","People")}</strong><p class="small"><a href="{self.url(lang, 'katalog/')}">{esc(UI['directory'][lang])}</a><br><a href="{self.url(lang, 'tarixiy-siymolar/')}">{esc(UI['historical'][lang])}</a><br><a href="{self.url(lang, 'davrlar/')}">{self.L(lang,"Davrlar","Даврлар","Эпохи","Eras")}</a></p></div>
 <div><strong>{self.L(lang,"Yordam","Ёрдам","Помощь","Help")}</strong><p class="small"><a href="{self.url(lang, 'hissa/')}">{self.L(lang,"Hissa qöşiş","Ўз ҳиссангизни қўшинг","Внести вклад","Contribute")}</a><br><a href="{self.url(lang, 'metodologiya/')}">{esc(UI['method'][lang])}</a><br><a href="{self.url(lang, 'nomzod/')}">{esc(UI['report_error'][lang])}</a></p></div>
 </div><div class="wrap"><p class="small">© 2026 {esc(UI["site"][lang])}</p></div></footer>
