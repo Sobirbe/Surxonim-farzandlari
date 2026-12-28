@@ -1,11 +1,11 @@
 // Directory / historical filtering with shareable URLs and cross-script search.
 (function () {
   function norm(s) {
-    s = (s || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+    s = (s || "").toLowerCase();
     var repl = {"ş":"sh","ç":"ch","ğ":"g","ö":"o","ü":"u","‘":"'","’":"'","`":"'",
       "қ":"q","ғ":"g","ҳ":"h","ў":"o","ж":"j","ш":"sh","ч":"ch","х":"x","я":"ya","ю":"yu","ё":"yo","а":"a","б":"b","в":"v","г":"g","д":"d","е":"e","з":"z","и":"i","й":"y","к":"k","л":"l","м":"m","н":"n","о":"o","п":"p","р":"r","с":"s","т":"t","у":"u","ф":"f","ц":"ts","щ":"sh","ъ":"","ы":"i","ь":"","э":"e","'":""};
     Object.keys(repl).forEach(function (k) { s = s.split(k).join(repl[k]); });
-    return s.replace(/[^a-z0-9' ]/g, " ").trim();
+    s=s.normalize("NFKD").replace(/[\u0300-\u036f]/g,""); return s.replace(/[^a-z0-9' ]/g, " ").trim();
   }
   var list = document.getElementById("directory-list");
   if (list) {
@@ -155,3 +155,6 @@
    if(credit) credit.textContent=pick.name+" · "+pick.author+", "+pick.license; };
  pre.src=pick.url;
 })();
+
+document.querySelectorAll('[data-storycat]').forEach(b=>b.onclick=()=>{document.querySelectorAll('.story-card').forEach(c=>c.style.display=(b.dataset.storycat=='all'||c.dataset.cat==b.dataset.storycat)?'':'none')});
+var rs=document.getElementById('random-story');if(rs)rs.onclick=()=>{var l=[...document.querySelectorAll('.story-card a')];location.href=l[Math.floor(Math.random()*l.length)].href};

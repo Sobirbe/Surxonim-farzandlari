@@ -148,3 +148,5 @@ body.show-mahalla .mahalla-layer{display:block}
 .district-map{height:520px;border-radius:12px;border:1px solid #ddd;z-index:0}
 
 .ref-map{width:100%;height:auto;border:1px solid #ddd;border-radius:12px}
+
+[hidden]{display:none!important}
