@@ -7,6 +7,7 @@ Research notes and unapproved records never reach dist/.
 import json, html, os, re, shutil, unicodedata
 from pathlib import Path
 from history import History
+from toponyms import Toponyms
 from collections import Counter, defaultdict
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -206,6 +207,7 @@ class Site:
         self.tmap = {t["id"]: t for t in self.territories}
         self.omap = {o["id"]: o for o in self.occupations}
         self.history = History(self, load("history.json"), LANGS, name_of, mname)
+        self.toponyms = Toponyms(self, load("toponyms.json"), LANGS)
         self.pages = []  # (relative path) for sitemap
 
     # ---------- helpers ----------
@@ -230,7 +232,7 @@ class Site:
          (t("Şaxslar","Шахслар","Личности","People"),
           [("katalog/",UI["directory"][lang]),("tarixiy-siymolar/",UI["historical"][lang]),("sohalar/",UI["occupations"][lang])]),
          (t("Tarix","Тарих","История","History"),
-          [("tarix/",self.history.title(lang)),("tarix/hudud/",self.history.local_title(lang)),("yodgorliklar/",t("Tarixiy yodgorliklar","Тарихий ёдгорликлар","Памятники","Monuments")),("davrlar/",t("Asrlar böyiça şaxslar","Асрлар бўйича шахслар","Люди по векам","People by century"))]),
+          [("tarix/",self.history.title(lang)),("tarix/hudud/",self.history.local_title(lang)),(self.toponyms.path,self.toponyms.title(lang)),("yodgorliklar/",t("Tarixiy yodgorliklar","Тарихий ёдгорликлар","Памятники","Monuments")),("davrlar/",t("Asrlar böyiça şaxslar","Асрлар бўйича шахслар","Люди по векам","People by century"))]),
          (t("Madaniyat","Маданият","Культура","Culture"),
           [("hikoyalar/",t("Surxon hikoyalari","Сурхон ҳикоялари","Истории Сурхана","Surkhan Stories")),("adabiy-meros/",UI["literature"][lang])]),
          (t("Sayohat","Саёҳат","Путешествие","Travel"),
@@ -347,6 +349,7 @@ class Site:
         shutil.copytree(ASSETS, DIST / "assets")
         for lang in LANGS:
             self.history.build(lang, SITE_ORIGIN)
+            self.toponyms.build(lang)
             self.home(lang); self.map_page(lang); self.territories_index(lang)
             for m in self.mahallas: self.mahalla_page(lang, m)
             for t in self.territories: self.territory_page(lang, t)
@@ -579,6 +582,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 <p class="crumb"><a href="{self.url(lang, 'hududlar/')}">{esc(UI['territories'][lang])}</a> / {esc(t['name'][lang])}</p>
 <h1 class="centre">{esc(heading)}</h1>
 <p class="centre">{self.history.local_link(lang,t["id"])}</p>
+{self.toponyms.link(lang,t["id"])}
 {self.history.related(lang, "districts", t["id"])}
 <div class="place-grid"><section>{self.bw_map(lang, highlight=t["id"], mahallas=False, link=False, labels=False)}{self.info_cards(lang,t["id"])}</section>
 <section><div class="chips" style="flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start">{chips}</div>

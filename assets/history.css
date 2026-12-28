@@ -44,3 +44,32 @@
  .chron-picks{flex-basis:100%}
  .chron-index aside>svg:only-of-type{margin-inline:auto}
 }
+
+/* Place-name dictionary */
+.names{margin:2.5rem auto;max-width:64rem;overflow-wrap:anywhere}
+.names .lede{max-width:43rem}
+.name-tools{display:flex;gap:1rem;align-items:end;flex-wrap:wrap;margin:1.6rem 0}
+.name-tools label{display:grid;gap:.3rem;font-size:.95rem;flex:1 1 12rem;min-width:0}
+.name-tools label:first-child{flex-grow:2}
+.name-tools input,.name-tools select{font:1rem var(--font-body);background:var(--card);color:var(--ink);width:100%;min-width:0;border:1px solid var(--muted);border-radius:.45rem;padding:.55rem;height:2.85rem}
+.name-tools output{align-self:end;padding-block:.6rem;min-width:4rem;text-align:center;font-variant-numeric:tabular-nums}
+.name-layout{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(14rem,1fr);gap:6%}
+.name-layout aside{align-self:start;position:sticky;top:6rem;font-size:.94rem;color:var(--muted)}
+.name-layout aside summary{cursor:pointer;color:var(--ink);padding:.6rem 0}
+.name-layout nav{display:flex;gap:.4rem .9rem;flex-wrap:wrap}
+.name-layout nav a{padding:.2rem 0}
+.name-list article{padding:1.4rem 0 1.1rem;border-top:1px solid var(--rule);scroll-margin-top:7rem}
+.name-list article:target{border-color:#855716;box-shadow:inset 0 2px #855716}
+.name-list header{display:flex;gap:.3rem 1rem;flex-wrap:wrap;align-items:baseline;justify-content:space-between}
+.name-list h2{margin:0}
+.name-list small{font-size:.95rem;color:#855716}
+.name-list article p{font:1.18rem/1.65 Georgia,serif;margin:.7rem 0}
+.name-list summary{cursor:pointer;padding:.6rem 0;color:var(--muted)}
+.name-list ul{padding-left:1.2rem}
+.name-places a,.name-list li a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px),(max-height:570px){
+ .names{margin-top:1.2rem}.name-layout{display:flex;flex-direction:column}
+ .name-layout aside{order:-1;position:static}.name-layout nav{column-gap:.7rem;row-gap:.1rem}
+ .name-tools{gap:.6rem}.name-tools label:first-child{flex-basis:100%}
+ .name-list article{scroll-margin-top:1rem}.name-list article p{font-size:1.1rem}
+}

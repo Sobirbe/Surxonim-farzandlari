@@ -132,7 +132,7 @@ class History:
 <div><small>{places[key]}</small><h2>{heading}</h2><p>{lead}</p></div></a></li>""")
                 crumb, parent, kicker = local_title, local_home, places[key]
                 active = [key]
-                footer = self.related(lang,"districts",key)
+                footer = site.toponyms.link(lang,key) + self.related(lang,"districts",key)
             else:
                 path = 'tarix/'+c['slug']+'/'
                 period = escape(c['period'][lang])
@@ -175,6 +175,7 @@ class History:
         html = f"""<div class="chronicle chron-index">
 <header><h1>{title}</h1><p class="chron-lead">{intro}</p>
 <a class="chron-local" href="{local_home}">{local_title} →</a>
+<a class="chron-local" href="{site.url(lang,site.toponyms.path)}">{site.toponyms.title(lang)} →</a>
 <a href="{site.url(lang,'davrlar/')}">{directory} →</a></header>
 <aside>{locator([], True)}<label hidden>{today}
 <select><option value="">{all_places}</option>{options}</select>

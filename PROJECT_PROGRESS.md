@@ -87,3 +87,7 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 - Localized regional context, disputed dates, works, memorials and legacies. Localized notes on 22 place stories and metadata for 64 sites and 24 museum entries. Fixed six serialized evidence lists.
 - Replaced four unavailable references and added supporting sources for two previously single-source profiles. 194 atlas entries still cite one URL. Continue primary-source review. Translated copy does not verify the underlying claims.
 - 48 checks passed, 5,084 pages generated. Chromium at 320, 390, 768 and 1440 px. Retain English beta pending editorial review of wording, names and original evidence excerpts.
+
+## 2026-12-28 · Place names
+- Added /tarix/joy-nomlari/ in four editions with 21 entries, six sources, cross-script search and links from all 15 local histories and profiles. The collection is selective. Keep proposed origins distinct from word meanings and historical usage.
+- 53 checks passed, 5,088 pages generated. Verified local links and tested dictionary search, filters, anchors and language switching in Chromium at 360 and 1,280 px.

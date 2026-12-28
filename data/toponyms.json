@@ -1,0 +1,730 @@
+{
+  "sources": {
+    "t": {
+      "title": "С. Турсунов · Сурхондарё вилояти топонимлари · 2008",
+      "url": "https://jdpu.uz/wp-content/uploads/2021/03/%D0%A1%D1%83%D1%80%D1%85%D0%BE%D0%BD%D0%B4%D0%B0%D1%80%D1%91-%D0%B2%D0%B8%D0%BB%D0%BE%D1%8F%D1%82%D0%B8-%D1%82%D0%BE%D0%BF%D0%BE%D0%BD%D0%B8%D0%BC%D0%BB%D0%B0%D1%80%D0%B8.%D0%A2%D1%83%D1%80%D1%81%D1%83%D0%BD%D0%BE%D0%B2-%D0%A1.pdf"
+    },
+    "q": {
+      "title": "T. J. Enazarov et al. · O‘zbekiston joy nomlarining etimologik lug‘ati · 2019",
+      "url": "https://portal.guldu.uz/download-edfiles-25918.pdf"
+    },
+    "m": {
+      "title": "Sh. K. Majidova · Surxondaryo viloyati oykonimlarining lingvistik-etimologik va tarixiy-madaniy tahlili · Onomastika 3, 2026",
+      "url": "https://qarshidu.uz/source/konferensiya%202026/Onomastika%202026-3.pdf"
+    },
+    "r": {
+      "title": "Encyclopaedia Iranica · Čaḡānrūd",
+      "url": "https://www.iranicaonline.org/articles/caganrud-caganirud-in-farroki-the-seventh-and-last-right-bank-tributary-of-the-oxus-or-amu-darya-q/"
+    },
+    "i": {
+      "title": "TDV İslâm Ansiklopedisi · Tirmiz",
+      "url": "https://islamansiklopedisi.org.tr/tirmiz"
+    },
+    "o": {
+      "title": "Oltinsoy tumani hokimligi · Oltinsoy tumani",
+      "url": "https://gov.uz/en/oltinsoy/pages/about"
+    }
+  },
+  "entries": [
+    {
+      "id": "angor",
+      "name": {
+        "uz": "Angor",
+        "uz_cyrl": "Ангор",
+        "ru": "Ангор",
+        "en": "Angor"
+      },
+      "kind": "debate",
+      "areas": [
+        "angor"
+      ],
+      "aliases": [
+        "Angar",
+        "Anhor",
+        "Анҳор"
+      ],
+      "text": {
+        "uz": "Dalami yoki kanal? Mahalliy izohda “angor” deganda ğallasi örib olingan dala tuşuniladi. Sayfullo Tursunov esa nomni “anhor” söziga boğlaydi. Uning talqiniga köra, avval suv yöli, keyin aholi manzili şu nom bilan atalgan.",
+        "uz_cyrl": "Далами ёки канал? Маҳаллий изоҳда «ангор» деганда ғалласи ўриб олинган дала тушунилади. Сайфулло Турсунов эса номни «анҳор» сўзига боғлайди. Унинг талқинига кўра, аввал сув йўли, кейин аҳоли манзили шу ном билан аталган.",
+        "ru": "Поле или канал? В местном объяснении ангор означает поле после жатвы. Сайфулло Турсунов связывает название со словом анхор, «канал». По его версии, сначала так называли водный путь, а затем и селение.",
+        "en": "Field or canal? One local explanation points to angor, a field after the grain harvest. Sayfullo Tursunov favours anhor, an irrigation canal. In his account the waterway bore the name before the settlement did."
+      },
+      "refs": [
+        {
+          "source": "t",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "bandixon",
+      "name": {
+        "uz": "Bandixon",
+        "uz_cyrl": "Бандихон",
+        "ru": "Бандихон",
+        "en": "Bandixon"
+      },
+      "kind": "debate",
+      "areas": [
+        "bandixon"
+      ],
+      "aliases": [
+        "Bandikhan",
+        "Bandyhan",
+        "Bandikhon"
+      ],
+      "text": {
+        "uz": "“Bandi xon”ni “xon töğoni” deb öqiş mumkin. Ammo töğonni qaysi xon qurdirgan? Tursunov keltirgan boşqa talqinda “xon”ning özi ham suv yölini anglatişi mumkin. Faqat nomga qarab inşootni muayyan hukmdorga boğlaş qiyin.",
+        "uz_cyrl": "«Банди хон»ни «хон тўғони» деб ўқиш мумкин. Аммо тўғонни қайси хон қурдирган? Турсунов келтирган бошқа талқинда «хон»нинг ўзи ҳам сув йўлини англатиши мумкин. Фақат номга қараб иншоотни муайян ҳукмдорга боғлаш қийин.",
+        "ru": "Сочетание банди хон можно прочесть как «плотина хана». Но какого именно? В другом толковании, которое приводит Турсунов, само слово хон могло обозначать водный канал. Одного названия мало, чтобы установить заказчика плотины.",
+        "en": "Bandi khon can be read as “the khan’s dam”. Which khan? Another reading recorded by Tursunov connects khon itself with a water channel. The name alone cannot tell us who commissioned a dam."
+      },
+      "refs": [
+        {
+          "source": "t",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "id": "boysun",
+      "name": {
+        "uz": "Boysun",
+        "uz_cyrl": "Бойсун",
+        "ru": "Байсун",
+        "en": "Boysun"
+      },
+      "kind": "debate",
+      "areas": [
+        "boysun"
+      ],
+      "aliases": [
+        "Baysun",
+        "Baisun",
+        "Baysin",
+        "Boysin",
+        "Basand",
+        "Bosand"
+      ],
+      "text": {
+        "uz": "Tursunov Boysun haqidagi maqolasida örta asr manbalaridagi Basand va Bosand şakllarini keltiradi. Bugungi nomni bir talqinda “boylar manzili” deb izohlaşadi. Boşqa talqinda esa “sin” sözi toğ çöqqisi yoki tizmasini anglatadi. Bu qaraşlardan qay biri töğriligi hali bahsli.",
+        "uz_cyrl": "Турсунов Бойсун ҳақидаги мақоласида ўрта аср манбаларидаги Басанд ва Босанд шаклларини келтиради. Бугунги номни бир талқинда «бойлар манзили» деб изоҳлашади. Бошқа талқинда эса «син» сўзи тоғ чўққиси ёки тизмасини англатади. Бу қарашлардан қай бири тўғрилиги ҳали баҳсли.",
+        "ru": "В статье о Байсуне Турсунов приводит средневековые формы Басанд и Босанд. Современное название объясняют по-разному. Одни видят в нём «поселение богатых», другие связывают элемент син с вершиной или горным хребтом. Вопрос остаётся открытым.",
+        "en": "Tursunov’s entry on Boysun cites the medieval forms Basand and Bosand. One reading of the modern name suggests a settlement of wealthy people. Another connects the element sin with a peak or mountain ridge. Scholars have proposed both explanations."
+      },
+      "refs": [
+        {
+          "source": "t",
+          "page": 33
+        },
+        {
+          "source": "m",
+          "page": 136
+        }
+      ]
+    },
+    {
+      "id": "darband",
+      "name": {
+        "uz": "Darband",
+        "uz_cyrl": "Дарбанд",
+        "ru": "Дарбанд",
+        "en": "Darband"
+      },
+      "kind": "sense",
+      "areas": [
+        "boysun"
+      ],
+      "aliases": [
+        "Derbent",
+        "Derband",
+        "Дербент",
+        "Темир дарвоза",
+        "Iron Gates"
+      ],
+      "text": {
+        "uz": "Toğ yölining ikki qoya orasida toraygan joyini tasavvur qiling. “Darband” sözi ana şunday tor yölakni ham anglatgan. Tursunov Boysundagi qişloq nomini şu ma’noda şarhlab, mahalliy talaffuzda “Derbent” şaklini ham qayd etadi.",
+        "uz_cyrl": "Тоғ йўлининг икки қоя орасида торайган жойини тасаввур қилинг. «Дарбанд» сўзи ана шундай тор йўлакни ҳам англатган. Турсунов Бойсундаги қишлоқ номини шу маънода шарҳлаб, маҳаллий талаффузда «Дербент» шаклини ҳам қайд этади.",
+        "ru": "Представьте дорогу, которая сужается между двумя скалами. Словом дарбанд обозначали и такой тесный горный проход. Турсунов связывает с ним название села в Байсунском районе и отмечает местное произношение Дербент.",
+        "en": "Picture a road narrowing between two rock faces. Darband could describe just such a mountain passage. Tursunov connects the village in Boysun district to this meaning and also records the local pronunciation Derbent."
+      },
+      "refs": [
+        {
+          "source": "t",
+          "page": 37
+        }
+      ]
+    },
+    {
+      "id": "denov",
+      "name": {
+        "uz": "Denov",
+        "uz_cyrl": "Денов",
+        "ru": "Денау",
+        "en": "Denov"
+      },
+      "kind": "sense",
+      "areas": [
+        "denov"
+      ],
+      "aliases": [
+        "Denau",
+        "Deh-e Now",
+        "Dehinav",
+        "Deh-i nav",
+        "Деҳинав"
+      ],
+      "text": {
+        "uz": "Nega qadimiy joy “yangi qişloq” deb ataladi? Keng tarqalgan talqinda forsça “deh” — qişloq, “nav” — yangi. “Dehinav” şaklini Tursunov XV asrdagi “Zafarnoma”da qayd etilgan deb körsatadi. Nomdagi “yangi” sözi bugungi kunga nisbatan aytilmagan.",
+        "uz_cyrl": "Нега қадимий жой «янги қишлоқ» деб аталади? Кенг тарқалган талқинда форсча «деҳ» — қишлоқ, «нав» — янги. «Деҳинав» шаклини Турсунов XV асрдаги «Зафарнома»да қайд этилган деб кўрсатади. Номдаги «янги» сўзи бугунги кунга нисбатан айтилмаган.",
+        "ru": "Почему у старого города имя «новая деревня»? По распространённому толкованию, персидское дех означает деревню, а нав — новый. Турсунов указывает, что форма Дехинав встречается в «Зафар-наме» XV века. Для тех, кто употреблял это имя тогда, слово «новая» имело совсем другую точку отсчёта.",
+        "en": "Why would an old town be called “new village”? The familiar reading joins Persian deh, village, to nav, new. Tursunov traces the form Dehinav to the fifteenth-century Zafarnama. The word “new” carries the perspective of the people who used the name centuries ago."
+      },
+      "refs": [
+        {
+          "source": "t",
+          "page": 40
+        },
+        {
+          "source": "r",
+          "page": null
+        }
+      ]
+    },
+    {
+      "id": "desurx",
+      "name": {
+        "uz": "Desurx",
+        "uz_cyrl": "Десурх",
+        "ru": "Десурх",
+        "en": "Desurx"
+      },
+      "kind": "debate",
+      "areas": [
+        "sariosiyo"
+      ],
+      "aliases": [
+        "Desurkh",
+        "Dehi Surx",
+        "Деҳисурх"
+      ],
+      "text": {
+        "uz": "Sariosiyodagi bu qişloq nomi ham Denovdagi “deh” sözini eslatadi. “Dehi surx”ni “qizil qişloq” deb tarjima qiliş mumkin. Tursunov ikkinçi ehtimolni ham keltiradi. Surxi uruğ nomi bölsa, bu “surxilar qişloği” degani.",
+        "uz_cyrl": "Сариосиёдаги бу қишлоқ номи ҳам Деновдаги «деҳ» сўзини эслатади. «Деҳи сурх»ни «қизил қишлоқ» деб таржима қилиш мумкин. Турсунов иккинчи эҳтимолни ҳам келтиради. Сурхи уруғ номи бўлса, бу «сурхилар қишлоғи» дегани.",
+        "ru": "В названии села Сариасийского района можно узнать то же дех, что и в названии Денау. Дехи сурх переводят как «красная деревня». Турсунов приводит и другую возможность. Если Сурхи здесь название рода, речь идёт о его селении.",
+        "en": "This village in Sariosiyo shares the element deh with Denov. Dehi surkh can mean “red village”. Tursunov gives a second possibility. If Surkhi refers to a kin group, the village could have taken its name from its inhabitants."
+      },
+      "refs": [
+        {
+          "source": "t",
+          "page": 40
+        }
+      ]
+    },
+    {
+      "id": "dugoba",
+      "name": {
+        "uz": "Duğoba",
+        "uz_cyrl": "Дуғоба",
+        "ru": "Дугоба",
+        "en": "Dug‘oba"
+      },
+      "kind": "sense",
+      "areas": [
+        "boysun",
+        "oltinsoy"
+      ],
+      "aliases": [
+        "Duoba",
+        "Duob",
+        "Дуоб",
+        "Дуоба"
+      ],
+      "text": {
+        "uz": "Boysunda ham, Oltinsoyda ham Duğoba degan qişloq bor. Nomning “Duob” şaklida ikki sözni ajratiş oson. Forsça “du” — ikki, “ob” — suv. Şunday qilib, nom ikki oqim qöşiladigan joyni ifodalaydi.",
+        "uz_cyrl": "Бойсунда ҳам, Олтинсойда ҳам Дуғоба деган қишлоқ бор. Номнинг «Дуоб» шаклида икки сўзни ажратиш осон. Форсча «ду» — икки, «об» — сув. Шундай қилиб, ном икки оқим қўшиладиган жойни ифодалайди.",
+        "ru": "Дугоба встречается и в Байсунском, и в Алтынсайском районе. В форме Дуоб легче различить персидские слова ду, «два», и об, «вода». Так можно назвать место слияния двух потоков.",
+        "en": "There is a Dug‘oba in both Boysun and Oltinsoy. The variant Duob makes the Persian elements easier to hear. Du means two and ob means water. Together they describe a place where two streams meet."
+      },
+      "refs": [
+        {
+          "source": "t",
+          "page": 41
+        }
+      ]
+    },
+    {
+      "id": "jarqorgon",
+      "name": {
+        "uz": "Jarqörğon",
+        "uz_cyrl": "Жарқўрғон",
+        "ru": "Джаркурган",
+        "en": "Jarqo‘rg‘on"
+      },
+      "kind": "sense",
+      "areas": [
+        "jarqorgon"
+      ],
+      "aliases": [
+        "Jarkurgan",
+        "Jarqurgon",
+        "Dzharkurgan",
+        "Jarkorgon"
+      ],
+      "text": {
+        "uz": "“Jar” va “qörğon” sözlaridan jar yoqasidagi istehkom manzarasi köz oldimizga keladi. Yaqin atrofdagi Jartepa nomida ham “jar” bor. Bu öxşaşlik yer tuzilişini tasvirlaşga yordam beradi. Qörğonning özi qayerda turganini aniqlaş uçun esa boşqa dalillar kerak.",
+        "uz_cyrl": "«Жар» ва «қўрғон» сўзларидан жар ёқасидаги истеҳком манзараси кўз олдимизга келади. Яқин атрофдаги Жартепа номида ҳам «жар» бор. Бу ўхшашлик ер тузилишини тасвирлашга ёрдам беради. Қўрғоннинг ўзи қаерда турганини аниқлаш учун эса бошқа далиллар керак.",
+        "ru": "Джар означает овраг или обрыв, курган в этом сочетании можно понять как крепость. Получается укрепление у обрыва. Тот же первый элемент встречается в названии Джартепа. Чтобы установить точное место укрепления, нужны другие свидетельства.",
+        "en": "Jar means a ravine or steep bank, and qo‘rg‘on can mean a fort. Together they suggest a fort beside a ravine. The first element also appears in Jartepa. Locating a particular fort would require evidence beyond the name."
+      },
+      "refs": [
+        {
+          "source": "m",
+          "page": 136
+        },
+        {
+          "source": "t",
+          "page": 43
+        }
+      ]
+    },
+    {
+      "id": "jartepa",
+      "name": {
+        "uz": "Jartepa",
+        "uz_cyrl": "Жартепа",
+        "ru": "Джартепа",
+        "en": "Jartepa"
+      },
+      "kind": "sense",
+      "areas": [
+        "jarqorgon",
+        "denov"
+      ],
+      "aliases": [
+        "Dzhartepa"
+      ],
+      "text": {
+        "uz": "Jar bilan tepa bir joyda qanday uçraşadi? Suv adir etagini öyib ketsa, uning yonidagi balandlik tik jar yoqasida qoladi. Tursunov Jartepa nomini şu manzara bilan boğlab, uni Jarqörğon va Denov tumanlarida qayd etgan.",
+        "uz_cyrl": "Жар билан тепа бир жойда қандай учрашади? Сув адир этагини ўйиб кетса, унинг ёнидаги баландлик тик жар ёқасида қолади. Турсунов Жартепа номини шу манзара билан боғлаб, уни Жарқўрғон ва Денов туманларида қайд этган.",
+        "ru": "Как рядом оказываются овраг и холм? Вода размывает подножие холма, оставляя крутой обрыв. Так Турсунов объясняет сочетание джар и тепа и отмечает это название в Джаркурганском и Денауском районах.",
+        "en": "How do a ravine and a hill fit together? Water can cut into the foot of a hill and leave a steep drop. Tursunov uses that landscape to explain jar and tepa, and records the name in Jarqo‘rg‘on and Denov."
+      },
+      "refs": [
+        {
+          "source": "t",
+          "page": 43
+        }
+      ]
+    },
+    {
+      "id": "muzrabot",
+      "name": {
+        "uz": "Muzrabot",
+        "uz_cyrl": "Музработ",
+        "ru": "Музрабад",
+        "en": "Muzrabot"
+      },
+      "kind": "proposal",
+      "areas": [
+        "muzrabot"
+      ],
+      "aliases": [
+        "Muzrobot",
+        "Muzrabod",
+        "Muzrabad",
+        "Музробот",
+        "Музрабод"
+      ],
+      "text": {
+        "uz": "Bu yerdagi “muz” qişki sovuqqa işorami? Tursunov luğatida “Muzrobot” şakli uçraydi. Muallif nom boşidagi tovuşlarni “katta” ma’nosidagi “buzurg” sözi bilan boğlab, butun nomni “katta rabot” deb talqin qiladi. Bu tilşunoslikka oid faraz.",
+        "uz_cyrl": "Бу ердаги «муз» қишки совуққа ишорами? Турсунов луғатида «Музробот» шакли учрайди. Муаллиф ном бошидаги товушларни «катта» маъносидаги «бузург» сўзи билан боғлаб, бутун номни «катта работ» деб талқин қилади. Бу тилшуносликка оид фараз.",
+        "ru": "Есть ли здесь связь с узбекским муз, «лёд»? В словаре Турсунова встречается форма Музробот. Автор предполагает, что начало имени восходит к слову бузург, «большой», и предлагает значение «большой рабат», то есть укреплённое место. Это одна из гипотез.",
+        "en": "Does the opening sound refer to muz, the Uzbek word for ice? Tursunov lists the form Muzrobot. He suggests that the opening comes from buzurg, meaning large, and reads the name as a large fortified way station. This remains a linguistic proposal."
+      },
+      "refs": [
+        {
+          "source": "t",
+          "page": 58
+        }
+      ]
+    },
+    {
+      "id": "oltinsoy",
+      "name": {
+        "uz": "Oltinsoy",
+        "uz_cyrl": "Олтинсой",
+        "ru": "Алтынсай",
+        "en": "Oltinsoy"
+      },
+      "kind": "sense",
+      "areas": [
+        "oltinsoy"
+      ],
+      "aliases": [
+        "Altynsay",
+        "Altinsay",
+        "Altinsoy"
+      ],
+      "text": {
+        "uz": "Tuman markazi Qorluqdan Oltinsoy oqib ötadi. Nomdagi “oltin” va “soy” sözlari taniş. Şahnoza Majidova tuman nomini şu suv oqimiga boğlaydi. Soyning nega “oltin” deb atalgani boşqa savol. Nomning özidan bu yerda oltin qazilgan degan xulosa çiqarib bölmaydi.",
+        "uz_cyrl": "Туман маркази Қорлуқдан Олтинсой оқиб ўтади. Номдаги «олтин» ва «сой» сўзлари таниш. Шаҳноза Мажидова туман номини шу сув оқимига боғлайди. Сойнинг нега «олтин» деб аталгани бошқа савол. Номнинг ўзидан бу ерда олтин қазилган деган хулоса чиқариб бўлмайди.",
+        "ru": "Через Карлук, центр района, протекает Алтынсай. Олтин означает золото, сой — ручей или горный водоток. Шахноза Мажидова связывает название района с рекой. Почему её назвали золотой, отдельный вопрос. Само имя ещё не свидетельствует о добыче золота.",
+        "en": "The Oltinsoy flows through Qorluq, the district centre. Oltin means gold and soy is a stream. Shahnoza Majidova connects the district name to that watercourse. Why someone called the stream golden is a separate question. Its name alone is no evidence of gold mining."
+      },
+      "refs": [
+        {
+          "source": "m",
+          "page": 136
+        },
+        {
+          "source": "o",
+          "page": null
+        }
+      ]
+    },
+    {
+      "id": "oqtoshobod",
+      "name": {
+        "uz": "Oqtoşobod",
+        "uz_cyrl": "Оқтошобод",
+        "ru": "Октошобод",
+        "en": "Oqtoshobod"
+      },
+      "kind": "proposal",
+      "areas": [
+        "muzrabot"
+      ],
+      "aliases": [
+        "Oktoshobod",
+        "Aktashabad",
+        "Oqtosh"
+      ],
+      "text": {
+        "uz": "Bir qişloqning nomi boşqa joyga qanday köçadi? Tursunovning yozişiça, yangi yerlarga köçgan oqtoşliklar avvalgi qişloq nomini özlari bilan olib borişgan. Muzrabotdagi Oqtoşobod şu talqinda yangi joyda davom etgan eski nomdir.",
+        "uz_cyrl": "Бир қишлоқнинг номи бошқа жойга қандай кўчади? Турсуновнинг ёзишича, янги ерларга кўчган оқтошликлар аввалги қишлоқ номини ўзлари билан олиб боришган. Музработдаги Оқтошобод шу талқинда янги жойда давом этган эски номдир.",
+        "ru": "Как село может переехать вместе с именем? По сообщению Турсунова, выходцы из Октоша обосновались на новых землях и сохранили в названии память о прежнем селе. Так он объясняет появление Октошобода в Музрабадском районе.",
+        "en": "How can a village name travel? Tursunov reports that people moving from Oqtosh to newly cultivated land took their old village name with them. In this account Oqtoshobod in Muzrabot carries a memory of the place they left."
+      },
+      "refs": [
+        {
+          "source": "t",
+          "page": 67
+        }
+      ]
+    },
+    {
+      "id": "qiziriq",
+      "name": {
+        "uz": "Qiziriq",
+        "uz_cyrl": "Қизириқ",
+        "ru": "Кизирик",
+        "en": "Qiziriq"
+      },
+      "kind": "debate",
+      "areas": [
+        "qiziriq"
+      ],
+      "aliases": [
+        "Kizirik",
+        "Kyzyryk",
+        "Qizariq",
+        "Qizilariq"
+      ],
+      "text": {
+        "uz": "“Qizil ariq” tez aytilaversa, “Qiziriq”qa aylanişi mumkinmi? Etimologik luğat mualliflari “Qizilariq”, “Qizariq”, “Qiziriq” şakllari orqali şunday özgarişni taxmin qiladi. Ular isiriq ösimligi bilan boğliq talqinni ham muhokama qilişgan. Bu şakllar farazni tuşuntiradi, ularga aniq sanalar qöyib bölmaydi.",
+        "uz_cyrl": "«Қизил ариқ» тез айтилаверса, «Қизириқ»қа айланиши мумкинми? Этимологик луғат муаллифлари «Қизилариқ», «Қизариқ», «Қизириқ» шакллари орқали шундай ўзгаришни тахмин қилади. Улар исириқ ўсимлиги билан боғлиқ талқинни ҳам муҳокама қилишган. Бу шакллар фаразни тушунтиради, уларга аниқ саналар қўйиб бўлмайди.",
+        "ru": "Могло ли кизил арик, «красный арык», со временем превратиться в Кизирик? Авторы этимологического словаря предлагают цепочку Кизиларик, Кизарик, Кизирик. Они обсуждают и возможную связь с растением исирик, гармала. Предложенные формы иллюстрируют гипотезу, их нельзя датировать как последовательные переименования.",
+        "en": "Could qizil ariq, “red irrigation ditch”, have shortened to Qiziriq? An etymological dictionary proposes the intermediate form Qizariq. Its authors also discuss isiriq, the plant known as Syrian rue. The proposed forms illustrate a sound change. They do not establish a dated sequence of official names."
+      },
+      "refs": [
+        {
+          "source": "q",
+          "page": 167
+        }
+      ]
+    },
+    {
+      "id": "qumqorgon",
+      "name": {
+        "uz": "Qumqörğon",
+        "uz_cyrl": "Қумқўрғон",
+        "ru": "Кумкурган",
+        "en": "Qumqo‘rg‘on"
+      },
+      "kind": "debate",
+      "areas": [
+        "qumqorgon"
+      ],
+      "aliases": [
+        "Kumkurgan",
+        "Kumkurghan",
+        "Qumqurgon"
+      ],
+      "text": {
+        "uz": "Jarqörğon va Qumqörğon nomlarining ikkinçi qismi bir xil. Birinçi qismi-çi? Şahnoza Majidova “qum”ni yerning qumloqligi bilan boğlaydi. Sayfullo Tursunov bu böğinda qadimgi maskan yoki saroyni bildiruvçi sözning izini köradi.",
+        "uz_cyrl": "Жарқўрғон ва Қумқўрғон номларининг иккинчи қисми бир хил. Биринчи қисми-чи? Шаҳноза Мажидова «қум»ни ернинг қумлоқлиги билан боғлайди. Сайфулло Турсунов бу бўғинда қадимги маскан ёки саройни билдирувчи сўзнинг изини кўради.",
+        "ru": "У Джаркургана и Кумкургана общая вторая часть. А как понимать первую? Шахноза Мажидова связывает кум с песчаной местностью. Сайфулло Турсунов видит в этом слоге след более старого слова со значением жилища или дворца.",
+        "en": "Jarqo‘rg‘on and Qumqo‘rg‘on share their ending. What about the beginning? Shahnoza Majidova reads qum as sand, suggesting sandy terrain. Sayfullo Tursunov proposes an older word for a dwelling or palace behind that syllable."
+      },
+      "refs": [
+        {
+          "source": "m",
+          "page": 136
+        },
+        {
+          "source": "t",
+          "page": 106
+        }
+      ]
+    },
+    {
+      "id": "sariosiyo",
+      "name": {
+        "uz": "Sariosiyo",
+        "uz_cyrl": "Сариосиё",
+        "ru": "Сариасия",
+        "en": "Sariosiyo"
+      },
+      "kind": "sense",
+      "areas": [
+        "sariosiyo"
+      ],
+      "aliases": [
+        "Sariasia",
+        "Sariosiya",
+        "Sariasiya",
+        "Сариосия"
+      ],
+      "text": {
+        "uz": "Bu nomda “Osiyo” deganda qit’ani tuşunamizmi? Tojikça “osiyo” sözining tegirmon degan ma’nosi ham bor. “Sar” esa boş, yuqori tomon ma’nosini beradi. Tursunov bu nomni tegirmon boşidagi yoki undan yuqoriroqdagi qişloq deb izohlaydi.",
+        "uz_cyrl": "Бу номда «Осиё» деганда қитъани тушунамизми? Тожикча «осиё» сўзининг тегирмон деган маъноси ҳам бор. «Сар» эса бош, юқори томон маъносини беради. Турсунов бу номни тегирмон бошидаги ёки ундан юқорироқдаги қишлоқ деб изоҳлайди.",
+        "ru": "Имеет ли вторая часть отношение к Азии? У таджикского слова осиё есть и другое значение — мельница. Сар означает голову или верхнюю часть. По объяснению Турсунова, название указывало на селение у мельницы или выше неё.",
+        "en": "Does the ending refer to Asia? In Tajik, osiyo can also mean a mill. Sar can mean head or upper end. Tursunov interprets the name as a village beside a mill or farther up from it."
+      },
+      "refs": [
+        {
+          "source": "t",
+          "page": 75
+        }
+      ]
+    },
+    {
+      "id": "surxon",
+      "name": {
+        "uz": "Surxondaryo",
+        "uz_cyrl": "Сурхондарё",
+        "ru": "Сурхандарья",
+        "en": "Surkhandarya"
+      },
+      "kind": "debate",
+      "areas": [],
+      "aliases": [
+        "Surxon",
+        "Surkhan",
+        "Surkhondaryo",
+        "Surxondaryo",
+        "Сурхон",
+        "Сурхан",
+        "Чағонруд",
+        "Chaganrud",
+        "Chaghanrud"
+      ],
+      "text": {
+        "uz": "Avval daryo, keyin viloyat. Örta asr manbalarida Çağonrud nomi ham uçraydi. Bugungi nomni köpinça forsça “surx”, ya’ni qizil sözi bilan izohlaşadi. Tursunov Surxi uruğiga boğliq talqinni ham qayd etgan. 1941 yilda taşkil etilgan viloyat daryo nomini olgan.",
+        "uz_cyrl": "Аввал дарё, кейин вилоят. Ўрта аср манбаларида Чағонруд номи ҳам учрайди. Бугунги номни кўпинча форсча «сурх», яъни қизил сўзи билан изоҳлашади. Турсунов Сурхи уруғига боғлиқ талқинни ҳам қайд этган. 1941 йилда ташкил этилган вилоят дарё номини олган.",
+        "ru": "Сначала река, потом область. В средневековых источниках встречается и название Чаганруд. Современное имя часто связывают с персидским сурх, «красный». Турсунов приводит и версию о связи с названием рода Сурхи. В 1941 году имя реки получила новая область.",
+        "en": "The river gave the region its name when the region was formed in 1941. Medieval geographers also knew the river as Chaghanrud. A common explanation of the modern name points to Persian surkh, red. Tursunov also records a proposed link to a group called the Surkhi."
+      },
+      "refs": [
+        {
+          "source": "t",
+          "page": 76
+        },
+        {
+          "source": "r",
+          "page": null
+        }
+      ]
+    },
+    {
+      "id": "termiz",
+      "name": {
+        "uz": "Termiz",
+        "uz_cyrl": "Термиз",
+        "ru": "Термез",
+        "en": "Termez"
+      },
+      "kind": "debate",
+      "areas": [
+        "termiz-shahri",
+        "termiz-tumani"
+      ],
+      "aliases": [
+        "Termiz",
+        "Tirmiz",
+        "Tirmidh",
+        "Tarmita",
+        "Tarmid",
+        "Тармиз",
+        "Тирмиз"
+      ],
+      "text": {
+        "uz": "Termiz, Tirmiz, Tarmiz. Turli asarlarda bir şahar nomini har xil yozilgan holda uçratamiz. Bir talqin uni daryo keçuvi bilan boğlasa, “Islom ensiklopediyasi”da suv böyidagi qal’a yoki bandargoh talqini keltirilgan. Har ikki izoh Amudaryoga işora qiladi. Şaharning eng qadimgi nomi qanday ma’no bergani hali bahsli.",
+        "uz_cyrl": "Термиз, Тирмиз, Тармиз. Турли асарларда бир шаҳар номини ҳар хил ёзилган ҳолда учратамиз. Бир талқин уни дарё кечуви билан боғласа, «Ислом энциклопедияси»да сув бўйидаги қалъа ёки бандаргоҳ талқини келтирилган. Ҳар икки изоҳ Амударёга ишора қилади. Шаҳарнинг энг қадимги номи қандай маъно бергани ҳали баҳсли.",
+        "ru": "Термез, Тирмиз, Тармиз. В разных текстах одно и то же место названо по-разному. По одной версии, в основе имени лежит понятие переправы. Энциклопедия ислама TDV приводит толкование «крепость у воды» или «пристань». Обе версии напоминают об Амударье, но первоначальное значение имени остаётся спорным.",
+        "en": "Termez, Tirmiz and Tarmiz appear in different accounts of the same city. One proposal connects its name with a river crossing. The TDV Encyclopaedia of Islam gives the sense of a waterside fort or port. Both point to the Amu Darya. The original meaning remains disputed."
+      },
+      "refs": [
+        {
+          "source": "i",
+          "page": null
+        },
+        {
+          "source": "m",
+          "page": 136
+        },
+        {
+          "source": "t",
+          "page": 77
+        }
+      ]
+    },
+    {
+      "id": "uzun",
+      "name": {
+        "uz": "Uzun",
+        "uz_cyrl": "Узун",
+        "ru": "Узун",
+        "en": "Uzun"
+      },
+      "kind": "proposal",
+      "areas": [
+        "uzun"
+      ],
+      "aliases": [
+        "Ouzoun"
+      ],
+      "text": {
+        "uz": "Uzun deganda yöl yoki qişloqning böyi xayolga keladi. Tursunov esa çorvadorlar mollariga bosgan tamğalarga e’tibor qaratadi. U keltirgan talqinga köra, çöziq tamğa bir guruhga nom bergan, keyin bu nom aholi manziliga ötgan.",
+        "uz_cyrl": "Узун деганда йўл ёки қишлоқнинг бўйи хаёлга келади. Турсунов эса чорвадорлар молларига босган тамғаларга эътибор қаратади. У келтирган талқинга кўра, чўзиқ тамға бир гуруҳга ном берган, кейин бу ном аҳоли манзилига ўтган.",
+        "ru": "Слово узун означает «длинный». Легко представить вытянутое село или дорогу. Турсунов обращается к клеймам скотоводов. По приведённой им версии, удлинённое клеймо дало имя группе людей, а от неё название перешло к селению.",
+        "en": "Uzun means long. You might picture a long road or a village stretched along it. Tursunov looks instead at the marks herders used to brand livestock. In the account he cites, an elongated mark gave a group its name, which later passed to the settlement."
+      },
+      "refs": [
+        {
+          "source": "t",
+          "page": 81
+        }
+      ]
+    },
+    {
+      "id": "sherobod",
+      "name": {
+        "uz": "Şerobod",
+        "uz_cyrl": "Шеробод",
+        "ru": "Шерабад",
+        "en": "Sherobod"
+      },
+      "kind": "debate",
+      "areas": [
+        "sherobod"
+      ],
+      "aliases": [
+        "Sherabad",
+        "Sherobad",
+        "Shirabad",
+        "Шерабод"
+      ],
+      "text": {
+        "uz": "Şerobod nomidagi şer hayvonmi yoki odamning ismimi? Şahnoza Majidova şerni jasorat timsoli sifatida talqin qiladi. Tursunov esa Şer ismli kişi obod qilgan joy degan izohni ham, “şoh rabot”, ya’ni katta karvonsaroy talqinini ham keltiradi. Nomning özi bu yerda şerlar yaşaganini isbotlamaydi.",
+        "uz_cyrl": "Шеробод номидаги шер ҳайвонми ёки одамнинг исмими? Шаҳноза Мажидова шерни жасорат тимсоли сифатида талқин қилади. Турсунов эса Шер исмли киши обод қилган жой деган изоҳни ҳам, «шоҳ работ», яъни катта карвонсарой талқинини ҳам келтиради. Номнинг ўзи бу ерда шерлар яшаганини исботламайди.",
+        "ru": "Шер в названии Шерабада — лев или имя человека? Шахноза Мажидова видит во льве символ отваги. Турсунов приводит ещё две версии. Поселение мог обустроить человек по имени Шер, а сочетание шох работ могло означать большой караван-сарай. Само имя не доказывает, что здесь обитали львы.",
+        "en": "Is sher a lion or a person’s name? Shahnoza Majidova reads the lion as a symbol of courage. Tursunov records two other proposals, a settlement developed by a man named Sher and a large caravanserai called a shoh rabot. The name cannot tell us whether lions once lived here."
+      },
+      "refs": [
+        {
+          "source": "t",
+          "page": 93
+        },
+        {
+          "source": "m",
+          "page": 136
+        }
+      ]
+    },
+    {
+      "id": "shorchi",
+      "name": {
+        "uz": "Şörçi",
+        "uz_cyrl": "Шўрчи",
+        "ru": "Шурчи",
+        "en": "Sho‘rchi"
+      },
+      "kind": "debate",
+      "areas": [
+        "shorchi"
+      ],
+      "aliases": [
+        "Shurchi",
+        "Shorchi",
+        "Shurtchi"
+      ],
+      "text": {
+        "uz": "Şör bölgan narsa nima edi? Bir talqinda gap tuproq haqida boradi. Tursunov esa şör suvli hovuz, quduq yoki buloqni tilga oladi. Ikkala izohda ham “şör” sözi taniş, lekin u tasvirlagan manzara boşqaça.",
+        "uz_cyrl": "Шўр бўлган нарса нима эди? Бир талқинда гап тупроқ ҳақида боради. Турсунов эса шўр сувли ҳовуз, қудуқ ёки булоқни тилга олади. Иккала изоҳда ҳам «шўр» сўзи таниш, лекин у тасвирлаган манзара бошқача.",
+        "ru": "Что именно было солёным? Согласно одному объяснению, речь шла о почве. Турсунов же упоминает водоём, колодец или источник с солоноватой водой. Обе версии опираются на знакомое слово шўр, но рисуют разные пейзажи.",
+        "en": "What tasted salty? One explanation points to salt in the soil. Tursunov suggests a pond, well or spring with brackish water. Both readings begin with sho‘r, salty, but they evoke different landscapes."
+      },
+      "refs": [
+        {
+          "source": "t",
+          "page": 94
+        },
+        {
+          "source": "m",
+          "page": 136
+        }
+      ]
+    },
+    {
+      "id": "chagoniyon",
+      "name": {
+        "uz": "Çağoniyon",
+        "uz_cyrl": "Чағониён",
+        "ru": "Чаганиан",
+        "en": "Chaghaniyan"
+      },
+      "kind": "record",
+      "areas": [
+        "denov"
+      ],
+      "aliases": [
+        "Chaganian",
+        "Chaghaniyan",
+        "Chaganiyan",
+        "Chaganiyon",
+        "Čaḡānīān",
+        "Сағониён",
+        "Соғониён",
+        "Чоғониён"
+      ],
+      "text": {
+        "uz": "Bir manbada Çağoniyon şahar, boşqasida butun bir ölka. Örta asr matnini öqiganda muallif qaysi birini nazarda tutganiga e’tibor bering. Nom Surxondaryoning örta va yuqori oqimidagi tarixiy hududga ham tegişli. Uning çegaralarini bugungi Denov tumani xaritasidan aniqlab bölmaydi.",
+        "uz_cyrl": "Бир манбада Чағониён шаҳар, бошқасида бутун бир ўлка. Ўрта аср матнини ўқиганда муаллиф қайси бирини назарда тутганига эътибор беринг. Ном Сурхондарёнинг ўрта ва юқори оқимидаги тарихий ҳудудга ҳам тегишли. Унинг чегараларини бугунги Денов тумани харитасидан аниқлаб бўлмайди.",
+        "ru": "В одном источнике Чаганиан — город, в другом — целая область. Читая средневековый текст, стоит проверить, о чём говорит автор. Название относилось и к исторической территории в среднем и верхнем течении Сурхандарьи. По карте современного Денауского района её границы не установить.",
+        "en": "In one account Chaghaniyan is a town. In another it is a whole region. Check which sense a medieval writer has in mind. The historical territory extended along the middle and upper reaches of the Surkhandarya. Today’s Denov district map cannot show its former boundaries."
+      },
+      "refs": [
+        {
+          "source": "t",
+          "page": 87
+        },
+        {
+          "source": "r",
+          "page": null
+        }
+      ]
+    }
+  ]
+}

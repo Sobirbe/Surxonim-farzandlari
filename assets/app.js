@@ -7,6 +7,57 @@
     Object.keys(repl).forEach(function (k) { s = s.split(k).join(repl[k]); });
     s=s.normalize("NFKD").replace(/[\u0300-\u036f]/g,""); return s.replace(/[^a-z0-9' ]/g, " ").trim();
   }
+  const dictionary = document.querySelector('.names .name-tools');
+  if (dictionary) {
+    const search = dictionary.querySelector('input');
+    const kind = dictionary.querySelector('select');
+    const output = dictionary.querySelector('output');
+    const empty = document.querySelector('.name-empty');
+    const fold = s => norm(s.replace(/[ʻʼ]/g, "'")).replace(/[' ]/g, '');
+    const entries = [...document.querySelectorAll('article[data-names]')].map(el => ({
+      el, names: el.dataset.names.split('|').map(fold),
+      jump: document.querySelector('.name-layout nav a[href="#' + el.id + '"]')
+    }));
+    function applyNames(clearFragment) {
+      const term = fold(search.value);
+      let count = 0;
+      for (const {el, names, jump} of entries) {
+        const match = (!kind.value || kind.value === el.dataset.kind) &&
+          (!term || names.some(name => name.includes(term)));
+        el.hidden = jump.hidden = !match;
+        if (match) count++;
+      }
+      output.textContent = count + ' / ' + entries.length;
+      empty.hidden = count !== 0;
+      if (clearFragment && location.hash) history.replaceState(null, '', location.pathname + location.search);
+      document.querySelectorAll('.langs a').forEach(a => { a.hash = location.hash; });
+    }
+    function resetNames(clearFragment) {
+      search.value = kind.value = '';
+      applyNames(clearFragment);
+    }
+    function followEntry() {
+      const entry = document.getElementById(location.hash.slice(1));
+      if (entry && entry.matches('article[data-names]') && entry.hidden) {
+        resetNames(false);
+        entry.scrollIntoView();
+      } else applyNames(false);
+    }
+    search.addEventListener('input', () => applyNames(true));
+    kind.addEventListener('change', () => applyNames(true));
+    dictionary.querySelector('button').addEventListener('click', () => {
+      resetNames(true);
+      search.focus();
+    });
+    window.addEventListener('hashchange', followEntry);
+    window.addEventListener('pageshow', followEntry);
+    if (window.matchMedia('(max-width:760px), (max-height:570px)').matches) {
+      document.querySelector('.name-layout aside details').open = false;
+    }
+    dictionary.hidden = false;
+    followEntry();
+    return;
+  }
   var list = document.getElementById("directory-list");
   if (list) {
     var q = document.getElementById("q"),
