@@ -73,3 +73,7 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 ## 2026-12-28 · Surxon tarixi
 - Added 14 short readings in four editions at /tarix/, with a present-day district locator, sources, biography and monument links. /davrlar/ remains the century directory. Original monument introduction retained in data for reference.
 - Next editorial work includes deeper Soviet and post-independence social history, district histories and source review. Map highlights show present-day associations only.
+
+## 2026-12-28 · Regional history expansion
+- Six further readings on pottery, evacuation, forced resettlement, district changes, the Afghan crossing and the Darband school. The 20 readings now connect all 15 modern territories in four editions.
+- The 1943 table follows Yangiboyeva, p. 108. Its under-eight total (919) differs from the narrative (930, ages 1–8). Original archive leaf 45/1/118/21 has not been inspected. The discrepancy remains explicit.

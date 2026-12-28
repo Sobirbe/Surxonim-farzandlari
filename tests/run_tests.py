@@ -42,6 +42,14 @@ check("duplicate ids rejected", any("duplicate" in e for e in validate(terr, occ
 site = Site()
 chapters = site.history.chapters
 check("history spans prehistory to living heritage", {"teshiktosh", "viloyat", "boysun"} <= {c["slug"] for c in chapters})
+check("history covers every present-day territory",
+      {k for c in chapters for k in c["districts"]} == set(site.tmap))
+evac = next(c for c in chapters if c["slug"] == "evakuatsiya")
+check("1943 table reproduces both published column sums",
+      [sum(row[i] for row in evac["table"]["rows"]) for i in (1, 2)] == [3377, 919])
+check("table distinguishes conflicting age counts in every edition", all(
+    "<td>3377</td><td>919</td>" in site.history.evidence(lang, evac) and "930" in evac["note"][lang]
+    for lang in ("uz", "uz_cyrl", "ru", "en")))
 check("history sources use HTTPS", all(s["url"].startswith("https://") for s in site.history.sources.values()))
 check("history is localized without Uzbek fallback", all(
     len(set(c["body"].values())) == 4 and len(set(c["title"].values())) == 4 for c in chapters))

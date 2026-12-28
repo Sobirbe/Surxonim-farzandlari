@@ -29,3 +29,9 @@
  .chronicle ol a{grid-template-columns:2.4rem 1fr}
  .chronicle article,.chronicle .chron-lead{font-size:1.1rem}
 }
+.chronicle table{width:100%;border-collapse:collapse;font:1rem/1.5 var(--font-body);font-variant-numeric:tabular-nums}
+.chronicle caption{text-align:left;font-weight:600;padding:.5rem 0}
+.chronicle th,.chronicle td{padding:.45rem;border-bottom:1px solid var(--rule);text-align:right}
+.chronicle th:first-child{text-align:left}
+.chronicle tfoot,.chronicle thead{background:#e1ebe5;color:#154639;font-weight:600}
+.chronicle .chron-note{border-left:3px solid var(--accent);padding-left:1rem;font:1rem/1.6 var(--font-body)}

@@ -22,7 +22,10 @@ class History:
                 missing = set(c[key]).difference(index)
                 if missing:
                     raise ValueError(f"{c['slug']}: unknown {key} {missing}")
-            for field in ('period', 'title', 'lead', 'body'):
+            fields = ['period', 'title', 'lead', 'body']
+            if 'note' in c:
+                fields.append('note')
+            for field in fields:
                 for lang in locales:
                     if not c[field].get(lang, '').strip():
                         raise ValueError(f"{c['slug']}: missing {field}.{lang}")
@@ -41,6 +44,29 @@ class History:
         if not links:
             return ''
         return f'<p class="centre"><strong>{self.title(lang)}</strong><br>' + ' · '.join(links) + '</p>'
+
+    def evidence(self, lang, chapter):
+        """Show historical labels as recorded, separately from the modern locator."""
+        html = ''
+        if 'table' in chapter:
+            table = chapter['table']
+            labels = ''.join(f'<th scope="col">{escape(col[lang])}</th>' for col in table['columns'])
+            rows = []
+            totals = [0] * (len(table['columns']) - 1)
+            for place, *counts in table['rows']:
+                if len(counts) != len(totals) or any(type(n) is not int or n < 0 for n in counts):
+                    raise ValueError(f"Invalid counts in {chapter['slug']}")
+                totals = [a+b for a,b in zip(totals, counts)]
+                cells = ''.join(f'<td>{n}</td>' for n in counts)
+                rows.append(f'<tr><th scope="row">{escape(place[lang])}</th>{cells}</tr>')
+            total = self.site.L(lang, 'Jami', 'Жами', 'Итого', 'Total')
+            sums = ''.join(f'<td>{n}</td>' for n in totals)
+            html += (f'<table><caption>{escape(table["caption"][lang])}</caption>'
+                     f'<thead><tr>{labels}</tr></thead><tbody>{"".join(rows)}</tbody>'
+                     f'<tfoot><tr><th scope="row">{total}</th>{sums}</tr></tfoot></table>')
+        if 'note' in chapter:
+            html += f'<p class="chron-note">{escape(chapter["note"][lang])}</p>'
+        return html
 
     def build(self, lang, origin):
         site = self.site
@@ -89,7 +115,7 @@ class History:
             page = f"""<div class="chronicle">
 <article><a href="{home}">← {title}</a>
 <p class="chron-date">{number} / {total}　·　{period}</p>
-<h1>{heading}</h1><p class="chron-lead">{lead}</p>{paras}
+<h1>{heading}</h1><p class="chron-lead">{lead}</p>{paras}{self.evidence(lang,c)}
 <p class="chron-links">{' · '.join(links)}</p>
 <details><summary>{L('Manbalar','Манбалар','Источники','Sources')} ({len(c['sources'])})</summary><ul>{refs}</ul></details>
 <nav class="chron-next">{prev}{nxt}</nav></article>
