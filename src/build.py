@@ -997,6 +997,22 @@ function f(){{var n=0;document.querySelectorAll('.stat-row').forEach(function(r)
 t.onchange=f;o.onchange=f;f();}})();</script>"""
         self.page(lang,"raqamlarda/","Surxon raqamlarda",body)
 
+
+    def routes(self, lang):
+        routes=[("Termiziylar izidan",["al-hakim-al-tirmidhi","sayyid-rahmatulloh-termiziy"],["sulton-saodat-majmuasi"]),
+        ("Kushonlar merosi",[],["fayoztepa","qoratepa","dalvarzintepa","kampirtepa","ayritom"]),
+        ("Boysun mo'jizalari",[],["teshiktosh-gori","zarautsoy-qoyatosh-rasmlari","machay-gori","toda-gori"]),
+        ("Qadimgi Baqtriya",[],["sopollitepa","xolchayon","bolaliktepa"])]
+        secs=""
+        for title,slugs,mslugs in routes:
+            people=[p for p in self.atlas+self.historical if p["slug"] in slugs]
+            mons=[m for m in self.monuments if m["slug"] in mslugs]
+            secs+=f'<section><h2 class="centre">{esc(title)}</h2>'
+            if people: secs+='<ul class="people">'+"".join(self.person_row(lang,q) for q in people)+'</ul>'
+            if mons: secs+=f'<div class="story-grid">{self.monument_cards(lang,mons)}</div>'
+            secs+='</section>'
+        self.page(lang,"yonalishlar/","Mavzuli yo'nalishlar",f'<h1 class="centre">Mavzuli yo\'nalishlar</h1>{secs}')
+
     def contribute(self, lang):
         terr_opts = "".join(f'<option>{esc(t["name"][lang])}</option>' for t in self.territories)
         occ_opts = "".join(f'<option>{esc(o["name"][lang])}</option>' for o in self.occupations)
