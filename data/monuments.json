@@ -1,7 +1,7 @@
 [
  {
   "centuries": "I–III asrlar",
-  "description_uz": "Eski Termiz xarobalarining şimoli-ğarbida, Qoratepadan taxminan 1 km şimoli-şarqda joylaşgan buddaviy ibodatxona va monastir majmuasi. Markazda ustunli hovli atrofidagi ibodatxona, şimoli-ğarbda rohiblar hujralari, janubi-şarqda xöjalik binolari bölgan; stupa majmua tashqarisida alohida joylaşgani bilan ajralib turadi. 1968-yilda topilgan, 1968–1976-yillarda L. I. Albaum rahbarligida qazilgan; Bodhi daraxti ostidagi Buddha va ikki rohib tasvirlangan mashhur relyef asli Toşkentdagi Özbekiston tarixi davlat muzeyida saqlanadi.",
+  "description_uz": "Eski Termiz xarobalarining şimoli-ğarbida, Qoratepadan taxminan 1 km şimoli-şarqda joylaşgan buddaviy ibodatxona va monastir majmuasi. Markazda ustunli hovli atrofidagi ibodatxona, şimoli-ğarbda rohiblar hujralari, janubi-şarqda xöjalik binolari bölgan; stupa majmua taşqarisida alohida joylaşgani bilan ajralib turadi. 1968-yilda topilgan, 1968–1976-yillarda L. I. Albaum rahbarligida qazilgan; Bodhi daraxti ostidagi Buddha va ikki rohib tasvirlangan maşhur relyef asli Toşkentdagi Özbekiston tarixi davlat muzeyida saqlanadi.",
   "district_id": "termiz-tumani",
   "era": "Kuşon davri, buddaviy",
   "lat": 37.286265,
@@ -43,12 +43,12 @@
   "description_en": "A Buddhist temple and monastery complex north-west of the ruins of Old Termez, about 1 km north-east of Qoratepa. In the centre was a temple around a columned courtyard, with monks' cells to the north-west and service buildings to the south-east; it is distinguished by its stupa standing separately, outside the complex. It was found in 1968 and excavated in 1968–1976 under L. I. Albaum; the original of the famous relief showing the Buddha beneath the Bodhi tree with two monks is kept at the State Museum of History of Uzbekistan in Tashkent.",
   "museum_exhibits": [
    {
-    "name_uz": "Budda boshi haykali",
+    "name_uz": "Budda boşi haykali",
     "period": "I–III asr",
     "url": "https://arxeologiya-muzeyi.uz/exhibits"
    },
    {
-    "name_uz": "Tosh hovuz",
+    "name_uz": "Toş hovuz",
     "period": "Milodiy II–III asr",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    },
@@ -68,7 +68,7 @@
  },
  {
   "centuries": "I–IV asrlar (V asrda tanazzul)",
-  "description_uz": "Eski Termizning şimoli-ğarbiy çetidagi üç tepalikda joylaşgan buddaviy majmua bölib, qumtoşga öyilgan ğor xonalari yer ustidagi paxsa va xom ğişt binolar bilan birga qurilgan. Asosi I asrga boradi, III–IV asrlarda Kuşon davrida ravnaq topgan, V asr atrofida tanazzulga uçragan deb hisoblanadi. Qazişmalarda Buddha haykallari, devoriy rasmlar va brahmi yozuvlari topilgan; hudud chegara zonasida joylaşgani uçun kirish tartibi çeklangan bölişi mumkin.",
+  "description_uz": "Eski Termizning şimoli-ğarbiy çetidagi üç tepalikda joylaşgan buddaviy majmua bölib, qumtoşga öyilgan ğor xonalari yer ustidagi paxsa va xom ğişt binolar bilan birga qurilgan. Asosi I asrga boradi, III–IV asrlarda Kuşon davrida ravnaq topgan, V asr atrofida tanazzulga uçragan deb hisoblanadi. Qazişmalarda Buddha haykallari, devoriy rasmlar va brahmi yozuvlari topilgan; hudud çegara zonasida joylaşgani uçun kiriş tartibi çeklangan bölişi mumkin.",
   "district_id": "termiz-tumani",
   "era": "Kuşon davri, buddaviy",
   "lat": 37.278239,
@@ -111,7 +111,7 @@
   "museum_exhibits": [
    {
     "name_uz": "Budda haykali",
-    "period": "Kushan davri",
+    "period": "Kuşan davri",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
   ],
@@ -125,7 +125,7 @@
  },
  {
   "centuries": "I–II asrlar",
-  "description_uz": "Eski Termizdan janubi-şarqda, Termiz tumanidagi dalalar orasida turgan ulkan buddaviy stupaning saqlanib qolgan özagi. Törtburçak supa (22×16 m) ustidagi silindrsimon xom ğişt tananing diametri taxminan 14,5 m, hozirgi balandligi taxminan 13 m; dastlabki umumiy balandligi 16 m dan oşgan deb baholanadi. I yoki II asrda, Kuşon davrida qurilgan deb hisoblanadi va Özbekistonda hali tik turgan eng qadimgi inshootlardan biri sifatida tilga olinadi.",
+  "description_uz": "Eski Termizdan janubi-şarqda, Termiz tumanidagi dalalar orasida turgan ulkan buddaviy stupaning saqlanib qolgan özagi. Törtburçak supa (22×16 m) ustidagi silindrsimon xom ğişt tananing diametri taxminan 14,5 m, hozirgi balandligi taxminan 13 m; dastlabki umumiy balandligi 16 m dan oşgan deb baholanadi. I yoki II asrda, Kuşon davrida qurilgan deb hisoblanadi va Özbekistonda hali tik turgan eng qadimgi inşootlardan biri sifatida tilga olinadi.",
   "district_id": "termiz-tumani",
   "era": "Kuşon davri, buddaviy",
   "lat": 37.26391,
@@ -233,7 +233,7 @@
  },
  {
   "centuries": "IX–XV asrlar",
-  "description_uz": "Eski Termiz xarobalari çetida, Amudaryo bo'yida joylaşgan majmua IX asr söfiy mutafakkiri Abu Abdulloh Muhammad al-Hakim at-Termiziy (taxminan Taxminan 820-yillarda tug'ilib, taxminan 910-yillarda vafot etgan (750–869 sanalar mahalliy an'anada aytiladi, ilmiy manbalarda tasdiqlanmaydi). Tarkibida maqbara, öğli al-Hakim Abdullohning X asr maqbarasi, XI–XII asrlar üç gumbazli masjidi va XV asr boshida (1405–1409) qurilgan xonaqoh bor; majmua ölçami taxminan 28×29 m. Xalq orasida «Termiz ota» nomi bilan ham tanilgan va faol ziyoratgoh hisoblanadi.",
+  "description_uz": "Eski Termiz xarobalari çetida, Amudaryo böyida joylaşgan majmua IX asr söfiy mutafakkiri Abu Abdulloh Muhammad al-Hakim at-Termiziy (taxminan Taxminan 820-yillarda tuğilib, taxminan 910-yillarda vafot etgan (750–869 sanalar mahalliy an'anada aytiladi, ilmiy manbalarda tasdiqlanmaydi). Tarkibida maqbara, öğli al-Hakim Abdullohning X asr maqbarasi, XI–XII asrlar üç gumbazli masjidi va XV asr boşida (1405–1409) qurilgan xonaqoh bor; majmua ölçami taxminan 28×29 m. Xalq orasida «Termiz ota» nomi bilan ham tanilgan va faol ziyoratgoh hisoblanadi.",
   "district_id": "termiz-tumani",
   "era": "Örta asrlar, islomiy (söfiylik)",
   "lat": 37.26585,
@@ -284,7 +284,7 @@
  },
  {
   "centuries": "IX–X asrlar (sanasi bahsli; keyingi asrlarda qayta qurilgan)",
-  "description_uz": "Termiz tumanidagi Namuna qişloği yaqinida, örta asr Termiz devorlaridan taşqarida joylaşgan, rejada deyarli kvadrat (53,3×54,8 m) xom ğişt bino; burchaklarida minoralar, tört tomondan kiriş joylari va markazda hovli/zal bor, xonalari soni 50 dan ortiq. Köpçilik tadqiqotçilar uni IX–X asrlarda Somoniylar davrida qurilgan deb hisoblaydi va XV asrgaça bir neça bor qayta qurilganini aytadi, ammo VI–VII, VIII–IX va XIV–XV asrlarga oid muqobil sanalar ham taklif qilingan. Vazifasi ham aniq emas: qishloq saroyi, xonaqoh, karvonsaroy yoki qal'a-outpost degan talqinlar bor.",
+  "description_uz": "Termiz tumanidagi Namuna qişloği yaqinida, örta asr Termiz devorlaridan taşqarida joylaşgan, rejada deyarli kvadrat (53,3×54,8 m) xom ğişt bino; burçaklarida minoralar, tört tomondan kiriş joylari va markazda hovli/zal bor, xonalari soni 50 dan ortiq. Köpçilik tadqiqotçilar uni IX–X asrlarda Somoniylar davrida qurilgan deb hisoblaydi va XV asrgaça bir neça bor qayta qurilganini aytadi, ammo VI–VII, VIII–IX va XIV–XV asrlarga oid muqobil sanalar ham taklif qilingan. Vazifasi ham aniq emas: qişloq saroyi, xonaqoh, karvonsaroy yoki qal'a-outpost degan talqinlar bor.",
   "district_id": "termiz-tumani",
   "era": "Örta asrlar, islomiy (Somoniylar davri deb hisoblanadi)",
   "lat": 37.2666,
@@ -318,8 +318,8 @@
     "url": "https://whc.unesco.org/en/tentativelists/5298"
    }
   ],
-  "tradition_uz": "Nom «qirq qiz» ma'nosini beradi. Rivoyatda jasur Guloyim va uning 40 dugonasi şu yerda yaşab duşman hujumini qaytargan deyiladi; mahalliy an'anada bino qizlar uçun birinchi akademiya/madrasa bölgan, yana bir rivoyatda esa hukmdorning 40 xotini şu yerga surgun qilingan deb aytiladi — bularning bari afsona.",
-  "type": "Qal'a shaklidagi me'moriy yodgorlik (vazifasi bahsli)",
+  "tradition_uz": "Nom «qirq qiz» ma'nosini beradi. Rivoyatda jasur Guloyim va uning 40 dugonasi şu yerda yaşab duşman hujumini qaytargan deyiladi; mahalliy an'anada bino qizlar uçun birinçi akademiya/madrasa bölgan, yana bir rivoyatda esa hukmdorning 40 xotini şu yerga surgun qilingan deb aytiladi — bularning bari afsona.",
+  "type": "Qal'a şaklidagi me'moriy yodgorlik (vazifasi bahsli)",
   "uncertainty_notes": null,
   "fact_uz": "Binoda jami 54 xona bor; arxeologlar ikkinçi bölim oşxona bölganini u yerdan topilgan tandir, idişlar va öçoqlar asosida aniqlagan.",
   "fact_en": "The building has 54 rooms in total; archaeologists identified the second section as a kitchen from the tandoor, bowls and cooking hearths found there.",
@@ -335,7 +335,7 @@
  },
  {
   "centuries": "miloddan avvalgi IV – milodiy II asrlar",
-  "description_uz": "Muzrabot tumanida, Şörob qişloği yaqinida, Termizdan taxminan 30 km ğarbda Amudaryoning öng sohilidagi tepalikda joylaşgan qadimgi mustahkam şahar xarobasi. Qurilişi üç bosqiçda kechgan — ellinistik, saka-parfiya va Kuşon davrlari; eng qadimgi qismi miloddan avvalgi IV asrga boradi, hozir körinadigan istehkomlarning köpi I–II asrlar Kuşon davriga oid. 1972-yilda E. Rtveladze tomonidan topilgan; daryo özani özgarib ketgach aholi joyni tark etgan deb hisoblanadi.",
+  "description_uz": "Muzrabot tumanida, Şörob qişloği yaqinida, Termizdan taxminan 30 km ğarbda Amudaryoning öng sohilidagi tepalikda joylaşgan qadimgi mustahkam şahar xarobasi. Qurilişi üç bosqiçda keçgan — ellinistik, saka-parfiya va Kuşon davrlari; eng qadimgi qismi miloddan avvalgi IV asrga boradi, hozir körinadigan istehkomlarning köpi I–II asrlar Kuşon davriga oid. 1972-yilda E. Rtveladze tomonidan topilgan; daryo özani özgarib ketgaç aholi joyni tark etgan deb hisoblanadi.",
   "district_id": "muzrabot",
   "era": "Ellinistik davrdan Kuşon davrigaça",
   "lat": 37.4105,
@@ -369,7 +369,7 @@
     "url": "https://maskanlar.uz/en/places/kampirtepa"
    }
   ],
-  "tradition_uz": "Ba'zi tadqiqotçilar, jumladan qazişma rahbari E. Rtveladze, Kampirtepa Ptolemey tilga olgan Oks (Amudaryo) bo'yidagi Aleksandriya şahri ekanini da'vo qiladi; bu aniqlaş bahsli bölib, xuddi şu nom Afğonistondagi Oyxonimga ham nisbat berilgan.",
+  "tradition_uz": "Ba'zi tadqiqotçilar, jumladan qazişma rahbari E. Rtveladze, Kampirtepa Ptolemey tilga olgan Oks (Amudaryo) böyidagi Aleksandriya şahri ekanini da'vo qiladi; bu aniqlaş bahsli bölib, xuddi şu nom Afğonistondagi Oyxonimga ham nisbat berilgan.",
   "type": "Qadimgi şahar-qal'a va daryo porti xarobasi (arxeologik yodgorlik)",
   "uncertainty_notes": null,
   "fact_uz": "Kampirtepa sun'iy supa ustidagi xom ğişt şahar bölib, Amudaryodagi daryo porti tepasida joylaşgan; port çetida kemalarni yölga başlaş uçun mayoq bölgan.",
@@ -392,8 +392,8 @@
   "centuries_en": "4th century BCE – 2nd century CE"
  },
  {
-  "centuries": "XXI asr (2002-yilda ochilgan)",
-  "description_uz": "Termiz şahrida, At-Termiziy köçasi 29A manzilda joylaşgan arxeologiya muzeyi; 2001-yil oktyabrda taşkil etilgan va 2002-yil 2-aprelda Termizning 2500 yilligi munosabati bilan ochilgan. Kolleksiyasi asosan Surxondaryodagi qazişmalar topilmalaridan iborat bölib, Yunon-Baqtriya va Kuşon davrlari ashyolari — haykaltaroshlik, tangalar, devoriy rasm parchalari va qadimgi şaharlar maketlari — alohida örin tutadi. Bu zamonaviy bino bölib, tarixiy yodgorlik emas; u atrofdagi qadimgi ob'yektlarni tuşunish uçun kontekst sifatida keltiriladi.",
+  "centuries": "XXI asr (2002-yilda oçilgan)",
+  "description_uz": "Termiz şahrida, At-Termiziy köçasi 29A manzilda joylaşgan arxeologiya muzeyi; 2001-yil oktyabrda taşkil etilgan va 2002-yil 2-aprelda Termizning 2500 yilligi munosabati bilan oçilgan. Kolleksiyasi asosan Surxondaryodagi qazişmalar topilmalaridan iborat bölib, Yunon-Baqtriya va Kuşon davrlari aşyolari — haykaltaroşlik, tangalar, devoriy rasm parçalari va qadimgi şaharlar maketlari — alohida örin tutadi. Bu zamonaviy bino bölib, tarixiy yodgorlik emas; u atrofdagi qadimgi ob'yektlarni tuşuniş uçun kontekst sifatida keltiriladi.",
   "district_id": "termiz-shahri",
   "era": "Zamonaviy (kontekst obyekti, tarixiy yodgorlik emas)",
   "lat": 37.2442,
@@ -485,12 +485,12 @@
   "description_en": "Dalvarzintepa is the ruin of an ancient town of nearly 47 hectares in Shorchi district, about 10 km north-east of Shorchi. It began as a small fortified settlement in the Greco-Bactrian period and became a large town in the Kushan period (1st–3rd centuries CE); Buddhist temples have been found here. The 1st-century gold hoard found in 1972, weighing about 36 kg in total, is considered one of the largest gold hoards in Central Asia.",
   "museum_exhibits": [
    {
-    "name_uz": "Kushan oltin tangasi (Kanishka tasviri)",
+    "name_uz": "Kuşan oltin tangasi (Kanişka tasviri)",
     "period": "II asr",
     "url": "https://arxeologiya-muzeyi.uz/exhibits"
    },
    {
-    "name_uz": "Shahzoda haykali boshi",
+    "name_uz": "Şahzoda haykali boşi",
     "period": "Milodiy I–III asr",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    },
@@ -501,7 +501,7 @@
    },
    {
     "name_uz": "Zodagon hovlisi / ruhoniy va bola devoriy surati / aristokrat haykali",
-    "period": "Kushan davri",
+    "period": "Kuşan davri",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
   ],
@@ -558,8 +558,8 @@
   "description_en": "Khalchayan is an archaeological site near Denov, in the Surkhan Darya valley, where a building thought to be a small palace or reception hall of the Yuezhi (early Kushan) rulers has been excavated. In Galina Pugachenkova's excavations of 1959–1963, nearly life-size coloured clay statues and wall paintings dating to the mid-1st century BCE were found. The statues depict rulers, warriors and patron deities, and are now kept in museums in Tashkent and Termez.",
   "museum_exhibits": [
    {
-    "name_uz": "Xolchayon saroyi maketi",
-    "period": "Kushan davri",
+    "name_uz": "Xolçayon saroyi maketi",
+    "period": "Kuşan davri",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
   ],
@@ -579,7 +579,7 @@
   "era": "Ilk örta asrlar, Toxariston (eftaliylar davri bilan boğlanadi)",
   "centuries": "V asr oxiri – VII asr başi (sanasi bahsli)",
   "type": "arxeologik manzil, mustahkam qasr/manor xarobasi",
-  "description_uz": "Bolaliktepa Angor tumanidagi arxeologik manzil bölib, u yerda zodagon oilaga tegishli deb hisoblanadigan kiçik mustahkam qasr qoldiqlari qazib örgänilgan. Qasrning asosiy zalidagi devoriy rasmlarda ziyofat sahnalari — nafis kiyim va taqinçoqlar kiygan erkak va ayollar tasvirlangan. 1950-yillarda L. I. Albaum qazişmalarida topilgan rasmlar Toxariston san'atining muhim namunasi hisoblanadi.",
+  "description_uz": "Bolaliktepa Angor tumanidagi arxeologik manzil bölib, u yerda zodagon oilaga tegişli deb hisoblanadigan kiçik mustahkam qasr qoldiqlari qazib örgänilgan. Qasrning asosiy zalidagi devoriy rasmlarda ziyofat sahnalari — nafis kiyim va taqinçoqlar kiygan erkak va ayollar tasvirlangan. 1950-yillarda L. I. Albaum qazişmalarida topilgan rasmlar Toxariston san'atining muhim namunasi hisoblanadi.",
   "tradition_uz": null,
   "lat": 37.3762,
   "lon": 67.2511,
@@ -614,7 +614,7 @@
   "museum_exhibits": [
    {
     "name_uz": "Ziyofat sahnasi devor suratlari",
-    "period": "Ilk o'rta asrlar, IV–VIII asr",
+    "period": "Ilk örta asrlar, IV–VIII asr",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
   ],
@@ -634,7 +634,7 @@
   "era": "Örta asrlar (islom me'morçiligi)",
   "centuries": "X–XI asrlar deb ham, XI–XII asrlar deb ham beriladi",
   "type": "maqbara, ziyoratgoh majmuasi",
-  "description_uz": "Abu Iso at-Termiziy maqbarasi Şerobod tumanining Yaxtiyol qişloği yaqinida, mashhur muhaddis Abu Iso Muhammad at-Termiziy (824–892) qabri ustiga qurilgan me'moriy yodgorlikdir. Bino arkasimon ötişlar bilan boğlangan tört xonadan iborat bölib, janubiy xona — görxona (dafn xonasi) hisoblanadi. Majmua 1990, 2000–2001 va 2016–2017-yillarda ta'mirlangan, yoniga masjid qurilgan.",
+  "description_uz": "Abu Iso at-Termiziy maqbarasi Şerobod tumanining Yaxtiyol qişloği yaqinida, maşhur muhaddis Abu Iso Muhammad at-Termiziy (824–892) qabri ustiga qurilgan me'moriy yodgorlikdir. Bino arkasimon ötişlar bilan boğlangan tört xonadan iborat bölib, janubiy xona — görxona (dafn xonasi) hisoblanadi. Majmua 1990, 2000–2001 va 2016–2017-yillarda ta'mirlangan, yoniga masjid qurilgan.",
   "tradition_uz": "Ziyoratçilar bu yerga duo qiliş, farzand, salomatlik va işlarida muvaffaqiyat tilab keladi; çorşanba kuni alohida kun sifatida qayd etilgan (TRIDM dala ma'lumoti).",
   "lat": 37.67598,
   "lon": 67.07981,
@@ -720,7 +720,7 @@
   "description_en": "The Zarautsoy rock paintings survive in the Zaraut-kamar grotto in Sherobod district, on the south-eastern slope of the Kohitang mountains, about 30 km north-west of Sherobod. More than 200 images drawn in red ochre show scenes of wild bulls, dogs, mountain goats and hunters. The paintings were found in 1939 and entered on UNESCO's Tentative List in 2008; the area forms part of the Surkhan State Reserve.",
   "museum_exhibits": [
    {
-    "name_uz": "Qoyatosh suratlari (yovvoyi buqa ovi sahnasi)",
+    "name_uz": "Qoyatoş suratlari (yovvoyi buqa ovi sahnasi)",
     "period": "Mezolit/neolit konteksti",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
@@ -742,7 +742,7 @@
   "centuries": "XI–XII asrlar deb ham, XVI asr deb ham beriladi",
   "type": "xonaqoh-maqbara, ziyoratgoh",
   "description_uz": "Kokildor ota xonaqohi Termiz tumani Namuna mahallasida, Sulton Saodat majmuasi yaqinida joylaşgan peştoq-gumbazli, beş xonali me'moriy yodgorlikdir. Markaziy gumbazli zalda bir neça qabrtoş, jumladan Kokildor otaga nisbat beriladigan eng kattasi saqlangan. Bino 2001–2002-yillarda Termizning 2500 yilligi munosabati bilan ta'mirlangan.",
-  "tradition_uz": "Mahalliy rivoyatda Kokildor ota X asr olimi Somon Aşur Hamzai Hofiz bölib, Hakim at-Termiziyning kuyovi bölganı aytiladi, biroq bu tarixiy manbalarda tasdiqlanmagan. Nomi nazr qilgan kişilarning kokilini kesiş odati bilan boğlanadi; 2019-yil dala tadqiqotida ziyoratçilar farzand va bolalar salomatligi uchun kelişi qayd etilgan.",
+  "tradition_uz": "Mahalliy rivoyatda Kokildor ota X asr olimi Somon Aşur Hamzai Hofiz bölib, Hakim at-Termiziyning kuyovi bölganı aytiladi, biroq bu tarixiy manbalarda tasdiqlanmagan. Nomi nazr qilgan kişilarning kokilini kesiş odati bilan boğlanadi; 2019-yil dala tadqiqotida ziyoratçilar farzand va bolalar salomatligi uçun kelişi qayd etilgan.",
   "lat": 37.26038,
   "lon": 67.29835,
   "photo": {
@@ -792,7 +792,7 @@
   "centuries": "aniq emas; rivoyat VII asrga boradi, bu tarixiy sana emas",
   "type": "ziyoratgoh, ğor va mineral (oltingugurtli) buloq",
   "description_uz": "Xöjaipok ota ziyoratgohi Oltinsoy tumanida, toğ etagidagi ğordan çiqadigan oltingugurtli buloq yonida joylaşgan. Buloq suvi şifobaxş deb hisoblanadi va uning asosida tumanda sanatoriy faoliyat körsatadi. Bu — Bandixon tumanidagi Xöjaipok mahallasi bilan bir xil joy emas; u mahalla aholi punkti bölib, u yerda yodgorlik qayd etilmagan.",
-  "tradition_uz": "Mahalliy rivoyatga köra bu yerdagi qabr Payğambar sahobalaridan biri Abdurahmon ibn Avfga tegishli deb hisoblanadi; bu nisbat tarixiy jihatdan isbotlanmagan va rivoyat sifatida berilişi kerak.",
+  "tradition_uz": "Mahalliy rivoyatga köra bu yerdagi qabr Payğambar sahobalaridan biri Abdurahmon ibn Avfga tegişli deb hisoblanadi; bu nisbat tarixiy jihatdan isbotlanmagan va rivoyat sifatida berilişi kerak.",
   "lat": null,
   "lon": null,
   "photo": {
@@ -840,7 +840,7 @@
   "era": "Tabiat yodgorligi (tirik daraxt)",
   "centuries": "yoşi taxminan 900–950 yil deb baholanadi (ming yilga yaxlitlab aytiladi)",
   "type": "tabiat yodgorligi, qadimgi şarq çinori",
-  "description_uz": "Sayrob çinorlari Boysun tumanining Sayrob qişloğidagi ikki ulkan şarq çinori bölib, eng mashhurining böyi taxminan 26 metr, yoşi 900–950 yil atrofida deb baholanadi. Daraxtning taxminan 7 metr balandlikdagi kovagi turli davrlarda maktab, qişloq kengashi idorasi, kutubxona va dökön bölgan, hozir unda kiçik muzey joylaşgan. Çinor tabiat yodgorligi sifatida davlat muhofazasiga olingan.",
+  "description_uz": "Sayrob çinorlari Boysun tumanining Sayrob qişloğidagi ikki ulkan şarq çinori bölib, eng maşhurining böyi taxminan 26 metr, yoşi 900–950 yil atrofida deb baholanadi. Daraxtning taxminan 7 metr balandlikdagi kovagi turli davrlarda maktab, qişloq kengaşi idorasi, kutubxona va dökön bölgan, hozir unda kiçik muzey joylaşgan. Çinor tabiat yodgorligi sifatida davlat muhofazasiga olingan.",
   "tradition_uz": "Rivoyatga köra bir xon çinorlarni kesdirişni buyurgan, ammo daraxtlar yangi novdalar çiqarib omon qolgan; ikki çinor «Alpomiş uyi» va «Barçinoy uyi» deb ham ataladi.",
   "lat": 38.077311,
   "lon": 66.966157,
@@ -885,13 +885,13 @@
  },
  {
   "slug": "teshiktosh-gori",
-  "name_uz": "Teşiktosh ğori",
+  "name_uz": "Teşiktoş ğori",
   "name_ru": "Пещера Тешик-Таш",
   "district_id": "boysun",
   "era": "Örta paleolit (Mustye madaniyati)",
   "centuries": "miloddan avvalgi öntarixiy davr (aniq kalendar sana belgilanmagan)",
   "type": "ğor / arxeologik manzilgoh",
-  "description_uz": "Teşiktosh — Boysun toğlaridagi, dengiz sathidan taxminan 1500 m balandlikdagi ğor-grot (uzunligi taxminan 21 m, kiraverishi 20×7 m). 1938–1939-yillarda A. P. Okladnikov bu yerda Mustye tosh qurollari va 8–11 yoshli neandertal bola qoldiqlarini topgan; suyaklar 150 ga yaqin bölakdan tiklangan. Mitoxondrial DNK tahlili bolaning neandertal ekanini tasdiqlagan, biroq suyaklarning bevosita radiokarbon sanasi aniqlanmagan.",
+  "description_uz": "Teşiktoş — Boysun toğlaridagi, dengiz sathidan taxminan 1500 m balandlikdagi ğor-grot (uzunligi taxminan 21 m, kiraverişi 20×7 m). 1938–1939-yillarda A. P. Okladnikov bu yerda Mustye toş qurollari va 8–11 yoşli neandertal bola qoldiqlarini topgan; suyaklar 150 ga yaqin bölakdan tiklangan. Mitoxondrial DNK tahlili bolaning neandertal ekanini tasdiqlagan, biroq suyaklarning bevosita radiokarbon sanasi aniqlanmagan.",
   "tradition_uz": null,
   "lat": 38.3212877,
   "lon": 67.1073397,
@@ -932,12 +932,12 @@
   "description_en": "Teshik-Tash is a cave-grotto in the Boysun mountains, about 1,500 m above sea level (about 21 m long, with an entrance 20×7 m). In 1938–1939 A. P. Okladnikov found Mousterian stone tools and the remains of an 8–11-year-old Neanderthal child here; the bones were reconstructed from about 150 fragments. Mitochondrial DNA analysis confirmed that the child was a Neanderthal, although the bones have not been directly radiocarbon dated.",
   "museum_exhibits": [
    {
-    "name_uz": "Tosh va suyak asboblar (yadrolar, o'q uchlari)",
-    "period": "Tosh davri",
+    "name_uz": "Toş va suyak asboblar (yadrolar, öq uçlari)",
+    "period": "Toş davri",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    },
    {
-    "name_uz": "Neandertal bola bosh suyagi (tasvir/maket kontekstida)",
+    "name_uz": "Neandertal bola boş suyagi (tasvir/maket kontekstida)",
     "period": "Paleolit",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
@@ -958,8 +958,8 @@
   "era": "Antik davr — örta asrlar (strategik dovon)",
   "centuries": "mil. avv. I mingyillik oxiri — milodiy XV asr (yozma manbalarda VII–XV asrlar)",
   "type": "dara / tarixiy dovon va mudofaa majmuasi",
-  "description_uz": "Darband — Boysun tumanidagi tor toğ darasi bölib, qadimda Baqtriya bilan Söğd orasidagi eng qulay yöl shu yerdan ötgan; forscha Darband, turkcha Temir Qapïğ, xitoycha Temen nomlari 'temir darvoza' ma'nosini bildiradi. Syuan-tszan 630-yilda bu yerda temir bilan qoplangan qösh tabaqali darvozali mustahkamlangan ötish joyini tasvirlagan, 1404-yilda Klavixo bu yerda bojxona postini qayd etgan. Darband atrofida Kushon davri mudofaa devori va qadimgi manzilgohlar qoldiqlari topilgan; 'Temir darvoza' bitta nuqta emas, Buzğalaxona darasidan hozirgi Darband qishloğigacha bölgan mudofaa majmuasining umumiy nomi degan xulosa ham bor (E. Rtveladze).",
-  "tradition_uz": "Rivoyatlarda darvoza Iskandar Zulqarnayn va uning rafiqasi Roksana otasi Oksiart bilan boğlanadi, shuningdek Ya'juj-Ma'jujni töxtatgan devor haqidagi afsonalar bilan ham aloqador qilinadi; bular tarixiy dalil sifatida emas, rivoyat sifatida berilishi kerak.",
+  "description_uz": "Darband — Boysun tumanidagi tor toğ darasi bölib, qadimda Baqtriya bilan Söğd orasidagi eng qulay yöl şu yerdan ötgan; forsça Darband, turkça Temir Qapïğ, xitoyça Temen nomlari 'temir darvoza' ma'nosini bildiradi. Syuan-tszan 630-yilda bu yerda temir bilan qoplangan qöş tabaqali darvozali mustahkamlangan ötiş joyini tasvirlagan, 1404-yilda Klavixo bu yerda bojxona postini qayd etgan. Darband atrofida Kuşon davri mudofaa devori va qadimgi manzilgohlar qoldiqlari topilgan; 'Temir darvoza' bitta nuqta emas, Buzğalaxona darasidan hozirgi Darband qişloğigaça bölgan mudofaa majmuasining umumiy nomi degan xulosa ham bor (E. Rtveladze).",
+  "tradition_uz": "Rivoyatlarda darvoza Iskandar Zulqarnayn va uning rafiqasi Roksana otasi Oksiart bilan boğlanadi, şuningdek Ya'juj-Ma'jujni töxtatgan devor haqidagi afsonalar bilan ham aloqador qilinadi; bular tarixiy dalil sifatida emas, rivoyat sifatida berilişi kerak.",
   "lat": 38.2216,
   "lon": 66.9068,
   "photo": {
@@ -1006,11 +1006,11 @@
   "name_uz": "Omonxona buloği va Xöja Sulton Valiy mozori",
   "name_ru": "Родник Аманхана и мазар Ходжа Султан Вали",
   "district_id": "boysun",
-  "era": "Sanasi aniqlanmagan (ziyoratgoh va shifobaxsh buloq; zamonaviy sihatgoh XX asr oxiri)",
+  "era": "Sanasi aniqlanmagan (ziyoratgoh va şifobaxş buloq; zamonaviy sihatgoh XX asr oxiri)",
   "centuries": null,
   "type": "buloq / ziyoratgoh",
-  "description_uz": "Omonxona buloği Boysun tumani markazidan taxminan 16–20 km uzoqlikdagi Omonxona qishloğida, archazorlar orasida joylashgan; suvi tarkibida kremniy kislotasi, temir, alyuminiy va boshqa mikroelementlar aniqlangan. Buloq tepasidagi qoyada Xöja Sulton Valiy mozori bor, yaqinida balandligi 3,5 m, maydoni 60 m² bölgan Omonxona ğori ham qayd etilgan. Buloq yonidagi sihatgoh 2014-yildan 'Özbekiston temir yöllari' AJ ixtiyorida, 2018-yildan suv qadoqlanadi.",
-  "tradition_uz": "Mahalliy rivoyatlarda buloq suvi shifobaxsh hisoblanadi va uning tarixi Amir Temur lashkari bilan boğlab hikoya qilinadi; suvning davolovchi xossalari haqidagi da'volar tibbiy jihatdan ushbu tadqiqotda tasdiqlanmagan.",
+  "description_uz": "Omonxona buloği Boysun tumani markazidan taxminan 16–20 km uzoqlikdagi Omonxona qişloğida, arçazorlar orasida joylaşgan; suvi tarkibida kremniy kislotasi, temir, alyuminiy va boşqa mikroelementlar aniqlangan. Buloq tepasidagi qoyada Xöja Sulton Valiy mozori bor, yaqinida balandligi 3,5 m, maydoni 60 m² bölgan Omonxona ğori ham qayd etilgan. Buloq yonidagi sihatgoh 2014-yildan 'Özbekiston temir yöllari' AJ ixtiyorida, 2018-yildan suv qadoqlanadi.",
+  "tradition_uz": "Mahalliy rivoyatlarda buloq suvi şifobaxş hisoblanadi va uning tarixi Amir Temur laşkari bilan boğlab hikoya qilinadi; suvning davolovçi xossalari haqidagi da'volar tibbiy jihatdan uşbu tadqiqotda tasdiqlanmagan.",
   "lat": 38.2395092,
   "lon": 67.3163274,
   "photo": null,
@@ -1050,9 +1050,9 @@
   "name_ru": "Джаркурганский минарет",
   "district_id": "jarqorgon",
   "era": "Örta asrlar (Saljuqiylar davri)",
-  "centuries": "XII asr boshi (1108–1109)",
+  "centuries": "XII asr boşi (1108–1109)",
   "type": "minora",
-  "description_uz": "Jarqörğon minorasi Jarqörğon tumanidagi Minor qishloğida joylashgan bölib, 1108–1109-yillarda Sulton Sanjar davrida me'mor Ali ibn Muhammad as-Saraxsiy tomonidan qurilgan, nomi kufiy yozuvda saqlangan. Sakkiz qirrali asos ustidagi tanasi 16 ta yarim ustundan iborat, ğishtlari 'archasimon' terilib, göfr (burmali) sirt hosil qiladi. Hozir saqlangan balandligi 21,6 m, asos diametri 5,4 m; yonidagi jome masjidi saqlanmagan, dastlabki balandlik taxminan 40 m va undan yuqori deb baholanadi.",
+  "description_uz": "Jarqörğon minorasi Jarqörğon tumanidagi Minor qişloğida joylaşgan bölib, 1108–1109-yillarda Sulton Sanjar davrida me'mor Ali ibn Muhammad as-Saraxsiy tomonidan qurilgan, nomi kufiy yozuvda saqlangan. Sakkiz qirrali asos ustidagi tanasi 16 ta yarim ustundan iborat, ğiştlari 'arçasimon' terilib, göfr (burmali) sirt hosil qiladi. Hozir saqlangan balandligi 21,6 m, asos diametri 5,4 m; yonidagi jome masjidi saqlanmagan, dastlabki balandlik taxminan 40 m va undan yuqori deb baholanadi.",
   "tradition_uz": null,
   "lat": 37.4766,
   "lon": 67.3962,
@@ -1101,8 +1101,8 @@
   "district_id": "muzrabot",
   "era": "Bronza davri (Sopolli madaniyati)",
   "centuries": "mil. avv. II mingyillik (keng tarqalgan sana: taxminan XVII–XV asrlar)",
-  "type": "qadimgi manzilgoh / qal'a-shaharcha",
-  "description_uz": "Sopollitepa Muzrabot tumanida, Sherobod chölida joylashgan bronza davri manzilgohi bölib, 1968-yilda L. Albaum topgan, 1969–1974-yillarda A. Asqarov töliq qazib örgangan. Taxminan 3 gektar maydonning markazida 82×82 m kvadrat qal'a, uning atrofida turar joylar, kulolchilik ustaxonalari va qabriston aniqlangan. Bu yodgorlik nomi bilan Shimoliy Baqtriyaning bronza davri dehqonchilik madaniyati 'Sopolli madaniyati' deb ataladi.",
+  "type": "qadimgi manzilgoh / qal'a-şaharça",
+  "description_uz": "Sopollitepa Muzrabot tumanida, Şerobod çölida joylaşgan bronza davri manzilgohi bölib, 1968-yilda L. Albaum topgan, 1969–1974-yillarda A. Asqarov töliq qazib örgangan. Taxminan 3 gektar maydonning markazida 82×82 m kvadrat qal'a, uning atrofida turar joylar, kulolçilik ustaxonalari va qabriston aniqlangan. Bu yodgorlik nomi bilan Şimoliy Baqtriyaning bronza davri dehqonçilik madaniyati 'Sopolli madaniyati' deb ataladi.",
   "tradition_uz": null,
   "lat": 37.639867,
   "lon": 66.770088,
@@ -1149,10 +1149,10 @@
   "name_uz": "Zartepa",
   "name_ru": "Зартепе",
   "district_id": "angor",
-  "era": "Kushon davri",
-  "centuries": "milodiy I–V asrlar (asos solinishi Kushon davridan sal oldin; hayot V–VI asrlargacha davom etgan)",
-  "type": "qadimgi shahar xarobasi",
-  "description_uz": "Zartepa Angordan taxminan 4 km janubda, Termizdan taxminan 25–26 km shimoli-ğarbda joylashgan, har tomoni taxminan 400 m bölgan kvadrat shaklidagi qadimgi shahardir. Shahar Kushon davrida gullab-yashnagan, shimoli-sharqiy burchagida alohida mustahkamlangan qal'a (sitadel) bölgan, devorlari bir necha marta qayta qurilgan. Yaqinidagi Qatlamantepada buddaviy stupa va kech Kushon tangalari xazinasi topilgan; yodgorlik 2019-yilda milliy röyxatga kiritilib davlat muhofazasiga olingan.",
+  "era": "Kuşon davri",
+  "centuries": "milodiy I–V asrlar (asos solinişi Kuşon davridan sal oldin; hayot V–VI asrlargaça davom etgan)",
+  "type": "qadimgi şahar xarobasi",
+  "description_uz": "Zartepa Angordan taxminan 4 km janubda, Termizdan taxminan 25–26 km şimoli-ğarbda joylaşgan, har tomoni taxminan 400 m bölgan kvadrat şaklidagi qadimgi şahardir. Şahar Kuşon davrida gullab-yaşnagan, şimoli-şarqiy burçagida alohida mustahkamlangan qal'a (sitadel) bölgan, devorlari bir neça marta qayta qurilgan. Yaqinidagi Qatlamantepada buddaviy stupa va keç Kuşon tangalari xazinasi topilgan; yodgorlik 2019-yilda milliy röyxatga kiritilib davlat muhofazasiga olingan.",
   "tradition_uz": null,
   "lat": 37.4105,
   "lon": 67.1537,
@@ -1192,10 +1192,10 @@
   "name_ru": "Мавзолей Ак-Астана-баба",
   "district_id": "uzun",
   "era": "Örta asrlar",
-  "centuries": "X asr oxiri — XI asr boshi",
+  "centuries": "X asr oxiri — XI asr boşi",
   "type": "maqbara",
-  "description_uz": "Oqostona bobo maqbarasi Telpakchinor qishloği yaqinida joylashgan, X asr oxiri — XI asr boshiga oid me'moriy yodgorlikdir. Maqbara chorsi (tört xonali) rejali bölib, tashqi ölchami 9×8,7 m, ichki ölchami 5,65×5,80 m, guldasta minorachalar va konus-simon gumbaz bilan yakunlangan, fasadlari naqshli ğisht terimi bilan bezatilgan. Maqbara 1996-yil 1-iyunda UNESCO Butunjahon merosi dastlabki (Tentative) röyxatiga kiritilgan.",
-  "tradition_uz": "Rivoyatga köra bu yerda Payğambar sahobalaridan Abu Hurayra dafn etilgan; bu an'ana tarixiy jihatdan isbotlangan emas va rivoyat sifatida berilishi kerak.",
+  "description_uz": "Oqostona bobo maqbarasi Telpakçinor qişloği yaqinida joylaşgan, X asr oxiri — XI asr boşiga oid me'moriy yodgorlikdir. Maqbara çorsi (tört xonali) rejali bölib, taşqi ölçami 9×8,7 m, içki ölçami 5,65×5,80 m, guldasta minoraçalar va konus-simon gumbaz bilan yakunlangan, fasadlari naqşli ğişt terimi bilan bezatilgan. Maqbara 1996-yil 1-iyunda UNESCO Butunjahon merosi dastlabki (Tentative) röyxatiga kiritilgan.",
+  "tradition_uz": "Rivoyatga köra bu yerda Payğambar sahobalaridan Abu Hurayra dafn etilgan; bu an'ana tarixiy jihatdan isbotlangan emas va rivoyat sifatida berilişi kerak.",
   "lat": 38.30126,
   "lon": 68.01898,
   "photo": null,
@@ -1772,13 +1772,13 @@
     "url": "https://arxeologiya-muzeyi.uz/halls"
    },
    {
-    "name_uz": "To'rt qavatli antablement",
+    "name_uz": "Tört qavatli antablement",
     "period": "Milodiy II–III asr",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    },
    {
-    "name_uz": "'Alloh yagona' epigrafik yozuvli tosh me'moriy dekor",
-    "period": "Ilk o'rta asrlar",
+    "name_uz": "'Alloh yagona' epigrafik yozuvli toş me'moriy dekor",
+    "period": "Ilk örta asrlar",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
   ],
@@ -1835,7 +1835,7 @@
   "museum_exhibits": [
    {
     "name_uz": "Ayritom frizi maketi",
-    "period": "Kushan davri",
+    "period": "Kuşan davri",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
   ],
@@ -1876,7 +1876,7 @@
   "description_en": "The Bronze Age proto-city, located south-west of Sherobod in the old bed of the Böstansoy and covering more than 100 hectares, consists of a citadel, a palace and temple complex, a potters' quarter and a large necropolis. More than 2,000 Bronze Age burials have been studied at the site, discovered in 1973 by Pidayev and Pilipko, and it is considered one of the largest centres of the Sopolli culture.",
   "museum_exhibits": [
    {
-    "name_uz": "Sopol idish",
+    "name_uz": "Sopol idiş",
     "period": "Mil. avv. II ming yillik",
     "url": "https://arxeologiya-muzeyi.uz/exhibits"
    }
@@ -1919,7 +1919,7 @@
   "description_en": "Ruins of an ancient city in Shorchi district, on the right bank of the Qizilsuv River, rectangular in plan (420×360 m) and about 16 hectares in area. Surrounded by thick pakhsa and mudbrick walls, towers, arrow slits and a moat, the city is considered to have been the centre of the Mirshodi oasis.",
   "museum_exhibits": [
    {
-    "name_uz": "Qiziltepa shaharchasi materiallari",
+    "name_uz": "Qiziltepa şaharçasi materiallari",
     "period": "Ilk temir davri / Ahamoniylar davri",
     "url": "https://arxeologiya-muzeyi.uz/halls"
    }
@@ -2333,7 +2333,7 @@
   "name_ru": "Медресе Саид аталык",
   "district_id": "denov",
   "era": "Şayboniylar yoki Mangitlar davri (bahsli)",
-  "centuries": "XVI asr deb taxmin qilingan; XIX asr boshida qurilgan degan manba ham bor",
+  "centuries": "XVI asr deb taxmin qilingan; XIX asr boşida qurilgan degan manba ham bor",
   "type": "Madrasa",
   "description_uz": "Denov şahri markazida, Mustaqillik köçasida joylaşgan ikki qavatli madrasa bölib, Surxondaryodagi Buxoro uslubidagi yirik madrasa sifatida ajralib turadi. Bino 2019-yilda respublika ahamiyatidagi madaniy meros röyxatiga kiritilgan, ammo 2018–2020-yillardagi xabarlarda uning ayançli ahvolda ekani aytilgan.",
   "tradition_uz": null,
@@ -2561,7 +2561,7 @@
   "era": "Sovet davri / zamonaviy",
   "centuries": "XX asr (1982-yilda oçilgan)",
   "type": "Avtomobil-temir yöl köprigi (zamonaviy landmark)",
-  "description_uz": "Amudaryo ustidan Özbekistonni Afğonistonning Hayraton şaharchasi bilan boğlaydigan pölat fermali köprik bölib, uzunligi taxminan 816 metr va bir polosada ham avtomobil, ham temir yöl harakatini ötkazadi. U 1982-yil 12-mayda oçilgan, 1997-yilda yopilib, 2001-yil dekabrda qayta oçilgan.",
+  "description_uz": "Amudaryo ustidan Özbekistonni Afğonistonning Hayraton şaharçasi bilan boğlaydigan pölat fermali köprik bölib, uzunligi taxminan 816 metr va bir polosada ham avtomobil, ham temir yöl harakatini ötkazadi. U 1982-yil 12-mayda oçilgan, 1997-yilda yopilib, 2001-yil dekabrda qayta oçilgan.",
   "tradition_uz": null,
   "lat": 37.229139,
   "lon": 67.427667,
@@ -2706,7 +2706,7 @@
     "url": "https://kun.uz/news/2025/09/21/boysun-toglarida-9200-yillik-mehnat-qurollari-topildi"
    }
   ],
-  "fact_uz": "Töda ğoridagi don qayta işlaş izlari dehqonçilik bu hududda juda qadimdan boshlanganini körsatadi.",
+  "fact_uz": "Töda ğoridagi don qayta işlaş izlari dehqonçilik bu hududda juda qadimdan boşlanganini körsatadi.",
   "fact_en": "Grain-processing traces at Toda Cave show farming began very early in this region.",
   "description_en": "Excavations in Toda Cave in the Boysun mountains found tools and wild-grain processing traces about 9,200 years old, important evidence for early farming in the region.",
   "description_ru": "При раскопках в пещере Тода в Байсунских горах найдены орудия труда возрастом около 9 200 лет и следы переработки дикого зерна. Эти находки считаются важным свидетельством появления раннего земледелия в регионе.",

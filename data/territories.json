@@ -11,7 +11,7 @@
   },
   "short_uz": "Angor",
   "ablative_uz": "Angordan",
-  "heading_uz": "Angordan kimlar chiqqan?",
+  "heading_uz": "Angordan kimlar çiqqan?",
   "aliases": [
    "Angor tumani"
   ],
@@ -32,7 +32,7 @@
   },
   "short_uz": "Bandixon",
   "ablative_uz": "Bandixondan",
-  "heading_uz": "Bandixondan kimlar chiqqan?",
+  "heading_uz": "Bandixondan kimlar çiqqan?",
   "aliases": [
    "Bandixon tumani"
   ],
@@ -53,7 +53,7 @@
   },
   "short_uz": "Boysun",
   "ablative_uz": "Boysundan",
-  "heading_uz": "Boysundan kimlar chiqqan?",
+  "heading_uz": "Boysundan kimlar çiqqan?",
   "aliases": [
    "Boysun tumani"
   ],
@@ -74,7 +74,7 @@
   },
   "short_uz": "Denov",
   "ablative_uz": "Denovdan",
-  "heading_uz": "Denovdan kimlar chiqqan?",
+  "heading_uz": "Denovdan kimlar çiqqan?",
   "aliases": [
    "Denov tumani"
   ],
@@ -95,7 +95,7 @@
   },
   "short_uz": "Jarqörğon",
   "ablative_uz": "Jarqörğondan",
-  "heading_uz": "Jarqörğondan kimlar chiqqan?",
+  "heading_uz": "Jarqörğondan kimlar çiqqan?",
   "aliases": [
    "Jarqorgon tumani"
   ],
@@ -116,7 +116,7 @@
   },
   "short_uz": "Muzrabot",
   "ablative_uz": "Muzrabotdan",
-  "heading_uz": "Muzrabotdan kimlar chiqqan?",
+  "heading_uz": "Muzrabotdan kimlar çiqqan?",
   "aliases": [
    "Muzrabot tumani"
   ],
@@ -137,7 +137,7 @@
   },
   "short_uz": "Oltinsoy",
   "ablative_uz": "Oltinsoydan",
-  "heading_uz": "Oltinsoydan kimlar chiqqan?",
+  "heading_uz": "Oltinsoydan kimlar çiqqan?",
   "aliases": [
    "Oltinsoy tumani"
   ],
@@ -158,7 +158,7 @@
   },
   "short_uz": "Qiziriq",
   "ablative_uz": "Qiziriqdan",
-  "heading_uz": "Qiziriqdan kimlar chiqqan?",
+  "heading_uz": "Qiziriqdan kimlar çiqqan?",
   "aliases": [
    "Qiziriq tumani"
   ],
@@ -179,7 +179,7 @@
   },
   "short_uz": "Qumqörğon",
   "ablative_uz": "Qumqörğondan",
-  "heading_uz": "Qumqörğondan kimlar chiqqan?",
+  "heading_uz": "Qumqörğondan kimlar çiqqan?",
   "aliases": [
    "Qumqorgon tumani"
   ],
@@ -200,7 +200,7 @@
   },
   "short_uz": "Sariosiyo",
   "ablative_uz": "Sariosiyodan",
-  "heading_uz": "Sariosiyodan kimlar chiqqan?",
+  "heading_uz": "Sariosiyodan kimlar çiqqan?",
   "aliases": [
    "Sariosiyo tumani"
   ],
@@ -221,9 +221,9 @@
   },
   "short_uz": "Şerobod",
   "ablative_uz": "Şeroboddan",
-  "heading_uz": "Şeroboddan kimlar chiqqan?",
+  "heading_uz": "Şeroboddan kimlar çiqqan?",
   "aliases": [
-   "Sherobod tumani"
+   "Şerobod tumani"
   ],
   "geometry_status": "candidate_not_official",
   "geometry_source": "Ochiq Tuman boundary_source.geojson (OSM ODbL + HDX COD-AB CC BY-IGO + pdlpad/SOATO CC BY 4.0)",
@@ -242,9 +242,9 @@
   },
   "short_uz": "Şörçi",
   "ablative_uz": "Şörçidan",
-  "heading_uz": "Şörçidan kimlar chiqqan?",
+  "heading_uz": "Şörçidan kimlar çiqqan?",
   "aliases": [
-   "Shorchi tumani"
+   "Şorçi tumani"
   ],
   "geometry_status": "candidate_not_official",
   "geometry_source": "Ochiq Tuman boundary_source.geojson (OSM ODbL + HDX COD-AB CC BY-IGO + pdlpad/SOATO CC BY 4.0)",
@@ -263,13 +263,13 @@
   },
   "short_uz": "Termiz",
   "ablative_uz": "Termiz tumanidan",
-  "heading_uz": "Termiz tumanidan kimlar chiqqan?",
+  "heading_uz": "Termiz tumanidan kimlar çiqqan?",
   "aliases": [
    "Termiz tumani"
   ],
   "geometry_status": "candidate_not_official",
   "geometry_source": "Ochiq Tuman boundary_source.geojson (OSM ODbL + HDX COD-AB CC BY-IGO + pdlpad/SOATO CC BY 4.0)",
-  "admin_centre": "Uchqizil",
+  "admin_centre": "Uçqizil",
   "area_km2": 830
  },
  {
@@ -284,7 +284,7 @@
   },
   "short_uz": "Uzun",
   "ablative_uz": "Uzundan",
-  "heading_uz": "Uzundan kimlar chiqqan?",
+  "heading_uz": "Uzundan kimlar çiqqan?",
   "aliases": [
    "Uzun tumani"
   ],
@@ -305,9 +305,9 @@
   },
   "short_uz": "Termiz şahri",
   "ablative_uz": "Termiz şahridan",
-  "heading_uz": "Termiz şahridan kimlar chiqqan?",
+  "heading_uz": "Termiz şahridan kimlar çiqqan?",
   "aliases": [
-   "Termiz shahri"
+   "Termiz şahri"
   ],
   "geometry_status": "candidate_not_official",
   "geometry_source": "Ochiq Tuman boundary_source.geojson (OSM ODbL + HDX COD-AB CC BY-IGO + pdlpad/SOATO CC BY 4.0)",

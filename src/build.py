@@ -15,7 +15,7 @@ DATA, DIST, ASSETS = ROOT / "data", ROOT / "dist", ROOT / "assets"
 
 LANGS = ["uz", "uz_cyrl", "ru", "en"]  # English restored 2026-12-27 for tourists
 LANG_PREFIX = {"uz": "", "uz_cyrl": "uz-cyrl/", "ru": "ru/", "en": "en/"}
-LANG_LABEL = {"uz": "O'zbekcha", "uz_cyrl": "Ўзбекча", "ru": "Русский", "en": "English"}
+LANG_LABEL = {"uz": "Özbekça", "uz_cyrl": "Ўзбекча", "ru": "Русский", "en": "English"}
 # Single source of truth for choropleth fills AND legend swatches (review 2026-12-28:
 # legend had drifted from map fills). (upper bound inclusive or None, colour, label)
 CHOROPLETH = [(0, "#ECEEEB", "0"), (4, "#DCEFE8", "1–4"), (9, "#B4DCCE", "5–9"),
@@ -27,9 +27,9 @@ def choropleth_fill(n):
 
 UI = {
  "site": {"uz": "Surxon vohasi", "uz_cyrl": "Сурхон воҳаси", "ru": "Сурханская долина", "en": "Surkhan Valley"},
- "tagline": {"uz": "Surxon vohasini kashf eting", "uz_cyrl": "Сурхон воҳасини кашф этинг",
+ "tagline": {"uz": "Surxon vohasini kaşf eting", "uz_cyrl": "Сурхон воҳасини кашф этинг",
              "ru": "Откройте для себя Сурханскую долину", "en": "Discover the Surkhan Valley"},
- "home": {"uz": "Bosh sahifa", "uz_cyrl": "Бош саҳифа", "ru": "Главная", "en": "Home"},
+ "home": {"uz": "Boş sahifa", "uz_cyrl": "Бош саҳифа", "ru": "Главная", "en": "Home"},
  "territories": {"uz": "Hududlar", "uz_cyrl": "Ҳудудлар", "ru": "Территории", "en": "Places"},
  "directory": {"uz": "Katalog", "uz_cyrl": "Каталог", "ru": "Каталог", "en": "Directory"},
  "occupations": {"uz": "Sohalar", "uz_cyrl": "Соҳалар", "ru": "Области", "en": "Fields"},
@@ -38,31 +38,31 @@ UI = {
  "literature": {"uz": "Adabiy meros", "uz_cyrl": "Адабий мерос", "ru": "Литературное наследие", "en": "Literary heritage"},
  "world": {"uz": "Surxondan dunyoga", "uz_cyrl": "Сурхондан дунёга", "ru": "Из Сурхана в мир", "en": "From Surkhan to the world"},
  "method": {"uz": "Metodologiya", "uz_cyrl": "Методология", "ru": "Методология", "en": "Methodology"},
- "all_territories": {"uz": "Barcha tumanlar", "uz_cyrl": "Барча туманлар", "ru": "Все районы", "en": "All districts"},
+ "all_territories": {"uz": "Barça tumanlar", "uz_cyrl": "Барча туманлар", "ru": "Все районы", "en": "All districts"},
  "published": {"uz": "Saytda e'lon qilingan tarjimai hollar", "uz_cyrl": "Сайтда эълон қилинган таржимаи ҳоллар",
                "ru": "Опубликованные на сайте биографии", "en": "Biographies published on this site"},
- "none_yet": {"uz": "Bu hudud bo'yicha tarjimai hollar hali e'lon qilinmagan.",
+ "none_yet": {"uz": "Bu hudud böyiça tarjimai hollar hali e'lon qilinmagan.",
               "uz_cyrl": "Бу ҳудуд бўйича таржимаи ҳоллар ҳали эълон қилинмаган.",
               "ru": "Биографии по этой территории пока не опубликованы.",
               "en": "No biographies have been published for this place yet."},
- "born_here": {"uz": "Shu yerda tug'ilganlar", "uz_cyrl": "Шу ерда туғилганлар",
+ "born_here": {"uz": "Şu yerda tuğilganlar", "uz_cyrl": "Шу ерда туғилганлар",
                "ru": "Родившиеся здесь", "en": "Born here"},
- "search": {"uz": "Ism, hudud yoki soha bo'yicha qidirish", "uz_cyrl": "Исм, ҳудуд ёки соҳа бўйича қидириш",
+ "search": {"uz": "Ism, hudud yoki soha böyiça qidiriş", "uz_cyrl": "Исм, ҳудуд ёки соҳа бўйича қидириш",
             "ru": "Поиск по имени, территории или области", "en": "Search by name, place or field"},
- "clear": {"uz": "Filtrlarni tozalash", "uz_cyrl": "Фильтрларни тозалаш", "ru": "Сбросить фильтры", "en": "Clear filters"},
- "life": {"uz": "Hayot yo'li", "uz_cyrl": "Ҳаёт йўли", "ru": "Жизненный путь", "en": "Life path"},
+ "clear": {"uz": "Filtrlarni tozalaş", "uz_cyrl": "Фильтрларни тозалаш", "ru": "Сбросить фильтры", "en": "Clear filters"},
+ "life": {"uz": "Hayot yöli", "uz_cyrl": "Ҳаёт йўли", "ru": "Жизненный путь", "en": "Life path"},
  "achievements": {"uz": "Asosiy yutuqlari", "uz_cyrl": "Асосий ютуқлари", "ru": "Главные достижения", "en": "Main achievements"},
  "works": {"uz": "Asarlari", "uz_cyrl": "Асарлари", "ru": "Произведения", "en": "Works"},
  "sources": {"uz": "Manbalar", "uz_cyrl": "Манбалар", "ru": "Источники", "en": "Sources"},
- "same_place": {"uz": "Shu tumandan", "uz_cyrl": "Шу тумандан", "ru": "Из этого района", "en": "From this district"},
- "same_field": {"uz": "Shu sohada", "uz_cyrl": "Шу соҳада", "ru": "В этой области", "en": "In this field"},
- "birthplace": {"uz": "Tug'ilgan joyi", "uz_cyrl": "Туғилган жойи", "ru": "Место рождения", "en": "Birthplace"},
+ "same_place": {"uz": "Şu tumandan", "uz_cyrl": "Шу тумандан", "ru": "Из этого района", "en": "From this district"},
+ "same_field": {"uz": "Şu sohada", "uz_cyrl": "Шу соҳада", "ru": "В этой области", "en": "In this field"},
+ "birthplace": {"uz": "Tuğilgan joyi", "uz_cyrl": "Туғилган жойи", "ru": "Место рождения", "en": "Birthplace"},
  "fallback": {"uz": "", "uz_cyrl": "Матн ҳозирча лотин ёзувида берилган.",
               "ru": "Текст пока доступен на узбекском языке.",
               "en": "This text is currently available in Uzbek."},
- "nominate": {"uz": "Nomzod tavsiya qilish", "uz_cyrl": "Номзод тавсия қилиш",
+ "nominate": {"uz": "Nomzod tavsiya qiliş", "uz_cyrl": "Номзод тавсия қилиш",
               "ru": "Предложить кандидатуру", "en": "Nominate a person"},
- "report_error": {"uz": "Xatoni bildirish", "uz_cyrl": "Хatони билдириш", "ru": "Сообщить об ошибке", "en": "Report an error"},
+ "report_error": {"uz": "Xatoni bildiriş", "uz_cyrl": "Хatони билдириш", "ru": "Сообщить об ошибке", "en": "Report an error"},
 }
 # fix a typo guard
 UI["report_error"]["uz_cyrl"] = "Хатoни билдириш".replace("o", "о")
@@ -202,21 +202,21 @@ class Site:
         groups=[
          (t("Hududlar","Ҳудудлар","Территории","Places"),
           [("xarita/",t("Xarita","Харита","Карта","Map")),("hududlar/",UI["territories"][lang])]),
-         (t("Shaxslar","Шахслар","Личности","People"),
+         (t("Şaxslar","Шахслар","Личности","People"),
           [("katalog/",UI["directory"][lang]),("tarixiy-siymolar/",UI["historical"][lang]),("sohalar/",UI["occupations"][lang])]),
          (t("Tarix","Тарих","История","History"),
           [("yodgorliklar/",t("Tarixiy yodgorliklar","Тарихий ёдгорликлар","Памятники","Monuments")),("davrlar/",t("Davrlar","Даврлар","Эпохи","Eras"))]),
          (t("Madaniyat","Маданият","Культура","Culture"),
           [("hikoyalar/",t("Surxon hikoyalari","Сурхон ҳикоялари","Истории Сурхана","Surkhan Stories")),("adabiy-meros/",UI["literature"][lang])]),
          (t("Sayohat","Саёҳат","Путешествие","Travel"),
-          [("sayyohlik/",t("Sayyohlik","Сайёҳлик","Туризм","Sightseeing")),("yonalishlar/",t("Yo'nalishlar","Йўналишлар","Маршруты","Routes"))]),
+          [("sayyohlik/",t("Sayyohlik","Сайёҳлик","Туризм","Sightseeing")),("yonalishlar/",t("Yönalişlar","Йўналишлар","Маршруты","Routes"))]),
         ]
         links=""
         for label,items in groups:
             cur=' class="cur"' if any(pth==current for pth,_ in items) else ""
             sub="".join(f'<a href="{self.url(lang,pth)}"{" aria-current=page" if pth==current else ""}>{esc(txt)}</a>' for pth,txt in items)
             links+=f'<details class="nav-group"{cur}><summary>{esc(label)}</summary><div class="nav-menu">{sub}</div></details>'
-        links+=f'<a href="{self.url(lang,"hissa/")}"{" aria-current=page" if current=="hissa/" else ""}>{esc(t("Hissa qo'shish","Ҳисса қўшиш","Предложить","Contribute"))}</a>'
+        links+=f'<a href="{self.url(lang,"hissa/")}"{" aria-current=page" if current=="hissa/" else ""}>{esc(t("Hissa qöşiş","Ҳисса қўшиш","Предложить","Contribute"))}</a>'
         lang_links="".join(f'<a href="{self.url(l,current)}" lang="{l.replace("_","-")}"{" aria-current=true" if l==lang else ""}>{esc(LANG_LABEL[l])}</a>' for l in LANGS)
         return (f'<header class="top"><div class="wrap"><a class="wordmark" href="{self.url(lang)}">{esc(UI["site"][lang])}</a>'
                 f'<nav aria-label="main">{links}</nav><div class="langs">{lang_links}</div></div></header>')
@@ -245,8 +245,8 @@ class Site:
 <footer><div class="wrap footer-grid">
 <div><strong>{esc(UI["site"][lang])}</strong><p class="small">{self.L(lang,"Surxon vohasining tarixi, tabiati, madaniyati va siymolari haqida raqamli ensiklopediya.","Сурхон воҳасининг тарихи, табиати, маданияти ва сиймолари ҳақида рақамли энциклопедия.","Цифровая энциклопедия об истории, природе, культуре и людях Сурханской долины.","A digital encyclopedia of the history, nature, culture and people of the Surkhan Valley.")}</p></div>
 <div><strong>{self.L(lang,"Hududlar","Ҳудудлар","Территории","Places")}</strong><p class="small"><a href="{self.url(lang, 'xarita/')}">{self.L(lang,"Xarita","Харита","Карта","Map")}</a><br><a href="{self.url(lang, 'hududlar/')}">{esc(UI['territories'][lang])}</a><br><a href="{self.url(lang, 'sayyohlik/')}">{self.L(lang,"Sayyohlik","Сайёҳлик","Туризм","Sightseeing")}</a></p></div>
-<div><strong>{self.L(lang,"Shaxslar","Шахслар","Личности","People")}</strong><p class="small"><a href="{self.url(lang, 'katalog/')}">{esc(UI['directory'][lang])}</a><br><a href="{self.url(lang, 'tarixiy-siymolar/')}">{esc(UI['historical'][lang])}</a><br><a href="{self.url(lang, 'davrlar/')}">{self.L(lang,"Davrlar","Даврлар","Эпохи","Eras")}</a></p></div>
-<div><strong>{self.L(lang,"Yordam","Ёрдам","Помощь","Help")}</strong><p class="small"><a href="{self.url(lang, 'hissa/')}">{self.L(lang,"Hissa qo'shish","Ўз ҳиссангизни қўшинг","Внести вклад","Contribute")}</a><br><a href="{self.url(lang, 'metodologiya/')}">{esc(UI['method'][lang])}</a><br><a href="{self.url(lang, 'nomzod/')}">{esc(UI['report_error'][lang])}</a></p></div>
+<div><strong>{self.L(lang,"Şaxslar","Шахслар","Личности","People")}</strong><p class="small"><a href="{self.url(lang, 'katalog/')}">{esc(UI['directory'][lang])}</a><br><a href="{self.url(lang, 'tarixiy-siymolar/')}">{esc(UI['historical'][lang])}</a><br><a href="{self.url(lang, 'davrlar/')}">{self.L(lang,"Davrlar","Даврлар","Эпохи","Eras")}</a></p></div>
+<div><strong>{self.L(lang,"Yordam","Ёрдам","Помощь","Help")}</strong><p class="small"><a href="{self.url(lang, 'hissa/')}">{self.L(lang,"Hissa qöşiş","Ўз ҳиссангизни қўшинг","Внести вклад","Contribute")}</a><br><a href="{self.url(lang, 'metodologiya/')}">{esc(UI['method'][lang])}</a><br><a href="{self.url(lang, 'nomzod/')}">{esc(UI['report_error'][lang])}</a></p></div>
 </div><div class="wrap"><p class="small">© 2026 {esc(UI["site"][lang])}</p></div></footer>
 <script src="{BASE}/assets/app.js" defer></script></body></html>"""
         out = DIST / LANG_PREFIX[lang] / path / "index.html"
@@ -366,12 +366,12 @@ class Site:
 {hero}
 {'<p class="centre lede">' + self.L(lang, "Qadimiy tarix. Betakror tabiat. Boy madaniyat. Buyuk siymolar.", "Қадимий тарих. Бетакрор табиат. Бой маданият. Буюк сиймолар.", "Древняя история. Уникальная природа. Богатая культура. Выдающиеся личности.", "Ancient history. Remarkable landscapes. Rich culture. Extraordinary people.") + '</p>'}
 <form class="home-search" action="{self.url(lang, 'katalog/')}" method="get">
-<input type="search" name="q" placeholder="{self.L(lang, "Ism, tuman yoki kasb bo'yicha qidiring", "Исм, туман ёки касб бўйича қидиринг", "Поиск по имени, району или профессии", "Search by name, district or profession")}" aria-label="Search">
-<button type="submit">{self.L(lang, "Qidirish", "Қидириш", "Найти", "Search")}</button></form>
+<input type="search" name="q" placeholder="{self.L(lang, "Ism, tuman yoki kasb böyiça qidiring", "Исм, туман ёки касб бўйича қидиринг", "Поиск по имени, району или профессии", "Search by name, district or profession")}" aria-label="Search">
+<button type="submit">{self.L(lang, "Qidiriş", "Қидириш", "Найти", "Search")}</button></form>
 <div class="cat-tiles">
 <a class="cat-tile" href="{self.url(lang, 'davrlar/')}">{self.L(lang,"Davrlar","Даврлар","Эпохи","Eras")}</a>
 <a class="cat-tile" href="{self.url(lang, 'raqamlarda/')}">{self.L(lang,"Surxon raqamlarda","Сурхон рақамларда","Сурхан в цифрах","Surkhan in numbers")}</a>
-<a class="cat-tile" href="{self.url(lang, 'yonalishlar/')}">{self.L(lang,"Yo'nalishlar","Йўналишлар","Маршруты","Routes")}</a>
+<a class="cat-tile" href="{self.url(lang, 'yonalishlar/')}">{self.L(lang,"Yönalişlar","Йўналишлар","Маршруты","Routes")}</a>
 <a class="cat-tile" href="{self.url(lang, 'hikoyalar/')}">{self.L(lang,"Hikoyalar","Ҳикоялар","Истории","Stories")}</a>
 <a class="cat-tile" href="{self.url(lang, 'sayyohlik/')}">{self.L(lang,"Sayyohlik","Сайёҳлик","Туризм","Tourism")}</a></div>
 """
@@ -424,7 +424,7 @@ class Site:
 
     def map_page(self, lang):
         counts = self.counts_by_territory()
-        L = {"uz": ("Surxondaryo xaritasi", "hudud", "Mahalla chegaralarini ko'rsatish", "E'lon qilingan tarjimai hollar soni", "Barcha siymolarni ko'rish"),
+        L = {"uz": ("Surxondaryo xaritasi", "hudud", "Mahalla çegaralarini körsatiş", "E'lon qilingan tarjimai hollar soni", "Barça siymolarni köriş"),
              "uz_cyrl": ("Сурхондарё харитаси", "ҳудуд", "Маҳалла чегараларини кўрсатиш", "Эълон қилинган таржимайи ҳоллар сони", "Барча сиймоларни кўриш"),
              "ru": ("Карта Сурхандарьи", "территорий", "Показать границы махаллей", "Число опубликованных биографий", "Смотреть всех"),
              "en": ("Map of Surkhandarya", "administrative areas", "Show mahalla boundaries", "Number of published biographies", "View all personalities")}[lang]
@@ -458,8 +458,8 @@ class Site:
  <aside class="map-right" id="district-panel" aria-live="polite"></aside>
 </div>
 <script>window.DISTRICT_DATA={_json.dumps(panel_data, ensure_ascii=False)};window.VIEW_ALL="{L[4]}";</script>
-<p class="small centre">Tuman chegaralari: OpenStreetMap (ODbL) + HDX COD-AB (CC BY-IGO);
-mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi, hudud salohiyatini emas.</p>"""
+<p class="small centre">Tuman çegaralari: OpenStreetMap (ODbL) + HDX COD-AB (CC BY-IGO);
+mahalla çegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi, hudud salohiyatini emas.</p>"""
         self.page(lang, "xarita/", L[0], body)
 
     def info_cards(self, lang, tid):
@@ -468,7 +468,7 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
         if not rec:
             return ""
         label = self.L(lang, "Aholi", "Аҳоли", "Население", "Population")
-        unit = self.L(lang, "kishi", "киши", "человек", "people")
+        unit = self.L(lang, "kişi", "киши", "человек", "people")
         area = self.tmap.get(tid, {}).get("area_km2")
         area_label = self.L(lang, "Hududi", "Ҳудуди", "Площадь", "Area")
         area_html = f' · {area_label}: <strong>{area:,.0f} km²</strong>'.replace(",", " ") if area else ""
@@ -493,7 +493,7 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
 <p class="crumb"><a href="{self.url(lang, 'hudud/' + t['id'] + '/')}">{esc(t['name'][lang])}</a> / {esc(m['name'])}</p>
 <h1 class="centre">{esc(m['name'])} mahallasi</h1>
 <p class="centre lede">{esc(t['name'][lang])}, Surxondaryo</p>
-<p class="centre">Aholi: {f"{m['population_2026']:,}".replace(',',' ') if m.get('population_2026') else '—'} kishi · 2026 · Hududi: {m.get('area_km2','—')} km²</p>
+<p class="centre">Aholi: {f"{m['population_2026']:,}".replace(',',' ') if m.get('population_2026') else '—'} kişi · 2026 · Hududi: {m.get('area_km2','—')} km²</p>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <div id="mahalla-map" class="district-map" style="height:560px"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -501,11 +501,11 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
 var topo=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{{z}}/{{y}}/{{x}}',{{attribution:'Esri'}});
 var sat=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{{z}}/{{y}}/{{x}}',{{attribution:'Esri'}});
 sat.addTo(map);
-fetch('{BASE}/assets/geo/{t["soato"]}.json').then(function(r){{return r.json()}}).then(function(g){{
+fetç('{BASE}/assets/geo/{t["soato"]}.json').then(function(r){{return r.json()}}).then(function(g){{
 var layer=L.geoJSON(g,{{style:function(f){{return f.properties.id=='{m["id"]}'?{{color:'#164E43',weight:1.5,fillColor:'#2E7D64',fillOpacity:.35}}:{{color:'#888',weight:.7,fillOpacity:.05}}}}}}).addTo(map);
 layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBounds(l.getBounds());}});
 }});}})();</script>
-<p class="centre">Mahalla chegarasi: pdlpad/SOATO (CC BY 4.0), rasmiy kadastr emas.</p>
+<p class="centre">Mahalla çegarasi: pdlpad/SOATO (CC BY 4.0), rasmiy kadastr emas.</p>
 <p class="centre"><a href="https://ochiq-mahalla.fly.dev/mahalla/{esc(m['id'])}?lang={lang_code}">Ochiq Mahallada batafsil →</a></p>
 """
         self.page(lang, f"mahalla/{m['id']}/", f"{m['name']} mahallasi", body, current="xarita/")
@@ -602,7 +602,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         src = next((x for x in p.get("sources", []) if x.get("url")), None)
         if not src:
             return ""
-        label = self.L(lang, "Suratini manbada ko'rish", "Суръатини манбада кўриш",
+        label = self.L(lang, "Suratini manbada köriş", "Суръатини манбада кўриш",
                        "Смотреть фото в источнике", "View photo at source")
         return (f'<p class="centre small"><a href="{esc(src["url"])}" rel="noopener" '
                 f'target="_blank">{label} ↗</a></p>')
@@ -644,7 +644,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 </div>
 {f'<h2 class="centre">{esc(UI["same_place"][lang])}</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in same_place[:6]) + '</ul>' if same_place else ''}
 {f'<h2 class="centre">{esc(UI["same_field"][lang])}</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in same_field[:6]) + '</ul>' if same_field else ''}
-{f'<h2 class="centre">Zamondoshlari</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in contemporaries[:6]) + '</ul>' if contemporaries else ''}"""
+{f'<h2 class="centre">Zamondoşlari</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in contemporaries[:6]) + '</ul>' if contemporaries else ''}"""
         self.page(lang, f"shaxs/{p['slug']}/", name_of(p, lang), body, current="katalog/",
                   description=summary[:160])
 
@@ -671,7 +671,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 <h1 class="centre">{esc(UI['historical'][lang])}</h1>
 <ul class="people">{rows}</ul>
 <p class="empty centre" id="no-results" hidden>{esc(UI['none_yet'][lang])}</p>
-<h2 class="centre">Asrlar bo'yicha</h2>{timeline}"""
+<h2 class="centre">Asrlar böyiça</h2>{timeline}"""
         self.page(lang, "tarixiy-siymolar/", UI["historical"][lang], body)
 
     def historical_page(self, lang, p):
@@ -697,7 +697,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
   <dt>{esc(UI['birthplace'][lang])}</dt>
   <dd>{esc(p.get('association_type') or '')}<span class="small">{esc(p.get('association_note') or '')}</span></dd>
   {f'<dt>Ustozlari</dt><dd>{esc(", ".join(p["teachers"]))}</dd>' if p.get('teachers') else ''}
-  {f'<dt>Shogirdlari</dt><dd>{esc(", ".join(p["students"]))}</dd>' if p.get('students') else ''}
+  {f'<dt>Şogirdlari</dt><dd>{esc(", ".join(p["students"]))}</dd>' if p.get('students') else ''}
   {f'<dt>Yodgorlik</dt><dd>{esc(p["memorial"])}</dd>' if p.get('memorial') else ''}
  </dl></aside>
  <section><p class="intro">{esc(summary)}</p>
@@ -709,7 +709,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
  <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href)">Havolani nusxalash</button></p>
  </section>
 </div>
-{f'<h2 class="centre">Bog‘liq siymolar</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in related[:6]) + '</ul>' if related else ''}"""
+{f'<h2 class="centre">Boğliq siymolar</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in related[:6]) + '</ul>' if related else ''}"""
         self.page(lang, f"tarixiy-siymolar/{p['slug']}/", name_of(p, lang), body,
                   current="tarixiy-siymolar/", description=summary[:160])
 
@@ -737,27 +737,27 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
     def methodology(self, lang):
         secs = [
          (self.L(lang,"Manbalar qanday tanlanadi?","Манбалар қандай танланади?","Как выбираются источники?","How are sources chosen?"),
-          self.L(lang,"Har bir yozuv tekshiriladigan manbaga tayanadi: rasmiy hujjatlar, ilmiy nashrlar, ensiklopediyalar, ishonchli matbuot va arxiv materiallari. Yagona manbaga tayangan ma'lumot ehtiyotkorlik bilan beriladi, tortishuvli da'volar manbalari bilan birga saqlanadi. Aniqlanmagan sana yoki koordinata taxmin bilan yozilmaydi — bo'sh qoldiriladi.",
+          self.L(lang,"Har bir yozuv tekşiriladigan manbaga tayanadi: rasmiy hujjatlar, ilmiy naşrlar, ensiklopediyalar, işonçli matbuot va arxiv materiallari. Yagona manbaga tayangan ma'lumot ehtiyotkorlik bilan beriladi, tortişuvli da'volar manbalari bilan birga saqlanadi. Aniqlanmagan sana yoki koordinata taxmin bilan yozilmaydi — böş qoldiriladi.",
                       "Ҳар бир ёзув текшириладиган манбага таянади: расмий ҳужжатлар, илмий нашрлар, энциклопедиялар, ишончли матбуот ва архив материаллари. Ягона манбага таянган маълумот эҳтиёткорлик билан берилади, тортишувли даъволар манбалари билан бирга сақланади. Аниқланмаган сана ёки координата тахмин билан ёзилмайди — бўш қолдирилади.",
                       "Каждая запись опирается на проверяемый источник: официальные документы, научные публикации, энциклопедии, надёжную прессу и архивные материалы. Сведения из единственного источника подаются осторожно, спорные утверждения сохраняются вместе с источниками. Неустановленная дата или координата не выдумывается — поле остаётся пустым.",
                       "Every entry rests on a checkable source: official documents, scholarly publications, encyclopedias, reliable press and archival material. Single-source information is presented cautiously, and disputed claims are kept together with their sources. An unestablished date or coordinate is never guessed — it stays blank.")),
-         (self.L(lang,"Shaxsning voha bilan aloqasi","Шахснинг воҳа билан алоқаси","Связь личности с долиной","A person's connection with the valley"),
-          self.L(lang,"Tarjimai holga Surxon vohasida tug'ilgani hujjatlashtirilgan shaxslar kiritiladi. Tug'ilgan joy familiya, nisba, ish yoki yashash joyidan xulosa qilinmaydi. Tarixiy siymolarda aloqa turi alohida belgilanadi: tasdiqlangan tug'ilgan joy, ehtimoliy, yashash/faoliyat yoki dafn/yodgorlik. Davlat xizmatchilari faqat tug'ilgan joyi hujjatlashtirilgan va lavozimi respublika yoki viloyat darajasida ahamiyatli bo'lganda kiritiladi; mahalliy lavozimning o'zi yetarli emas.",
+         (self.L(lang,"Şaxsning voha bilan aloqasi","Шахснинг воҳа билан алоқаси","Связь личности с долиной","A person's connection with the valley"),
+          self.L(lang,"Tarjimai holga Surxon vohasida tuğilgani hujjatlaştirilgan şaxslar kiritiladi. Tuğilgan joy familiya, nisba, iş yoki yaşaş joyidan xulosa qilinmaydi. Tarixiy siymolarda aloqa turi alohida belgilanadi: tasdiqlangan tuğilgan joy, ehtimoliy, yaşaş/faoliyat yoki dafn/yodgorlik. Davlat xizmatçilari faqat tuğilgan joyi hujjatlaştirilgan va lavozimi respublika yoki viloyat darajasida ahamiyatli bölganda kiritiladi; mahalliy lavozimning özi yetarli emas.",
                       "Таржимаи ҳолга Сурхон воҳасида туғилгани ҳужжатлаштирилган шахслар киритилади. Туғилган жой фамилия, нисба, иш ёки яшаш жойидан хулоса қилинмайди. Тарихий сиймоларда алоқа тури алоҳида белгиланади: тасдиқланган туғилган жой, эҳтимолий, яшаш/фаолият ёки дафн/ёдгорлик. Давлат хизматчилари фақат туғилган жойи ҳужжатлаштирилган ва лавозими республика ёки вилоят даражасида аҳамиятли бўлганда киритилади; маҳаллий лавозимнинг ўзи етарли эмас.",
                       "В биографический раздел включаются личности, чьё рождение в Сурханской долине документировано. Место рождения не выводится из фамилии, нисбы, места работы или проживания. Для исторических фигур тип связи указывается отдельно: подтверждённое место рождения, вероятное, проживание/деятельность или погребение/памятник. Государственные служащие включаются только при документированном месте рождения и должности республиканского или областного уровня; местной должности самой по себе недостаточно.",
                       "The biographical collection includes people whose birth in the Surkhan Valley is documented. Birthplace is never inferred from surname, nisba, work or residence. For historical figures the association type is labelled separately: confirmed birthplace, probable, residence/activity, or burial/memorial. Officials are included only with a documented birthplace and republic- or region-level office; local office alone is not enough.")),
          (self.L(lang,"Obidalar, tabiat va sayohat","Обидалар, табиат ва саёҳат","Памятники, природа и путешествия","Monuments, nature and travel"),
-          self.L(lang,"Yodgorliklar va tabiat maskanlari ilmiy va rasmiy manbalar asosida tavsiflanadi; rivoyat hujjatlashtirilgan ma'lumotdan ajratib beriladi. Koordinatalar faqat tekshirilgan manbadan olinadi. Sayohat ma'lumotlari — yo'l holati, ochilish vaqti, kirish haqi — tasdiqlanmaguncha e'lon qilinmaydi.",
+          self.L(lang,"Yodgorliklar va tabiat maskanlari ilmiy va rasmiy manbalar asosida tavsiflanadi; rivoyat hujjatlaştirilgan ma'lumotdan ajratib beriladi. Koordinatalar faqat tekşirilgan manbadan olinadi. Sayohat ma'lumotlari — yöl holati, oçiliş vaqti, kiriş haqi — tasdiqlanmagunça e'lon qilinmaydi.",
                       "Ёдгорликлар ва табиат масканлари илмий ва расмий манбалар асосида тавсифланади; ривоят ҳужжатлаштирилган маълумотдан ажратиб берилади. Координаталар фақат текширилган манбадан олинади. Саёҳат маълумотлари — йўл ҳолати, очилиш вақти, кириш ҳақи — тасдиқланмагунча эълон қилинмайди.",
                       "Памятники и природные места описываются по научным и официальным источникам; предание отделяется от документированных сведений. Координаты берутся только из проверенных источников. Туристическая информация — состояние дорог, часы работы, стоимость входа — не публикуется без подтверждения.",
                       "Monuments and natural places are described from scholarly and official sources; tradition is kept separate from documented information. Coordinates come only from verified sources. Travel details — road conditions, opening hours, admission fees — are not published until confirmed.")),
          (self.L(lang,"Xarita va katalogdagi sonlar nega farq qiladi?","Харита ва каталогдаги сонлар нега фарқ қилади?","Почему числа на карте и в каталоге различаются?","Why do the map and catalogue counts differ?"),
-          self.L(lang,"Xaritadagi sonlar — hudud bo'yicha e'lon qilingan tarjimai hollar soni. Katalog esa tarjimai hollar, tarixiy siymolar, maskanlar va hududlarni birga o'z ichiga oladi, shuning uchun uning jami kattaroq. Bu sonlar tadqiqot qamrovini ko'rsatadi, hududlar iste'dodi yoki ahamiyati bo'yicha reyting emas: soni kam hudud hali yetarlicha o'rganilmagan bo'lishi mumkin.",
+          self.L(lang,"Xaritadagi sonlar — hudud böyiça e'lon qilingan tarjimai hollar soni. Katalog esa tarjimai hollar, tarixiy siymolar, maskanlar va hududlarni birga öz içiga oladi, şuning uçun uning jami kattaroq. Bu sonlar tadqiqot qamrovini körsatadi, hududlar iste'dodi yoki ahamiyati böyiça reyting emas: soni kam hudud hali yetarliça örganilmagan bölişi mumkin.",
                       "Харитадаги сонлар — ҳудуд бўйича эълон қилинган таржимаи ҳоллар сони. Каталог эса таржимаи ҳоллар, тарихий сиймолар, масканлар ва ҳудудларни бирга ўз ичига олади, шунинг учун унинг жами каттароқ. Бу сонлар тадқиқот қамровини кўрсатади, ҳудудлар истеъдоди ёки аҳамияти бўйича рейтинг эмас: сони кам ҳудуд ҳали етарлича ўрганилмаган бўлиши мумкин.",
                       "Числа на карте — количество опубликованных биографий по территориям. Каталог же объединяет биографии, исторических личностей, места и территории, поэтому его итог больше. Эти числа отражают охват исследования, а не рейтинг талантов или значимости территорий: территория с малым числом, возможно, ещё недостаточно изучена.",
                       "The map numbers are published biographies by territory. The catalogue combines biographies, historical figures, places and territories, so its total is larger. These counts describe research coverage, not a ranking of districts by talent or importance: a district with few entries may simply be under-researched.")),
-         (self.L(lang,"Xatoni qanday bildirish mumkin?","Хатони қандай билдириш мумкин?","Как сообщить об ошибке?","How can I report an error?"),
-          self.L(lang,"Xato yoki qo'shimcha topsangiz, Hissa qo'shish sahifasidagi shaklda «Tuzatish yoki qo'shimcha» turini tanlab, manba havolasi bilan yuboring yoki sobirbek@gmail.com manziliga yozing. Tasdiqlangan tuzatishlar kiritiladi.",
+         (self.L(lang,"Xatoni qanday bildiriş mumkin?","Хатони қандай билдириш мумкин?","Как сообщить об ошибке?","How can I report an error?"),
+          self.L(lang,"Xato yoki qöşimça topsangiz, Hissa qöşiş sahifasidagi şaklda «Tuzatiş yoki qöşimça» turini tanlab, manba havolasi bilan yuboring yoki sobirbek@gmail.com manziliga yozing. Tasdiqlangan tuzatişlar kiritiladi.",
                       "Хато ёки қўшимча топсангиз, Ҳисса қўшиш саҳифасидаги шаклда «Тузатиш ёки қўшимча» турини танлаб, манба ҳаволаси билан юборинг ёки sobirbek@gmail.com манзилига ёзинг. Тасдиқланган тузатишлар киритилади.",
                       "Если вы нашли ошибку или дополнение, выберите в форме на странице «Внести вклад» тип «Исправление или дополнение» и отправьте со ссылкой на источник, либо напишите на sobirbek@gmail.com. Подтверждённые исправления вносятся.",
                       "If you find an error or an addition, choose the “Correction or addition” type in the form on the Contribute page and send it with a source link, or write to sobirbek@gmail.com. Verified corrections are applied.")),
@@ -803,9 +803,9 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 <div class="centre">{self.photo_img(p, "story-hero") or ""}{self.photo_credit(p)}</div>
 <p class="intro">{esc(summary)}</p>
 <p>{esc(p.get("birthplace_wording") or "")}</p>
-{f'<h2 class="centre">Muhim bosqichlar</h2><ul class="timeline">{tl}</ul>' if tl else ""}
+{f'<h2 class="centre">Muhim bosqiçlar</h2><ul class="timeline">{tl}</ul>' if tl else ""}
 {f'<h2 class="centre">Yutuqlari</h2><ul>{ach}</ul>' if ach else ""}
-<p class="centre"><a href="{self.person_url(lang, p)}">{esc(name_of(p, lang))} — to'liq tarjimai hol va manbalar</a></p>
+<p class="centre"><a href="{self.person_url(lang, p)}">{esc(name_of(p, lang))} — töliq tarjimai hol va manbalar</a></p>
 {self.sources_html(lang, p)}"""
         self.page(lang, f"hikoyalar/{st['slug']}/", st["title"], body, current="hikoyalar/")
 
@@ -822,7 +822,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 <div class="centre">{img}</div>
 {paras}
 {f'<h2 class="centre">Afsona va an\'ana</h2><p>{esc(st["legend_note_uz"])}</p>' if st.get("legend_note_uz") else ""}
-{f'<h2 class="centre">Hujjatlashtirilgan qismi</h2><p>{esc(st["documented_note_uz"])}</p>' if st.get("documented_note_uz") else ""}
+{f'<h2 class="centre">Hujjatlaştirilgan qismi</h2><p>{esc(st["documented_note_uz"])}</p>' if st.get("documented_note_uz") else ""}
 {self.sources_html(lang, st)}"""
         self.page(lang, f"hikoyalar/{st['slug']}/", st["title"], body, current="hikoyalar/")
 
@@ -859,7 +859,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
             self.monument_page(lang, m)
         body = f"""
 <h1 class="centre">{self.L(lang, "Tarixiy yodgorliklar", "Тарихий ёдгорликлар", "Исторические памятники", "Historical Monuments")}</h1>
-<p class="centre lede">{self.L(lang,"Surxon vohasining moddiy merosi — buddaviy Termizdan Sulton Saodatgacha","Сурхон воҳасининг моддий мероси — буддавий Термиздан Султон Саодатгача","Материальное наследие Сурханской долины — от буддийского Термеза до Султан-Саадата","The material heritage of the Surkhan Valley — from Buddhist Termez to Sultan Saodat")}</p>
+<p class="centre lede">{self.L(lang,"Surxon vohasining moddiy merosi — buddaviy Termizdan Sulton Saodatgaça","Сурхон воҳасининг моддий мероси — буддавий Термиздан Султон Саодатгача","Материальное наследие Сурханской долины — от буддийского Термеза до Султан-Саадата","The material heritage of the Surkhan Valley — from Buddhist Termez to Sultan Saodat")}</p>
 {self.md_lite(self.monuments_intro.get(lang) or (to_cyrl(self.monuments_intro.get("uz","")) if lang=="uz_cyrl" else self.monuments_intro.get("uz","")))}
 {self.illustrated_map(lang)}
 <div class="story-grid">{cards}</div>"""
@@ -937,7 +937,7 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
                   f'<a href="{esc(ph.get("source_url",""))}">Wikimedia Commons</a></p>') if ph else ""
         srcs = "".join(f'<li><a href="{esc(x.get("url",""))}">{esc(x.get("title",""))}</a></li>' for x in m.get("sources", []))
         coords = (f' · {m["lat"]:.5f}, {m["lon"]:.5f} · '
-                  f'<a href="https://www.openstreetmap.org/?mlat={m["lat"]}&mlon={m["lon"]}#map=13/{m["lat"]}/{m["lon"]}">Xaritada ochish</a>'
+                  f'<a href="https://www.openstreetmap.org/?mlat={m["lat"]}&mlon={m["lon"]}#map=13/{m["lat"]}/{m["lon"]}">Xaritada oçiş</a>'
                   ) if m.get("lat") and m.get("lon") else ""
         body = f"""
 <p class="centre eyebrow">{esc(terr["name"][lang]) if terr else ""} · {esc(m.get("type",""))}</p>
@@ -968,16 +968,16 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
         out = ""
         if m.get("museum_exhibits"):
             items="".join(f'<li>{esc(e["name_uz"])} ({esc(e.get("period") or "")})</li>' for e in m["museum_exhibits"])
-            out += f'<h2 class="centre">Termiz arxeologiya muzeyida</h2><ul>{items}</ul><p class="centre"><a href="https://arxeologiya-muzeyi.uz/exhibits">Muzey sahifasida ko\'rish ↗</a></p>'
+            out += f'<h2 class="centre">Termiz arxeologiya muzeyida</h2><ul>{items}</ul><p class="centre"><a href="https://arxeologiya-muzeyi.uz/exhibits">Muzey sahifasida köriş ↗</a></p>'
         if nearby:
             out += (f'<h2 class="centre">{self.L(lang, "Yaqin atrofdagi maskanlar", "Яқин атрофдаги масканлар", "Места рядом", "Nearby places")}</h2>'
                     f'<div class="story-grid">{self.monument_cards(lang, nearby)}</div>')
         rel = (same_district + same_cat)[:6]
         if rel:
-            out += (f'<h2 class="centre">{self.L(lang, "Bog\'liq maskanlar", "Боғлиқ масканлар", "Связанные места", "Related places")}</h2>'
+            out += (f'<h2 class="centre">{self.L(lang, "Boğliq maskanlar", "Боғлиқ масканлар", "Связанные места", "Related places")}</h2>'
                     f'<div class="story-grid">{self.monument_cards(lang, rel)}</div>')
         if people:
-            out += (f'<h2 class="centre">{self.L(lang, "Shu tumandan chiqqan siymolar", "Шу тумандан чиққан сиймолар", "Люди этого района", "People from this district")}</h2>'
+            out += (f'<h2 class="centre">{self.L(lang, "Şu tumandan çiqqan siymolar", "Шу тумандан чиққан сиймолар", "Люди этого района", "People from this district")}</h2>'
                     f'<ul class="people">' + "".join(self.person_row(lang, p) for p in people) + "</ul>")
         return out
 
@@ -986,7 +986,7 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
         cats = [("arxeologik", "Arxeologik yodgorliklar", "Археологик ёдгорликлар", "Археологические памятники", "Archaeological sites"),
                 ("ziyorat", "Ziyoratgohlar", "Зиёратгоҳлар", "Святыни", "Shrines"),
                 ("tabiat", "Tabiat maskanlari", "Табиат масканлари", "Природные места", "Nature"),
-                ("suv", "Sharshara va buloqlar", "Шаршара ва булоқлар", "Водопады и источники", "Waterfalls & springs"),
+                ("suv", "Şarşara va buloqlar", "Шаршара ва булоқлар", "Водопады и источники", "Waterfalls & springs"),
                 ("gor", "Ğorlar va daralar", "Ғорлар ва даралар", "Пещеры и ущелья", "Caves & gorges"),
                 ("muzey", "Muzeylar", "Музейлар", "Музеи", "Museums")]
         from collections import Counter as _C
@@ -1002,12 +1002,12 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
         today = pool[_dt.date.today().toordinal() % len(pool)] if pool else None
         terr_opts = "".join(f'<option value="{t["id"]}">{esc(t["name"][lang])}</option>' for t in self.territories)
         body = f"""
-<h1 class="centre">{self.L(lang, "Surxon vohasini kashf eting", "Сурхон воҳасини кашф этинг", "Откройте Сурханскую долину", "Discover the Surkhan Valley")}</h1>
+<h1 class="centre">{self.L(lang, "Surxon vohasini kaşf eting", "Сурхон воҳасини кашф этинг", "Откройте Сурханскую долину", "Discover the Surkhan Valley")}</h1>
 <p class="centre lede">{self.L(lang, "Qadimiy tamaddunlar, muqaddas qadamjolar va betakror tabiat maskanlari", "Қадимий тамаддунлар, муқаддас қадамжолар ва бетакрор табиат масканлари", "Древние цивилизации, святыни и уникальная природа", "Ancient civilisations, shrines and unique nature")}</p>
 <div class="cat-tiles">{tiles}</div>{self.illustrated_map(lang)}
 <h2 class="centre">{self.L(lang, "Vohaning betakror maskanlari", "Воҳанинг бетакрор масканлари", "Главные места долины", "Featured destinations")}</h2>
 <div class="story-grid">{self.monument_cards(lang, featured)}</div>
-<h2 class="centre">{self.L(lang, "Barcha maskanlar", "Барча масканлар", "Все места", "All destinations")} ({len(self.monuments)})</h2>
+<h2 class="centre">{self.L(lang, "Barça maskanlar", "Барча масканлар", "Все места", "All destinations")} ({len(self.monuments)})</h2>
 <div class="story-grid" id="sight-grid">{self.monument_cards(lang, self.monuments)}</div>
 <p class="empty centre" id="sight-none" hidden>—</p>"""
         self.page(lang, "sayyohlik/", self.L(lang, "Sayyohlik", "Сайёҳлик", "Туризм", "Sightseeing"), body, current="sayyohlik/")
@@ -1032,7 +1032,7 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
         occ_opts="".join(f'<option value="{o["id"]}">{esc(o["name"][lang])}</option>' for o in self.occupations)
         rows="".join(f'<li class="stat-row" data-terr="{p.get("territory_id") or ""}" data-occ="{p.get("occupation_id") or ""}"><a href="{self.url(lang,"shaxs/"+p["slug"]+"/")}">{esc(name_of(p,lang))}</a> · {esc(years(p))}</li>' for p in self.atlas)
         body=f"""<h1 class="centre">Surxon raqamlarda</h1>
-<p class="centre small">Bu raqamlar e'lon qilingan to'plamni tavsiflaydi, tumanlar iste'dodini emas.</p>
+<p class="centre small">Bu raqamlar e'lon qilingan töplamni tavsiflaydi, tumanlar iste'dodini emas.</p>
 <h2 class="centre">Hududlar</h2>{bars}
 <h2 class="centre">Filtr</h2>
 <form class="filters" onsubmit="return false"><label>Hudud<select id="st-terr"><option value="">—</option>{terr_opts}</select></label>
@@ -1046,8 +1046,8 @@ t.onchange=f;o.onchange=f;f();}})();</script>"""
 
     def routes(self, lang):
         routes=[(self.L(lang,"Termiziylar izidan","Термизийлар изидан","По следам термезских учёных","In the footsteps of the Termez scholars"),["abu-isa-al-tirmidhi","al-hakim-al-tirmidhi","sayyid-rahmatulloh-termiziy"],["sulton-saodat-majmuasi"]),
-        (self.L(lang,"Kushonlar merosi","Кушонлар мероси","Наследие Кушан","Kushan heritage"),[],["fayoztepa","qoratepa","dalvarzintepa","kampirtepa","ayritom"]),
-        (self.L(lang,"Boysun mo'jizalari","Бойсун мўъжизалари","Чудеса Бойсуна","Wonders of Boysun"),[],["teshiktosh-gori","zarautsoy-qoyatosh-rasmlari","machay-gori","toda-gori"]),
+        (self.L(lang,"Kuşonlar merosi","Кушонлар мероси","Наследие Кушан","Kushan heritage"),[],["fayoztepa","qoratepa","dalvarzintepa","kampirtepa","ayritom"]),
+        (self.L(lang,"Boysun möjizalari","Бойсун мўъжизалари","Чудеса Бойсуна","Wonders of Boysun"),[],["teshiktosh-gori","zarautsoy-qoyatosh-rasmlari","machay-gori","toda-gori"]),
         (self.L(lang,"Qadimgi Baqtriya","Қадимий Бақтрия","Древняя Бактрия","Ancient Bactria"),[],["sopollitepa","xolchayon","bolaliktepa"])]
         secs=""
         for title,slugs,mslugs in routes:
@@ -1057,32 +1057,32 @@ t.onchange=f;o.onchange=f;f();}})();</script>"""
             if people: secs+='<ul class="people">'+"".join(self.person_row(lang,q) for q in people)+'</ul>'
             if mons: secs+=f'<div class="story-grid">{self.monument_cards(lang,mons)}</div>'
             secs+='</section>'
-        self.page(lang,"yonalishlar/","Mavzuli yo'nalishlar",f'<h1 class="centre">Mavzuli yo\'nalishlar</h1>{secs}')
+        self.page(lang,"yonalishlar/","Mavzuli yönalişlar",f'<h1 class="centre">Mavzuli yönalişlar</h1>{secs}')
 
     def contribute(self, lang):
         terr_opts = "".join(f'<option>{esc(t["name"][lang])}</option>' for t in self.territories)
         occ_opts = "".join(f'<option>{esc(o["name"][lang])}</option>' for o in self.occupations)
         topics = [
-         ("shaxs", self.L(lang,"Shaxs","Шахс","Личность","Person")),
+         ("shaxs", self.L(lang,"Şaxs","Шахс","Личность","Person")),
          ("tarix", self.L(lang,"Tarixiy voqea yoki obida","Тарихий воқеа ёки обида","Историческое событие или памятник","Historical event or monument")),
          ("tabiat", self.L(lang,"Tabiat va diqqatga sazovor joylar","Табиат ва диққатга сазовор жойлар","Природа и достопримечательности","Nature and sights")),
          ("urf", self.L(lang,"Urf-odat va an'analar","Урф-одат ва анъаналар","Обычаи и традиции","Customs and traditions")),
          ("hikoya", self.L(lang,"Mahalliy hikoya yoki xotira","Маҳаллий ҳикоя ёки хотира","Местная история или воспоминание","Local story or memory")),
-         ("tuzatish", self.L(lang,"Tuzatish yoki qo'shimcha","Тузатиш ёки қўшимча","Исправление или дополнение","Correction or addition")),
+         ("tuzatish", self.L(lang,"Tuzatiş yoki qöşimça","Тузатиш ёки қўшимча","Исправление или дополнение","Correction or addition")),
         ]
         topic_opts = "".join(f'<option value="{v}">{esc(lbl)}</option>' for v, lbl in topics)
         body = f"""
-<h1 class="centre">{self.L(lang,"O'z hissangizni qo'shing","Ўз ҳиссангизни қўшинг","Внести вклад","Contribute")}</h1>
-<p class="centre lede">{self.L(lang,"Surxon vohasining tarixi, taniqli insonlari, tabiati, qadimiy obidalari va urf-odatlari haqida bilganlaringizni biz bilan bo'lishing.","Сурхон воҳасининг тарихи, таниқли инсонлари, табиати, қадимий обидалари ва урф-одатлари ҳақида билганларингизни биз билан бўлишинг.","Поделитесь тем, что вы знаете об истории, известных людях, природе, древних памятниках и обычаях Сурханской долины.","Share what you know about the history, notable people, nature, ancient monuments and customs of the Surkhan Valley.")}</p>
-<p>{self.L(lang,"Sizda qiziqarli ma'lumotlar, tarixiy suratlar yoki avloddan avlodga o'tib kelayotgan hikoyalar bormi? Ular vohamizning boy merosini kelajak avlodlarga yetkazishda muhim ahamiyat kasb etishi mumkin. Taklif-mulohazalaringizni kutib qolamiz.","Сизда қизиқарли маълумотлар, тарихий суратлар ёки авлоддан авлодга ўтиб келаётган ҳикоялар борми? Улар воҳамизнинг бой меросини келажак авлодларга етказишда муҳим аҳамият касб этиши мумкин. Таклиф-мулоҳазаларингизни кутиб қоламиз.","У вас есть интересные сведения, исторические фотографии или истории, передающиеся из поколения в поколение? Они могут сыграть важную роль в передаче богатого наследия нашей долины будущим поколениям. Ждём ваших предложений и отзывов.","Do you have interesting information, historical photographs or stories passed down from generation to generation? They may play an important role in passing our valley's rich heritage to future generations. We look forward to your suggestions and feedback.")}</p>
+<h1 class="centre">{self.L(lang,"Öz hissangizni qöşing","Ўз ҳиссангизни қўшинг","Внести вклад","Contribute")}</h1>
+<p class="centre lede">{self.L(lang,"Surxon vohasining tarixi, taniqli insonlari, tabiati, qadimiy obidalari va urf-odatlari haqida bilganlaringizni biz bilan bölişing.","Сурхон воҳасининг тарихи, таниқли инсонлари, табиати, қадимий обидалари ва урф-одатлари ҳақида билганларингизни биз билан бўлишинг.","Поделитесь тем, что вы знаете об истории, известных людях, природе, древних памятниках и обычаях Сурханской долины.","Share what you know about the history, notable people, nature, ancient monuments and customs of the Surkhan Valley.")}</p>
+<p>{self.L(lang,"Sizda qiziqarli ma'lumotlar, tarixiy suratlar yoki avloddan avlodga ötib kelayotgan hikoyalar bormi? Ular vohamizning boy merosini kelajak avlodlarga yetkazişda muhim ahamiyat kasb etişi mumkin. Taklif-mulohazalaringizni kutib qolamiz.","Сизда қизиқарли маълумотлар, тарихий суратлар ёки авлоддан авлодга ўтиб келаётган ҳикоялар борми? Улар воҳамизнинг бой меросини келажак авлодларга етказишда муҳим аҳамият касб этиши мумкин. Таклиф-мулоҳазаларингизни кутиб қоламиз.","У вас есть интересные сведения, исторические фотографии или истории, передающиеся из поколения в поколение? Они могут сыграть важную роль в передаче богатого наследия нашей долины будущим поколениям. Ждём ваших предложений и отзывов.","Do you have interesting information, historical photographs or stories passed down from generation to generation? They may play an important role in passing our valley's rich heritage to future generations. We look forward to your suggestions and feedback.")}</p>
 <h2 class="centre">{self.L(lang,"Taklif-mulohazalaringizni kutib qolamiz:","Таклиф-мулоҳазаларингизни кутиб қоламиз:","Ждём ваших предложений и отзывов:","We look forward to your suggestions and feedback:")}</h2>
 <form class="filters contrib" id="contrib-form">
 <label>{self.L(lang,"Taklif turi","Таклиф тури","Тип предложения","Suggestion type")} *<select name="topic" id="contrib-topic">{topic_opts}</select></label>
 <label>{self.L(lang,"Sarlavha / ism","Сарлавҳа / исм","Название / имя","Title / name")} *<input name="name" required></label>
 <label>{self.L(lang,"Hudud","Ҳудуд","Территория","Territory")} *<select name="territory">{terr_opts}</select></label>
-<label>{self.L(lang,"Qishloq / mahalla / joy","Қишлоқ / маҳалла / жой","Село / махалля / место","Village / mahalla / place")}<input name="settlement"></label>
+<label>{self.L(lang,"Qişloq / mahalla / joy","Қишлоқ / маҳалла / жой","Село / махалля / место","Village / mahalla / place")}<input name="settlement"></label>
 <div id="bio-fields">
-<label>{self.L(lang,"Tug'ilgan yili","Туғилган йили","Год рождения","Birth year")}<input name="birth_year" inputmode="numeric"></label>
+<label>{self.L(lang,"Tuğilgan yili","Туғилган йили","Год рождения","Birth year")}<input name="birth_year" inputmode="numeric"></label>
 <label>{self.L(lang,"Soha","Соҳа","Сфера","Field")}<select name="field">{occ_opts}</select></label>
 <label>{self.L(lang,"Tarjimai holi","Таржимаи ҳоли","Биография","Biography")} *<textarea name="biography" rows="6" required></textarea></label>
 <label>{self.L(lang,"Asosiy yutuqlari","Асосий ютуқлари","Основные достижения","Main achievements")} *<textarea name="achievements" rows="3" required></textarea></label>
@@ -1092,9 +1092,9 @@ t.onchange=f;o.onchange=f;f();}})();</script>"""
 </div>
 <label>{self.L(lang,"Manbalar (havolalar)","Манбалар (ҳаволалар)","Источники (ссылки)","Sources (links)")} *<textarea name="sources" rows="3" required></textarea></label>
 <label>{self.L(lang,"Ismingiz (ixtiyoriy)","Исмингиз (ихтиёрий)","Ваше имя (необязательно)","Your name (optional)")}<input name="suggester"></label>
-<button type="button" id="contrib-email2">{self.L(lang,"Email orqali yuborish","Электрон почта орқали юбориш","Отправить по электронной почте","Send by email")}</button>
+<button type="button" id="contrib-email2">{self.L(lang,"Email orqali yuboriş","Электрон почта орқали юбориш","Отправить по электронной почте","Send by email")}</button>
 </form>
-<p class="small centre">{self.L(lang,"Tugma email dasturingizda tayyor xat ochadi. Ochilmasa, yozing:","Тугма электрон почта дастурингизда тайёр хат очади. Очилмаса, ёзинг:","Кнопка откроет готовое письмо в вашей почтовой программе. Если не открылось, напишите:","The button opens a ready email in your mail app. If it does not open, write to:")} <a href="mailto:sobirbek@gmail.com">sobirbek@gmail.com</a></p>
+<p class="small centre">{self.L(lang,"Tugma email dasturingizda tayyor xat oçadi. Oçilmasa, yozing:","Тугма электрон почта дастурингизда тайёр хат очади. Очилмаса, ёзинг:","Кнопка откроет готовое письмо в вашей почтовой программе. Если не открылось, напишите:","The button opens a ready email in your mail app. If it does not open, write to:")} <a href="mailto:sobirbek@gmail.com">sobirbek@gmail.com</a></p>
 <script>(function(){{var topic=document.getElementById("contrib-topic"),bio=document.getElementById("bio-fields"),oth=document.getElementById("other-fields"),form=document.getElementById("contrib-form");
 function sync(){{var isBio=topic.value==="shaxs";bio.hidden=!isBio;oth.hidden=isBio;
  bio.querySelectorAll("textarea").forEach(function(t){{t.required=isBio;}});
@@ -1113,9 +1113,9 @@ document.getElementById("contrib-email2").addEventListener("click",function(){{
 <section style="background:linear-gradient(135deg,#164E43,#287664);color:#FAF9F6;border-radius:24px;padding:44px 28px;text-align:center;margin:36px 0;box-shadow:0 18px 40px rgba(22,78,67,.25)">
 <div style="letter-spacing:4px;color:#E8C98A;font-size:12px">✦ SURXON VOHASI ✦</div>
 <h2 style="color:#FAF9F6;font-size:30px;margin:14px 0 12px">{self.L(lang,"Surxon tarixini kelajak avlodlarga birga yetkazaylik!","Сурхон тарихини келажак авлодларга бирга етказайлик!","Передадим историю Сурхана будущим поколениям вместе!","Let us pass Surkhan's history to future generations together!")}</h2>
-<p style="max-width:620px;margin:0 auto 12px;line-height:1.65;opacity:.94">{self.L(lang,"Har bir tarjimai hol, har bir surat va har bir hikoya ortida soatlab izlanish, manbalarni o'rganish va mashaqqatli mehnat mujassam.","Ҳар бир таржимаи ҳол, ҳар бир сурат ва ҳар бир ҳикоя ортида соатлаб изланиш, манбаларни ўрганиш ва машаққатли меҳнат мужассам.","За каждой биографией, каждой фотографией и каждой историей — часы поисков, изучения источников и кропотливого труда.","Behind every biography, every photograph and every story lie hours of searching, studying sources and painstaking work.")}</p>
-<p style="max-width:620px;margin:0 auto 12px;line-height:1.65;opacity:.94">{self.L(lang,"«Surxon vohasi» — yurtimizga bo'lgan muhabbat va shaxsiy tashabbus asosida yaratilayotgan mustaqil raqamli ensiklopediya.","«Сурхон воҳаси» — юртимизга бўлган муҳаббат ва шахсий ташаббус асосида яратилаётган мустақил рақамли энциклопедия.","«Сурханская долина» — независимая цифровая энциклопедия, создаваемая из любви к родному краю и по личной инициативе.","Surkhan Valley is an independent digital encyclopedia created out of love for our homeland and personal initiative.")}</p>
-<p style="max-width:620px;margin:0 auto;line-height:1.65;opacity:.94">{self.L(lang,"Agar ushbu mehnatni qadrlasangiz, loyihani moliyaviy qo'llab-quvvatlang. Sizning ko'magingiz hali o'rganilmagan tarix sahifalarini ochishga, unutilayotgan nomlarni tiklashga va vohamizning boy merosini asrab qolishga xizmat qiladi.","Агар ушбу меҳнатни қадрласангиз, лойиҳани молиявий қўллаб-қувватланг. Сизнинг кўмагингиз ҳали ўрганилмаган тарих саҳифаларини очишга, унутилаётган номларни тиклашга ва воҳамизнинг бой меросини асраб қолишга хизмат қилади.","Если вы цените этот труд, поддержите проект финансово. Ваша помощь послужит открытию ещё не изученных страниц истории, восстановлению забываемых имён и сохранению богатого наследия нашей долины.","If you value this work, please support the project financially. Your help will open still-unstudied pages of history, restore names being forgotten, and preserve our valley's rich heritage.")}</p>
+<p style="max-width:620px;margin:0 auto 12px;line-height:1.65;opacity:.94">{self.L(lang,"Har bir tarjimai hol, har bir surat va har bir hikoya ortida soatlab izlaniş, manbalarni örganiş va maşaqqatli mehnat mujassam.","Ҳар бир таржимаи ҳол, ҳар бир сурат ва ҳар бир ҳикоя ортида соатлаб изланиш, манбаларни ўрганиш ва машаққатли меҳнат мужассам.","За каждой биографией, каждой фотографией и каждой историей — часы поисков, изучения источников и кропотливого труда.","Behind every biography, every photograph and every story lie hours of searching, studying sources and painstaking work.")}</p>
+<p style="max-width:620px;margin:0 auto 12px;line-height:1.65;opacity:.94">{self.L(lang,"«Surxon vohasi» — yurtimizga bölgan muhabbat va şaxsiy taşabbus asosida yaratilayotgan mustaqil raqamli ensiklopediya.","«Сурхон воҳаси» — юртимизга бўлган муҳаббат ва шахсий ташаббус асосида яратилаётган мустақил рақамли энциклопедия.","«Сурханская долина» — независимая цифровая энциклопедия, создаваемая из любви к родному краю и по личной инициативе.","Surkhan Valley is an independent digital encyclopedia created out of love for our homeland and personal initiative.")}</p>
+<p style="max-width:620px;margin:0 auto;line-height:1.65;opacity:.94">{self.L(lang,"Agar uşbu mehnatni qadrlasangiz, loyihani moliyaviy qöllab-quvvatlang. Sizning kömagingiz hali örganilmagan tarix sahifalarini oçişga, unutilayotgan nomlarni tiklaşga va vohamizning boy merosini asrab qolişga xizmat qiladi.","Агар ушбу меҳнатни қадрласангиз, лойиҳани молиявий қўллаб-қувватланг. Сизнинг кўмагингиз ҳали ўрганилмаган тарих саҳифаларини очишга, унутилаётган номларни тиклашга ва воҳамизнинг бой меросини асраб қолишга хизмат қилади.","Если вы цените этот труд, поддержите проект финансово. Ваша помощь послужит открытию ещё не изученных страниц истории, восстановлению забываемых имён и сохранению богатого наследия нашей долины.","If you value this work, please support the project financially. Your help will open still-unstudied pages of history, restore names being forgotten, and preserve our valley's rich heritage.")}</p>
 <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0 6px">
 <span style="background:rgba(255,255,255,.12);border-radius:999px;padding:6px 16px">{len(self.atlas)} {self.L(lang,"tarjimai hol","таржимаи ҳол","биографий","biographies")}</span>
 <span style="background:rgba(255,255,255,.12);border-radius:999px;padding:6px 16px">{len(self.monuments)} {self.L(lang,"maskan","маскан","мест","sights")}</span>
@@ -1123,7 +1123,7 @@ document.getElementById("contrib-email2").addEventListener("click",function(){{
 <div style="display:inline-block;background:rgba(255,255,255,.08);border:1px solid #B08D57;border-radius:18px;padding:24px 38px;margin-top:18px;max-width:100%;box-sizing:border-box">
 <div style="font-family:monospace;font-size:clamp(17px,5vw,24px);letter-spacing:2px;white-space:nowrap">4067 0700 2780 3696</div>
 <div style="margin-top:6px;opacity:.85">Shukurov S.</div>
-<button type="button" id="donate-copy" style="background:#B08D57;color:#164E43;font-weight:bold;border:0;border-radius:999px;padding:12px 34px;margin-top:14px;cursor:pointer;font-size:16px">{self.L(lang,"Loyihani qo'llab-quvvatlash","Лойиҳани қўллаб-қувватлаш","Поддержать проект","Support the project")}</button>
+<button type="button" id="donate-copy" style="background:#B08D57;color:#164E43;font-weight:bold;border:0;border-radius:999px;padding:12px 34px;margin-top:14px;cursor:pointer;font-size:16px">{self.L(lang,"Loyihani qöllab-quvvatlaş","Лойиҳани қўллаб-қувватлаш","Поддержать проект","Support the project")}</button>
 <p class="small" style="opacity:.8;margin:10px 0 0">{self.L(lang,"Tugma karta raqamini nusxalaydi","Тугма карта рақамини нусхалайди","Кнопка копирует номер карты","The button copies the card number")}</p>
 <p class="small" id="donate-msg" aria-live="polite" style="margin:6px 0 0"></p>
 </div>
@@ -1134,20 +1134,20 @@ b.addEventListener("click",function(){{var done=function(){{m.textContent="{self
 var fail=function(){{m.textContent="4067070027803696";}};
 if(navigator.clipboard&&navigator.clipboard.writeText){{navigator.clipboard.writeText("4067070027803696").then(done,fail);}}else{{fail();}}}});}})();</script>
 """
-        self.page(lang, "hissa/", "Hissa qo'shish", body + donate)
+        self.page(lang, "hissa/", "Hissa qöşiş", body + donate)
 
     def nominate(self, lang):
         body = f"""
 <h1 class="centre">{esc(UI['nominate'][lang])}</h1>
-<p class="centre">Bu shakl hozircha hech qayerga yuborilmaydi — u sizning qurilmangizda
-matn fayl tayyorlaydi. Uni saqlab, keyin tahririyatga yetkazishingiz mumkin.</p>
+<p class="centre">Bu şakl hozirça heç qayerga yuborilmaydi — u sizning qurilmangizda
+matn fayl tayyorlaydi. Uni saqlab, keyin tahririyatga yetkazişingiz mumkin.</p>
 <form class="filters" id="nominate-form">
 <label>Ism<input name="name" required></label>
 <label>Hudud<select name="territory">{''.join(f'<option>{esc(t["name"][lang])}</option>' for t in self.territories)}</select></label>
 <label>{self.L(lang,"Soha","Соҳа","Сфера","Field")}<input name="field"></label>
 <label>Manba havolasi<input name="source" type="url"></label>
 <label>Izoh<textarea name="note" rows="4"></textarea></label>
-<button type="submit">Faylni yuklab olish</button></form>"""
+<button type="submit">Faylni yuklab oliş</button></form>"""
         self.page(lang, "nomzod/", UI["nominate"][lang], body, current="")
 
 if __name__ == "__main__":
