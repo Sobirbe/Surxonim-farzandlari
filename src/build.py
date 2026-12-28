@@ -828,7 +828,7 @@ shunday deb belgilanadi.</p>
         return f"""<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <div id="mon-map-{lang}" class="district-map"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script>(function(){{var map=L.map('mon-map-{lang}').setView([37.9,67.4],8);
+<script>(function(){{var map=L.map('mon-map-{lang}',{{scrollWheelZoom:false,dragging:!L.Browser.mobile,tap:false}}).setView([37.9,67.4],8);
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{{z}}/{{y}}/{{x}}',{{attribution:'Esri'}}).addTo(map);
 var pts={_j.dumps(pts,ensure_ascii=False)};
 pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43',fillColor:'#B08D57',fillOpacity:.9}}).addTo(map).bindPopup('<a href="'+p.url+'">'+p.name+'</a>');}});
