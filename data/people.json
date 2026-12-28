@@ -1286,6 +1286,37 @@
   ]
  },
  {
+  "id": "abdusamat-polvon-zoda",
+  "slug": "abdusamat-polvon-zoda",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Abdusamat Polvon-zoda"
+  },
+  "aliases": [],
+  "territory_id": "jarqorgon",
+  "birthplace_wording": "Abdusamat Polvon-Zoda 1949-yil 17-yanvarda Surxondaryo viloyati, Jarqo‘rg‘on tumanida tug‘ilgan",
+  "birth_year": 1949,
+  "death_year": null,
+  "occupation_id": null,
+  "summary": {
+   "uz": "Huquqshunos, O'zbekiston Respublikasi adliya vaziri (2000–2005). Jarqörğon tumanida tug'ilgan."
+  },
+  "achievements": [],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://hudud24.uz/media/journal_content/file/2024-02.pdf"
+   },
+   {
+    "url": "https://kun.uz",
+    "title": "Kun.uz"
+   }
+  ]
+ },
+ {
   "id": "habib-abdunazar",
   "slug": "habib-abdunazar",
   "collection": "atlas",
