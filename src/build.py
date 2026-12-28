@@ -1075,7 +1075,7 @@ t.onchange=f;o.onchange=f;f();}})();</script>"""
 <button type="button" id="contrib-email">{self.L(lang,"Email orqali yuborish","Email орқали юбориш","Отправить по email","Send by email")}</button>
 </form>
 <p class="small centre">{self.L(lang,"Taklif","Таклиф","Предложение","Suggestion")} <a href="mailto:sobirbek@gmail.com">sobirbek@gmail.com</a></p>"""
-        self.page(lang, "hissa/", "Hissa qo'shish", body+"""
+        self.page(lang, "hissa/", "Hissa qo'shish", body+f"""
 <section style="background:#164E43;color:#FAF9F6;border-radius:16px;padding:36px 24px;text-align:center;margin:32px 0">
 <div style="letter-spacing:3px;color:#B08D57;font-size:13px">SURXON VOHASI</div>
 <h2 style="color:#FAF9F6">{self.L(lang,"Har bir hikoya saqlanishi kerak","Ҳар бир ҳикоя сақланиши керак","Каждая история должна сохраниться","Every story deserves to be preserved")}</h2>
