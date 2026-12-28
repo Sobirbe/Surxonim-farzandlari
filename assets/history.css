@@ -35,3 +35,12 @@
 .chronicle th:first-child{text-align:left}
 .chronicle tfoot,.chronicle thead{background:#e1ebe5;color:#154639;font-weight:600}
 .chronicle .chron-note{border-left:3px solid var(--accent);padding-left:1rem;font:1rem/1.6 var(--font-body)}
+.chronicle svg a:hover path,.chronicle svg a:focus path{fill:#855716;stroke:#fff}
+.chron-index header>a{display:inline-block;padding-block:.4rem}
+.chron-local{margin-right:1rem;font-weight:700}
+.chron-picks p{margin:.65rem 0 0;line-height:1.35}
+@media(max-width:760px){
+ .chron-index aside{flex-wrap:wrap;row-gap:0}
+ .chron-picks{flex-basis:100%}
+ .chron-index aside>svg:only-of-type{margin-inline:auto}
+}

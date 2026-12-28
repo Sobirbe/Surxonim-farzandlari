@@ -152,7 +152,11 @@ def to_cyrl(t):
 
 
 def mname(m,lang):
-    if lang=="uz_cyrl": return to_cyrl(m.get("name_uz",""))
+    if lang=="uz_cyrl":
+        # Retain Roman numerals in site names such as Bandixontepa II.
+        name = m.get("name_uz","")
+        return "".join(part if re.fullmatch(r"[IVXLCDM]+", part) else to_cyrl(part)
+                       for part in re.split(r"(\b[IVXLCDM]+\b)", name))
     return m.get("name_"+lang) or m.get("name_uz","")
 def mfield(m,field,lang):
     if lang=="uz_cyrl": return to_cyrl(m.get(field+"_uz") or m.get(field) or "")
@@ -207,7 +211,7 @@ class Site:
          (t("Şaxslar","Шахслар","Личности","People"),
           [("katalog/",UI["directory"][lang]),("tarixiy-siymolar/",UI["historical"][lang]),("sohalar/",UI["occupations"][lang])]),
          (t("Tarix","Тарих","История","History"),
-          [("tarix/",self.history.title(lang)),("yodgorliklar/",t("Tarixiy yodgorliklar","Тарихий ёдгорликлар","Памятники","Monuments")),("davrlar/",t("Asrlar böyiça şaxslar","Асрлар бўйича шахслар","Люди по векам","People by century"))]),
+          [("tarix/",self.history.title(lang)),("tarix/hudud/",self.history.local_title(lang)),("yodgorliklar/",t("Tarixiy yodgorliklar","Тарихий ёдгорликлар","Памятники","Monuments")),("davrlar/",t("Asrlar böyiça şaxslar","Асрлар бўйича шахслар","Люди по векам","People by century"))]),
          (t("Madaniyat","Маданият","Культура","Culture"),
           [("hikoyalar/",t("Surxon hikoyalari","Сурхон ҳикоялари","Истории Сурхана","Surkhan Stories")),("adabiy-meros/",UI["literature"][lang])]),
          (t("Sayohat","Саёҳат","Путешествие","Travel"),
@@ -554,6 +558,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         body = f"""
 <p class="crumb"><a href="{self.url(lang, 'hududlar/')}">{esc(UI['territories'][lang])}</a> / {esc(t['name'][lang])}</p>
 <h1 class="centre">{esc(heading)}</h1>
+<p class="centre">{self.history.local_link(lang,t["id"])}</p>
 {self.history.related(lang, "districts", t["id"])}
 <div class="place-grid"><section>{self.bw_map(lang, highlight=t["id"], mahallas=False, link=False, labels=False)}{self.info_cards(lang,t["id"])}</section>
 <section><div class="chips" style="flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start">{chips}</div>
