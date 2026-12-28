@@ -108,7 +108,7 @@ img.photo{object-fit:cover;}
 .bw-district.hl{stroke:#164E43;stroke-width:2.5}
 .mahalla-layer{display:none}
 body.show-mahalla .mahalla-layer{display:block}
-.map-layout{display:grid;grid-template-columns:23% 50% 27%;gap:20px;align-items:start}
+.map-layout{display:grid;grid-template-columns:16% 62% 22%;gap:20px;align-items:start}
 .dist-btn{display:flex;justify-content:space-between;width:100%;background:none;border:none;border-bottom:1px solid var(--rule);padding:8px 4px;font:inherit;cursor:pointer;text-align:left;min-height:44px}
 .dist-btn:hover,.dist-btn.sel{background:#eef4f1;font-weight:600}
 .legend{display:flex;flex-wrap:nowrap;gap:4px 8px;justify-content:center;font-size:clamp(9px,1.6vw,13px);white-space:nowrap;overflow-x:auto}
