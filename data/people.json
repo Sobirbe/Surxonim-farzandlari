@@ -12959,5 +12959,399 @@
   ],
   "photo": null,
   "status": "approved"
+ },
+ {
+  "id": "xabibulla-bozorov",
+  "slug": "xabibulla-bozorov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Xabibulla Bozorov"
+  },
+  "aliases": [],
+  "territory_id": "angor",
+  "birthplace_wording": "Xabibulla Bozorov 1980-yil 3-aprelda Angor tumanida tug‘ilgan.",
+  "birth_year": 1980,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Angor tumanida tug‘ilgan huquqshunos; ichki ishlar organlarida uzoq yillar xizmat qilgan, 2023-yilda Uzun tumani hokimi etib tasdiqlangan."
+  },
+  "achievements": [
+   "Uzun tumani hokimi (2023-yildan)",
+   "2003–2022-yillarda ichki ishlar organlarida turli lavozimlarda xizmat qilgan",
+   "Toshkent shahar IIBB Jamoat tartibini saqlash boshqarmasi boshlig‘ining ma’naviy-ma’rifiy ishlar bo‘yicha o‘rinbosari (2022)"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Uzun tumaniga yangi hokim tayinlandi — UzA",
+    "url": "https://uza.uz/oz/posts/uzun-tumaniga-yangi-hokim-tayinlandi_448349"
+   }
+  ]
+ },
+ {
+  "id": "maftuna-shoturaeva",
+  "slug": "maftuna-shoturaeva",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Maftuna Shoturaeva"
+  },
+  "aliases": [],
+  "territory_id": "angor",
+  "birthplace_wording": "Shoturaeva Maftuna Elturaevna 1991-yilda Surxondaryo viloyati Angor tumanida tug‘ilgan.",
+  "birth_year": 1991,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Angor tumanida tug‘ilgan soliq xizmati xodimi; Qashqadaryoda ayollar ilk bor soliq tizimida rahbar lavozimlariga tayinlanganida Qarshi shahar davlat soliq inspeksiyasi boshlig‘i o‘rinbosari bo‘lgan."
+  },
+  "achievements": [
+   "Qarshi shahar davlat soliq inspeksiyasi boshlig‘i o‘rinbosari (2022)",
+   "Soliq xizmatining II darajali inspektori",
+   "Qashqadaryo viloyati davlat soliq boshqarmasi kameral soliq tekshiruvlari sho‘basi katta inspektori bo‘lgan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Qashqadaryoda soliq tizimida ilk bor ayollar rahbar lavozimiga tayinlandi — UzA",
+    "url": "https://uza.uz/uz/posts/qashqadaryoda-soliq-tizimida-ilk-bor-ayollar-rahbar-lavozimiga-tayinlandi_354858"
+   }
+  ]
+ },
+ {
+  "id": "jamshidjon-choriyev",
+  "slug": "jamshidjon-choriyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Jamshidjon Choriyev"
+  },
+  "aliases": [],
+  "territory_id": "angor",
+  "birthplace_wording": "J. Choriyev 1984-yilning 22-noyabrida Angor tumanida tug‘ilgan.",
+  "birth_year": 1984,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Angor tumanida tug‘ilgan tarixchi; Angor tumani hokimining yoshlar siyosati bo‘yicha o‘rinbosari bo‘lgan, 2021-yilda Yoshlar ishlari agentligi Surxondaryo viloyati boshqarmasi boshlig‘i etib tayinlangan."
+  },
+  "achievements": [
+   "Yoshlar ishlari agentligi Surxondaryo viloyati boshqarmasi boshlig‘i (2021)",
+   "Angor tumani hokimining yoshlar siyosati, ijtimoiy rivojlantirish va ma’naviy-ma’rifiy ishlar bo‘yicha o‘rinbosari bo‘lgan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Yoshlar ishlari agentligi Surxondaryo viloyati boshqarmasiga yangi rahbar tayinlandi — Kun.uz",
+    "url": "https://kun.uz/kr/news/2021/05/07/yoshlar-ishlari-agentligi-surxondaryo-viloyati-boshqarmasiga-yangi-rahbar-tayinlandi"
+   }
+  ]
+ },
+ {
+  "id": "saydulla-abduraimov",
+  "slug": "saydulla-abduraimov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Saydulla Abduraimov"
+  },
+  "aliases": [],
+  "territory_id": "angor",
+  "birthplace_wording": "S. Abduraimov 1980-yilda Angor tumanida tug‘ilgan.",
+  "birth_year": 1980,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Angor tumanida tug‘ilgan jamoat arbobi; viloyat kengashi deputati va kotibiyati mudiri bo‘lgan, O‘zbekiston mahallalari uyushmasi Surxondaryo viloyati boshqarmasi boshlig‘i lavozimiga tayinlangan."
+  },
+  "achievements": [
+   "O‘zbekiston mahallalari uyushmasi Surxondaryo viloyati boshqarmasi boshlig‘i",
+   "Xalq deputatlari Surxondaryo viloyati kengashi deputati (2020-yildan)",
+   "Viloyat kengashi kotibiyati mudiri bo‘lgan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Tayinlov: Abduraimov Saydulla Berdishukurovich — kengash.gov.uz",
+    "url": "https://kengash.gov.uz/qr/xonobod/news/4297"
+   },
+   {
+    "title": "El dardi bilan yashaydigan fidoyi nomzodlarga ishonch bildirilmoqda — UzA",
+    "url": "https://uza.uz/oz/posts/el-dardi-bilan-yashaydigan-fidoyi-nomzodlarga-ishonch-bildirilmoqda_724117"
+   }
+  ]
+ },
+ {
+  "id": "shohjahon-abdullayev-oltinsoy",
+  "slug": "shohjahon-abdullayev-oltinsoy",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Shohjahon Abdullayev"
+  },
+  "aliases": [],
+  "territory_id": "oltinsoy",
+  "birthplace_wording": "Shohjahon Abdullayev 1987-yilning 19-yanvarida Oltinsoy tumanida tug‘ilgan.",
+  "birth_year": 1987,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Oltinsoy tumanida tug‘ilgan iqtisodchi va davlat arbobi; viloyat iqtisodiyot boshqarmalarida rahbarlik qilgan, 2020-yilda Angor tumani hokimi etib tasdiqlangan — u paytda viloyatdagi eng yosh hokim deb xabar qilingan."
+  },
+  "achievements": [
+   "Angor tumani hokimi (2020-yildan)",
+   "Viloyat Iqtisodiy rivojlantirish va kambag‘allikni qisqartirish bosh boshqarmasi boshlig‘ining birinchi o‘rinbosari bo‘lgan",
+   "Sho‘rchi tumani hokimining birinchi o‘rinbosari bo‘lgan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Angor tumaniga yangi hokim tayinlandi — Kun.uz",
+    "url": "https://kun.uz/kr/news/2020/07/11/angor-tumaniga-yangi-hokim-tayinlandi"
+   },
+   {
+    "title": "Angor tumaniga yangi hokim tayinlandi, eng yosh hokim — Daryo",
+    "url": "https://daryo.uz/uz/2020/07/11/angor-tumaniga-yangi-hokim-tayinlandi-u-ayni-kunda-surxondaryo-viloyatidagi-eng-yosh-hokim-hisoblanadi/"
+   }
+  ]
+ },
+ {
+  "id": "sherali-jorayev",
+  "slug": "sherali-jorayev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Sherali Jo‘rayev"
+  },
+  "aliases": [],
+  "territory_id": "oltinsoy",
+  "birthplace_wording": "U 1984-yil Oltinsoy tumanida tug‘ilgan.",
+  "birth_year": 1984,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Oltinsoy tumanida tug‘ilgan amaliy matematik va moliyachi; 2024-yilda Surxondaryo viloyati hokimining o‘rinbosari — investitsiyalar, sanoat va savdo boshqarmasi boshlig‘i etib tayinlangan."
+  },
+  "achievements": [
+   "Surxondaryo viloyati hokimining o‘rinbosari, investitsiyalar, sanoat va savdo boshqarmasi boshlig‘i (2024)",
+   "Mahallabay ishlash va tadbirkorlikni rivojlantirish agentligi viloyat boshqarmasi boshlig‘i bo‘lgan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Surxondaryo va Navoiy viloyatlari hokimlariga o‘rinbosarlar tayinlandi — Gazeta.uz",
+    "url": "https://www.gazeta.uz/uz/2024/02/20/tayinlov/"
+   }
+  ]
+ },
+ {
+  "id": "jasur-boriyev",
+  "slug": "jasur-boriyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Jasur Bo‘riyev"
+  },
+  "aliases": [],
+  "territory_id": "oltinsoy",
+  "birthplace_wording": "J. Bo‘riyev 1988-yilda Surxondaryo viloyati, Oltinsoy tumanida tug‘ilgan.",
+  "birth_year": 1988,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Oltinsoy tumanida tug‘ilgan moliyachi; 2020-yilda Moliya vazirligi Oilaviy tadbirkorlikni rivojlantirish boshqarmasi boshlig‘i lavozimiga tayinlangan."
+  },
+  "achievements": [
+   "Moliya vazirligi Oilaviy tadbirkorlikni rivojlantirish boshqarmasi boshlig‘i (2020)",
+   "Davlat budjeti boshqarmasida bo‘lim boshlig‘i bo‘lgan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Moliya vazirligida yangi lavozim tayinlovlari amalga oshirildi — Kun.uz",
+    "url": "https://kun.uz/kr/news/2020/07/03/moliya-vazirligida-yangi-lavozim-tayinlovlari-amalga-oshirildi"
+   }
+  ]
+ },
+ {
+  "id": "fozil-farhod",
+  "slug": "fozil-farhod",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Fozil Farhod"
+  },
+  "aliases": [],
+  "territory_id": "qumqorgon",
+  "birthplace_wording": "Fozil Farhod o‘g‘li 1985 yil 26 avgustda Surxondaryo viloyatining Qumqo‘rg‘on tumanidagi Bo‘yrabop qishlog‘ida tug‘ilgan.",
+  "birth_year": 1985,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Qumqörğon tumanining Böyrabop qişloğida tuğilgan yozuvçi va jurnalist; nasriy kitoblari hamda jurnalistika sohasidagi e’tirofi bilan tanilgan."
+  },
+  "achievements": [
+   "«Maktub» va «Köklam kuyi» nasriy kitoblari muallifi",
+   "«Yilning eng faol jurnalisti» tanlovida inson qadrini uluğlaş mavzusidagi eng yaxshi material uchun ğolib bölgan",
+   "2026-yilda Janubiy Koreyaning Gvanju şahrida ötkazilgan Osiyo adabiyoti festivalida Özbekiston vakili sifatida qatnaşgan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Fozil Jabborov (1985) — Ziyouz",
+    "url": "https://n.ziyouz.com/portal-haqida/xarita/uzbek-nasri/fozil-jabborov-1985"
+   },
+   {
+    "title": "Fozil Farhod biography — Shaxs.uz",
+    "url": "https://shaxs.uz/en/persons/fozil-farhod"
+   },
+   {
+    "title": "Yilning eng faol jurnalistlari aniqlandi — Yuz.uz",
+    "url": "https://yuz.uz/uz/news/yilning-eng-faol-jurnalistlari-aniqlandi"
+   }
+  ]
+ },
+ {
+  "id": "bobomurod-erali",
+  "slug": "bobomurod-erali",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Bobomurod Erali"
+  },
+  "aliases": [],
+  "territory_id": "qumqorgon",
+  "birthplace_wording": "Bobomurod Erali is a poet and literary scholar. He was born in 1965 in the village of Sherozi in the Qumqo'rg'on district of the Surkhandarya region.",
+  "birth_year": 1965,
+  "death_year": null,
+  "occupation_id": "adabiyot",
+  "summary": {
+   "uz": "Hozirgi Qumqörğon tumanidagi Şerozi qişloğida tuğilgan şoir va adabiyotşunos; Navoiy ijodi böyiça tadqiqotlari hamda şe’riy töplamlari bilan tanilgan."
+  },
+  "achievements": [
+   "«Sukunat sibizğasi» va «Tungi sayr» şe’riy töplamlari muallifi",
+   "Alisher Navoiy nomidagi Til va adabiyot institutida Navoiy ijodi böyiça tadqiqot olib borgan",
+   "«Majoziy muhabbat haqiqatlari» kitobi 2015-yilda Akademnaşrda çiqqan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Bobomurod Erali biography — Shaxs.uz",
+    "url": "https://shaxs.uz/en/persons/bobomurod-erali"
+   },
+   {
+    "title": "Bobomurod Erali — Ziyouz",
+    "url": "https://ziyouz.uz/ozbek-sheriyati/ozbek-zamonaviy-sheriyati/bobomurod-erali/?lng=lat"
+   },
+   {
+    "title": "Sangijumon toshlari — Yoshlik jurnali",
+    "url": "https://yoshlikjurnali.uz/nazm/sangijumon-toshlari/"
+   }
+  ]
+ },
+ {
+  "id": "abdumuxtor-ergashev",
+  "slug": "abdumuxtor-ergashev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Abdumuxtor Ergaşev"
+  },
+  "aliases": [],
+  "territory_id": "qumqorgon",
+  "birthplace_wording": "А. Эргашев 1977 йили Сурхондарё вилояти Қумқўрғон туманида туғилган.",
+  "birth_year": 1977,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Qumqörğon tumanida tuğilgan davlat arbobi; qişloq xöjaligi vaziri örinbosari va moliya vaziri örinbosari lavozimlarida işlagan."
+  },
+  "achievements": [
+   "Özbekiston Respublikasi qişloq xöjaligi vaziri örinbosari bölgan",
+   "2019-yilda Prezident qarori bilan moliya vaziri örinbosari etib tayinlangan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Молия вазирига янги ўринбосар тайинланди — Qalampir.uz",
+    "url": "https://qalampir.uz/news/firibgarlar-qabul-komissiyasini-endi-umuman-alday-olmaysiz-8575"
+   },
+   {
+    "title": "Молия вазири ўринбосари лавозимидан озод этилди — Kun.uz",
+    "url": "https://kun.uz/kr/news/2021/03/03/moliya-vaziri-orinbosari-ergashev-lavozimidan-ozod-etildi"
+   }
+  ]
+ },
+ {
+  "id": "tolqin-toraxonov",
+  "slug": "tolqin-toraxonov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Tölqin Töraxonov"
+  },
+  "aliases": [],
+  "territory_id": "qumqorgon",
+  "birthplace_wording": "To‘raxonov To‘lqin Tilovovich, 1985 yil, Surxondaryo viloyati, Qumqo‘rg‘on tumani, o‘zbek",
+  "birth_year": 1985,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Qumqörğon tumanida tuğilgan jurnalist va jamoat arbobi; Özbekiston Xalq demokratik partiyasi Markaziy Kengaşi raisi örinbosari lavozimida körsatilgan."
+  },
+  "achievements": [
+   "2023-yil 15-mart holatiga köra Özbekiston Xalq demokratik partiyasi Markaziy Kengaşi raisi örinbosari bölgan",
+   "Özbekiston Milliy universitetining jurnalistika yönalishini 2009-yilda tamomlagan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Markaziy Kengash — O‘zbekiston Xalq demokratik partiyasi",
+    "url": "https://old.xdp.uz/markaziy-kengash"
+   }
+  ]
+ },
+ {
+  "id": "chori-quvvatov",
+  "slug": "chori-quvvatov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Çori Quvvatov"
+  },
+  "aliases": [],
+  "territory_id": "qumqorgon",
+  "birthplace_wording": "Chori Quvvatov 1981-yilning 30-iyulida Qumqo‘rg‘on tumanida tug‘ilgan.",
+  "birth_year": 1981,
+  "death_year": null,
+  "occupation_id": "davlat",
+  "summary": {
+   "uz": "Qumqörğon tumanida tuğilgan moliyachi va davlat xizmatçisi; Markaziy bankning Surxondaryo viloyati boş boşqarmasi hamda viloyat transport boşqarmasiga rahbarlik qilgan."
+  },
+  "achievements": [
+   "Markaziy bankning Surxondaryo viloyati boş boşqarmasi boşliğı bölgan",
+   "2020-yilda Surxondaryo viloyati transport boşqarmasi boşliğı etib tayinlangan"
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Surxondaryoda sog‘liqni saqlash, xalq ta’limi va transport boshqarmasi rahbarlari o‘zgardi — Daryo.uz",
+    "url": "https://daryo.uz/2020/12/22/surxondaryoda-sogliqni-saqlash-xalq-talimi-va-transport-boshqarmalari-rahbarlari-ozgardi/"
+   }
+  ]
  }
 ]
