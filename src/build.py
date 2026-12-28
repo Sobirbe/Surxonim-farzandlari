@@ -733,7 +733,7 @@ map.fitBounds(layer.getBounds());}});}})();</script></section>
             self.story_page(lang, st, p)
         body = f"""
 <h1 class="centre">{self.L(lang, "Surxon hikoyalari", "Сурхон ҳикоялари", "Истории Сурхана", "Surkhan Stories")}</h1>
-<p class="centre"><button class="chip" data-storycat="all">Barchasi</button> <button class="chip" data-storycat="yutuqlar">Vohaning buyuk yutuqlari</button> <button class="chip" data-storycat="tarix">Tarix sahifalari</button> <button class="chip" data-storycat="qahramonlar">Unutilgan qahramonlar</button> <button class="chip" id="random-story">Tasodifiy hikoya</button></p><div class="story-grid">{cards}</div>"""
+<div class="story-grid">{cards}</div>"""
         self.page(lang, "hikoyalar/", "Surxon hikoyalari", body, current="hikoyalar/")
 
     def story_page(self, lang, st, p):
