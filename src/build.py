@@ -833,7 +833,11 @@ shunday deb belgilanadi.</p>
         for m in self.monuments:
             if not m.get("lat"): continue
             x=323.45*m["lon"]-21499.2; y=-323.76*m["lat"]+12648.0
-            parts.append(f'<a href="{self.url(lang,"yodgorliklar/"+m["slug"]+"/")}"><circle class="illus-pin" cx="{x:.0f}" cy="{y:.0f}" r="7"><title>{esc(m["name_uz"])}</title></circle></a>')
+            ph=m.get("photo") or {}
+            if ph.get("url"):
+                parts.append(f'<a href="{self.url(lang,"yodgorliklar/"+m["slug"]+"/")}"><defs><clipPath id="cp-{m["slug"]}"><circle cx="{x:.0f}" cy="{y:.0f}" r="16"/></clipPath></defs><image href="{esc(ph["url"].replace("width=800","width=200"))}" x="{x-16:.0f}" y="{y-16:.0f}" width="32" height="32" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-{m["slug"]})"><title>{esc(m["name_uz"])}</title></image><circle class="illus-ring" cx="{x:.0f}" cy="{y:.0f}" r="16"/></a>')
+            else:
+                parts.append(f'<a href="{self.url(lang,"yodgorliklar/"+m["slug"]+"/")}"><circle class="illus-pin" cx="{x:.0f}" cy="{y:.0f}" r="7"><title>{esc(m["name_uz"])}</title></circle></a>')
             if m["slug"] in ("sangardak","darband","fayoztepa","jarqorgon-minorasi","zarautsoy","sulton-saodat","qoratepa","kampirtepa","dalvarzintepa","teshiktosh"):
                 parts.append(f'<text class="illus-label" x="{x+10:.0f}" y="{y:.0f}">{esc(m["name_uz"][:28])}</text>')
         for t in self.territories:
