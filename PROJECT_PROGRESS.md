@@ -69,3 +69,7 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 - Merged six repeated URLs, preserved bibliographic notes, added sources and marked four unavailable references. One-source cautions reflect listed links, not independent verification.
 - Achievement translations in data/achievement_translations.json cover 20 full atlas profiles in EN/RU. Remaining 322 need editorial translations. Original text remains expandable. Continue birthplace, historical detail, story and place copy review, link replacement and claim verification.
 - Local tests and Pages build (4,936 pages). Chromium checks at 320, 390, 768 and 1440 px.
+
+## 2026-12-28 · Surxon tarixi
+- Added 14 short readings in four editions at /tarix/, with a present-day district locator, sources, biography and monument links. /davrlar/ remains the century directory. Original monument introduction retained in data for reference.
+- Next editorial work includes deeper Soviet and post-independence social history, district histories and source review. Map highlights show present-day associations only.

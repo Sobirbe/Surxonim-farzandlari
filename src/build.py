@@ -6,6 +6,7 @@ Research notes and unapproved records never reach dist/.
 """
 import json, html, os, re, shutil, unicodedata
 from pathlib import Path
+from history import History
 from collections import Counter, defaultdict
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -170,11 +171,9 @@ class Site:
         try:
             self.stories = load("stories.json")
             self.monuments = load("monuments.json")
-            self.monuments_intro = load("monuments_intro.json")
         except Exception:
             self.stories = []
             self.monuments = []
-            self.monuments_intro = {}
         errors = validate(self.territories, self.occupations, all_people)
         if errors:
             raise SystemExit("VALIDATION FAILED:\n- " + "\n- ".join(errors))
@@ -183,6 +182,7 @@ class Site:
         self.historical = [p for p in self.people if p.get("collection") == "historical"]
         self.tmap = {t["id"]: t for t in self.territories}
         self.omap = {o["id"]: o for o in self.occupations}
+        self.history = History(self, load("history.json"), LANGS, name_of, mname)
         self.pages = []  # (relative path) for sitemap
 
     # ---------- helpers ----------
@@ -207,7 +207,7 @@ class Site:
          (t("Şaxslar","Шахслар","Личности","People"),
           [("katalog/",UI["directory"][lang]),("tarixiy-siymolar/",UI["historical"][lang]),("sohalar/",UI["occupations"][lang])]),
          (t("Tarix","Тарих","История","History"),
-          [("yodgorliklar/",t("Tarixiy yodgorliklar","Тарихий ёдгорликлар","Памятники","Monuments")),("davrlar/",t("Davrlar","Даврлар","Эпохи","Eras"))]),
+          [("tarix/",self.history.title(lang)),("yodgorliklar/",t("Tarixiy yodgorliklar","Тарихий ёдгорликлар","Памятники","Monuments")),("davrlar/",t("Asrlar böyiça şaxslar","Асрлар бўйича шахслар","Люди по векам","People by century"))]),
          (t("Madaniyat","Маданият","Культура","Culture"),
           [("hikoyalar/",t("Surxon hikoyalari","Сурхон ҳикоялари","Истории Сурхана","Surkhan Stories")),("adabiy-meros/",UI["literature"][lang])]),
          (t("Sayohat","Саёҳат","Путешествие","Travel"),
@@ -231,6 +231,11 @@ class Site:
         hreflang += f'<link rel="alternate" hreflang="x-default" href="{SITE_ORIGIN}{self.url("uz", path)}">'
         canonical = f'<link rel="canonical" href="{SITE_ORIGIN}{self.url(lang, path)}">'
         goup = "" if path in ("","sohalar/","hissa/") or path.startswith("soha/") else '<p class="centre"><button onclick="window.scrollTo({top:0,behavior:\'smooth\'})">' + self.L(lang,"Yuqoriga","Юқорига","Наверх","Go up") + ' ↑</button></p>'
+        extra = ""
+        if path.startswith("tarix/"):
+            extra = f'<link rel="stylesheet" href="{BASE}/assets/history.css">'
+            if path == "tarix/":
+                extra += f'<script defer src="{BASE}/assets/history.js"></script>'
         doc = f"""<!DOCTYPE html>
 <html lang="{lang.replace('_', '-')}">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -241,7 +246,7 @@ class Site:
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 {canonical}{hreflang}
-<link rel="stylesheet" href="{BASE}/assets/style.css"></head>
+<link rel="stylesheet" href="{BASE}/assets/style.css">{extra}</head>
 <body>{self.nav(lang, current, path)}
 <main class="wrap">{body}{goup}</main>
 <footer><div class="wrap footer-grid">
@@ -317,6 +322,7 @@ class Site:
         DIST.mkdir(parents=True)
         shutil.copytree(ASSETS, DIST / "assets")
         for lang in LANGS:
+            self.history.build(lang, SITE_ORIGIN)
             self.home(lang); self.map_page(lang); self.territories_index(lang)
             for m in self.mahallas: self.mahalla_page(lang, m)
             for t in self.territories: self.territory_page(lang, t)
@@ -370,7 +376,7 @@ class Site:
 <input type="search" name="q" placeholder="{self.L(lang, "Ism, tuman yoki kasb böyiça qidiring", "Исм, туман ёки касб бўйича қидиринг", "Поиск по имени, району или профессии", "Search by name, district or profession")}" aria-label="Search">
 <button type="submit">{self.L(lang, "Qidiriş", "Қидириш", "Найти", "Search")}</button></form>
 <div class="cat-tiles">
-<a class="cat-tile" href="{self.url(lang, 'davrlar/')}">{self.L(lang,"Davrlar","Даврлар","Эпохи","Eras")}</a>
+<a class="cat-tile" href="{self.url(lang, 'tarix/')}">{self.history.title(lang)}</a>
 <a class="cat-tile" href="{self.url(lang, 'raqamlarda/')}">{self.L(lang,"Surxon raqamlarda","Сурхон рақамларда","Сурхан в цифрах","Surkhan in numbers")}</a>
 <a class="cat-tile" href="{self.url(lang, 'yonalishlar/')}">{self.L(lang,"Yönalişlar","Йўналишлар","Маршруты","Routes")}</a>
 <a class="cat-tile" href="{self.url(lang, 'hikoyalar/')}">{self.L(lang,"Hikoyalar","Ҳикоялар","Истории","Stories")}</a>
@@ -548,6 +554,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         body = f"""
 <p class="crumb"><a href="{self.url(lang, 'hududlar/')}">{esc(UI['territories'][lang])}</a> / {esc(t['name'][lang])}</p>
 <h1 class="centre">{esc(heading)}</h1>
+{self.history.related(lang, "districts", t["id"])}
 <div class="place-grid"><section>{self.bw_map(lang, highlight=t["id"], mahallas=False, link=False, labels=False)}{self.info_cards(lang,t["id"])}</section>
 <section><div class="chips" style="flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start">{chips}</div>
 <h2 class="centre">{esc(UI['born_here'][lang])}</h2>
@@ -802,6 +809,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
  </section>
 </div>
 {f'<h2 class="centre">{self.L(lang,"Boğliq siymolar","Боғлиқ сиймолар","Связанные личности","Related figures")}</h2><ul class="people">' + "".join(self.person_row(lang, q) for q in related[:6]) + '</ul>' if related else ''}"""
+        body += self.history.related(lang, "people", p["slug"])
         self.page(lang, f"tarixiy-siymolar/{p['slug']}/", name_of(p, lang), body,
                   current="tarixiy-siymolar/", description=summary[:160])
 
@@ -952,10 +960,10 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         body = f"""
 <h1 class="centre">{self.L(lang, "Tarixiy yodgorliklar", "Тарихий ёдгорликлар", "Исторические памятники", "Historical Monuments")}</h1>
 <p class="centre lede">{self.L(lang,"Surxon vohasining moddiy merosi — buddaviy Termizdan Sulton Saodatgaça","Сурхон воҳасининг моддий мероси — буддавий Термиздан Султон Саодатгача","Материальное наследие Сурханской долины — от буддийского Термеза до Султан-Саадата","The material heritage of the Surkhan Valley — from Buddhist Termez to Sultan Saodat")}</p>
-{self.md_lite(self.monuments_intro.get(lang) or (to_cyrl(self.monuments_intro.get("uz","")) if lang=="uz_cyrl" else self.monuments_intro.get("uz","")))}
+<p class="centre"><a href="{self.url(lang,'tarix/')}">{self.history.title(lang)} →</a></p>
 {self.illustrated_map(lang)}
 <div class="story-grid">{cards}</div>"""
-        self.page(lang, "yodgorliklar/", "Tarixiy yodgorliklar", body, current="yodgorliklar/")
+        self.page(lang, "yodgorliklar/", self.L(lang,"Tarixiy yodgorliklar","Тарихий ёдгорликлар","Исторические памятники","Historical Monuments"), body, current="yodgorliklar/")
 
 
     def illustrated_map(self, lang):
@@ -1041,6 +1049,7 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
 {f'<p class="fact"><strong>{self.L(lang,"Qiziqarli fakt","Қизиқарли факт","Интересный факт","Interesting fact")}:</strong> {esc(m.get("fact_"+lang) or (to_cyrl(m.get("fact_uz","")) if lang=="uz_cyrl" else m.get("fact_uz","")))}</p>' if m.get("fact_uz") else ""}
 {f'<h2 class="centre">{self.L(lang,"Rivoyat","Ривоят","Предание","Tradition")}</h2><p>{esc(m.get("tradition_"+lang) or (to_cyrl(m.get("tradition_uz","")) if lang=="uz_cyrl" else m.get("tradition_uz","")))}</p>' if m.get("tradition_uz") else ""}
 {f'<h2 class="centre">Manbalar</h2><ul>{srcs}</ul>' if srcs else ""}
+{self.history.related(lang, "sites", m["slug"])}
 {self.related_monuments(lang, m)}"""
         self.page(lang, f"yodgorliklar/{m['slug']}/", mname(m,lang), body, current="yodgorliklar/")
 
@@ -1119,8 +1128,9 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
         for c in sorted(bc):
             secs+=f'<section data-century="{c}"><h2 class="centre">{self.century(lang,c)}</h2><ul class="people">'+"".join(self.person_row(lang,q) for q in bc[c])+'</ul></section>'
         chips="".join(f'<button type="button" class="chip" onclick="document.querySelectorAll(\'[data-century]\').forEach(function(x){{x.style.display=(x.dataset.century==\'{c}\'||\'{c}\'==\'all\')?\'\':\'none\'}})">{self.century(lang,c)}</button>' for c in sorted(bc))
-        title = self.L(lang,"Davrlar","Даврлар","Эпохи","Eras")
-        self.page(lang,"davrlar/",title,f'<h1 class="centre">{title}</h1><p class="centre">{chips}</p>{secs}')
+        title = self.L(lang,"Asrlar böyiça şaxslar","Асрлар бўйича шахслар","Люди по векам","People by century")
+        back = f'<p class="centre"><a href="{self.url(lang,"tarix/")}">← {self.history.title(lang)}</a></p>'
+        self.page(lang,"davrlar/",title,f'{back}<h1 class="centre">{title}</h1><p class="centre">{chips}</p>{secs}')
 
     def raqamlarda(self, lang):
         counts=self.counts_by_territory(); mx=max(counts.values()) if counts else 1
