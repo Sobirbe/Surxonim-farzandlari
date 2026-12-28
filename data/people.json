@@ -1300,7 +1300,9 @@
   "death_year": null,
   "occupation_id": "davlat",
   "summary": {
-   "uz": "Huquqshunos, O'zbekiston Respublikasi adliya vaziri (2000–2005). Jarqörğon tumanida tug'ilgan."
+   "uz": "Huquqshunos, O'zbekiston Respublikasi adliya vaziri (2000–2005). Jarqörğon tumanida tug'ilgan.",
+   "en": "A lawyer who served as Minister of Justice of the Republic of Uzbekistan from 2000 to 2005. He was born in Jarqo'rg'on district.",
+   "ru": "Юрист, министр юстиции Республики Узбекистан в 2000–2005 годах. Родился в Джаркурганском районе."
   },
   "achievements": [
    "O'zbekiston Respublikasi adliya vaziri (2000–2005)"
@@ -12592,7 +12594,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "Jolmurod Saidmurodov (1939. 11.02, Termiz tumani)",
   "summary": {
-   "uz": "Termiz tumanida tugʻilgan biologiya oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (2002), jihozlagan biologiya kabineti viloyatda eng yaxshi deb topilgan."
+   "uz": "Termiz tumanida tugʻilgan biologiya oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (2002), jihozlagan biologiya kabineti viloyatda eng yaxshi deb topilgan.",
+   "en": "A biology teacher born in Termiz district; named People's Teacher of the Republic of Uzbekistan in 2002, and the biology classroom he equipped was recognised as the best in the region.",
+   "ru": "Учитель биологии, родившийся в Термезском районе; народный учитель Республики Узбекистан (2002), оборудованный им кабинет биологии был признан лучшим в области."
   },
   "achievements": [
    "Oʻzbekiston Respublikasi xalq oʻqituvchisi (2002)",
@@ -12619,7 +12623,9 @@
   "occupation_id": "davlat",
   "birthplace_wording": "Ubaydulla Qurbonovich Mingboyev (28-yanvar 1935-yil, Denov tumani, Surxondaryo viloyati)",
   "summary": {
-   "uz": "Denov tumanida tugʻilgan huquqshunos; Oʻzbekiston Respublikasi Oliy sudi raisi (1991–2001) boʻlgan, davlat mukofotlariga sazovor boʻlgan."
+   "uz": "Denov tumanida tugʻilgan huquqshunos; Oʻzbekiston Respublikasi Oliy sudi raisi (1991–2001) boʻlgan, davlat mukofotlariga sazovor boʻlgan.",
+   "en": "A lawyer born in Denov district; he chaired the Supreme Court of the Republic of Uzbekistan from 1991 to 2001 and received state awards.",
+   "ru": "Юрист, родившийся в Денауском районе; председатель Верховного суда Республики Узбекистан в 1991–2001 годах, удостоен государственных наград."
   },
   "achievements": [
    "Oʻzbekiston Respublikasi Oliy sudi raisi (1991–2001)",
@@ -12648,7 +12654,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "Ahmad Abdullayev 1936-yil 15-martida Surxondaryo viloyati Boysun tumanidagi Bibishir uchastkasida tugʻilgan.",
   "summary": {
-   "uz": "Boysun tumanida tugʻilgan adabiyotshunos; filologiya fanlari doktori (1984), Tojikiston Fanlar akademiyasi Rudakiy nomidagi til va adabiyot instituti professori, Adib Sobir Termiziy ijodi tadqiqotchisi."
+   "uz": "Boysun tumanida tugʻilgan adabiyotshunos; filologiya fanlari doktori (1984), Tojikiston Fanlar akademiyasi Rudakiy nomidagi til va adabiyot instituti professori, Adib Sobir Termiziy ijodi tadqiqotchisi.",
+   "en": "A literary scholar born in Boysun district; Doctor of Philology (1984), professor at the Rudaki Institute of Language and Literature of the Academy of Sciences of Tajikistan, and a researcher of the work of Adib Sobir Termiziy.",
+   "ru": "Литературовед, родившийся в Байсунском районе; доктор филологических наук (1984), профессор Института языка и литературы имени Рудаки Академии наук Таджикистана, исследователь творчества Адиба Собира Термизи."
   },
   "achievements": [
    "Filologiya fanlari doktori (1984)",
@@ -12676,7 +12684,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "Yoʻldoshev Ibrohim (1941, Jarqoʻrgʻon tumani)",
   "summary": {
-   "uz": "Jarqoʻrgʻon tumanida tugʻilgan ona tili va adabiyoti oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995)."
+   "uz": "Jarqoʻrgʻon tumanida tugʻilgan ona tili va adabiyoti oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995).",
+   "en": "A teacher of Uzbek language and literature born in Jarqo'rg'on district; named People's Teacher of the Republic of Uzbekistan in 1995.",
+   "ru": "Учитель родного языка и литературы, родившийся в Джаркурганском районе; народный учитель Республики Узбекистан (1995)."
   },
   "achievements": [
    "Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995)",
@@ -12703,7 +12713,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "Aʼzamjon Xoliqov 1958-yil 10-mart Jarqoʻrgʻon tumanida ziyoli oilasida tugʻilgan.",
   "summary": {
-   "uz": "Jarqoʻrgʻon tumanida tugʻilgan pedagogika olimi; pedagogika fanlari doktori va professor (2018), darslik va oʻquv qoʻllanmalar muallifi."
+   "uz": "Jarqoʻrgʻon tumanida tugʻilgan pedagogika olimi; pedagogika fanlari doktori va professor (2018), darslik va oʻquv qoʻllanmalar muallifi.",
+   "en": "An education scholar born in Jarqo'rg'on district; Doctor of Pedagogical Sciences and professor (2018), author of textbooks and teaching manuals.",
+   "ru": "Учёный-педагог, родившийся в Джаркурганском районе; доктор педагогических наук и профессор (2018), автор учебников и учебных пособий."
   },
   "achievements": [
    "Pedagogika fanlari doktori (2018), professor (2018)",
@@ -12739,7 +12751,9 @@
   "occupation_id": "mehnat",
   "birthplace_wording": "1917-yil 15-noyabrda Oʻzbekistonning Surxondaryo viloyati Sariosiyo tumanidagi Umur qishlogʻida tugʻilgan.",
   "summary": {
-   "uz": "Sariosiyo tumanida tugʻilgan paxtakor va kolxoz raisi; yuqori paxta hosili uchun Sotsialistik Mehnat Qahramoni unvonini olgan (1957), urush qatnashchisi."
+   "uz": "Sariosiyo tumanida tugʻilgan paxtakor va kolxoz raisi; yuqori paxta hosili uchun Sotsialistik Mehnat Qahramoni unvonini olgan (1957), urush qatnashchisi.",
+   "en": "A cotton grower and collective farm chairman born in Sariosiyo district; awarded the title Hero of Socialist Labour in 1957 for high cotton yields, and a war veteran.",
+   "ru": "Хлопкороб и председатель колхоза, родившийся в Сариасийском районе; удостоен звания Героя Социалистического Труда в 1957 году за высокие урожаи хлопка, участник войны."
   },
   "achievements": [
    "Sotsialistik Mehnat Qahramoni (1957), Lenin ordeni",
@@ -12767,7 +12781,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "Salomat Boboxonov (1930.18.3, Shoʻrchi tumani, Surxondaryo viloyati)",
   "summary": {
-   "uz": "Shoʻrchi tumanida tugʻilgan ona tili va adabiyoti oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (2001)."
+   "uz": "Shoʻrchi tumanida tugʻilgan ona tili va adabiyoti oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (2001).",
+   "en": "A teacher of Uzbek language and literature born in Sho'rchi district; named People's Teacher of the Republic of Uzbekistan in 2001.",
+   "ru": "Учитель родного языка и литературы, родившийся в Шурчинском районе; народный учитель Республики Узбекистан (2001)."
   },
   "achievements": [
    "Oʻzbekiston Respublikasi xalq oʻqituvchisi (2001)",
@@ -12794,7 +12810,9 @@
   "occupation_id": "sport",
   "birthplace_wording": "Sayriddin Gʻafforov (29-avgust 1990-yil, Sariosiyo tumani, Surxondaryo viloyati, Oʻzbekiston SSR – 25-avgust 2024-yil, Oʻzbekiston)",
   "summary": {
-   "uz": "Sariosiyo tumanida tugʻilgan futbolchi; Oʻzbekiston va Tojikiston klublarida oʻynagan, Tojikiston chempioni boʻlgan."
+   "uz": "Sariosiyo tumanida tugʻilgan futbolchi; Oʻzbekiston va Tojikiston klublarida oʻynagan, Tojikiston chempioni boʻlgan.",
+   "en": "A footballer born in Sariosiyo district; he played for clubs in Uzbekistan and Tajikistan and became a champion of Tajikistan.",
+   "ru": "Футболист, родившийся в Сариасийском районе; играл за клубы Узбекистана и Таджикистана, становился чемпионом Таджикистана."
   },
   "achievements": [
    "Tojikiston Oliy ligasi chempioni (2013)",
@@ -12821,7 +12839,9 @@
   "occupation_id": "mehnat",
   "birthplace_wording": "Axmat Imidovich Narzulloyev (1956.15.3, Surxondaryo viloyati Denov tumani)",
   "summary": {
-   "uz": "Denov tumanida tugʻilgan muhandis-texnolog va fermer; «Lochin» fermer xoʻjaligi rahbari, Oʻzbekiston Qahramoni (2003)."
+   "uz": "Denov tumanida tugʻilgan muhandis-texnolog va fermer; «Lochin» fermer xoʻjaligi rahbari, Oʻzbekiston Qahramoni (2003).",
+   "en": "An engineer-technologist and farmer born in Denov district; head of the Lochin farming enterprise and Hero of Uzbekistan (2003).",
+   "ru": "Инженер-технолог и фермер, родившийся в Денауском районе; руководитель фермерского хозяйства «Лочин», Герой Узбекистана (2003)."
   },
   "achievements": [
    "Oʻzbekiston Qahramoni (2003)",
@@ -12849,7 +12869,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "Karima Arabova (1932.20.9, Denov tumani)",
   "summary": {
-   "uz": "Denov tumanida tugʻilgan boshlangʻich sinf oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (2003)."
+   "uz": "Denov tumanida tugʻilgan boshlangʻich sinf oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (2003).",
+   "en": "A primary-school teacher born in Denov district; named People's Teacher of the Republic of Uzbekistan in 2003.",
+   "ru": "Учитель начальных классов, родившаяся в Денауском районе; народный учитель Республики Узбекистан (2003)."
   },
   "achievements": [
    "Oʻzbekiston Respublikasi xalq oʻqituvchisi (2003)",
@@ -12876,7 +12898,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "Zulpin Julboyeva (1951.29.3, Sherobod tumani)",
   "summary": {
-   "uz": "Sherobod tumanida tugʻilgan boshlangʻich sinf oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995)."
+   "uz": "Sherobod tumanida tugʻilgan boshlangʻich sinf oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995).",
+   "en": "A primary-school teacher born in Sherobod district; named People's Teacher of the Republic of Uzbekistan in 1995.",
+   "ru": "Учитель начальных классов, родившаяся в Шерабадском районе; народный учитель Республики Узбекистан (1995)."
   },
   "achievements": [
    "Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995)",
@@ -12903,7 +12927,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "Qarshi Muhammadiyev (1932.20.7, Shoʻrchi tumani)",
   "summary": {
-   "uz": "Shoʻrchi tumanida tugʻilgan ona tili va adabiyoti oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995)."
+   "uz": "Shoʻrchi tumanida tugʻilgan ona tili va adabiyoti oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995).",
+   "en": "A teacher of Uzbek language and literature born in Sho'rchi district; named People's Teacher of the Republic of Uzbekistan in 1995.",
+   "ru": "Учитель родного языка и литературы, родившийся в Шурчинском районе; народный учитель Республики Узбекистан (1995)."
   },
   "achievements": [
    "Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995)",
@@ -12930,7 +12956,9 @@
   "occupation_id": "fan",
   "birthplace_wording": "Muhabbat Nuraliyeva (1954-yil, 5-oktyabr, Sariosiyo tumani)",
   "summary": {
-   "uz": "Sariosiyo tumanida tugʻilgan matematika oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995)."
+   "uz": "Sariosiyo tumanida tugʻilgan matematika oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995).",
+   "en": "A mathematics teacher born in Sariosiyo district; named People's Teacher of the Republic of Uzbekistan in 1995.",
+   "ru": "Учитель математики, родившаяся в Сариасийском районе; народный учитель Республики Узбекистан (1995)."
   },
   "achievements": [
    "Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995)",
@@ -12957,7 +12985,9 @@
   "occupation_id": "sport",
   "birthplace_wording": "Tavallud joyi: Surxondaryo (infobox); Turkum: Surxondaryoda tugʻilganlar",
   "summary": {
-   "uz": "Surxondaryoda tugʻilgan futbolchi; Oʻzbekiston U23 va Olimpiya terma jamoalarida oʻynagan."
+   "uz": "Surxondaryoda tugʻilgan futbolchi; Oʻzbekiston U23 va Olimpiya terma jamoalarida oʻynagan.",
+   "en": "A footballer born in Surxondaryo; he played for Uzbekistan's under-23 and Olympic national teams.",
+   "ru": "Футболист, родившийся в Сурхандарьинской области; играл за молодёжную (U23) и олимпийскую сборные Узбекистана."
   },
   "achievements": [
    "Oʻzbekiston U23 terma jamoasi — 7 oʻyin (2022–2023)",
@@ -12992,7 +13022,9 @@
   "occupation_id": "davlat",
   "birthplace_wording": "Место рождения = {{МР|Термез}} (18 июня 1929 года); категория «Родившиеся в Термезе».",
   "summary": {
-   "uz": "Termiz şahrida tuğilgan harbiy arbob; tank qoşinlari generali bölgan, 1981-yilda general-polkovnik unvonini olgan va 1981–1985-yillarda Privolje harbiy okrugiga qo'mondonlik qilgan."
+   "uz": "Termiz şahrida tuğilgan harbiy arbob; tank qoşinlari generali bölgan, 1981-yilda general-polkovnik unvonini olgan va 1981–1985-yillarda Privolje harbiy okrugiga qo'mondonlik qilgan.",
+   "en": "A military figure born in the city of Termiz; a general of tank troops who received the rank of colonel general in 1981 and commanded the Volga Military District from 1981 to 1985.",
+   "ru": "Военный деятель, родившийся в городе Термезе; генерал танковых войск, в 1981 году получил звание генерал-полковника и в 1981–1985 годах командовал Приволжским военным округом."
   },
   "achievements": [
    "General-polkovnik (1981)",
@@ -13026,7 +13058,9 @@
   "occupation_id": "sport",
   "birthplace_wording": "Виктор Фёдорович Павлюков (27 сентября 1956, Термез, Сурхандарьинская область, Узбекская ССР); место рождения = {{МР|Термез}}.",
   "summary": {
-   "uz": "Termiz şahrida tuğilgan futbolçi, darvozabon; Termiz jamoalarida öynagan, keyin Rossiyada murabbiy bölgan — «Energetik» (Uren) klubini 12 mavsum boşqargan."
+   "uz": "Termiz şahrida tuğilgan futbolçi, darvozabon; Termiz jamoalarida öynagan, keyin Rossiyada murabbiy bölgan — «Energetik» (Uren) klubini 12 mavsum boşqargan.",
+   "en": "A footballer and goalkeeper born in the city of Termiz; he played for Termiz teams and later coached in Russia, managing the Energetik club in Uren for 12 seasons.",
+   "ru": "Футболист, вратарь, родившийся в городе Термезе; играл за термезские команды, затем работал тренером в России — 12 сезонов возглавлял клуб «Энергетик» из Урени."
   },
   "achievements": [
    "Termizning «Spartak» va «Avtomobilist» jamoalari darvozaboni (SSSR ikkinçi ligasi)",
@@ -13066,7 +13100,9 @@
   "death_year": null,
   "occupation_id": "davlat",
   "summary": {
-   "uz": "Angor tumanida tug‘ilgan huquqshunos; ichki ishlar organlarida uzoq yillar xizmat qilgan, 2023-yilda Uzun tumani hokimi etib tasdiqlangan."
+   "uz": "Angor tumanida tug‘ilgan huquqshunos; ichki ishlar organlarida uzoq yillar xizmat qilgan, 2023-yilda Uzun tumani hokimi etib tasdiqlangan.",
+   "en": "A lawyer born in Angor district; he served for many years in the internal affairs bodies and was confirmed as hokim (governor) of Uzun district in 2023.",
+   "ru": "Юрист, родившийся в Ангорском районе; долгие годы служил в органах внутренних дел, в 2023 году утверждён хокимом Узунского района."
   },
   "achievements": [
    "Uzun tumani hokimi (2023-yildan)",
@@ -13097,7 +13133,9 @@
   "death_year": null,
   "occupation_id": "davlat",
   "summary": {
-   "uz": "Angor tumanida tug‘ilgan soliq xizmati xodimi; Qashqadaryoda ayollar ilk bor soliq tizimida rahbar lavozimlariga tayinlanganida Qarshi shahar davlat soliq inspeksiyasi boshlig‘i o‘rinbosari bo‘lgan."
+   "uz": "Angor tumanida tug‘ilgan soliq xizmati xodimi; Qashqadaryoda ayollar ilk bor soliq tizimida rahbar lavozimlariga tayinlanganida Qarshi shahar davlat soliq inspeksiyasi boshlig‘i o‘rinbosari bo‘lgan.",
+   "en": "A tax service official born in Angor district; when women were first appointed to leadership posts in the tax system in Qashqadaryo, she became deputy head of the Qarshi city state tax inspectorate.",
+   "ru": "Сотрудница налоговой службы, родившаяся в Ангорском районе; когда в Кашкадарье женщин впервые назначили на руководящие должности в налоговой системе, стала заместителем начальника Каршинской городской государственной налоговой инспекции."
   },
   "achievements": [
    "Qarshi shahar davlat soliq inspeksiyasi boshlig‘i o‘rinbosari (2022)",
@@ -13128,7 +13166,9 @@
   "death_year": null,
   "occupation_id": "davlat",
   "summary": {
-   "uz": "Angor tumanida tug‘ilgan tarixchi; Angor tumani hokimining yoshlar siyosati bo‘yicha o‘rinbosari bo‘lgan, 2021-yilda Yoshlar ishlari agentligi Surxondaryo viloyati boshqarmasi boshlig‘i etib tayinlangan."
+   "uz": "Angor tumanida tug‘ilgan tarixchi; Angor tumani hokimining yoshlar siyosati bo‘yicha o‘rinbosari bo‘lgan, 2021-yilda Yoshlar ishlari agentligi Surxondaryo viloyati boshqarmasi boshlig‘i etib tayinlangan.",
+   "en": "A historian born in Angor district; he served as deputy hokim of Angor district for youth policy and in 2021 was appointed head of the Surxondaryo regional department of the Youth Affairs Agency.",
+   "ru": "Историк, родившийся в Ангорском районе; работал заместителем хокима Ангорского района по молодёжной политике, в 2021 году назначен руководителем Сурхандарьинского областного управления Агентства по делам молодёжи."
   },
   "achievements": [
    "Yoshlar ishlari agentligi Surxondaryo viloyati boshqarmasi boshlig‘i (2021)",
@@ -13158,7 +13198,9 @@
   "death_year": null,
   "occupation_id": "davlat",
   "summary": {
-   "uz": "Angor tumanida tug‘ilgan jamoat arbobi; viloyat kengashi deputati va kotibiyati mudiri bo‘lgan, O‘zbekiston mahallalari uyushmasi Surxondaryo viloyati boshqarmasi boshlig‘i lavozimiga tayinlangan."
+   "uz": "Angor tumanida tug‘ilgan jamoat arbobi; viloyat kengashi deputati va kotibiyati mudiri bo‘lgan, O‘zbekiston mahallalari uyushmasi Surxondaryo viloyati boshqarmasi boshlig‘i lavozimiga tayinlangan.",
+   "en": "A public figure born in Angor district; he was a deputy of the regional council and head of its secretariat, and was appointed head of the Surxondaryo regional department of the Association of Mahallas of Uzbekistan.",
+   "ru": "Общественный деятель, родившийся в Ангорском районе; депутат областного кенгаша и заведующий его секретариатом, назначен руководителем Сурхандарьинского областного управления Ассоциации махаллей Узбекистана."
   },
   "achievements": [
    "O‘zbekiston mahallalari uyushmasi Surxondaryo viloyati boshqarmasi boshlig‘i",
@@ -13193,7 +13235,9 @@
   "death_year": null,
   "occupation_id": "davlat",
   "summary": {
-   "uz": "Oltinsoy tumanida tug‘ilgan iqtisodchi va davlat arbobi; viloyat iqtisodiyot boshqarmalarida rahbarlik qilgan, 2020-yilda Angor tumani hokimi etib tasdiqlangan — u paytda viloyatdagi eng yosh hokim deb xabar qilingan."
+   "uz": "Oltinsoy tumanida tug‘ilgan iqtisodchi va davlat arbobi; viloyat iqtisodiyot boshqarmalarida rahbarlik qilgan, 2020-yilda Angor tumani hokimi etib tasdiqlangan — u paytda viloyatdagi eng yosh hokim deb xabar qilingan.",
+   "en": "An economist and statesman born in Oltinsoy district; he headed regional economic departments and in 2020 was confirmed as hokim of Angor district, reported at the time as the youngest hokim in the region.",
+   "ru": "Экономист и государственный деятель, родившийся в Алтынсайском районе; руководил областными экономическими управлениями, в 2020 году утверждён хокимом Ангорского района — тогда сообщалось, что он самый молодой хоким в области."
   },
   "achievements": [
    "Angor tumani hokimi (2020-yildan)",
@@ -13228,7 +13272,9 @@
   "death_year": null,
   "occupation_id": "davlat",
   "summary": {
-   "uz": "Oltinsoy tumanida tug‘ilgan amaliy matematik va moliyachi; 2024-yilda Surxondaryo viloyati hokimining o‘rinbosari — investitsiyalar, sanoat va savdo boshqarmasi boshlig‘i etib tayinlangan."
+   "uz": "Oltinsoy tumanida tug‘ilgan amaliy matematik va moliyachi; 2024-yilda Surxondaryo viloyati hokimining o‘rinbosari — investitsiyalar, sanoat va savdo boshqarmasi boshlig‘i etib tayinlangan.",
+   "en": "An applied mathematician and financier born in Oltinsoy district; in 2024 he was appointed deputy hokim of Surxondaryo region and head of its investment, industry and trade department.",
+   "ru": "Прикладной математик и финансист, родившийся в Алтынсайском районе; в 2024 году назначен заместителем хокима Сурхандарьинской области — начальником управления инвестиций, промышленности и торговли."
   },
   "achievements": [
    "Surxondaryo viloyati hokimining o‘rinbosari, investitsiyalar, sanoat va savdo boshqarmasi boshlig‘i (2024)",
@@ -13258,7 +13304,9 @@
   "death_year": null,
   "occupation_id": "davlat",
   "summary": {
-   "uz": "Oltinsoy tumanida tug‘ilgan moliyachi; 2020-yilda Moliya vazirligi Oilaviy tadbirkorlikni rivojlantirish boshqarmasi boshlig‘i lavozimiga tayinlangan."
+   "uz": "Oltinsoy tumanida tug‘ilgan moliyachi; 2020-yilda Moliya vazirligi Oilaviy tadbirkorlikni rivojlantirish boshqarmasi boshlig‘i lavozimiga tayinlangan.",
+   "en": "A financier born in Oltinsoy district; in 2020 he was appointed head of the Ministry of Finance department for the development of family entrepreneurship.",
+   "ru": "Финансист, родившийся в Алтынсайском районе; в 2020 году назначен начальником управления развития семейного предпринимательства Министерства финансов."
   },
   "achievements": [
    "Moliya vazirligi Oilaviy tadbirkorlikni rivojlantirish boshqarmasi boshlig‘i (2020)",
@@ -13288,7 +13336,9 @@
   "death_year": null,
   "occupation_id": "adabiyot",
   "summary": {
-   "uz": "Qumqörğon tumanining Böyrabop qişloğida tuğilgan yozuvçi va jurnalist; nasriy kitoblari hamda jurnalistika sohasidagi e’tirofi bilan tanilgan."
+   "uz": "Qumqörğon tumanining Böyrabop qişloğida tuğilgan yozuvçi va jurnalist; nasriy kitoblari hamda jurnalistika sohasidagi e’tirofi bilan tanilgan.",
+   "en": "A writer and journalist born in the village of Bo'yrabop in Qumqo'rg'on district, known for his prose books and recognition in journalism.",
+   "ru": "Писатель и журналист, родившийся в селе Буйрабоп Кумкурганского района, известный прозаическими книгами и признанием в журналистике."
   },
   "achievements": [
    "«Maktub» va «Köklam kuyi» nasriy kitoblari muallifi",
@@ -13327,7 +13377,9 @@
   "death_year": null,
   "occupation_id": "adabiyot",
   "summary": {
-   "uz": "Hozirgi Qumqörğon tumanidagi Şerozi qişloğida tuğilgan şoir va adabiyotşunos; Navoiy ijodi böyiça tadqiqotlari hamda şe’riy töplamlari bilan tanilgan."
+   "uz": "Hozirgi Qumqörğon tumanidagi Şerozi qişloğida tuğilgan şoir va adabiyotşunos; Navoiy ijodi böyiça tadqiqotlari hamda şe’riy töplamlari bilan tanilgan.",
+   "en": "A poet and literary scholar born in the village of Sherozi in present-day Qumqo'rg'on district, known for his research on Navoi's work and his poetry collections.",
+   "ru": "Поэт и литературовед, родившийся в селе Шерози нынешнего Кумкурганского района, известный исследованиями творчества Навои и поэтическими сборниками."
   },
   "achievements": [
    "«Sukunat sibizğasi» va «Tungi sayr» şe’riy töplamlari muallifi",
@@ -13366,7 +13418,9 @@
   "death_year": null,
   "occupation_id": "davlat",
   "summary": {
-   "uz": "Qumqörğon tumanida tuğilgan davlat arbobi; qişloq xöjaligi vaziri örinbosari va moliya vaziri örinbosari lavozimlarida işlagan."
+   "uz": "Qumqörğon tumanida tuğilgan davlat arbobi; qişloq xöjaligi vaziri örinbosari va moliya vaziri örinbosari lavozimlarida işlagan.",
+   "en": "A statesman born in Qumqo'rg'on district; he served as deputy minister of agriculture and deputy minister of finance.",
+   "ru": "Государственный деятель, родившийся в Кумкурганском районе; работал заместителем министра сельского хозяйства и заместителем министра финансов."
   },
   "achievements": [
    "Özbekiston Respublikasi qişloq xöjaligi vaziri örinbosari bölgan",
@@ -13400,7 +13454,9 @@
   "death_year": null,
   "occupation_id": "davlat",
   "summary": {
-   "uz": "Qumqörğon tumanida tuğilgan jurnalist va jamoat arbobi; Özbekiston Xalq demokratik partiyasi Markaziy Kengaşi raisi örinbosari lavozimida körsatilgan."
+   "uz": "Qumqörğon tumanida tuğilgan jurnalist va jamoat arbobi; Özbekiston Xalq demokratik partiyasi Markaziy Kengaşi raisi örinbosari lavozimida körsatilgan.",
+   "en": "A journalist and public figure born in Qumqo'rg'on district, listed as deputy chairman of the Central Council of the People's Democratic Party of Uzbekistan.",
+   "ru": "Журналист и общественный деятель, родившийся в Кумкурганском районе; указан заместителем председателя Центрального совета Народно-демократической партии Узбекистана."
   },
   "achievements": [
    "2023-yil 15-mart holatiga köra Özbekiston Xalq demokratik partiyasi Markaziy Kengaşi raisi örinbosari bölgan",
@@ -13430,7 +13486,9 @@
   "death_year": null,
   "occupation_id": "davlat",
   "summary": {
-   "uz": "Qumqörğon tumanida tuğilgan moliyachi va davlat xizmatçisi; Markaziy bankning Surxondaryo viloyati boş boşqarmasi hamda viloyat transport boşqarmasiga rahbarlik qilgan."
+   "uz": "Qumqörğon tumanida tuğilgan moliyachi va davlat xizmatçisi; Markaziy bankning Surxondaryo viloyati boş boşqarmasi hamda viloyat transport boşqarmasiga rahbarlik qilgan.",
+   "en": "A financier and civil servant born in Qumqo'rg'on district; he headed the Surxondaryo regional main department of the Central Bank and the regional transport department.",
+   "ru": "Финансист и государственный служащий, родившийся в Кумкурганском районе; руководил Сурхандарьинским областным главным управлением Центрального банка и областным управлением транспорта."
   },
   "achievements": [
    "Markaziy bankning Surxondaryo viloyati boş boşqarmasi boşliğı bölgan",
