@@ -111,6 +111,82 @@
     "jica": {
       "title": "Hisae Takahashi · JICA · Tashguzar–Kumkurgan New Railway Construction Project · Ex-post evaluation, table 5, note 14, Darband case study",
       "url": "https://www2.jica.go.jp/en/evaluation/pdf/2013_UZB-P8_4_f.pdf#page=8"
+    },
+    "angor": {
+      "title": "Angor tumani hokimligi · Angor tumani",
+      "url": "https://gov.uz/oz/angor/pages/about"
+    },
+    "feast": {
+      "title": "Encyclopaedia Iranica · Kingship V. In Eastern Iranian Lands",
+      "url": "https://www.iranicaonline.org/articles/kingship/kingship-v-in-eastern-iranian-lands/"
+    },
+    "bandSites": {
+      "title": "DAI · Bandichan, Surchandarja, Usbekistan · 2012–2013",
+      "url": "https://publications.dainst.org/journals/efb/article/view/1678"
+    },
+    "bandDistrict": {
+      "title": "Bandixon tumani hokimligi · 15.09.2025",
+      "url": "https://gov.uz/oz/bandikhan/news/view/86407"
+    },
+    "recordings": {
+      "title": "UNESCO · Inventory of the Traditional Culture and Folklore of Boysun · 2003–2005",
+      "url": "https://ich.unesco.org/en/projects/establishment-of-inventory-and-preparation-of-a-ten-year-master-plan-for-safeguarding-the-traditional-culture-and-folklore-of-the-boysun-district-00003?projectID=00003"
+    },
+    "hall": {
+      "title": "Encyclopaedia Iranica · Khalchayan",
+      "url": "https://www.iranicaonline.org/articles/khalchayan/"
+    },
+    "tower": {
+      "title": "Islamic Civilization Center in Uzbekistan · Jarkurgan Minaret",
+      "url": "https://iccu.uz/en/news/533"
+    },
+    "sapalli": {
+      "title": "UNESCO · History of Civilizations of Central Asia I, p. 331",
+      "url": "https://fr.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_I%20silk%20road_the%20decline%20of%20the%20bronze%20age%20civilization%20and%20movements%20of%20the%20tribes.pdf#page=6"
+    },
+    "molali": {
+      "title": "N. Boroffka · Molali, Surchandarja, Usbekistan · 2012–2013, fig. 4",
+      "url": "https://publications.dainst.org/journals/efb/article/download/1679/4565"
+    },
+    "qiziriq": {
+      "title": "Qiziriq tumani hokimligi · Hokimiyat haqida",
+      "url": "https://gov.uz/oz/qiziriq/pages/about"
+    },
+    "takiya": {
+      "title": "O‘zA · Surxondaryo viloyati xabarlari · 08.06.2023",
+      "url": "https://uza.uz/oz/posts/surxondaryo-viloyati-xabarlari-qisqa-satrlarda_490975"
+    },
+    "qumqorgon": {
+      "title": "Qumqo‘rg‘on tumani hokimligi · Qumqo‘rg‘on tumani",
+      "url": "https://gov.uz/oz/qumqorgon/pages/about"
+    },
+    "canals": {
+      "title": "Suv xo‘jaligi vazirligi · Qumqo‘rg‘on · 19.11.2024",
+      "url": "https://gov.uz/oz/suvchi/news/view/27915"
+    },
+    "dam": {
+      "title": "President.uz · To‘palang GES · 16.11.2023",
+      "url": "https://president.uz/oz/lists/view/6862"
+    },
+    "water": {
+      "title": "President.uz · Surxondaryoda ichimlik suvi loyihasining birinchi bosqichi · 16.11.2023",
+      "url": "https://www.president.uz/oz/lists/view/6864"
+    },
+    "tilla": {
+      "title": "Encyclopaedia Iranica · Tilla Bulak",
+      "url": "https://www.iranicaonline.org/articles/tilla-bulak/"
+    },
+    "gold": {
+      "title": "Encyclopaedia Iranica · Dal’verzin Tepe",
+      "url": "https://www.iranicaonline.org/articles/dalverzin-tepe/"
+    },
+    "writing": {
+      "title": "UNESCO · History of Civilizations of Central Asia III · The Kushano-Sasanian Kingdom, Languages and scripts",
+      "url": "https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_III%20silk%20road_the%20kushano-sasanian%20kingdom.pdf#page=16"
+    },
+    "museum": {
+      "title": "Madaniy meros agentligi · Termiz arxeologiya muzeyi",
+      "url": "https://gov.uz/oz/madaniymeros/news/view/154781"
     }
   },
   "chapters": [
@@ -1022,5 +1098,419 @@
         "en": "Table 5 gives 5.7 hours. Seven tenths of an hour is 42 minutes. This is a 2013 measure for the route evaluated. Present timetables may differ."
       }
     }
-  ]
+  ],
+  "places": {
+    "angor": {
+      "sites": [
+        "bolaliktepa"
+      ],
+      "sources": [
+        "feast",
+        "angor"
+      ],
+      "title": {
+        "uz": "Ziyofat tugagan, mehmonlar hali ham devorda",
+        "uz_cyrl": "Зиёфат тугаган, меҳмонлар ҳали ҳам деворда",
+        "ru": "Пир закончился, гости остались на стенах",
+        "en": "The feast ended. The guests stayed on the walls."
+      },
+      "lead": {
+        "uz": "Angordagi Bolaliktepa devoriy suratlarida bir manzara qayta-qayta uçraydi. Mehmonlar ziyofatda ötirişibdi.",
+        "uz_cyrl": "Ангордаги Болаликтепа деворий суратларида бир манзара қайта-қайта учрайди. Меҳмонлар зиёфатда ўтиришибди.",
+        "ru": "В росписях Балалыктепа в Ангоре повторяется один сюжет. Гости сидят за пиршественным столом.",
+        "en": "One scene recurs in the murals at Balalyk Tepe in Angor. The guests are feasting."
+      },
+      "body": {
+        "uz": "Olimlar bu suratlarni V asr oxiri yoki VI asrga mansub deb hisoblaşadi. Nega xonaning devorlariga aynan bazm tasvirlangan? Bir talqinga köra, mezbon şu orqali özining saroydagi mavqeini körsatmoqçi bölgan. Bu yerda oddiy xonadonning kundalik dasturxoni qanday bölganini suratdan biliş qiyin.\nAngorning tuman sifatidagi tarixi ança keyin boşlangan. 1952 yil 16 aprelda taşkil topgan tuman 1962 yili Termiz tumaniga qöşilgan. 1979 yil 4 dekabrda Angor yana alohida tuman bölgan.",
+        "uz_cyrl": "Олимлар бу суратларни V аср охири ёки VI асрга мансуб деб ҳисоблашади. Нега хонанинг деворларига айнан базм тасвирланган? Бир талқинга кўра, мезбон шу орқали ўзининг саройдаги мавқеини кўрсатмоқчи бўлган. Бу ерда оддий хонадоннинг кундалик дастурхони қандай бўлганини суратдан билиш қийин.\nАнгорнинг туман сифатидаги тарихи анча кейин бошланган. 1952 йил 16 апрелда ташкил топган туман 1962 йили Термиз туманига қўшилган. 1979 йил 4 декабрда Ангор яна алоҳида туман бўлган.",
+        "ru": "Росписи датируют концом V или VI веком. Почему для украшения зала выбрали именно пир? По одной из версий, так заказчик подчёркивал своё положение при дворе. Судить по этим сценам о повседневной еде местных семей трудно.\nУ самого района другая хронология. Ангорский район образовали 16 апреля 1952 года, в 1962 году присоединили к Термезскому, а 4 декабря 1979 года восстановили.",
+        "en": "Scholars date the paintings to the late fifth or sixth century. Why choose a banquet for the walls of a hall? One interpretation is that the patron wanted visitors to recognise the status of the court. The paintings tell us much less about what local families ate on an ordinary day.\nAngor’s history as a district began much later. Established on 16 April 1952, it became part of Termez district in 1962 and a separate district again on 4 December 1979."
+      }
+    },
+    "bandixon": {
+      "sites": [
+        "bandixontepa-2"
+      ],
+      "sources": [
+        "bandSites",
+        "bandDistrict",
+        "bandixon"
+      ],
+      "title": {
+        "uz": "Bir tepadan boşqasiga ötib, asrlarni keziş mumkinmi?",
+        "uz_cyrl": "Бир тепадан бошқасига ўтиб, асрларни кезиш мумкинми?",
+        "ru": "Из века в век по соседним холмам",
+        "en": "Across the centuries on neighbouring hills"
+      },
+      "lead": {
+        "uz": "Bandixon vohasida arxeologlar ba’zan boşqa davrga ötiş uçun çuqurroq qaziş örniga qöşni tepaga borişadi.",
+        "uz_cyrl": "Бандихон воҳасида археологлар баъзан бошқа даврга ўтиш учун чуқурроқ қазиш ўрнига қўшни тепага боришади.",
+        "ru": "В Бандыханском оазисе, чтобы перейти к другой эпохе, археологам порой достаточно перейти на соседний холм.",
+        "en": "In the Bandixon oasis, moving to another period can mean walking to the next hill instead of digging deeper."
+      },
+      "body": {
+        "uz": "Maydatepada ilk temir davri, Yalangtöştepada antik davr, Qahramontepada esa ilk örta asrlar izlari bor. Ayrim manzilgohlarda keyingi qurilişlar avvalgi qatlamlarni buzmagan. Şuning uçun bir davrga xos buyumlarni ajratiş osonroq.\nTumanning özi ham zamonaviy xaritalarda bir paydo bölib, bir yöqolgan. 1992 yili tuzilgan Bandixon tumani 2010 yili tugatilgan. 2019 yil 30 noyabrda parlament palatalari uni qayta taşkil etiş haqida qaror qabul qilgan.",
+        "uz_cyrl": "Майдатепада илк темир даври, Ялангтўштепада антик давр, Қаҳрамонтепада эса илк ўрта асрлар излари бор. Айрим манзилгоҳларда кейинги қурилишлар аввалги қатламларни бузмаган. Шунинг учун бир даврга хос буюмларни ажратиш осонроқ.\nТуманнинг ўзи ҳам замонавий хариталарда бир пайдо бўлиб, бир йўқолган. 1992 йили тузилган Бандихон тумани 2010 йили тугатилган. 2019 йил 30 ноябрда парламент палаталари уни қайта ташкил этиш ҳақида қарор қабул қилган.",
+        "ru": "Майдатепа относится к раннему железному веку, Ялангтуштепа к античности, а Кахрамонтепа к раннему Средневековью. На некоторых памятниках позднее строительство не нарушило древние слои. Так легче выделить предметы, характерные для одного периода.\nНа современных картах район тоже то появляется, то исчезает. Его создали в 1992 году и упразднили в 2010-м. 30 ноября 2019 года палаты парламента приняли решения о его восстановлении.",
+        "en": "Maydatepa preserves traces of the Early Iron Age, Yalangtushtepa of classical antiquity and Qahramontepa of the early Middle Ages. At some sites later construction left the earlier layers undisturbed. That makes it easier to recognise objects typical of a single period.\nThe district itself comes and goes on modern maps. Established in 1992, it was dissolved in 2010. On 30 November 2019 the two chambers of parliament voted to restore it."
+      }
+    },
+    "boysun": {
+      "sites": [
+        "darband-darasi-temir-darvoza",
+        "teshiktosh-gori"
+      ],
+      "sources": [
+        "recordings",
+        "living"
+      ],
+      "title": {
+        "uz": "Boysun ovozlari qanday yozib olingan?",
+        "uz_cyrl": "Бойсун овозлари қандай ёзиб олинган?",
+        "ru": "Как записывали голоса Байсуна?",
+        "en": "How did Boysun record its voices?"
+      },
+      "lead": {
+        "uz": "Qöşiqning sözlarini daftarga yoziş mumkin. Xonanda qaysi sözni çözib aytganini, sozanda unga qanday jör bölganini-çi?",
+        "uz_cyrl": "Қўшиқнинг сўзларини дафтарга ёзиш мумкин. Хонанда қайси сўзни чўзиб айтганини, созанда унга қандай жўр бўлганини-чи?",
+        "ru": "Слова песни можно записать в тетрадь. А как передать, на каком слове певец задержал голос и как ему ответил музыкант?",
+        "en": "A notebook can hold the words of a song. How do you capture the syllable a singer holds or the way a musician answers?"
+      },
+      "body": {
+        "uz": "2004 yili Boysun böylab ötkazilgan dala tadqiqotlarida matnlar, ovoz yozuvlari, fotosuratlar va videolavhalar yiğildi. UNESCO loyihasida mahalliy an’analarni davom ettirayotgan ustalar, öqituvçilar va talabalarga ham bunday yozuvlar bilan işlaşni örgatiş közda tutilgan edi.\nTöplangan materiallar asosida elektron röyxat tuzildi, audio va video disklar çiqarildi. Boysun madaniy muhiti 2008 yili UNESCOning nomoddiy madaniy meros röyxatiga kirganida ovozlarni saqlaş işi allaqaçon boşlangan edi.",
+        "uz_cyrl": "2004 йили Бойсун бўйлаб ўтказилган дала тадқиқотларида матнлар, овоз ёзувлари, фотосуратлар ва видеолавҳалар йиғилди. ЮНЕСКО лойиҳасида маҳаллий анъаналарни давом эттираётган усталар, ўқитувчилар ва талабаларга ҳам бундай ёзувлар билан ишлашни ўргатиш кўзда тутилган эди.\nТўпланган материаллар асосида электрон рўйхат тузилди, аудио ва видео дисклар чиқарилди. Бойсун маданий муҳити 2008 йили ЮНЕСКОнинг номоддий маданий мерос рўйхатига кирганида овозларни сақлаш иши аллақачон бошланган эди.",
+        "ru": "В 2004 году в Байсуне исследователи собирали тексты, звукозаписи, фотографии и видео. Проект ЮНЕСКО предусматривал обучение полевой работе местных носителей традиций, преподавателей и студентов.\nПо материалам экспедиции составили электронный каталог, выпустили диски с музыкой и видео. Когда в 2008 году культурное пространство Байсуна вошло в список нематериального наследия ЮНЕСКО, работа по сохранению голосов уже шла.",
+        "en": "In 2004 fieldworkers in Boysun collected texts, photographs, sound recordings and video. The UNESCO project included plans to train local tradition bearers, teachers and students in fieldwork.\nThe recordings became part of a digital inventory issued with audio CDs and DVDs. By the time the cultural space of Boysun joined UNESCO’s Intangible Cultural Heritage list in 2008, the work of preserving those voices was already under way."
+      }
+    },
+    "denov": {
+      "sites": [
+        "xolchayon",
+        "budrach"
+      ],
+      "sources": [
+        "hall",
+        "river"
+      ],
+      "title": {
+        "uz": "Xolçayonda devorlardan kimlar qarab turgan?",
+        "uz_cyrl": "Холчаёнда деворлардан кимлар қараб турган?",
+        "ru": "Кто смотрел со стен Халчаяна?",
+        "en": "Who looked down from the walls of Khalchayan?"
+      },
+      "lead": {
+        "uz": "Denov yaqinidagi Xolçayon saroyida mehmon boşini kötarsa, deyarli odam böyi keladigan böyalgan loy haykallarni körgan bölardi.",
+        "uz_cyrl": "Денов яқинидаги Холчаён саройида меҳмон бошини кўтарса, деярли одам бўйи келадиган бўялган лой ҳайкалларни кўрган бўларди.",
+        "ru": "Подняв голову во дворце Халчаяна близ Денау, гость увидел бы раскрашенные глиняные фигуры почти в человеческий рост.",
+        "en": "A visitor looking up in the palace near Denov would have seen painted clay figures almost as tall as the people in the room."
+      },
+      "body": {
+        "uz": "Arxeolog Galina Pugaçenkova tiklagan manzarada katta zalning uç devori yuqorisida haykallar guruh-guruh bölib joylaşgan. Törtinçi devorga suratlar işlangan. Ularning ayrim parçalarigina saqlangan.\nOtliqlar tasvirini ayrim olimlar harbiy ğalaba sahnasi deb talqin qilişadi. Saroyning qaçon qurilgani ham bahsli. Şu bois zalni tasavvur qiliş bilan unda aynan qaysi voqea aks etganini aniqlaş ikki xil masala.",
+        "uz_cyrl": "Археолог Галина Пугаченкова тиклаган манзарада катта залнинг уч девори юқорисида ҳайкаллар гуруҳ-гуруҳ бўлиб жойлашган. Тўртинчи деворга суратлар ишланган. Уларнинг айрим парчаларигина сақланган.\nОтлиқлар тасвирини айрим олимлар ҳарбий ғалаба саҳнаси деб талқин қилишади. Саройнинг қачон қурилгани ҳам баҳсли. Шу боис зални тасаввур қилиш билан унда айнан қайси воқеа акс этганини аниқлаш икки хил масала.",
+        "ru": "В реконструкции археолога Галины Пугаченковой скульптурные группы занимали верхнюю часть трёх стен главного зала. На четвёртой находилась роспись, от которой уцелели лишь фрагменты.\nСцену с всадниками некоторые исследователи трактуют как изображение военной победы. Спорной остаётся и дата строительства. Представить устройство зала оказывается проще, чем назвать точное событие, которое там увековечили.",
+        "en": "In archaeologist Galina Pugachenkova’s reconstruction, groups of sculptures filled the upper parts of three walls of the main hall. Paintings covered the fourth. Only fragments of those paintings survive.\nSome scholars read the scene of horsemen as a military victory. The date of the palace is also disputed. Reconstructing the arrangement of the room is easier than identifying the precise event its designers wanted visitors to remember."
+      }
+    },
+    "jarqorgon": {
+      "sites": [
+        "jarqorgon-minorasi"
+      ],
+      "sources": [
+        "tower",
+        "rail"
+      ],
+      "title": {
+        "uz": "Minoradagi me’morning imzosi",
+        "uz_cyrl": "Минорадаги меъморнинг имзоси",
+        "ru": "Имя зодчего на минарете",
+        "en": "An architect’s name on the minaret"
+      },
+      "lead": {
+        "uz": "Jarqörğon minorasiga uzoqdan qarasangiz, u qat-qat burmalangan matoga öxşaydi. Yaqindan esa bu naqş qanday yasalganini körasiz.",
+        "uz_cyrl": "Жарқўрғон минорасига узоқдан қарасангиз, у қат-қат бурмаланган матога ўхшайди. Яқиндан эса бу нақш қандай ясалганини кўрасиз.",
+        "ru": "Издали Джаркурганский минарет напоминает складки ткани. Вблизи видно, как мастера создали этот узор.",
+        "en": "From a distance, the minaret of Jarqo‘rg‘on resembles pleated cloth. Up close, you can see how the builders made those folds."
+      },
+      "body": {
+        "uz": "Sakkiz qirrali asos ustida ön oltita yarim ustun bor. Ustalar ğiştlarni goh tik, goh yotqizib terişgan. Minoraning quyi qismidagi kufiy bitikda me’mor Ali ibn Muhammad Saraxsiyning ismi saqlanib qolgan. Minora 1108–1109 yillarda qurilgan.\nOradan sakkiz asrdan köproq vaqt ötib, 1927 yili Termizdan Jarqörğonga poyezd qatnay boşladi. Tuman tarixini öqişni şu ikki inşootdan boşlaş mumkin. Birida ustaning ismi, ikkinçisida şaharlar orasidagi qatnov tarixi saqlangan.",
+        "uz_cyrl": "Саккиз қиррали асос устида ўн олтита ярим устун бор. Усталар ғиштларни гоҳ тик, гоҳ ётқизиб теришган. Миноранинг қуйи қисмидаги куфий битикда меъмор Али ибн Муҳаммад Сарахсийнинг исми сақланиб қолган. Минора 1108–1109 йилларда қурилган.\nОрадан саккиз асрдан кўпроқ вақт ўтиб, 1927 йили Термиздан Жарқўрғонга поезд қатнай бошлади. Туман тарихини ўқишни шу икки иншоотдан бошлаш мумкин. Бирида устанинг исми, иккинчисида шаҳарлар орасидаги қатнов тарихи сақланган.",
+        "ru": "На восьмигранном основании стоят шестнадцать полуколонн. Кирпичи уложены то вертикально, то горизонтально. Куфическая надпись внизу сохранила имя зодчего Али ибн Мухаммада Сарахси. Минарет построили в 1108–1109 годах.\nСпустя восемь столетий, в 1927 году, из Термеза в Джаркурган пошли поезда. Минарет и железная дорога позволяют прочитать две страницы местной истории. Одна хранит имя мастера, другая рассказывает о связях с соседним городом.",
+        "en": "Sixteen half-columns rise from an octagonal base. The builders alternated vertical and horizontal bricks. A Kufic inscription near the base preserves the name of the architect, Ali ibn Muhammad Sarakhsi. The tower dates to 1108–09.\nMore than eight centuries later, in 1927, trains began running here from Termez. The minaret and the railway offer two ways into local history. One records the name of an individual craftsman, the other a changing connection between towns."
+      }
+    },
+    "muzrabot": {
+      "sites": [
+        "sopollitepa"
+      ],
+      "sources": [
+        "sapalli",
+        "migration"
+      ],
+      "title": {
+        "uz": "Sopollitepa örtasidagi oçiq maydon",
+        "uz_cyrl": "Сополлитепа ўртасидаги очиқ майдон",
+        "ru": "Открытая площадь в центре Сапаллитепа",
+        "en": "The open square at Sapallitepa"
+      },
+      "lead": {
+        "uz": "Muzrabotda bronza davri odamlari yaşagan qal’aning har bir tomoni 82 metr bölgan. Uning örtasida esa katta oçiq joy qoldirişgan.",
+        "uz_cyrl": "Музработда бронза даври одамлари яшаган қалъанинг ҳар бир томони 82 метр бўлган. Унинг ўртасида эса катта очиқ жой қолдиришган.",
+        "ru": "Каждая сторона крепости бронзового века в Музрабате имела длину 82 метра. В центре строители оставили открытое пространство.",
+        "en": "Each side of this Bronze Age fortress in Muzrabot measured 82 metres. Its builders left the centre open."
+      },
+      "body": {
+        "uz": "Xom ğiştdan kötarilgan devorlar böylab tor yölakka öxşaş xonalar çözilgan. Örtadagi maydonning tört tomonida odamlar yaşaydigan va işlaydigan kiçik binolar joylaşgan. Arxeologlar har bir binolar guruhida öçoqlar bir xil qurilganini payqaşgan.\nŞu hududning ança yaqin tarixida esa boşqa bir savol tuğiladi. Bu yerdagi oilalar qayerdan kelgan? 1954 yilgi köçirişlar haqidagi tadqiqotda birgina Darbanddan hozirgi Muzrabot hududiga 150 xöjalik köçirilgani qayd etilgan.",
+        "uz_cyrl": "Хом ғиштдан кўтарилган деворлар бўйлаб тор йўлакка ўхшаш хоналар чўзилган. Ўртадаги майдоннинг тўрт томонида одамлар яшайдиган ва ишлайдиган кичик бинолар жойлашган. Археологлар ҳар бир бинолар гуруҳида ўчоқлар бир хил қурилганини пайқашган.\nШу ҳудуднинг анча яқин тарихида эса бошқа бир савол туғилади. Бу ердаги оилалар қаердан келган? 1954 йилги кўчиришлар ҳақидаги тадқиқотда биргина Дарбанддан ҳозирги Музработ ҳудудига 150 хўжалик кўчирилгани қайд этилган.",
+        "ru": "Вдоль сырцовых стен тянулись узкие комнаты, похожие на коридоры. С четырёх сторон площади стояли небольшие здания, где люди жили и работали. Археологи заметили, что внутри каждой группы построек очаги устроены одинаково.\nО более близком прошлом этих мест можно задать другой вопрос. Откуда приехали здешние семьи? По данным исследования переселений 1954 года, из одного только Дарбанда на территорию современного Музрабата переселили 150 хозяйств.",
+        "en": "Long narrow rooms ran beside mud-brick walls. Groups of small buildings where people lived and worked lined all four sides of the central square. Archaeologists noticed that within each group the hearths shared a common design.\nFor the more recent history of these lands, a different question arises. Where did the families come from? A study of resettlement in 1954 records 150 households moved to present-day Muzrabot from the village of Darband alone."
+      }
+    },
+    "oltinsoy": {
+      "sites": [
+        "molalitepa"
+      ],
+      "sources": [
+        "molali",
+        "oltinsoy"
+      ],
+      "title": {
+        "uz": "Közaning yelkasiga qarang",
+        "uz_cyrl": "Кўзанинг елкасига қаранг",
+        "ru": "Посмотрите на плечики сосуда",
+        "en": "Look at the shoulder of the jar"
+      },
+      "lead": {
+        "uz": "Molalidagi katta sopol idişning oğzidan pastga qarab borsangiz, böyni bilan qorni tutaşgan joyda tekis qirralarga közingiz tuşadi.",
+        "uz_cyrl": "Молалидаги катта сопол идишнинг оғзидан пастга қараб борсангиз, бўйни билан қорни туташган жойда текис қирраларга кўзингиз тушади.",
+        "ru": "Проследите взглядом от горлышка крупного сосуда из Молали к его широкой части. На переходе видны плоские грани.",
+        "en": "Follow the neck of a large jar from Molali down to its widest part. Where the vessel begins to widen, you can see a series of flat faces."
+      },
+      "body": {
+        "uz": "Arxeologlar idişning bu qismini yelka deb ataşadi. Molalida qirrali yelka ham qölda yasalgan, ham çarxda işlangan idişlarda uçraydi. Ustalarning iş usuli har xil, ammo şakl tanlaşda öxşaşlik bor.\nBaqtriya bronza davrining bir bosqiçi şu manzilgoh nomi bilan ataladi. Oltinsoy tumani degan nom esa rasmiy xaritaga 1981 yil 23 noyabrda, Şörçi va Denov hududlarining bir qismidan yangi tuman tuzilganda kirgan.",
+        "uz_cyrl": "Археологлар идишнинг бу қисмини елка деб аташади. Молалида қиррали елка ҳам қўлда ясалган, ҳам чархда ишланган идишларда учрайди. Усталарнинг иш усули ҳар хил, аммо шакл танлашда ўхшашлик бор.\nБақтрия бронза даврининг бир босқичи шу манзилгоҳ номи билан аталади. Олтинсой тумани деган ном эса расмий харитага 1981 йил 23 ноябрда, Шўрчи ва Денов ҳудудларининг бир қисмидан янги туман тузилганда кирган.",
+        "ru": "Археологи называют эту часть плечиками. В Молали грани встречаются и на лепной посуде, и на сосудах, изготовленных на гончарном круге. Мастера пользовались разными приёмами, но выбирали сходную форму.\nИменем поселения назвали этап бронзового века Бактрии. Современный Алтынсайский район появился на карте 23 ноября 1981 года, когда в него вошли части Шурчинского и Денауского районов.",
+        "en": "Archaeologists call this part the shoulder. At Molali, both handmade jars and vessels turned on a wheel have these facets. Potters working in different ways chose a similar shape.\nThe settlement gave its name to a phase of the Bactrian Bronze Age. Oltinsoy district appeared on the modern map on 23 November 1981, formed from parts of Sho‘rchi and Denov."
+      }
+    },
+    "qiziriq": {
+      "sites": [
+        "takiya-ota-ziyoratgohi"
+      ],
+      "sources": [
+        "qiziriq",
+        "takiya",
+        "bandixon"
+      ],
+      "title": {
+        "uz": "Takiya otada kim dafn etilgan?",
+        "uz_cyrl": "Такия отада ким дафн этилган?",
+        "ru": "Кто похоронен в Такия-ота?",
+        "en": "Who is buried at Takiya Ota?"
+      },
+      "lead": {
+        "uz": "Qiziriqdagi Takiya ota ziyoratgohi haqida söragan odam Xoja Qutbiddin nomini eşitişi mumkin. Bu nom bizga qaysi manba orqali yetib kelgan?",
+        "uz_cyrl": "Қизириқдаги Такия ота зиёратгоҳи ҳақида сўраган одам Хожа Қутбиддин номини эшитиши мумкин. Бу ном бизга қайси манба орқали етиб келган?",
+        "ru": "У святыни Такия-ота в Кизирикском районе можно услышать имя Ходжи Кутбиддина. Из какого источника оно нам известно?",
+        "en": "Visitors to the shrine in Qiziriq may hear the name Khoja Qutbiddin. Where does that identification come from?"
+      },
+      "body": {
+        "uz": "2023 yili ÖzA muxbiri maqbaraga eltuvçi yölaklar qurilayotgani haqida xabar bergan. Maqolada Xoja Qutbiddin nomi mahalliy rivoyatda uçraşi, dafn etilgan kişining ismi esa aniq ma’lum emasligi aytilgan. Xonaqohning öng tomonida xilvatda ibodat qiliş uçun möljallangan çillaxona bor.\nTuman tarixidagi ayrim sanalarni hujjatlardan aniqlaş osonroq. Qiziriq 1975 yil 6 martda tuzilgan. 2019 yili Bandixon qayta taşkil etilganda Qiziriqning ham çegaralari özgargan.",
+        "uz_cyrl": "2023 йили ЎзА мухбири мақбарага элтувчи йўлаклар қурилаётгани ҳақида хабар берган. Мақолада Хожа Қутбиддин номи маҳаллий ривоятда учраши, дафн этилган кишининг исми эса аниқ маълум эмаслиги айтилган. Хонақоҳнинг ўнг томонида хилватда ибодат қилиш учун мўлжалланган чиллахона бор.\nТуман тарихидаги айрим саналарни ҳужжатлардан аниқлаш осонроқ. Қизириқ 1975 йил 6 мартда тузилган. 2019 йили Бандихон қайта ташкил этилганда Қизириқнинг ҳам чегаралари ўзгарган.",
+        "ru": "В 2023 году УзА сообщало о строительстве дорожек к мавзолею. В репортаже имя Ходжи Кутбиддина приводится как часть местного предания. Личность погребённого достоверно не установлена. Справа в ханаке есть чиллахона, помещение для уединённой молитвы.\nНекоторые даты истории района легче установить по документам. Кизирикский район создали 6 марта 1975 года. В 2019 году при восстановлении Бандыханского района границы Кизирикского изменились.",
+        "en": "In 2023 Uzbekistan’s national news agency reported on new paths being built to the mausoleum. Its account places the name Khoja Qutbiddin in local tradition. The identity of the person buried here remains uncertain. On the right side of the Sufi lodge is a chillakhona, a room for prayer in seclusion.\nOther dates in local history are easier to establish from records. Qiziriq district was created on 6 March 1975. Its boundaries changed in 2019 when Bandixon district was re-established."
+      }
+    },
+    "qumqorgon": {
+      "sites": [
+        "surxon-suv-ombori"
+      ],
+      "sources": [
+        "qumqorgon",
+        "canals",
+        "jica"
+      ],
+      "title": {
+        "uz": "Suv ombori yonida ham suv tanqis böladimi?",
+        "uz_cyrl": "Сув омбори ёнида ҳам сув танқис бўладими?",
+        "ru": "Почему у водохранилища не хватает воды?",
+        "en": "How can fields beside a reservoir run short of water?"
+      },
+      "lead": {
+        "uz": "Qumqörğon hududida Janubiy Surxon suv ombori joylaşgan. Lekin dalagaça bölgan oxirgi ariqning ahvoli ham hosil uçun muhim.",
+        "uz_cyrl": "Қумқўрғон ҳудудида Жанубий Сурхон сув омбори жойлашган. Лекин далагача бўлган охирги ариқнинг аҳволи ҳам ҳосил учун муҳим.",
+        "ru": "В Кумкурганском районе находится Южно-Сурханское водохранилище. Для урожая важно и состояние последнего арыка на пути к полю.",
+        "en": "The South Surkhan reservoir lies in Qumqo‘rg‘on. For a farmer, the condition of the last ditch leading to the field matters too."
+      },
+      "body": {
+        "uz": "1977 yil 24 martda tuzilgan tumanning örtasidan Surxondaryo şimoldan janubga oqib ötadi. 2024 yil noyabrida Suv xöjaligi vazirligi tumandagi köplab ekin maydonlarida suv yetişmayotgani haqida yozdi. Suv yölda kamroq yöqolişi uçun mahalliy suvçilar kanal va ariqlarni betonlaşayotgan edi.\nXaritada Qumqörğondan şimoli-ğarbga qarab ketgan boşqa bir yölni ham topiş mumkin. Bu Boysun orqali Qaşqadaryoga olib boradigan temir yöl. Bir yöl suvni dalaga, ikkinçisi yukni boşqa viloyatga yetkazadi.",
+        "uz_cyrl": "1977 йил 24 мартда тузилган туманнинг ўртасидан Сурхондарё шимолдан жанубга оқиб ўтади. 2024 йил ноябрида Сув хўжалиги вазирлиги тумандаги кўплаб экин майдонларида сув етишмаётгани ҳақида ёзди. Сув йўлда камроқ йўқолиши учун маҳаллий сувчилар канал ва ариқларни бетонлашаётган эди.\nХаритада Қумқўрғондан шимоли-ғарбга қараб кетган бошқа бир йўлни ҳам топиш мумкин. Бу Бойсун орқали Қашқадарёга олиб борадиган темир йўл. Бир йўл сувни далага, иккинчиси юкни бошқа вилоятга етказади.",
+        "ru": "Через середину района, созданного 24 марта 1977 года, с севера на юг течёт Сурхандарья. В ноябре 2024 года Министерство водного хозяйства сообщило о нехватке воды на значительной части посевных площадей района. Чтобы уменьшить потери по дороге к полям, местные специалисты бетонировали каналы и арыки.\nНа карте от Кумкургана на северо-запад уходит и другая линия. Это железная дорога через Байсун в Кашкадарью. По одному пути вода идёт к полям, по другому грузы отправляются в соседнюю область.",
+        "en": "The Surkhandarya River runs north to south through the middle of the district, established on 24 March 1977. In November 2024 the water ministry reported shortages across much of the district’s cultivated land. Local crews were lining canals and smaller irrigation channels with concrete to reduce losses along the way.\nOn a map, another line leads northwest from Qumqo‘rg‘on. It is the railway through Boysun to Kashkadarya. One network takes water to the fields. The other carries freight to the neighbouring region."
+      }
+    },
+    "sariosiyo": {
+      "sites": [
+        "topalang-suv-ombori"
+      ],
+      "sources": [
+        "dam",
+        "water"
+      ],
+      "title": {
+        "uz": "Töpalang suvi qayerga boradi?",
+        "uz_cyrl": "Тўпаланг суви қаерга боради?",
+        "ru": "Куда идёт вода Тупаланга?",
+        "en": "Where does the water from To‘palang go?"
+      },
+      "lead": {
+        "uz": "Sariosiyo toğlarida erigan qor suvi yölini kuzatsangiz, bir joyda elektr stansiyasiga, boşqa joyda içimlik suvi quvuriga duç kelasiz.",
+        "uz_cyrl": "Сариосиё тоғларида эриган қор суви йўлини кузатсангиз, бир жойда электр станциясига, бошқа жойда ичимлик суви қувурига дуч келасиз.",
+        "ru": "Если проследить путь талой воды из гор Сариасийского района, он приведёт и к электростанции, и к трубам питьевого водоснабжения.",
+        "en": "Follow the snowmelt from the mountains of Sariosiyo and you will find both a power station and a drinking water network."
+      },
+      "body": {
+        "uz": "2006 yili Töpalang gidroelektr stansiyasi işga tuşganda uning ikkita agregati jami 30 megavatt quvvatga ega edi. Keyinçalik töğon 20 metrga kötarildi. Suv omborining siğimi 380 milliondan 500 million kub metrga yetdi.\n2023 yil noyabrida içimlik suvi loyihasining birinçi bosqiçi işga tuşdi. Rejadagi 380 kilometr quvurning 159 kilometri asosiy tarmoqqa, qolgan 221 kilometri şahar va tumanlarga suv yetkazuvçi tarmoqlarga töğri kelardi.",
+        "uz_cyrl": "2006 йили Тўпаланг гидроэлектр станцияси ишга тушганда унинг иккита агрегати жами 30 мегаватт қувватга эга эди. Кейинчалик тўғон 20 метрга кўтарилди. Сув омборининг сиғими 380 миллиондан 500 миллион куб метрга етди.\n2023 йил ноябрида ичимлик суви лойиҳасининг биринчи босқичи ишга тушди. Режадаги 380 километр қувурнинг 159 километри асосий тармоққа, қолган 221 километри шаҳар ва туманларга сув етказувчи тармоқларга тўғри келарди.",
+        "ru": "В 2006 году на Тупалангской ГЭС запустили два агрегата общей мощностью 30 мегаватт. Позже плотину подняли на 20 метров. Вместимость водохранилища выросла с 380 до 500 миллионов кубометров.\nВ ноябре 2023 года заработала первая очередь проекта питьевого водоснабжения. Из запланированных 380 километров труб на магистраль приходилось 159, на сети для городов и районов — ещё 221 километр.",
+        "en": "When the To‘palang hydroelectric plant began operating in 2006, its two units had a combined capacity of 30 megawatts. Raising the dam by 20 metres later increased reservoir capacity from 380 million to 500 million cubic metres.\nIn November 2023 the first phase of a drinking water project opened. Of the 380 kilometres of pipes in the plan, 159 were for the main pipeline and 221 for the connections serving towns and districts."
+      }
+    },
+    "sherobod": {
+      "sites": [
+        "zarautsoy-qoyatosh-rasmlari",
+        "jarqoton"
+      ],
+      "sources": [
+        "tilla",
+        "rock"
+      ],
+      "title": {
+        "uz": "Tillabuloqda donni qanday maydalaşgan?",
+        "uz_cyrl": "Тиллабулоқда донни қандай майдалашган?",
+        "ru": "Чем мололи зерно в Тиллабулаке?",
+        "en": "How did people grind grain at Tilla Bulak?"
+      },
+      "lead": {
+        "uz": "Paşxurt tekisligidagi Tillabuloqdan topilgan toş buyumlarning köpini qöl tegirmonlari va don yançişga yaroqli toşlar taşkil etadi.",
+        "uz_cyrl": "Пашхурт текислигидаги Тиллабулоқдан топилган тош буюмларнинг кўпини қўл тегирмонлари ва дон янчишга яроқли тошлар ташкил этади.",
+        "ru": "Большинство каменных предметов из Тиллабулака на Пашхуртской равнине составляют ручные мельницы и камни для толчения.",
+        "en": "Hand mills and pounding stones account for most of the stone objects recovered at Tilla Bulak on the Pashkhurt plain."
+      },
+      "body": {
+        "uz": "Arxeologlar bronza davriga oid bu kiçik manzilgohda odamlar yaşagan va oziq-ovqat tayyorlagan xonalarni örganişdi. Ösimlik qoldiqlari orasida arpa va buğdoy köp uçraydi. Toş qurollar bilan don qoldiqlari bir-birini töldiradi. Qanday taom pişirilganini esa ulardan aniq aytib bölmaydi.\nŞerobodning boşqa bir joyida, Zarautsoyda, ov manzaralari qoyada saqlangan. Odamlar qanday tirikçilik qilganini bir joyda rasmdan, boşqasida kundalik anjomlardan örganamiz.",
+        "uz_cyrl": "Археологлар бронза даврига оид бу кичик манзилгоҳда одамлар яшаган ва озиқ-овқат тайёрлаган хоналарни ўрганишди. Ўсимлик қолдиқлари орасида арпа ва буғдой кўп учрайди. Тош қуроллар билан дон қолдиқлари бир-бирини тўлдиради. Қандай таом пиширилганини эса улардан аниқ айтиб бўлмайди.\nШерободнинг бошқа бир жойида, Зараутсойда, ов манзаралари қояда сақланган. Одамлар қандай тирикчилик қилганини бир жойда расмдан, бошқасида кундалик анжомлардан ўрганамиз.",
+        "ru": "Археологи исследовали комнаты небольшого поселения бронзового века, где жили люди и обрабатывали продукты. Среди растительных остатков преобладают ячмень и пшеница. Орудия и остатки зерна дополняют друг друга, хотя точный рецепт блюда по ним восстановить трудно.\nВ другом месте Шерабадского района, в Зараутсае, на скалах сохранились сцены охоты. Об одном занятии нам рассказывают изображения, о другом — повседневная утварь.",
+        "en": "Archaeologists excavated rooms in this small Bronze Age settlement where people lived and processed food. Barley and wheat dominate the plant remains. The tools and the grain help explain each other, although neither gives us a recipe.\nElsewhere in Sherobod, the rock paintings of Zarautsoy show a hunt. In one place, we learn how people made a living by looking at pictures. In another, we can examine the tools they handled."
+      }
+    },
+    "shorchi": {
+      "sites": [
+        "dalvarzintepa",
+        "qiziltepa-shorchi"
+      ],
+      "sources": [
+        "gold"
+      ],
+      "title": {
+        "uz": "Dalvarzintepa xazinasi topilgan şaharning uylari",
+        "uz_cyrl": "Далварзинтепа хазинаси топилган шаҳарнинг уйлари",
+        "ru": "Дома города, где нашли клад Дальверзинтепа",
+        "en": "Inside the houses of Dalverzintepa"
+      },
+      "lead": {
+        "uz": "Şörçidagi Dalvarzintepa uylaridan birida oltin taqinçoqlar va quymalar topilgan. Ayrim quymalarning vazni xaroştxi yozuvida körsatilgan.",
+        "uz_cyrl": "Шўрчидаги Далварзинтепа уйларидан бирида олтин тақинчоқлар ва қуймалар топилган. Айрим қуймаларнинг вазни хароштхи ёзувида кўрсатилган.",
+        "ru": "В одном из домов Дальверзинтепа в Шурчинском районе нашли золотые украшения и слитки. На некоторых слитках вес обозначен письмом кхароштхи.",
+        "en": "In one house at Dalverzintepa in Sho‘rchi, excavators found gold ornaments and ingots. Some ingots carry their weight in Kharoshthi script."
+      },
+      "body": {
+        "uz": "Xazinadan bir oz çalğib, şahardagi katta uyning tuzilişiga qaraylik. Kirişda ustunli ayvon, undan keyin dahliz bor edi. Markaziy zalni yölak örab turgan. Yaşaş va işlaş uçun alohida xonalar ajratilgan. Uylarga suv yer osti yöllari orqali kelgan.\nŞahar çekkasida esa kulollar mahallasi bölgan. U yerda ustaxonalar va xumdonlar topilgan. Bir xonadondagi oltin boylik haqida sözlasa, suv yöllari butun şaharning kundalik taşvişini körsatadi.",
+        "uz_cyrl": "Хазинадан бир оз чалғиб, шаҳардаги катта уйнинг тузилишига қарайлик. Киришда устунли айвон, ундан кейин даҳлиз бор эди. Марказий зални йўлак ўраб турган. Яшаш ва ишлаш учун алоҳида хоналар ажратилган. Уйларга сув ер ости йўллари орқали келган.\nШаҳар чеккасида эса кулоллар маҳалласи бўлган. У ерда устахоналар ва хумдонлар топилган. Бир хонадондаги олтин бойлик ҳақида сўзласа, сув йўллари бутун шаҳарнинг кундалик ташвишини кўрсатади.",
+        "ru": "Оставим на минуту клад и проследим план большого городского дома. У входа находился айван с колоннами, за ним вестибюль. Вокруг центрального зала шёл коридор. Для жилья и работы были отдельные помещения. Вода поступала в дома под землёй.\nНа окраине археологи нашли квартал гончаров с мастерскими и печами. Золото рассказывает о богатстве одного дома, а водоводы — о повседневных нуждах целого города.",
+        "en": "Leave the treasure for a moment and follow the plan of a large house in this town. A columned porch led into an entrance chamber. A corridor wrapped around the central hall. People had separate spaces for living and working. Water reached the houses through underground conduits.\nAt the edge of town archaeologists found a potters’ quarter with workshops and kilns. The gold tells us about the wealth of one household. The water system reveals a daily concern shared across the town."
+      }
+    },
+    "termiz-tumani": {
+      "sites": [
+        "qoratepa",
+        "fayoztepa"
+      ],
+      "sources": [
+        "writing",
+        "old"
+      ],
+      "title": {
+        "uz": "Idiş kimniki edi?",
+        "uz_cyrl": "Идиш кимники эди?",
+        "ru": "Чей это сосуд?",
+        "en": "Whose vessel was it?"
+      },
+      "lead": {
+        "uz": "Qoratepadagi buddaviy monastirdan topilgan qisqa bitiklar ba’zan birovning ismini, ba’zan esa idişdan kim foydalanişini bildirgan.",
+        "uz_cyrl": "Қоратепадаги буддавий монастирдан топилган қисқа битиклар баъзан бировнинг исмини, баъзан эса идишдан ким фойдаланишини билдирган.",
+        "ru": "В буддийском монастыре Каратепа короткие надписи могли сообщать имя дарителя или указывать, кто пользуется сосудом.",
+        "en": "At the Buddhist monastery of Kara-tepe a few written words could name a donor or identify who used a vessel."
+      },
+      "body": {
+        "uz": "Xaroştxi yozuvidagi köplab bağişlovlarni uçta savol orqali öqiş mumkin. Kim berdi? Nima berdi? Kimga berdi? Brahmi yozuvidagi ba’zi bitiklarda esa rohiblar jamoasi, monastir yoki ta’lim maktabi tilga olingan.\nŞu bir neça söz orqali qadimgi Termizdagi odamlarning özaro munosabatlarini tasavvur qiliş mumkin. Bugun Qoratepani xaritadan qidirsangiz, hozirgi Termiz şahrining şimoli-ğarbidagi Eski Termiz hududiga e’tibor bering.",
+        "uz_cyrl": "Хароштхи ёзувидаги кўплаб бағишловларни учта савол орқали ўқиш мумкин. Ким берди? Нима берди? Кимга берди? Браҳми ёзувидаги баъзи битикларда эса роҳиблар жамоаси, монастир ёки таълим мактаби тилга олинган.\nШу бир неча сўз орқали қадимги Термиздаги одамларнинг ўзаро муносабатларини тасаввур қилиш мумкин. Бугун Қоратепани харитадан қидирсангиз, ҳозирги Термиз шаҳрининг шимоли-ғарбидаги Эски Термиз ҳудудига эътибор беринг.",
+        "ru": "Многие посвящения письмом кхароштхи можно прочесть как ответы на три вопроса. Кто дал? Что именно? Кому? В некоторых надписях письмом брахми упоминаются община монахов, монастырь или школа.\nНесколько слов позволяют представить отношения между людьми в древнем Термезе. Чтобы найти Каратепа на карте, ищите Старый Термез к северо-западу от современного города.",
+        "en": "Many dedications in Kharoshthi script answer three questions. Who gave the gift? What was it? Who received it? Some inscriptions in Brahmi mention a community of monks, a monastery or a school.\nA few words can reveal relationships between people who lived in ancient Termez. To locate Kara-tepe on a map today, look for Old Termez northwest of the modern city."
+      }
+    },
+    "uzun": {
+      "sites": [
+        "oqostona-bobo-maqbarasi"
+      ],
+      "sources": [
+        "uzun"
+      ],
+      "title": {
+        "uz": "Hovlidagi tok neça yillik?",
+        "uz_cyrl": "Ҳовлидаги ток неча йиллик?",
+        "ru": "Сколько лет виноградной лозе во дворе?",
+        "en": "How old is the vine in the courtyard?"
+      },
+      "lead": {
+        "uz": "Uzunning Yangi rözğor mahallasida 2018 yili boşlangan uzumçilik taşabbusi haqidagi qaydda har bir xonadonga kamida ön tupdan tok ekilgani aytilgan.",
+        "uz_cyrl": "Узуннинг Янги рўзғор маҳалласида 2018 йили бошланган узумчилик ташаббуси ҳақидаги қайдда ҳар бир хонадонга камида ўн тупдан ток экилгани айтилган.",
+        "ru": "По сведениям районной администрации, в 2018 году в махалле Янги рузгор в Узуне начали развивать виноградарство. В каждом дворе посадили не менее десяти кустов.",
+        "en": "In Uzun’s Yangi Ro‘zg‘or neighbourhood, a local account dates a grape-growing initiative to 2018. The district administration reports that each household planted at least ten vines."
+      },
+      "body": {
+        "uz": "Tokni kim ekkani, qaysi navni tanlagani va birinçi hosilni qaçon olgani haqida esa xonadon egalari aytib bera oladi. Oilaviy suratlardagi söriga e’tibor bering. Bir hovlining özida bir neça yillik özgarişni köriş mumkin.\nYanada eskiroq suratning orqasida Sariosiyo deb yozilgan bölsa, sanasini tekşiring. 1942 yilda taşkil etilgan Uzun tumani 1959 yilda Sariosiyoga qöşilgan, 1991 yil 29 martda qayta tuzilgan.",
+        "uz_cyrl": "Токни ким эккани, қайси навни танлагани ва биринчи ҳосилни қачон олгани ҳақида эса хонадон эгалари айтиб бера олади. Оилавий суратлардаги сўрига эътибор беринг. Бир ҳовлининг ўзида бир неча йиллик ўзгаришни кўриш мумкин.\nЯнада эскироқ суратнинг орқасида Сариосиё деб ёзилган бўлса, санасини текширинг. 1942 йилда ташкил этилган Узун тумани 1959 йилда Сариосиёга қўшилган, 1991 йил 29 мартда қайта тузилган.",
+        "ru": "Кто сажал лозу, какой сорт выбрали и когда собрали первый урожай, лучше всего помнят сами хозяева. Присмотритесь к виноградной беседке на семейных фотографиях. По одному двору можно проследить перемены за несколько лет.\nА если на обороте старого снимка указана Сариасия, проверьте дату. Созданный в 1942 году Узунский район в 1959 году присоединили к Сариасийскому и восстановили 29 марта 1991 года.",
+        "en": "The people who tended them can tell you who planted the vines, which varieties they chose and when they picked their first grapes. Look for the trellis in family photographs. Several years of change may be visible in a single courtyard.\nIf an older photograph has Sariosiyo written on the back, check the date. Uzun district was established in 1942, incorporated into Sariosiyo in 1959 and restored on 29 March 1991."
+      }
+    },
+    "termiz-shahri": {
+      "sites": [
+        "termiz-arxeologiya-muzeyi"
+      ],
+      "sources": [
+        "museum",
+        "old",
+        "rail"
+      ],
+      "title": {
+        "uz": "Ikki Termizni boğlagan muzey",
+        "uz_cyrl": "Икки Термизни боғлаган музей",
+        "ru": "Музей, который связывает два Термеза",
+        "en": "The museum that connects two cities"
+      },
+      "lead": {
+        "uz": "Termiz arxeologiya muzeyi 2002 yil 2 aprelda taşkil etilgan. Uning töplamida bronza davridan XX asrgaça bölgan topilmalar bor.",
+        "uz_cyrl": "Термиз археология музейи 2002 йил 2 апрелда ташкил этилган. Унинг тўпламида бронза давридан XX асргача бўлган топилмалар бор.",
+        "ru": "Термезский археологический музей основан 2 апреля 2002 года. Его коллекции охватывают время от бронзового века до XX столетия.",
+        "en": "The Termez Archaeological Museum was established on 2 April 2002. Its collections span the Bronze Age to the twentieth century."
+      },
+      "body": {
+        "uz": "Muzeyda biror buyum oldida töxtab, yorliqdan u qayerda topilganini qidiring. Agar «Eski Termiz» deb yozilgan bölsa, xayolan zamonaviy şahardan şimoli-ğarbga yöl oling. Qadimgi şahar xarobalari öşa tomonda.\nHozirgi Termiz esa XIX asr oxirida Pattakesar yaqinida qurilgan harbiy istehkom atrofida ulğaygan. Bir buyumning topilgan joyi bilan bugun saqlanayotgan joyini soliştiriş şaharning özi qanday özgarganini körsatadi.",
+        "uz_cyrl": "Музейда бирор буюм олдида тўхтаб, ёрлиқдан у қаерда топилганини қидиринг. Агар «Эски Термиз» деб ёзилган бўлса, хаёлан замонавий шаҳардан шимоли-ғарбга йўл олинг. Қадимги шаҳар харобалари ўша томонда.\nҲозирги Термиз эса XIX аср охирида Паттакесар яқинида қурилган ҳарбий истеҳком атрофида улғайган. Бир буюмнинг топилган жойи билан бугун сақланаётган жойини солиштириш шаҳарнинг ўзи қандай ўзгарганини кўрсатади.",
+        "ru": "Остановитесь у витрины и найдите на этикетке место находки. Если там написано «Старый Термез», мысленно отправляйтесь на северо-запад от современного города. Там находятся руины древнего поселения.\nСовременный Термез вырос у военного укрепления, построенного в конце XIX века близ Паттакесара. Сравнив место находки с местом хранения одного предмета, можно проследить, как переместился сам город.",
+        "en": "Pause at a display and look for the findspot on the label. If it says Old Termez, picture a journey northwest from the modern city. That is where the remains of the ancient town lie.\nModern Termez grew around a military post built near Pattakesar in the late nineteenth century. Comparing where an object was found with where it is kept today can reveal how the city itself shifted."
+      }
+    }
+  }
 }

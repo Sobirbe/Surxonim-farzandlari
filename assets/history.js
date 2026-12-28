@@ -14,6 +14,9 @@
       if (!item.hidden) shown++;
     }
     hub.querySelector('output').textContent = shown + ' / ' + entries.length;
+    for (const pick of hub.querySelectorAll('[data-story]')) {
+      pick.hidden = pick.dataset.story !== filter.value;
+    }
     light([filter.value]);
   }
   for (const item of entries) {

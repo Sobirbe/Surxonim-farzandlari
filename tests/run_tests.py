@@ -4,7 +4,7 @@ import json, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
-from build import validate, normalize, Site, CHOROPLETH, choropleth_fill  # noqa: E402
+from build import mname, validate, normalize, Site, CHOROPLETH, choropleth_fill  # noqa: E402
 
 failures = []
 def check(name, cond):
@@ -44,6 +44,15 @@ chapters = site.history.chapters
 check("history spans prehistory to living heritage", {"teshiktosh", "viloyat", "boysun"} <= {c["slug"] for c in chapters})
 check("history covers every present-day territory",
       {k for c in chapters for k in c["districts"]} == set(site.tmap))
+local = site.history.places
+check("one local reading per district and city", set(local) == set(site.tmap))
+check("four editions for each local reading", all(len(set(story["body"].values())) == 4
+                                                  for story in local.values()))
+check("local readings have specific sources and places", all(
+    story["sources"] and story["sites"] and all(site.history.sites[slug]["district_id"] == key
+                                                for slug in story["sites"])
+    for key, story in local.items()))
+check("Roman numerals in Cyrillic monument names", mname(site.history.sites["bandixontepa-2"], "uz_cyrl") == "Бандихонтепа II")
 evac = next(c for c in chapters if c["slug"] == "evakuatsiya")
 check("1943 table reproduces both published column sums",
       [sum(row[i] for row in evac["table"]["rows"]) for i in (1, 2)] == [3377, 919])

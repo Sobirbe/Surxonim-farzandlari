@@ -13,6 +13,22 @@ class History:
         self.people = {p['slug']: p for p in site.historical}
         self.sites = {m['slug']: m for m in site.monuments}
         indexes = dict(people=self.people, sites=self.sites, districts=site.tmap, sources=self.sources)
+        self.places = data["places"]
+        if set(self.places) != set(site.tmap):
+            raise ValueError("Local history must cover exactly the present-day territories")
+        for key, story in self.places.items():
+            if not story['sources'] or not story['sites']:
+                raise ValueError(f"Missing local evidence: {key}")
+            for source in story['sources']:
+                if source not in self.sources:
+                    raise ValueError(f"Unknown source {source} in {key}")
+            for slug in story['sites']:
+                if slug not in self.sites or self.sites[slug]['district_id'] != key:
+                    raise ValueError(f"Misplaced monument {slug} in {key}")
+            for field in ('title', 'lead', 'body'):
+                for lang in locales:
+                    if not story[field].get(lang, '').strip():
+                        raise ValueError(f"Missing {key}.{field}.{lang}")
         seen = set()
         for c in self.chapters:
             if c['slug'] in seen or not c['sources'] or not c['districts']:
@@ -44,6 +60,15 @@ class History:
         if not links:
             return ''
         return f'<p class="centre"><strong>{self.title(lang)}</strong><br>' + ' · '.join(links) + '</p>'
+
+    def local_title(self, lang):
+        return self.site.L(lang, "Hududlar tarixi", "Ҳудудлар тарихи", "История районов и города", "Local histories")
+
+    def local_url(self, lang, key):
+        return self.site.url(lang, f'tarix/hudud/{key}/')
+
+    def local_link(self, lang, key):
+        return f'<a href="{self.local_url(lang,key)}">{escape(self.places[key]["title"][lang])} →</a>'
 
     def evidence(self, lang, chapter):
         """Show historical labels as recorded, separately from the modern locator."""
@@ -81,52 +106,79 @@ class History:
         places = {k: escape(t['name'][lang]) for k,t in site.tmap.items()}
         options = ''.join(f'<option value="{k}">{name}</option>' for k,name in places.items()
                           if any(k in c['districts'] for c in self.chapters))
-        paths = ''.join(f'<path data-place="{k}" d="{escape(d)}"><title>{places[k]}</title></path>'
-                        for k,d in site.geometry['paths'].items())
-        def locator(active):
-            shapes = paths
-            for key in active:
-                shapes = shapes.replace(f'data-place="{key}"', f'data-place="{key}" class="lit"')
-            return f'<svg aria-hidden="true" viewBox="{site.geometry["viewBox"]}">{shapes}</svg>'
+        def locator(active, interactive=False):
+            shapes = []
+            for key,d in site.geometry["paths"].items():
+                mark = ' class="lit"' if key in active else ''
+                path = f'<path data-place="{key}"{mark} d="{escape(d)}"><title>{places[key]}</title></path>'
+                if interactive:
+                    path = f'<a href="{self.local_url(lang,key)}" aria-label="{places[key]}">{path}</a>'
+                shapes.append(path)
+            attr = f'role="group" aria-label="{today}"' if interactive else 'aria-hidden="true"'
+            return f'<svg {attr} viewBox="{site.geometry["viewBox"]}">{"".join(shapes)}</svg>'
         home = site.url(lang, 'tarix/')
         directory = L('Asrlar böyiça şaxslar','Асрлар бўйича шахслар','Люди по векам','People by century')
+        local_home = site.url(lang,'tarix/hudud/')
+        local_title = self.local_title(lang)
+        local_index = []
         entries = []
         total = len(self.chapters)
-        for i,c in enumerate(self.chapters):
-            period, heading, lead, body = [escape(c[f][lang]) for f in ('period','title','lead','body')]
-            number = f'{i+1:02d}'
-            entries.append(f"""<li data-places="{' '.join(c['districts'])}">
+        readings = [(None,c) for c in self.chapters] + list(self.places.items())
+        for i,(key,c) in enumerate(readings):
+            heading, lead, body = [escape(c[f][lang]) for f in ('title','lead','body')]
+            if key:
+                path = 'tarix/hudud/'+key+'/'
+                local_index.append(f"""<li><a href="{self.local_url(lang,key)}"><span>{i-total+1:02d}</span>
+<div><small>{places[key]}</small><h2>{heading}</h2><p>{lead}</p></div></a></li>""")
+                crumb, parent, kicker = local_title, local_home, places[key]
+                active = [key]
+                footer = self.related(lang,"districts",key)
+            else:
+                path = 'tarix/'+c['slug']+'/'
+                period = escape(c['period'][lang])
+                number = f'{i+1:02d}'
+                entries.append(f"""<li data-places="{' '.join(c['districts'])}">
 <a href="{self.url(lang,c)}"><span>{number}</span><div><small>{period}</small>
 <h2>{heading}</h2><p>{lead}</p></div></a></li>""")
-            nearby = ' · '.join(f'<a href="{site.url(lang,"hudud/"+k+"/")}">{places[k]}</a>' for k in c['districts'])
+                crumb, parent, kicker = title, home, f'{number} / {total} · {period}'
+                active = c['districts']
+                prev = self.link(lang, self.chapters[i-1], before='← ') if i else ''
+                nxt = self.link(lang, self.chapters[i+1], after=' →') if i+1 < total else f'<a href="{home}">{title} ↑</a>'
+                footer = f'<nav class="chron-next">{prev}{nxt}</nav>'
+            nearby = ' · '.join(f'<a href="{site.url(lang,"hudud/"+k+"/")}">{places[k]}</a>' for k in active)
             links = []
             for k in c['sites']:
                 name = escape(self.monument_name(self.sites[k],lang))
                 links.append(f'<a href="{site.url(lang,"yodgorliklar/"+k+"/")}">{name}</a>')
-            for k in c['people']:
+            for k in c.get('people', []):
                 p = self.people[k]
                 links.append(f'<a href="{site.person_url(lang,p)}">{escape(self.person_name(p,lang))}</a>')
             refs = ''.join(f'<li><a href="{escape(self.sources[k]["url"])}">{escape(self.sources[k]["title"])}</a></li>'
                            for k in c['sources'])
-            prev = self.link(lang, self.chapters[i-1], before='← ') if i else ''
-            nxt = self.link(lang, self.chapters[i+1], after=' →') if i+1 < total else f'<a href="{home}">{title} ↑</a>'
             paras = ''.join(f'<p>{p}</p>' for p in body.splitlines())
-            share = 'https://t.me/share/url?url=' + quote(origin + self.url(lang,c), safe='')
+            share = 'https://t.me/share/url?url=' + quote(origin + site.url(lang,path), safe='')
             page = f"""<div class="chronicle">
-<article><a href="{home}">← {title}</a>
-<p class="chron-date">{number} / {total}　·　{period}</p>
+<article><a href="{parent}">← {crumb}</a>
+<p class="chron-date">{kicker}</p>
 <h1>{heading}</h1><p class="chron-lead">{lead}</p>{paras}{self.evidence(lang,c)}
 <p class="chron-links">{' · '.join(links)}</p>
 <details><summary>{L('Manbalar','Манбалар','Источники','Sources')} ({len(c['sources'])})</summary><ul>{refs}</ul></details>
-<nav class="chron-next">{prev}{nxt}</nav></article>
-<aside>{locator(c['districts'])}<strong>{today}</strong><p>{nearby}</p>
+{footer}</article>
+<aside>{locator(active)}<strong>{today}</strong><p>{nearby}</p>
 <a href="{share}">Telegram ↗</a></aside></div>"""
-            site.page(lang, 'tarix/'+c['slug']+'/', heading, page, description=c['lead'][lang])
+            site.page(lang, path, heading, page, description=c['lead'][lang])
+        index = f'''<div class="chronicle chron-index">
+<header><a href="{home}">← {title}</a><h1>{local_title}</h1></header>
+<aside>{locator([], True)}<strong>{today}</strong></aside>
+<ol>{''.join(local_index)}</ol></div>'''
+        site.page(lang,'tarix/hudud/',local_title,index)
         html = f"""<div class="chronicle chron-index">
 <header><h1>{title}</h1><p class="chron-lead">{intro}</p>
+<a class="chron-local" href="{local_home}">{local_title} →</a>
 <a href="{site.url(lang,'davrlar/')}">{directory} →</a></header>
-<aside>{locator([])}<label hidden>{today}
+<aside>{locator([], True)}<label hidden>{today}
 <select><option value="">{all_places}</option>{options}</select>
-<output aria-live="polite"></output></label></aside>
+<output aria-live="polite"></output></label>
+<div class="chron-picks">{''.join(f'<p data-story="{k}" hidden>{self.local_link(lang,k)}</p>' for k in places)}</div></aside>
 <ol>{''.join(entries)}</ol></div>"""
         site.page(lang, 'tarix/', title, html, description=intro)

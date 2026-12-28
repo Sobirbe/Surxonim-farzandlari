@@ -77,3 +77,7 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 ## 2026-12-28 · Regional history expansion
 - Six further readings on pottery, evacuation, forced resettlement, district changes, the Afghan crossing and the Darband school. The 20 readings now connect all 15 modern territories in four editions.
 - The 1943 table follows Yangiboyeva, p. 108. Its under-eight total (919) differs from the narrative (930, ages 1–8). Original archive leaf 45/1/118/21 has not been inspected. The discrepancy remains explicit.
+
+## 2026-12-28 · Local histories
+- Added /tarix/hudud/ and 15 place readings across four editions, linked to the history map, filter and district profiles. 20 regional chapters unchanged. Added 19 references.
+- Treat each place reading as a short thematic introduction. Full district chronologies and direct archival verification of the wartime discrepancy remain future research.
