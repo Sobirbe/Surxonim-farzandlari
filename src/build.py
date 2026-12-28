@@ -9,7 +9,7 @@ from pathlib import Path
 from collections import Counter, defaultdict
 
 ROOT = Path(__file__).resolve().parent.parent
-BASE = os.environ.get("BASE_PATH", "").rstrip("/")  # e.g. /Surxonim-farzandlari on GitHub Pages
+BASE = os.environ.get("BASE_PATH", "/Surxonim-farzandlari").rstrip("/")  # e.g. /Surxonim-farzandlari on GitHub Pages
 SITE_ORIGIN = os.environ.get("SITE_ORIGIN", "https://sobirbe.github.io").rstrip("/")
 DATA, DIST, ASSETS = ROOT / "data", ROOT / "dist", ROOT / "assets"
 
@@ -331,9 +331,10 @@ class Site:
             ensure_ascii=False, indent=1), encoding="utf-8")
         sm = ['<?xml version="1.0" encoding="UTF-8"?>',
               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-        sm += [f"<url><loc>https://sobirbe.github.io{esc(p)}</loc></url>" for p in sorted(set(self.pages))]
+        sm += [f"<url><loc>{SITE_ORIGIN}{BASE}{esc(p)}</loc></url>" for p in sorted(set(self.pages))]
         sm.append("</urlset>")
         (DIST / "sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
+        (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_ORIGIN}{BASE}/sitemap.xml\n", encoding="utf-8")
         print(f"built {len(set(self.pages))} pages; atlas={len(self.atlas)} historical={len(self.historical)}")
 
     def home(self, lang):
@@ -1074,7 +1075,7 @@ t.onchange=f;o.onchange=f;f();}})();</script>"""
 <h1 class="centre">{self.L(lang,"O'z hissangizni qo'shing","Ўз ҳиссангизни қўшинг","Внести вклад","Contribute")}</h1>
 <p class="centre lede">{self.L(lang,"Surxon vohasining tarixi, taniqli insonlari, tabiati, qadimiy obidalari va urf-odatlari haqida bilganlaringizni biz bilan bo'lishing.","Сурхон воҳасининг тарихи, таниқли инсонлари, табиати, қадимий обидалари ва урф-одатлари ҳақида билганларингизни биз билан бўлишинг.","Поделитесь тем, что вы знаете об истории, известных людях, природе, древних памятниках и обычаях Сурханской долины.","Share what you know about the history, notable people, nature, ancient monuments and customs of the Surkhan Valley.")}</p>
 <p>{self.L(lang,"Sizda qiziqarli ma'lumotlar, tarixiy suratlar yoki avloddan avlodga o'tib kelayotgan hikoyalar bormi? Ular vohamizning boy merosini kelajak avlodlarga yetkazishda muhim ahamiyat kasb etishi mumkin. Taklif-mulohazalaringizni kutib qolamiz.","Сизда қизиқарли маълумотлар, тарихий суратлар ёки авлоддан авлодга ўтиб келаётган ҳикоялар борми? Улар воҳамизнинг бой меросини келажак авлодларга етказишда муҳим аҳамият касб этиши мумкин. Таклиф-мулоҳазаларингизни кутиб қоламиз.","У вас есть интересные сведения, исторические фотографии или истории, передающиеся из поколения в поколение? Они могут сыграть важную роль в передаче богатого наследия нашей долины будущим поколениям. Ждём ваших предложений и отзывов.","Do you have interesting information, historical photographs or stories passed down from generation to generation? They may play an important role in passing our valley's rich heritage to future generations. We look forward to your suggestions and feedback.")}</p>
-<h2 class="centre">{self.L(lang,"Taklif yozish","Таклиф ёзиш","Написать предложение","Write a suggestion")}</h2>
+<h2 class="centre">{self.L(lang,"Taklif-mulohazalaringizni kutib qolamiz:","Таклиф-мулоҳазаларингизни кутиб қоламиз:","Ждём ваших предложений и отзывов:","We look forward to your suggestions and feedback:")}</h2>
 <form class="filters contrib" id="contrib-form">
 <label>{self.L(lang,"Taklif turi","Таклиф тури","Тип предложения","Suggestion type")} *<select name="topic" id="contrib-topic">{topic_opts}</select></label>
 <label>{self.L(lang,"Sarlavha / ism","Сарлавҳа / исм","Название / имя","Title / name")} *<input name="name" required></label>
@@ -1107,8 +1108,7 @@ document.getElementById("contrib-email2").addEventListener("click",function(){{
  if(topic.value==="shaxs"){{lines.push((g("birth_year")?g("birth_year")+" · ":"")+g("field"),"",g("biography"),"",g("achievements"));}}
  else{{lines.push("",g("description"));}}
  lines.push("",g("sources"));if(g("suggester"))lines.push("",g("suggester"));
- location.href="mailto:sobirbek@gmail.com?subject="+encodeURIComponent(label+": "+g("name"))+"&body="+encodeURIComponent(lines.join("
-"));}});}})();</script>"""
+ location.href="mailto:sobirbek@gmail.com?subject="+encodeURIComponent(label+": "+g("name"))+"&body="+encodeURIComponent(lines.join("\n"));}});}})();</script>"""
         donate = f"""
 <section style="background:linear-gradient(135deg,#164E43,#287664);color:#FAF9F6;border-radius:24px;padding:44px 28px;text-align:center;margin:36px 0;box-shadow:0 18px 40px rgba(22,78,67,.25)">
 <div style="letter-spacing:4px;color:#E8C98A;font-size:12px">✦ SURXON VOHASI ✦</div>
