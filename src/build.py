@@ -981,28 +981,21 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
 
     def raqamlarda(self, lang):
         counts=self.counts_by_territory(); mx=max(counts.values()) if counts else 1
-        bars="".join(f'<p>{esc(t["name"][lang])} <span class="bar" style="display:inline-block;height:14px;background:#287664;width:{counts.get(t["id"],0)/mx*60:.0f}%"></span> {counts.get(t["id"],0)}</p>' for t in self.territories)
-        occ={}
-        for p in self.atlas: occ[p.get("occupation_id")]=occ.get(p.get("occupation_id"),0)+1
-        obars="".join(f'<p>{esc(self.omap.get(k,{}).get("name",{}).get(lang,k or "—"))} — {v}</p>' for k,v in sorted(occ.items(),key=lambda x:-x[1]))
-        body=f'<h1 class="centre">Surxon raqamlarda</h1><p class="centre small">Bu raqamlar e\'lon qilingan to\'plamni tavsiflaydi, tumanlar iste\'dodini emas.</p><h2 class="centre">Hududlar</h2>{bars}<h2 class="centre">Sohalar</h2>{obars}'
+        bars="".join(f'<p><a href="{self.url(lang,"hudud/"+t["id"]+"/")}">{esc(t["name"][lang])}</a> <span style="display:inline-block;height:14px;background:#287664;width:{counts.get(t["id"],0)/mx*50:.0f}%"></span> {counts.get(t["id"],0)}</p>' for t in self.territories)
+        terr_opts="".join(f'<option value="{t["id"]}">{esc(t["name"][lang])}</option>' for t in self.territories)
+        occ_opts="".join(f'<option value="{o["id"]}">{esc(o["name"][lang])}</option>' for o in self.occupations)
+        rows="".join(f'<li class="stat-row" data-terr="{p.get("territory_id") or ""}" data-occ="{p.get("occupation_id") or ""}"><a href="{self.url(lang,"shaxs/"+p["slug"]+"/")}">{esc(name_of(p,lang))}</a> · {esc(years(p))}</li>' for p in self.atlas)
+        body=f"""<h1 class="centre">Surxon raqamlarda</h1>
+<p class="centre small">Bu raqamlar e'lon qilingan to'plamni tavsiflaydi, tumanlar iste'dodini emas.</p>
+<h2 class="centre">Hududlar</h2>{bars}
+<h2 class="centre">Filtr</h2>
+<form class="filters" onsubmit="return false"><label>Hudud<select id="st-terr"><option value="">—</option>{terr_opts}</select></label>
+<label>Soha<select id="st-occ"><option value="">—</option>{occ_opts}</select></label></form>
+<p class="centre" id="st-count"></p><ul class="people" id="st-list">{rows}</ul>
+<script>(function(){{var t=document.getElementById('st-terr'),o=document.getElementById('st-occ');
+function f(){{var n=0;document.querySelectorAll('.stat-row').forEach(function(r){{var ok=(!t.value||r.dataset.terr===t.value)&&(!o.value||r.dataset.occ===o.value);r.style.display=ok?'':'none';if(ok)n++;}});document.getElementById('st-count').textContent=n;}}
+t.onchange=f;o.onchange=f;f();}})();</script>"""
         self.page(lang,"raqamlarda/","Surxon raqamlarda",body)
-
-
-    def routes(self, lang):
-        routes=[("Termiziylar izidan",["al-hakim-al-tirmidhi","sayyid-rahmatulloh-termiziy"],["sulton-saodat-majmuasi"]),
-        ("Kushonlar merosi",[],["fayoztepa","qoratepa","dalvarzintepa","kampirtepa","ayritom"]),
-        ("Boysun mo'jizalari",[],["teshiktosh-gori","zarautsoy-qoyatosh-rasmlari","machay-gori","toda-gori"]),
-        ("Qadimgi Baqtriya",[],["sopollitepa","xolchayon","bolaliktepa"])]
-        secs=""
-        for title,slugs,mslugs in routes:
-            people=[p for p in self.atlas+self.historical if p["slug"] in slugs]
-            mons=[m for m in self.monuments if m["slug"] in mslugs]
-            secs+=f'<section><h2 class="centre">{esc(title)}</h2>'
-            if people: secs+='<ul class="people">'+"".join(self.person_row(lang,q) for q in people)+'</ul>'
-            if mons: secs+=f'<div class="story-grid">{self.monument_cards(lang,mons)}</div>'
-            secs+='</section>'
-        self.page(lang,"yonalishlar/","Mavzuli yo'nalishlar",f'<h1 class="centre">Mavzuli yo\'nalishlar</h1>{secs}')
 
     def contribute(self, lang):
         terr_opts = "".join(f'<option>{esc(t["name"][lang])}</option>' for t in self.territories)
