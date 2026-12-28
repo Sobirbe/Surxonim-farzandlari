@@ -2212,5 +2212,29 @@
   "fact_uz": "Uruş yillarida boğ 1942-yilda yopilib, hayvonlari Toşkent hayvonot boğiga köçirilgan. U 1947-yil 1-mayda qayta oçilgan.",
   "fact_en": "During the war years the zoo closed in 1942 and its animals were moved to Tashkent Zoo. It reopened on 1 May 1947.",
   "description_en": "A scientific and educational institution in Termez, considered Uzbekistan's second zoo, opened on 1 September 1938. It closed during the war years, resumed work in 1947, and was rebuilt to international standards in 2001."
+ },
+ {
+  "slug": "toda-gori",
+  "name_uz": "Töda ğori",
+  "name_ru": "Пещера Тода",
+  "district_id": "boysun",
+  "era": "Mezolit / ilk neolit",
+  "centuries": "Taxminan 9 200 yil avval (manba bahosi)",
+  "type": "Ğor (arxeologik yodgorlik)",
+  "description_uz": "Boysun toğlaridagi Töda ğorida qazişmalar davomida taxminan 9 200 yillik mehnat qurollari va yovvoyi donni qayta işlaş izlari topilgan. Bu topilmalar mintaqada ilk dehqonçilikning paydo bölişiga oid muhim dalil hisoblanadi.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": "Aniq koordinatalar va foto hali tekşirilmagan.",
+  "sources": [
+   {
+    "title": "Kun.uz, 2025-09-21",
+    "url": "https://kun.uz/news/2025/09/21/boysun-toglarida-9200-yillik-mehnat-qurollari-topildi"
+   }
+  ],
+  "fact_uz": "Töda ğoridagi don qayta işlaş izlari dehqonçilik bu hududda juda qadimdan boshlanganini körsatadi.",
+  "fact_en": "Grain-processing traces at Toda Cave show farming began very early in this region.",
+  "description_en": "Excavations in Toda Cave in the Boysun mountains found tools and wild-grain processing traces about 9,200 years old, important evidence for early farming in the region."
  }
 ]
