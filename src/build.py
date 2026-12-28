@@ -501,11 +501,10 @@ topo.addTo(map);L.control.layers({{'Geografik':topo,'Satellite':sat}}).addTo(map
 fetch(el.dataset.base+'/assets/geo/'+el.dataset.soato+'.json').then(function(r){{return r.json()}}).then(function(g){{
 var layer=L.geoJSON(g,{{style:{{color:'#164E43',weight:1.4,fillColor:'#164E43',fillOpacity:.08}},
 onEachFeature:function(f,l){{l.bindTooltip(f.properties.name+' mahallasi');l.on('click',function(){{location.href=el.dataset.base+'/mahalla/'+f.properties.id+'/';}});}}}}).addTo(map);
-map.fitBounds(layer.getBounds());}});}})();</script></section>
+map.fitBounds(layer.getBounds());}});}})();</script>{self.info_cards(lang, t['id'])}</section>
 <section><div class="chips">{chips}</div>
 <h2 class="centre">{esc(UI['born_here'][lang])}</h2>
 <ul class="people">{rows or f'<li class="empty">{esc(UI["none_yet"][lang])}</li>'}</ul></section></div>
-{self.info_cards(lang, t['id'])}
 <h2 class="centre">Mahallalar ({len([m for m in self.mahallas if m['district_id'] == t['id']])})</h2>
 <ul class="mahalla-list">{''.join(f'<li><a href="{self.url(lang, "mahalla/" + m["id"] + "/")}">{esc(m["name"])}</a></li>' for m in sorted([m for m in self.mahallas if m['district_id'] == t['id']], key=lambda m: m['name']))}</ul>"""
         self.page(lang, f"hudud/{t['id']}/", heading, body, current="hududlar/")
