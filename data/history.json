@@ -63,6 +63,54 @@
     "living": {
       "title": "UNESCO · Cultural space of Boysun District · 00019",
       "url": "https://ich.unesco.org/en/lists?RL=00019"
+    },
+    "kilns": {
+      "title": "A. Fusaro et al. · Islamic ancient Termez: An active and long-established ceramic manufacturing centre along the silk road · Archaeological Research in Asia (2022), 100375",
+      "url": "https://doi.org/10.1016/j.ara.2022.100375"
+    },
+    "glaze": {
+      "title": "J. Molera et al. · Islamic glazed wares from ancient Termez (southern Uzbekistan). Raw materials and techniques · Journal of Archaeological Science: Reports (2020), 102169",
+      "url": "https://doi.org/10.1016/j.jasrep.2019.102169"
+    },
+    "children": {
+      "title": "D. Yangiboyeva · Ikkinchi jahon urushi yillarida Surxondaryo viloyatiga bolalarning evakuasiya qilinishi · International Journal of Intellectual and Cultural Heritage 3(2), 2023, pp. 108–109",
+      "url": "https://ihm.iscience.uz/index.php/ijich/article/download/232/214/253#page=3"
+    },
+    "migration": {
+      "title": "S. J. Qulboshev · Surxon-Sherobod vohasida yangi yerlarni o‘zlashtirishda sovet hukumatining ko‘chirish siyosati · PhD avtoreferati, Termiz davlat universiteti, 2025, pp. 14–15, 35",
+      "url": "https://api.ziyonet.uz/uploads/books/10001253/EiP258A4qk6DeLW.pdf?ceoZtEpjpXHz6zYm5nOF2=#page=14"
+    },
+    "uzun": {
+      "title": "Uzun tumani hokimligi · Hokimiyat haqida",
+      "url": "https://gov.uz/oz/uzun/pages/about"
+    },
+    "oltinsoy": {
+      "title": "Oltinsoy tumani hokimligi · Oltinsoy tumani",
+      "url": "https://gov.uz/en/oltinsoy/pages/about"
+    },
+    "bandixon": {
+      "title": "LexUZ · Vazirlar Mahkamasi, 58-son qaror, 31.01.2020, 1-band",
+      "url": "https://lex.uz/uz/acts/-4720421?ONDATE=01.02.2020+00"
+    },
+    "ungomap": {
+      "title": "United Nations · UNGOMAP · Withdrawal of Soviet troops",
+      "url": "https://unmas.un.org/sites/default/files/past/ungomap/background.html"
+    },
+    "footage": {
+      "title": "Claire Bigg · Soviet-Era Journalist, Face Of Afghan War, Looks Back On Pullout · RFE/RL, 14.02.2014",
+      "url": "https://www.rferl.org/amp/soviet-invasion-afghanistan-/25264395.html"
+    },
+    "boat": {
+      "title": "UNHCR · Afghanistan Humanitarian Update No. 34 · 14.11.2001",
+      "url": "https://www.unhcr.org/my/news/afghanistan-humanitarian-update-no-34"
+    },
+    "stock": {
+      "title": "UNHCR · Termez hub in Uzbekistan joins global stockpile network · 18.02.2025",
+      "url": "https://www.unhcr.org/centralasia/en/64293-unhcr-integrates-termez-hub-in-uzbekistan-into-global-stockpile-network.html"
+    },
+    "jica": {
+      "title": "Hisae Takahashi · JICA · Tashguzar–Kumkurgan New Railway Construction Project · Ex-post evaluation, table 5, note 14, Darband case study",
+      "url": "https://www2.jica.go.jp/en/evaluation/pdf/2013_UZB-P8_4_f.pdf#page=8"
     }
   },
   "chapters": [
@@ -463,6 +511,45 @@
       }
     },
     {
+      "slug": "kulol",
+      "districts": [
+        "termiz-tumani"
+      ],
+      "sites": [
+        "eski-termiz",
+        "termiz-arxeologiya-muzeyi"
+      ],
+      "people": [],
+      "sources": [
+        "kilns",
+        "glaze"
+      ],
+      "period": {
+        "uz": "IX–XVII asrlar",
+        "uz_cyrl": "IX–XVII асрлар",
+        "ru": "IX–XVII века",
+        "en": "9th–17th centuries"
+      },
+      "title": {
+        "uz": "Kosa Termizda yasalganini qanday bilamiz?",
+        "uz_cyrl": "Коса Термизда ясалганини қандай биламиз?",
+        "ru": "Как узнать, что чашу сделали в Термезе?",
+        "en": "Was this bowl made in Termez?"
+      },
+      "lead": {
+        "uz": "Bozordan topilgan kosa olisdan keltirilgan bölişi ham mumkin. Arxeolog uçun ba’zan kosaning özidan köra uni pişirgan xumdon qiziqroq.",
+        "uz_cyrl": "Бозордан топилган коса олисдан келтирилган бўлиши ҳам мумкин. Археолог учун баъзан косанинг ўзидан кўра уни пиширган хумдон қизиқроқ.",
+        "ru": "Чашу, найденную на рынке, могли привезти издалека. Для археолога печь, в которой обжигали посуду, порой интереснее самой чаши.",
+        "en": "A bowl found in a market could have travelled a long way. For an archaeologist, the kiln that fired the pottery can be more revealing than the bowl."
+      },
+      "body": {
+        "uz": "Eski Termizda kulollarning izi şaharning ikki qismidan topilgan. Biri şahriston, ya’ni şaharning asosiy qismi. Ikkinçisi rabot, ya’ni devordan taşqaridagi mahallalar. Bu yerlarda ustalar oddiy sopol idişlar ham, sirlangan idişlar ham tayyorlaşgan.\nXumdonlarning köpi dumaloq bölgan. Pastda yoqilgan olovning issiği tepaga kötarilib, idişlarni pişirgan. Ustaxonalarni örgangan olimlar qazişma natijalarini hatto eski sun’iy yöldoş suratlari bilan ham soliştirişgan.\nKosaning sirti yaltiroq. Singan joyiga qaralsa, sir bilan sopol orasida yana bir yupqa qatlam bor. Usta idişga sir berişdan oldin uni suyultirilgan loy bilan qoplagan. Bu qatlamni kulollar angob deb ataşadi.\nOlimlar tahlil qilgan IX–XI asrlarga oid mahalliy va mintaqaviy namunalarda şu qatlam ustiga qörğoşinli şaffof sir berilgan. XII–XVII asrlarga oid ayrim mahalliy idişlarda esa işqorli sir ostidagi oq qatlamdan yirik kvars va dala şpati donalari topilgan.\nXumdon şaharda kulollar işlaganini körsatadi. Muayyan kosaning qayerda yasalganini biliş uçun esa uning tarkibini boşqa topilmalar bilan qiyoslaş kerak. Ba’zan idişning eng köp ma’lumot beradigan joyi uning singan çetidir.",
+        "uz_cyrl": "Эски Термизда кулолларнинг изи шаҳарнинг икки қисмидан топилган. Бири шаҳристон, яъни шаҳарнинг асосий қисми. Иккинчиси работ, яъни девордан ташқаридаги маҳаллалар. Бу ерларда усталар оддий сопол идишлар ҳам, сирланган идишлар ҳам тайёрлашган.\nХумдонларнинг кўпи думалоқ бўлган. Пастда ёқилган оловнинг иссиғи тепага кўтарилиб, идишларни пиширган. Устахоналарни ўрганган олимлар қазишма натижаларини ҳатто эски сунъий йўлдош суратлари билан ҳам солиштиришган.\nКосанинг сирти ялтироқ. Синган жойига қаралса, сир билан сопол орасида яна бир юпқа қатлам бор. Уста идишга сир беришдан олдин уни суюлтирилган лой билан қоплаган. Бу қатламни кулоллар ангоб деб аташади.\nОлимлар таҳлил қилган IX–XI асрларга оид маҳаллий ва минтақавий намуналарда шу қатлам устига қўрғошинли шаффоф сир берилган. XII–XVII асрларга оид айрим маҳаллий идишларда эса ишқорли сир остидаги оқ қатламдан йирик кварц ва дала шпати доналари топилган.\nХумдон шаҳарда кулоллар ишлаганини кўрсатади. Муайян косанинг қаерда ясалганини билиш учун эса унинг таркибини бошқа топилмалар билан қиёслаш керак. Баъзан идишнинг энг кўп маълумот берадиган жойи унинг синган четидир.",
+        "ru": "В Старом Термезе следы гончарных мастерских нашли и в шахристане, основной части города, и в рабаде, за городскими стенами. Мастера изготавливали здесь и простую посуду, и глазурованную.\nБольшинство печей были круглыми. Горячий воздух поднимался из нижней топки к сосудам. Исследователи мастерских сопоставили данные раскопок даже со старыми спутниковыми снимками.\nПоверхность чаши блестит. А на изломе между блестящим слоем и обожжённой глиной можно разглядеть тонкую прослойку. До нанесения глазури мастер покрывал сосуд жидкой глиной. Гончары называют это покрытие ангобом.\nВ исследованных местных и региональных образцах IX–XI веков поверх ангоба лежала прозрачная свинцовая глазурь. В ряде местных изделий XII–XVII веков под щелочной глазурью нашли белый ангоб с крупными зёрнами кварца и полевого шпата.\nПечь доказывает, что в городе работали гончары. Чтобы установить происхождение конкретной чаши, нужно сопоставить её состав с другими находками. Порой самая красноречивая часть сосуда — его отколотый край.",
+        "en": "At Old Termez researchers found workshops both in the main town, the shahristan, and in the neighbourhoods beyond the walls, the rabad. Potters here made plain vessels as well as glazed ones.\nMost kilns were round. Heat rose from a fire below to the vessels above. To trace the workshops across the site, researchers compared evidence from excavations with old satellite photographs.\nNow imagine looking at a broken edge. Between the shiny surface and the fired clay lies a thin layer. Before glazing the vessel, the potter coated it with liquid clay. Potters call this coating a slip.\nIn the local and regional samples from the ninth to eleventh centuries, the researchers found a transparent lead glaze over the slip. Some later local wares, dating from the twelfth to seventeenth centuries, had an alkaline glaze over a white slip containing large grains of quartz and feldspar.\nA kiln establishes that potters worked here. To trace an individual bowl, researchers have to compare its composition with other finds. Sometimes the most informative part of a vessel is the chipped edge."
+      }
+    },
+    {
       "slug": "pattakesar",
       "districts": [
         "termiz-shahri",
@@ -583,6 +670,280 @@
       }
     },
     {
+      "slug": "evakuatsiya",
+      "districts": [
+        "boysun",
+        "termiz-shahri",
+        "shorchi",
+        "sherobod",
+        "denov",
+        "jarqorgon",
+        "sariosiyo"
+      ],
+      "sites": [],
+      "people": [],
+      "sources": [
+        "children"
+      ],
+      "period": {
+        "uz": "1942–1945",
+        "uz_cyrl": "1942–1945",
+        "ru": "1942–1945",
+        "en": "1942–1945"
+      },
+      "title": {
+        "uz": "Uruş paytida bolalarni kim kutib oldi?",
+        "uz_cyrl": "Уруш пайтида болаларни ким кутиб олди?",
+        "ru": "Кто встретил детей во время войны?",
+        "en": "Who welcomed the children during the war?"
+      },
+      "lead": {
+        "uz": "1943 yil yoziga kelib Şörçiga evakuatsiya qilingan har uç kişidan kamida biri yoş bola edi. Ular qayerda yaşagan, kimning qaramoğida bölgan?",
+        "uz_cyrl": "1943 йил ёзига келиб Шўрчига эвакуация қилинган ҳар уч кишидан камида бири ёш бола эди. Улар қаерда яшаган, кимнинг қарамоғида бўлган?",
+        "ru": "К лету 1943 года среди эвакуированных в Шурчи как минимум каждый третий был маленьким ребёнком. Где жили эти дети и кто о них заботился?",
+        "en": "By the summer of 1943, at least one in three people evacuated to Sho‘rchi was a young child. Where did these children live, and who cared for them?"
+      },
+      "body": {
+        "uz": "Ikkinçi jahon uruşida frontga yaqin hududlardan Surxondaryoga köçirilganlar orasida ota-onasidan ajralib qolgan bolalar ham bor edi. Ayrimlarini mahalliy oilalar öz tarbiyasiga oldi. Boşqalari bolalar uylari va maxsus boğçalarga joylaştirildi.\nTarixçi Dilnoza Yangiboyeva viloyat davlat arxivi hujjatlari asosida 1943 yil 1 iyulgaça köçirib keltirilganlar haqidagi jadvalni e’lon qilgan. Şörçida röyxatga olingan 737 kişining 285 nafari sakkiz yoşga tölmagan edi. Denovga köproq odam kelgan bölsa ham, bu yoşdagi bolalar Şörçida köproq edi.\nBoşpana topilişi bilan muammolar tugamagan. Tadqiqotda keltirilgan ma’lumotga köra, 1942 yili Boysundagi bolalar uyini tekşirişganda e’tiborsizlik va qöpol muomala tufayli 24 bola qoçib ketgani aniqlangan.\n1945 yil aprelida viloyatdagi 16 ta bolalar uyida 3 600 nafar bola tarbiyalangan. Bu sonni 1943 yilgi jadval bilan soliştirib, yana qança bola evakuatsiya qilinganini hisoblab bölmaydi. Keyingi hisob bolalar uylaridagi barça tarbiyalanuvçilarni qamrab olgan.",
+        "uz_cyrl": "Иккинчи жаҳон урушида фронтга яқин ҳудудлардан Сурхондарёга кўчирилганлар орасида ота-онасидан ажралиб қолган болалар ҳам бор эди. Айримларини маҳаллий оилалар ўз тарбиясига олди. Бошқалари болалар уйлари ва махсус боғчаларга жойлаштирилди.\nТарихчи Дилноза Янгибоева вилоят давлат архиви ҳужжатлари асосида 1943 йил 1 июлгача кўчириб келтирилганлар ҳақидаги жадвални эълон қилган. Шўрчида рўйхатга олинган 737 кишининг 285 нафари саккиз ёшга тўлмаган эди. Деновга кўпроқ одам келган бўлса ҳам, бу ёшдаги болалар Шўрчида кўпроқ эди.\nБошпана топилиши билан муаммолар тугамаган. Тадқиқотда келтирилган маълумотга кўра, 1942 йили Бойсундаги болалар уйини текширишганда эътиборсизлик ва қўпол муомала туфайли 24 бола қочиб кетгани аниқланган.\n1945 йил апрелида вилоятдаги 16 та болалар уйида 3 600 нафар бола тарбияланган. Бу сонни 1943 йилги жадвал билан солиштириб, яна қанча бола эвакуация қилинганини ҳисоблаб бўлмайди. Кейинги ҳисоб болалар уйларидаги барча тарбияланувчиларни қамраб олган.",
+        "ru": "Во время Второй мировой войны среди эвакуированных в Сурхандарью из прифронтовых районов были дети, разлучённые с родителями. Одних взяли на воспитание местные семьи, других приняли детские дома и специальные детские сады.\nИсторик Дилноза Янгибоева опубликовала по материалам областного архива таблицу эвакуации на 1 июля 1943 года. Из 737 человек, учтённых в Шурчи, 285 были младше восьми лет. В Денау прибыло больше людей, но маленьких детей оказалось больше в Шурчи.\nДаже под крышей детского дома дети не всегда были в безопасности. По данным исследования, проверка в Байсуне в 1942 году выявила, что из-за грубого обращения и недостатка внимания из детского дома сбежали 24 ребёнка.\nВ апреле 1945 года в 16 детских домах области воспитывались 3 600 детей. По разнице между этим числом и итогом таблицы за 1943 год нельзя судить о новых прибытиях. Учёт воспитанников охватывал детей разного возраста и происхождения.",
+        "en": "During the Second World War, children separated from their parents arrived in Surkhandarya from areas near the front. Some went to live with local families. Others entered children’s homes or special kindergartens.\nHistorian Dilnoza Yangiboyeva published a table drawn from the regional archives for 1 July 1943. Of the 737 people recorded in Sho‘rchi, 285 were under eight. Denov received more evacuees overall, yet Sho‘rchi received more children in this age group.\nSecuring a place to stay did not always mean finding safety. The study reports that a 1942 inspection in Boysun found that 24 children had run away from a home after neglect and harsh treatment.\nIn April 1945 the region’s 16 children’s homes cared for 3,600 children. Subtracting the 1943 figure from that total would tell us little about further arrivals. The later count covered residents of the homes, regardless of age or how they came to be there."
+      },
+      "table": {
+        "caption": {
+          "uz": "1943 yil 1 iyulgaça evakuatsiya qilinganlar",
+          "uz_cyrl": "1943 йил 1 июлгача эвакуация қилинганлар",
+          "ru": "Эвакуированные к 1 июля 1943 года",
+          "en": "Evacuees by 1 July 1943"
+        },
+        "columns": [
+          {
+            "uz": "Hudud",
+            "uz_cyrl": "Ҳудуд",
+            "ru": "Место",
+            "en": "Place"
+          },
+          {
+            "uz": "Jami",
+            "uz_cyrl": "Жами",
+            "ru": "Всего",
+            "en": "All ages"
+          },
+          {
+            "uz": "8 yoşgaça",
+            "uz_cyrl": "8 ёшгача",
+            "ru": "До 8 лет",
+            "en": "Under 8"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "uz": "Boysun",
+              "uz_cyrl": "Бойсун",
+              "ru": "Байсун",
+              "en": "Boysun"
+            },
+            140,
+            14
+          ],
+          [
+            {
+              "uz": "Termiz",
+              "uz_cyrl": "Термиз",
+              "ru": "Термез",
+              "en": "Termez"
+            },
+            490,
+            89
+          ],
+          [
+            {
+              "uz": "Şörçi",
+              "uz_cyrl": "Шўрчи",
+              "ru": "Шурчи",
+              "en": "Sho‘rchi"
+            },
+            737,
+            285
+          ],
+          [
+            {
+              "uz": "Şerobod",
+              "uz_cyrl": "Шеробод",
+              "ru": "Шерабад",
+              "en": "Sherobod"
+            },
+            14,
+            0
+          ],
+          [
+            {
+              "uz": "Denov",
+              "uz_cyrl": "Денов",
+              "ru": "Денау",
+              "en": "Denov"
+            },
+            879,
+            260
+          ],
+          [
+            {
+              "uz": "Jarqörğon",
+              "uz_cyrl": "Жарқўрғон",
+              "ru": "Джаркурган",
+              "en": "Jarqo‘rg‘on"
+            },
+            966,
+            208
+          ],
+          [
+            {
+              "uz": "Sariosiyo",
+              "uz_cyrl": "Сариосиё",
+              "ru": "Сариасия",
+              "en": "Sariosiyo"
+            },
+            151,
+            63
+          ]
+        ]
+      },
+      "note": {
+        "uz": "Jadvalda sakkiz yoşgaça bölganlar jami 919 nafar. Maqola matnida esa 1 yoşdan 8 yoşgaça bölgan 930 bola tilga olingan. Yoş çegarasi turliça berilgan. Farq sababini aniqlaş uçun arxiv hujjatini tekşiriş kerak (45-fond, 1-röyxat, 118-iş, 21-varaq).",
+        "uz_cyrl": "Жадвалда саккиз ёшгача бўлганлар жами 919 нафар. Мақола матнида эса 1 ёшдан 8 ёшгача бўлган 930 бола тилга олинган. Ёш чегараси турлича берилган. Фарқ сабабини аниқлаш учун архив ҳужжатини текшириш керак (45-фонд, 1-рўйхат, 118-иш, 21-варақ).",
+        "ru": "Сумма строк даёт 919 детей младше восьми лет. В тексте статьи указаны 930 детей от года до восьми лет. Возрастные границы сформулированы по-разному. Объяснить расхождение можно лишь после сверки с архивным листом (ф. 45, оп. 1, д. 118, л. 21).",
+        "en": "The rows add up to 919 children under eight. The article’s prose reports 930 aged one to eight. The age labels differ. Resolving the discrepancy requires checking the original record in the regional archive (fond 45, inventory 1, file 118, folio 21)."
+      }
+    },
+    {
+      "slug": "kochirish",
+      "districts": [
+        "angor",
+        "boysun",
+        "muzrabot",
+        "sherobod"
+      ],
+      "sites": [
+        "darband-darasi-temir-darvoza"
+      ],
+      "people": [],
+      "sources": [
+        "migration"
+      ],
+      "period": {
+        "uz": "1949–1957",
+        "uz_cyrl": "1949–1957",
+        "ru": "1949–1957",
+        "en": "1949–1957"
+      },
+      "title": {
+        "uz": "Darbanddan çölga köçirilgan oilalar",
+        "uz_cyrl": "Дарбанддан чўлга кўчирилган оилалар",
+        "ru": "Из Дарбанда на новые хлопковые поля",
+        "en": "From Darband to the cotton fields"
+      },
+      "lead": {
+        "uz": "1954 yili Boysunning Darband qişloğidan 150 xöjalik hozirgi Muzrabot hududiga köçirildi. Toğ qişloği bilan paxta dalasini nima boğlagan edi?",
+        "uz_cyrl": "1954 йили Бойсуннинг Дарбанд қишлоғидан 150 хўжалик ҳозирги Музработ ҳудудига кўчирилди. Тоғ қишлоғи билан пахта даласини нима боғлаган эди?",
+        "ru": "В 1954 году из горного селения Дарбанд в Байсунском районе переселили 150 хозяйств на территорию нынешнего Музрабата. Что связало горное село с хлопковыми полями?",
+        "en": "In 1954 the authorities moved 150 households from Darband, a mountain village in Boysun, to what is now Muzrabot. What connected a mountain community to the cotton fields below?"
+      },
+      "body": {
+        "uz": "Sovet hukumati Surxon va Şerobod vohalarida paxta maydonlarini kengaytiriş uçun çölga suv çiqardi. 1949–1950 yillarda Zang kanalining yangi tarmoği işga tuşdi. Tarixçi Sirojiddin Qulboşevning yozişiça, 18 kilometrlik tarmoqni odamlar 90 kun davomida qölda qazişgan.\nEndi suv yetgan yerlarda kim işlaydi? Hukumat toğ qişloqlaridan butun oilalarni köçira boşladi. Oilalarning hammasi ham bu yölni öz ixtiyori bilan tanlamagan. Qulboşev 1954 yil martida Angordagi Tallimaronga aholi majburan köçirilganini qayd etadi.\nDarbanddan köçganlar haqidagi qaydda 150 xöjalik tilga olinadi. Har bir xöjalikda neçta odam bölgani aytilmagan. Boşqa bir hujjat bu farqni yaqqol körsatadi. 1955 yil 14 martda Boysundagi Yangiobod qişloq kengaşiga qaraşli kolxoz yiğilişi qarorida Beşqötonga köçiriladigan 100 xöjalikda 400 kişi borligi qayd etilgan.\n1956 yili Beşqötonda beşta kolxoz tuzildi. Ular moliyaviy qiyinçilikka uçragaç, 1957 yil avgustda bu yerda birinçi sovxoz, ya’ni bevosita davlatga qaraşli xöjalik taşkil etildi.\nOilangizda bir avlod Boysunni, boşqasi Muzrabotni öz yurti deb bilsa, kattalardan qaçon va qaysi qişloqdan köçib kelişganini sörab köring. Hujjatda faqat son bilan ifodalangan xöjaliklardan biri sizning oilangiz bölişi mumkin.",
+        "uz_cyrl": "Совет ҳукумати Сурхон ва Шеробод воҳаларида пахта майдонларини кенгайтириш учун чўлга сув чиқарди. 1949–1950 йилларда Занг каналининг янги тармоғи ишга тушди. Тарихчи Сирожиддин Қулбошевнинг ёзишича, 18 километрлик тармоқни одамлар 90 кун давомида қўлда қазишган.\nЭнди сув етган ерларда ким ишлайди? Ҳукумат тоғ қишлоқларидан бутун оилаларни кўчира бошлади. Оилаларнинг ҳаммаси ҳам бу йўлни ўз ихтиёри билан танламаган. Қулбошев 1954 йил мартида Ангордаги Таллимаронга аҳоли мажбуран кўчирилганини қайд этади.\nДарбанддан кўчганлар ҳақидаги қайдда 150 хўжалик тилга олинади. Ҳар бир хўжаликда нечта одам бўлгани айтилмаган. Бошқа бир ҳужжат бу фарқни яққол кўрсатади. 1955 йил 14 мартда Бойсундаги Янгиобод қишлоқ кенгашига қарашли колхоз йиғилиши қарорида Бешқўтонга кўчириладиган 100 хўжаликда 400 киши борлиги қайд этилган.\n1956 йили Бешқўтонда бешта колхоз тузилди. Улар молиявий қийинчиликка учрагач, 1957 йил августда бу ерда биринчи совхоз, яъни бевосита давлатга қарашли хўжалик ташкил этилди.\nОилангизда бир авлод Бойсунни, бошқаси Музработни ўз юрти деб билса, катталардан қачон ва қайси қишлоқдан кўчиб келишганини сўраб кўринг. Ҳужжатда фақат сон билан ифодаланган хўжаликлардан бири сизнинг оилангиз бўлиши мумкин.",
+        "ru": "Советские власти расширяли посевы хлопка в Сурханском и Шерабадском оазисах. В 1949–1950 годах заработала новая ветвь канала Занг. По данным историка Сирожиддина Кулбошева, на то, чтобы вручную прорыть 18 километров канала, ушло 90 дней.\nКто будет работать на орошаемых землях? Из горных кишлаков власти стали переселять целые семьи. Не все могли выбирать. Кулбошев прямо называет принудительным переселение в Таллимарон Ангорского района в марте 1954 года.\nВ записи о Дарбанде указаны 150 хозяйств. Сколько это человек, из этой цифры не узнать. Разницу хорошо видно на другом примере. Согласно решению собрания колхоза Янгиободского сельсовета от 14 марта 1955 года, в ста хозяйствах, направленных в Бешкутан, было 400 человек.\nВ 1956 году в Бешкутане организовали пять колхозов. Они столкнулись с финансовыми трудностями, и в августе 1957 года здесь появился первый совхоз — хозяйство, принадлежавшее непосредственно государству.\nЕсли в вашей семье одно поколение считает родным Байсун, а другое — Музрабат, спросите старших, из какого села и когда они переехали. За одной из строчек в документах может стоять история вашей семьи.",
+        "en": "To expand cotton cultivation in the Surkhan and Sherobod oases, Soviet authorities brought water to dry land. A new branch of the Zang canal came into service in 1949–50. Historian Sirojiddin Qulboshev reports that workers dug the 18-kilometre channel by hand in 90 days.\nWho would work the newly irrigated land? The authorities began moving whole families from mountain villages. Some had no choice. Qulboshev explicitly describes the March 1954 relocation to Tallimaron in Angor as compulsory.\nThe Darband figure counts 150 households. It tells us little about how many people made that journey. A separate decision illustrates the difference. On 14 March 1955, a collective farm meeting in the Yangiobod village council area recorded 400 people in the 100 households bound for Beshqo‘ton.\nFive collective farms were established at Beshqo‘ton in 1956. After financial difficulties, the area gained its first sovkhoz in August 1957, a farm owned directly by the state.\nIf one generation in your family calls Boysun home and another says Muzrabot, ask older relatives which village they came from and when. A household recorded as a number might be your own."
+      }
+    },
+    {
+      "slug": "manzil",
+      "districts": [
+        "uzun",
+        "sariosiyo",
+        "oltinsoy",
+        "denov",
+        "shorchi",
+        "bandixon",
+        "qiziriq",
+        "boysun",
+        "qumqorgon"
+      ],
+      "sites": [],
+      "people": [],
+      "sources": [
+        "uzun",
+        "oltinsoy",
+        "bandixon"
+      ],
+      "period": {
+        "uz": "1942–2020",
+        "uz_cyrl": "1942–2020",
+        "ru": "1942–2020",
+        "en": "1942–2020"
+      },
+      "title": {
+        "uz": "Oila köçmagan bölsa, manzil nega özgargan?",
+        "uz_cyrl": "Оила кўчмаган бўлса, манзил нега ўзгарган?",
+        "ru": "Почему адрес изменился, если семья не переезжала?",
+        "en": "How can an address change if a family stays put?"
+      },
+      "lead": {
+        "uz": "Buvingizning hujjatida Sariosiyo deb yozilgan. Oilangiz esa hamişa Uzunda yaşaganini aytadi. Ikkalasi ham töğri bölişi mumkinmi?",
+        "uz_cyrl": "Бувингизнинг ҳужжатида Сариосиё деб ёзилган. Оилангиз эса ҳамиша Узунда яшаганини айтади. Иккаласи ҳам тўғри бўлиши мумкинми?",
+        "ru": "В документах бабушки указан Сариасийский район, а родные говорят, что всегда жили в Узуне. Могут ли быть правы и те и другие?",
+        "en": "Imagine a grandmother’s papers say Sariosiyo, while the family insists they always lived in Uzun. Could both be right?"
+      },
+      "body": {
+        "uz": "Avval hujjatning sanasiga qarang. Uzun tumani 1942 yil 12 yanvarda taşkil etilgan. 1959 yil 15 oktyabrda uni Sariosiyo tumaniga qöşişgan. Uzun 1991 yil 29 martda yana alohida tuman bölgan. Demak, masalan, 1970 yilgi qaydni izlayotganda Sariosiyo nomini ham tekşirib köriş kerak.\nOltinsoyda boşqa savol tuğiladi. 1981 yil 23 noyabrda bu tuman Şörçi va Denovning bir qismidan tuzilgan. Undan oldingi maktab guvohnomasini izlayotgan bölsangiz, öşa paytda qişloq qaysi tumanga qaraganini aniqlaş asqatadi.\nBandixonda esa bir-biriga yaqin ikki sana uçraydi. 2019 yil 30 noyabrda Oliy Majlis palatalari Bandixon tumanini taşkil etiş va Qiziriq, Boysun hamda Qumqörğon çegaralarini özgartiriş haqida qarorlar qabul qilgan. 2020 yil 31 yanvarda Vazirlar Mahkamasi yangi hokimlik işini taşkil etiş çoralarini belgilagan.\nOila tarixini yozayotganda hujjatdagi manzilni özgarişsiz köçiring. Bugungi nomini yoniga alohida yozib qöying. Şu yöl bilan keyingi avlod ham asl qaydni topa oladi.",
+        "uz_cyrl": "Аввал ҳужжатнинг санасига қаранг. Узун тумани 1942 йил 12 январда ташкил этилган. 1959 йил 15 октябрда уни Сариосиё туманига қўшишган. Узун 1991 йил 29 мартда яна алоҳида туман бўлган. Демак, масалан, 1970 йилги қайдни излаётганда Сариосиё номини ҳам текшириб кўриш керак.\nОлтинсойда бошқа савол туғилади. 1981 йил 23 ноябрда бу туман Шўрчи ва Деновнинг бир қисмидан тузилган. Ундан олдинги мактаб гувоҳномасини излаётган бўлсангиз, ўша пайтда қишлоқ қайси туманга қараганини аниқлаш асқатади.\nБандихонда эса бир-бирига яқин икки сана учрайди. 2019 йил 30 ноябрда Олий Мажлис палаталари Бандихон туманини ташкил этиш ва Қизириқ, Бойсун ҳамда Қумқўрғон чегараларини ўзгартириш ҳақида қарорлар қабул қилган. 2020 йил 31 январда Вазирлар Маҳкамаси янги ҳокимлик ишини ташкил этиш чораларини белгилаган.\nОила тарихини ёзаётганда ҳужжатдаги манзилни ўзгаришсиз кўчиринг. Бугунги номини ёнига алоҳида ёзиб қўйинг. Шу йўл билан кейинги авлод ҳам асл қайдни топа олади.",
+        "ru": "Начните с даты на документе. Узунский район образовали 12 января 1942 года. 15 октября 1959 года его присоединили к Сариасийскому, а 29 марта 1991 года восстановили. Поэтому запись за 1970 год стоит искать и по названию Сариасии.\nС Алтынсаем ситуация иная. 23 ноября 1981 года район образовали из частей Шурчинского и Денауского районов. Если ищете более раннее школьное свидетельство, полезно выяснить, к какому из двух районов тогда относилось село.\nУ Бандыхана две близкие даты. 30 ноября 2019 года палаты Олий Мажлиса приняли решения об образовании района и изменении границ Кизирикского, Байсунского и Кумкурганского районов. 31 января 2020 года Кабинет Министров определил, как организовать работу нового хокимията.\nСоставляя историю семьи, перепишите адрес так, как он указан в документе. Рядом отдельно отметьте современное название. Так следующему поколению будет легче найти подлинную запись.",
+        "en": "Start with the date on the document. Uzun district was formed on 12 January 1942, absorbed into Sariosiyo on 15 October 1959 and re-established on 29 March 1991. For a record from 1970, for instance, try searching under Sariosiyo too.\nOltinsoy poses a different puzzle. On 23 November 1981 the district was formed from parts of Sho‘rchi and Denov. If you are tracing an older school certificate, it helps to find out which of those districts the village belonged to at the time.\nFor Bandixon, two dates appear close together. On 30 November 2019 the two chambers of parliament adopted resolutions establishing the district and changing the boundaries of Qiziriq, Boysun and Qumqo‘rg‘on. On 31 January 2020 the Cabinet set out how the district administration would operate.\nWhen writing a family history, copy the address exactly as the document gives it. Add the present name alongside it. Future generations will have both clues when they search for the original record."
+      }
+    },
+    {
+      "slug": "hayraton",
+      "districts": [
+        "termiz-shahri",
+        "termiz-tumani"
+      ],
+      "sites": [
+        "dostlik-koprigi-hayraton"
+      ],
+      "people": [],
+      "sources": [
+        "rail",
+        "footage",
+        "ungomap",
+        "boat",
+        "stock"
+      ],
+      "period": {
+        "uz": "1989–2025",
+        "uz_cyrl": "1989–2025",
+        "ru": "1989–2025",
+        "en": "1989–2025"
+      },
+      "title": {
+        "uz": "Köprikdan ötgan qöşin, daryodan ötgan yordam",
+        "uz_cyrl": "Кўприкдан ўтган қўшин, дарёдан ўтган ёрдам",
+        "ru": "Войска на мосту, помощь на реке",
+        "en": "Troops on the bridge, relief on the river"
+      },
+      "lead": {
+        "uz": "Termiz va Hayratonni boğlaydigan Döstlik köprigi 1989 yilgi telekadrlar orqali dunyoga tanildi. Oradan ön ikki yil ötib, xuddi şu ikki sohil orasida yurgan bir barja haqida BMT xabar berdi.",
+        "uz_cyrl": "Термиз ва Ҳайратонни боғлайдиган Дўстлик кўприги 1989 йилги телекадрлар орқали дунёга танилди. Орадан ўн икки йил ўтиб, худди шу икки соҳил орасида юрган бир баржа ҳақида БМТ хабар берди.",
+        "ru": "Мост Дружбы между Термезом и Хайратоном обошёл телеэкраны мира в 1989 году. Двенадцать лет спустя в сводке ООН появилась баржа, курсировавшая между теми же берегами.",
+        "en": "Television footage brought the Friendship Bridge between Termez and Hairatan to audiences around the world in 1989. Twelve years later, a UN report followed a barge between the same two banks."
+      },
+      "body": {
+        "uz": "1979–1989 yillardagi Afğoniston uruşida Termiz sovet qöşinlarining muhim tayanç nuqtasi bölgan. 1989 yil 15 fevralda telemuxbir Mixail Leşçinskiy köprikda Afğonistondan qaytayotgan general Boris Gromovni kutib oldi. Bu uçraşuv uruşdan qaytiş ramziga aylandi.\nÖşa kungi tasvirga siğmagan voqealarni BMT kuzatuvçilari qayd etib borişgan. Fevralning birinçi yarmida qöşinlar ham avtokolonnalarda, ham samolyotlarda olib çiqilgan. Sovet qöşinlarining çiqib ketişi bilan Afğonistondagi qurolli töqnaşuvlar tugamadi.\n2001 yil 14 noyabrda Termiz bandargohidan Hayratonga jönagan barjada ikki mingta körpa, qişki kiyim, suv idişlari va un bor edi. Yuk Afğoniston içida öz uyini tark etişga majbur bölgan odamlarga möljallangan edi. Öşa kuni yana ikki barja oziq-ovqat olib ötdi.\n2021 yili BMTning Qoçqinlar böyiça oliy komissari boşqarmasi Termizda mintaqaviy ta’minot markazini oçdi. 2025 yili markaz taşkilotning jahon böyiça favqulodda yordam zaxiralari tarmoğiga qöşildi. Endi yuk jönatişdan avval zarur buyumlarni şu yerning özida ğamlab qöyiş mumkin.",
+        "uz_cyrl": "1979–1989 йиллардаги Афғонистон урушида Термиз совет қўшинларининг муҳим таянч нуқтаси бўлган. 1989 йил 15 февралда телемухбир Михаил Лешчинский кўприкда Афғонистондан қайтаётган генерал Борис Громовни кутиб олди. Бу учрашув урушдан қайтиш рамзига айланди.\nЎша кунги тасвирга сиғмаган воқеаларни БМТ кузатувчилари қайд этиб боришган. Февралнинг биринчи ярмида қўшинлар ҳам автоколонналарда, ҳам самолётларда олиб чиқилган. Совет қўшинларининг чиқиб кетиши билан Афғонистондаги қуролли тўқнашувлар тугамади.\n2001 йил 14 ноябрда Термиз бандаргоҳидан Ҳайратонга жўнаган баржада икки мингта кўрпа, қишки кийим, сув идишлари ва ун бор эди. Юк Афғонистон ичида ўз уйини тарк этишга мажбур бўлган одамларга мўлжалланган эди. Ўша куни яна икки баржа озиқ-овқат олиб ўтди.\n2021 йили БМТнинг Қочқинлар бўйича олий комиссари бошқармаси Термизда минтақавий таъминот марказини очди. 2025 йили марказ ташкилотнинг жаҳон бўйича фавқулодда ёрдам захиралари тармоғига қўшилди. Энди юк жўнатишдан аввал зарур буюмларни шу ернинг ўзида ғамлаб қўйиш мумкин.",
+        "ru": "Во время войны в Афганистане в 1979–1989 годах Термез служил важной базой советских войск. 15 февраля 1989 года тележурналист Михаил Лещинский встретил на мосту генерала Бориса Громова, возвращавшегося из Афганистана. Эти кадры стали символом возвращения с войны.\nО том, что осталось за кадром, писали наблюдатели ООН. В первой половине февраля войска выводили и автомобильными колоннами, и самолётами. Вооружённый конфликт в Афганистане продолжался и после ухода советских войск.\n14 ноября 2001 года из термезского порта в Хайратон отправилась баржа. На ней везли две тысячи одеял, зимнюю одежду, канистры и муку для людей, вынужденных покинуть свои дома внутри Афганистана. Ещё две баржи в тот день доставили продовольствие.\nВ 2021 году Управление Верховного комиссара ООН по делам беженцев открыло в Термезе региональный логистический центр. В 2025 году он вошёл в мировую сеть складов экстренной помощи УВКБ. Необходимые вещи можно заранее разместить у самой границы.",
+        "en": "Termez was an important Soviet military base during the 1979–89 war in Afghanistan. On 15 February 1989, television reporter Mikhail Leshchinsky met General Boris Gromov on the bridge as the general returned from Afghanistan. Their encounter became an enduring image of the withdrawal.\nUN observers recorded what lay beyond the camera frame. During the first half of February soldiers left in road convoys and by air. Armed conflict in Afghanistan continued after the Soviet withdrawal.\nOn 14 November 2001, a barge left the port of Termez for Hairatan carrying two thousand blankets, winter clothes, water containers and flour. The cargo was for people displaced within Afghanistan. Two more barges carried food across later that day.\nIn 2021 the UN Refugee Agency opened a regional logistics hub in Termez. In 2025 the hub joined its global emergency stockpile network. Supplies could be stored close to the border before the next urgent request arrived."
+      }
+    },
+    {
       "slug": "boysun",
       "districts": [
         "boysun"
@@ -615,6 +976,50 @@
         "uz_cyrl": "Уни ким айтган? Қайси маросимда? Қандай соз жўр бўлган? Бойсунда Наврўз арафасидаги уруғ сепиш маросими, тўйлар ва оилавий удумлар ҳақидаги хотиралар куй-қўшиққа ўзгача маъно беради.\n2001 йили ЮНЕСКО Бойсун маданий муҳитини инсоният оғзаки ва номоддий мероси дурдоналаридан бири деб эътироф этди. 2008 йили у инсоният номоддий маданий меросининг репрезентатив рўйхатига киритилди.\nСиз болалигингизда эшитган қўшиқни эслайсизми? Уни кимдан эшитганингиз ва ўша куни хонадонда қандай воқеа бўлгани ҳам оилангиз тарихининг бир қисми.",
         "ru": "Кто её пел? По какому случаю? Какой инструмент сопровождал голос? В Байсуне воспоминания о севе накануне Навруза, свадьбах и семейных обрядах помогают понять, что значила музыка для её исполнителей.\nВ 2001 году ЮНЕСКО провозгласила культурное пространство Байсуна шедевром устного и нематериального наследия человечества. В 2008 году оно вошло в Репрезентативный список нематериального культурного наследия человечества.\nВспомните песню из своего детства. Кто её пел и что в тот день происходило дома? С этих подробностей начинается история вашей семьи.",
         "en": "Who sang it? On what occasion? Which instrument accompanied the voice? In Boysun, memories of sowing rituals on the eve of Navruz, weddings and family ceremonies help explain what music meant to the people who performed it.\nIn 2001 UNESCO proclaimed the cultural space of Boysun a Masterpiece of the Oral and Intangible Heritage of Humanity. In 2008 it joined the Representative List of the Intangible Cultural Heritage of Humanity.\nThink of a song you heard as a child. Who sang it, and what was happening at home that day? Those details belong to your family’s history, too."
+      }
+    },
+    {
+      "slug": "darband",
+      "districts": [
+        "boysun",
+        "qumqorgon"
+      ],
+      "sites": [
+        "darband-darasi-temir-darvoza"
+      ],
+      "people": [],
+      "sources": [
+        "jica"
+      ],
+      "period": {
+        "uz": "2003–2013",
+        "uz_cyrl": "2003–2013",
+        "ru": "2003–2013",
+        "en": "2003–2013"
+      },
+      "title": {
+        "uz": "Temir yöl maktabga boradigan yölni qanday qisqartirdi?",
+        "uz_cyrl": "Темир йўл мактабга борадиган йўлни қандай қисқартирди?",
+        "ru": "Как железная дорога сократила путь до школы?",
+        "en": "How did a railway shorten the walk to school?"
+      },
+      "lead": {
+        "uz": "Darbandda ayrim bolalar eski maktabga yetib boriş uçun bir soat piyoda yurişardi. Yangi bekat atrofida aholi köpaygaç, tört qişloqqa ham yaqinroq joyda maktab qurildi.",
+        "uz_cyrl": "Дарбандда айрим болалар эски мактабга етиб бориш учун бир соат пиёда юришарди. Янги бекат атрофида аҳоли кўпайгач, тўрт қишлоққа ҳам яқинроқ жойда мактаб қурилди.",
+        "ru": "Некоторым детям в Дарбанде приходилось идти в старую школу целый час. Когда у новой станции вырос посёлок, школу построили между четырьмя сёлами, ближе к детям из каждого из них.",
+        "en": "Some children in Darband used to walk an hour to school. As the settlement around the new station grew, a school was built between four villages, easier to reach from all four."
+      },
+      "body": {
+        "uz": "Sovet davrida temir yöllar ittifoqdoş respublikalarni bir tarmoqqa birlaştirgan edi. Mustaqillikdan keyin Qaşqadaryodan Surxondaryoga poyezdda boriş uçun Turkmaniston orqali yurişga va bojxona nazoratidan ötişga töğri keldi.\nToşguzardan Boysun orqali Qumqörğonga tortilgan yangi yöl ikki viloyatni Özbekiston hududidan çiqmay boğladi. Yaponiya xalqaro hamkorlik agentligi loyihani baholaşda 2003 va 2013 yillardagi qatnov vaqtini taqqosladi. Yölovçi poyezdining örganilgan yönalişdagi vaqti 11 soatdan 5 soat 42 daqiqaga tuşgan.\nBekat yonida temiryölçilar uçun uylar qurildi. Oilalar köçib kelgaç, maktab masalasi kun tartibiga çiqdi. Mahalliy hokimiyat bilan kelişib, temir yöl taşkiloti yangi maktab qurilişiga mablağ ajratdi. Baholaş vaqtida bu yerda 216 öquvçi öqiyotgan edi.\nHisobotdan poyezdda neça soat tejalganini hisoblay olamiz. Bolalar yangi maktabga neça daqiqada yetib borişi esa qayd etilmagan. Öşa yillari Darbandda öqiganlar ikki yölning farqini qanday eslaşarkin?",
+        "uz_cyrl": "Совет даврида темир йўллар иттифоқдош республикаларни бир тармоққа бирлаштирган эди. Мустақилликдан кейин Қашқадарёдан Сурхондарёга поездда бориш учун Туркманистон орқали юришга ва божхона назоратидан ўтишга тўғри келди.\nТошгузардан Бойсун орқали Қумқўрғонга тортилган янги йўл икки вилоятни Ўзбекистон ҳудудидан чиқмай боғлади. Япония халқаро ҳамкорлик агентлиги лойиҳани баҳолашда 2003 ва 2013 йиллардаги қатнов вақтини таққослади. Йўловчи поездининг ўрганилган йўналишдаги вақти 11 соатдан 5 соат 42 дақиқага тушган.\nБекат ёнида темирйўлчилар учун уйлар қурилди. Оилалар кўчиб келгач, мактаб масаласи кун тартибига чиқди. Маҳаллий ҳокимият билан келишиб, темир йўл ташкилоти янги мактаб қурилишига маблағ ажратди. Баҳолаш вақтида бу ерда 216 ўқувчи ўқиётган эди.\nҲисоботдан поездда неча соат тежалганини ҳисоблай оламиз. Болалар янги мактабга неча дақиқада етиб бориши эса қайд этилмаган. Ўша йиллари Дарбандда ўқиганлар икки йўлнинг фарқини қандай эслашаркин?",
+        "ru": "В советское время железные дороги связывали союзные республики в единую сеть. После обретения независимости поездка из Кашкадарьи в Сурхандарью по прежнему маршруту требовала проезда через Туркменистан и таможенного контроля.\nНовая линия Ташгузар — Байсун — Кумкурган связала области внутри Узбекистана. Японское агентство международного сотрудничества сравнило время в пути в 2003 и 2013 годах. На обследованном направлении поездка пассажирским поездом сократилась с 11 часов до 5 часов 42 минут.\nВблизи станций строили жильё для железнодорожников. С приездом семей в Дарбанде встал вопрос о школе. По согласованию с местными властями железная дорога помогла оплатить строительство. На момент оценки там учились 216 детей.\nИз отчёта можно вычислить выигрыш во времени для пассажиров. Сколько минут теперь дети шли до школы, в нём не сказано. Как запомнились эти два маршрута тем, кто учился в Дарбанде в те годы?",
+        "en": "Soviet railway lines linked republics in a single network. After independence, taking the old rail route from Kashkadarya to Surkhandarya meant crossing into Turkmenistan and going through customs.\nThe new Tashguzar–Boysun–Qumqo‘rg‘on line linked the two regions entirely within Uzbekistan. The Japan International Cooperation Agency compared journey times in 2003 and 2013. Passenger travel on the route it studied fell from 11 hours to 5 hours and 42 minutes.\nHousing for railway employees went up near the stations. As families arrived in Darband, the community needed a school. After discussions with local authorities, the railway helped pay for construction. At the time of the evaluation, 216 pupils attended.\nThe report lets us calculate how much time passengers saved. It never gives a new walking time for the children. How would former pupils describe the difference between the two walks?"
+      },
+      "note": {
+        "uz": "Hisobotning 5-jadvalidagi 5,7 soat — 5 soatu 42 daqiqa. Bu raqam 2013 yilda örganilgan yönalişga tegişli. Bugungi reyslar vaqti özgaça bölişi mumkin.",
+        "uz_cyrl": "Ҳисоботнинг 5-жадвалидаги 5,7 соат — 5 соату 42 дақиқа. Бу рақам 2013 йилда ўрганилган йўналишга тегишли. Бугунги рейслар вақти ўзгача бўлиши мумкин.",
+        "ru": "В таблице 5 указано 5,7 часа, то есть 5 часов 42 минуты. Это данные по обследованному маршруту за 2013 год. Сегодня расписание может быть другим.",
+        "en": "Table 5 gives 5.7 hours. Seven tenths of an hour is 42 minutes. This is a 2013 measure for the route evaluated. Present timetables may differ."
       }
     }
   ]
