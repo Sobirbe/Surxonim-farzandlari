@@ -198,22 +198,28 @@ class Site:
         return c
 
     def nav(self, lang, current=""):
-        items = [("xarita/", {"uz": "Xarita", "uz_cyrl": "Харита", "ru": "Карта", "en": "Map"}[lang]),
-                 ("katalog/", UI["directory"][lang]),                  ("tarixiy-siymolar/", UI["historical"][lang]),
-                 ("yodgorliklar/", {"uz": "Tarixiy yodgorliklar", "uz_cyrl": "Тарихий ёдгорликлар", "ru": "Памятники", "en": "Monuments"}[lang]),
-                 ("hikoyalar/", {"uz": "Surxon hikoyalari", "uz_cyrl": "Сурхон ҳикоялари", "ru": "Истории Сурхана", "en": "Surkhan Stories"}[lang]),
-                 ("sayyohlik/", {"uz": "Sayyohlik", "uz_cyrl": "Сайёҳлик", "ru": "Туризм", "en": "Sightseeing"}[lang]),
-                 ("hissa/", {"uz": "Hissa qo'shish", "uz_cyrl": "Ҳисса қўшиш", "ru": "Предложить", "en": "Contribute"}[lang])]
-        links = "".join(
-            f'<a href="{self.url(lang, p)}"{" aria-current=page" if p == current else ""}>{esc(t)}</a>'
-            for p, t in items)
-        lang_links = "".join(
-            f'<a href="{self.url(l, current)}" lang="{l.replace("_", "-")}"{" aria-current=true" if l == lang else ""}>{esc(LANG_LABEL[l])}</a>'
-            for l in LANGS)
-        return (f'<header class="top"><div class="wrap">'
-                f'<a class="wordmark" href="{self.url(lang)}">{esc(UI["site"][lang])}</a>'
-                f'<nav aria-label="main">{links}</nav>'
-                f'<div class="langs">{lang_links}</div></div></header>')
+        def t(uz,cy,ru,en): return self.L(lang,uz,cy,ru,en)
+        groups=[
+         (t("Hududlar","Ҳудудлар","Территории","Places"),
+          [("xarita/",t("Xarita","Харита","Карта","Map")),("hududlar/",UI["territories"][lang])]),
+         (t("Shaxslar","Шахслар","Личности","People"),
+          [("katalog/",UI["directory"][lang]),("tarixiy-siymolar/",UI["historical"][lang]),("sohalar/",UI["occupations"][lang])]),
+         (t("Tarix","Тарих","История","History"),
+          [("yodgorliklar/",t("Tarixiy yodgorliklar","Тарихий ёдгорликлар","Памятники","Monuments")),("davrlar/",t("Davrlar","Даврлар","Эпохи","Eras"))]),
+         (t("Madaniyat","Маданият","Культура","Culture"),
+          [("hikoyalar/",t("Surxon hikoyalari","Сурхон ҳикоялари","Истории Сурхана","Surkhan Stories")),("adabiy-meros/",UI["literature"][lang])]),
+         (t("Sayohat","Саёҳат","Путешествие","Travel"),
+          [("sayyohlik/",t("Sayyohlik","Сайёҳлик","Туризм","Sightseeing")),("yonalishlar/",t("Yo'nalishlar","Йўналишлар","Маршруты","Routes"))]),
+        ]
+        links=""
+        for label,items in groups:
+            cur=' class="cur"' if any(pth==current for pth,_ in items) else ""
+            sub="".join(f'<a href="{self.url(lang,pth)}"{" aria-current=page" if pth==current else ""}>{esc(txt)}</a>' for pth,txt in items)
+            links+=f'<details class="nav-group"{cur}><summary>{esc(label)}</summary><div class="nav-menu">{sub}</div></details>'
+        links+=f'<a href="{self.url(lang,"hissa/")}"{" aria-current=page" if current=="hissa/" else ""}>{esc(t("Hissa qo'shish","Ҳисса қўшиш","Предложить","Contribute"))}</a>'
+        lang_links="".join(f'<a href="{self.url(l,current)}" lang="{l.replace("_","-")}"{" aria-current=true" if l==lang else ""}>{esc(LANG_LABEL[l])}</a>' for l in LANGS)
+        return (f'<header class="top"><div class="wrap"><a class="wordmark" href="{self.url(lang)}">{esc(UI["site"][lang])}</a>'
+                f'<nav aria-label="main">{links}</nav><div class="langs">{lang_links}</div></div></header>')
 
     def page(self, lang, path, title, body, current=None, description=""):
         if current is None: current = path

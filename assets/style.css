@@ -162,3 +162,30 @@ body.show-mahalla .mahalla-layer{display:block}
 .map-zoom{text-align:right}.map-zoom button{width:36px;height:36px;font-size:20px;margin-left:6px;border-radius:8px;border:1px solid #ccc;background:#fff;cursor:pointer}
 
 nav.main-nav,header nav{display:flex;flex-wrap:nowrap;gap:14px;white-space:nowrap;font-size:clamp(11px,1.6vw,16px);overflow-x:auto}
+/* 2.0 design tokens (Phase 4) */
+:root{--color-bg:#F8F5EF;--color-ink:#202522;--color-emerald:#164E43;--color-emerald-2:#287664;--color-terracotta:#B65C38;--color-bronze:#B99757;--color-surface:#fff;--color-muted:#5F6660;--color-rule:#DCDDD8;
+--bg:var(--color-bg);--ink:var(--color-ink);--muted:var(--color-muted);--accent:var(--color-emerald);--accent2:var(--color-bronze);--rule:var(--color-rule);--card:var(--color-surface);
+--font-head:"Noto Serif",Georgia,"Times New Roman",serif;--font-body:"Source Sans 3",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--font-nav:Inter,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+--radius:12px;--space:8px;--wrap:1120px}
+body{font-family:var(--font-body)}h1,h2,h3,.wordmark{font-family:var(--font-head)}
+/* Phase 2 nav groups: single row, dropdowns */
+.top nav{flex-wrap:nowrap;align-items:center;font-family:var(--font-nav);overflow:visible}
+.nav-group{position:relative}
+.nav-group summary{cursor:pointer;list-style:none;font-size:14px;white-space:nowrap;padding:6px 2px;color:var(--ink)}
+.nav-group summary::-webkit-details-marker{display:none}
+.nav-group summary::after{content:" ▾";font-size:10px;color:var(--muted)}
+.nav-group.cur summary{color:var(--accent);font-weight:700;border-bottom:2px solid var(--accent)}
+.nav-menu{position:absolute;top:100%;left:0;z-index:20;background:var(--card);border:1px solid var(--rule);border-radius:10px;box-shadow:0 8px 24px rgba(32,37,34,.14);padding:8px;min-width:200px;display:flex;flex-direction:column}
+.nav-menu a{padding:8px 10px;border-radius:6px;white-space:nowrap}
+.nav-menu a:hover,.nav-menu a:focus{background:#EEF4F1;text-decoration:none}
+/* Phase 15 mobile overflow audit fixes */
+html,body{overflow-x:hidden}
+img,svg,video,iframe{max-width:100%}
+.home-search input{min-width:0}
+.filters input,.filters select,.filters textarea{min-width:min(200px,100%)}
+.cards{grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr))}
+.story-grid{grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))}
+table{display:block;max-width:100%;overflow-x:auto}
+@media(max-width:900px){.top .wrap{flex-wrap:nowrap;overflow-x:auto}.top nav{gap:4px 9px}.langs{flex:none}}
+@media(max-width:760px){.wrap{padding:0 14px}.hero{margin:0 -14px 10px}.district-map{height:380px}.gmap{height:320px}.nav-menu{position:fixed;left:14px;right:14px;min-width:0}}
+@media(max-width:430px){.mahalla-list{columns:1}.person{gap:10px}.avatar{flex-basis:40px;width:40px;height:40px}.lede{font-size:16px}.cat-tiles{overflow-x:auto;justify-content:flex-start}}
