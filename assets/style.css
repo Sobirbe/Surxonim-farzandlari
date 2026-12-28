@@ -28,7 +28,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .map a:hover .district,.map a:focus .district{fill:#8fb996}
 .map .district.hl{fill:var(--accent)}
 .terr-list{list-style:none;margin:0;padding:0}
-.terr-list li{display:flex;justify-content:space-between;padding:7px 4px;border-bottom:1px solid var(--rule)}
+.terr-list li{display:flex;justify-content:space-between;padding:2px 4px;font-size:12px;line-height:1.25;border-bottom:1px solid var(--rule)}
 .count{color:var(--muted);font-variant-numeric:tabular-nums}
 .people{list-style:none;margin:0;padding:0}
 .person{display:flex;gap:14px;padding:13px 4px;border-bottom:1px solid var(--rule);align-items:flex-start}
