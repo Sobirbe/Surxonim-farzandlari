@@ -734,68 +734,24 @@ map.fitBounds(layer.getBounds());}});}})();</script>{self.info_cards(lang, t['id
                   f'<h1 class="centre">{esc(UI["world"][lang])}</h1><ul class="people">{rows or f"<li class=empty>{esc(UI[chr(110)+chr(111)+chr(110)+chr(101)+chr(95)+chr(121)+chr(101)+chr(116)][lang])}</li>"}</ul>')
 
     def methodology(self, lang):
-        sections = {
-            "uz": [
-                ("Manbalarni qanday tanlaymiz?",
-                 "Surxon vohasining tarixi, tabiati, madaniyati va insonlari haqida yozishda arxiv hujjatlari, ilmiy nashrlar, muzey ma’lumotlari va rasmiy statistikaga tayanamiz. Rivoyat va shaxsiy xotiralarni alohida belgilaymiz. Manbalar bir-biriga zid bo‘lsa, har bir talqinning manbasini ko‘rsatamiz."),
-                ("Shaxsning voha bilan aloqasi",
-                 "Tug‘ilgan joy va yutuqlarni manbalar asosida tekshiramiz. Familiya, nisba, ish yoki yashash joyining o‘zi tug‘ilgan joyni tasdiqlamaydi. Tarixiy siymolar uchun tasdiqlangan yoki ehtimoliy tug‘ilgan joy, tarixiy aloqa, yashagan va ishlagan joy, dafn etilgan joy yoki yodgorlikni farqlaymiz.",
-                 "Davlat xizmatchilarini lavozimiga ko‘ra kiritish uchun tug‘ilgan joyi hujjat bilan tasdiqlangan, lavozimi esa respublika yoki viloyat miqyosida ahamiyatli bo‘lishi kerak. Mahalliy lavozimning o‘zi yetarli emas."),
-                ("Obidalar, tabiat va sayohat",
-                 "Obida yoki tabiiy maskanning joylashuvi va tarixiga oid ma’lumotlarni manbalardan tekshiramiz. Noma’lum sana va koordinatalarni bo‘sh qoldiramiz. Mavzuli yo‘nalishlar joylarni umumiy mavzu asosida birlashtiradi. Safardan oldin yo‘l holati va tashrif shartlarini aniqlang."),
-                ("Xarita va katalogdagi sonlar nega farq qiladi?",
-                 "Xaritada har bir hududga tegishli asosiy to‘plamdagi tarjimai hollar soni beriladi. Katalogga tarixiy siymolar, maskanlar va hududlar ham kiradi. Bu sonlar saytdagi ma’lumotlar qamrovini bildiradi. Ular asosida hududlarni iste’dod bo‘yicha baholab bo‘lmaydi."),
-                ("Xatoni qanday bildirish mumkin?",
-                 "Sahifa havolasi, taklif etayotgan tuzatishingiz va uni tasdiqlovchi manbani yuboring. Takliflarni e’lon qilishdan oldin tekshiramiz."),
-            ],
-            "uz_cyrl": [
-                ("Манбаларни қандай танлаймиз?",
-                 "Сурхон воҳасининг тарихи, табиати, маданияти ва инсонлари ҳақида ёзишда архив ҳужжатлари, илмий нашрлар, музей маълумотлари ва расмий статистикага таянамиз. Ривоят ва шахсий хотираларни алоҳида белгилаймиз. Манбалар бир-бирига зид бўлса, ҳар бир талқиннинг манбасини кўрсатамиз."),
-                ("Шахснинг воҳа билан алоқаси",
-                 "Туғилган жой ва ютуқларни манбалар асосида текширамиз. Фамилия, нисба, иш ёки яшаш жойининг ўзи туғилган жойни тасдиқламайди. Тарихий сиймолар учун тасдиқланган ёки эҳтимолий туғилган жой, тарихий алоқа, яшаган ва ишлаган жой, дафн этилган жой ёки ёдгорликни фарқлаймиз.",
-                 "Давлат хизматчиларини лавозимига кўра киритиш учун туғилган жойи ҳужжат билан тасдиқланган, лавозими эса республика ёки вилоят миқёсида аҳамиятли бўлиши керак. Маҳаллий лавозимнинг ўзи етарли эмас."),
-                ("Обидалар, табиат ва саёҳат",
-                 "Обида ёки табиий масканнинг жойлашуви ва тарихига оид маълумотларни манбалардан текширамиз. Номаълум сана ва координаталарни бўш қолдирамиз. Мавзули йўналишлар жойларни умумий мавзу асосида бирлаштиради. Сафардан олдин йўл ҳолати ва ташриф шартларини аниқланг."),
-                ("Харита ва каталогдаги сонлар нега фарқ қилади?",
-                 "Харитада ҳар бир ҳудудга тегишли асосий тўпламдаги таржимаи ҳоллар сони берилади. Каталогга тарихий сиймолар, масканлар ва ҳудудлар ҳам киради. Бу сонлар сайтдаги маълумотлар қамровини билдиради. Улар асосида ҳудудларни истеъдод бўйича баҳолаб бўлмайди."),
-                ("Хатони қандай билдириш мумкин?",
-                 "Саҳифа ҳаволаси, таклиф этаётган тузатишингиз ва уни тасдиқловчи манбани юборинг. Таклифларни эълон қилишдан олдин текширамиз."),
-            ],
-            "ru": [
-                ("Как мы выбираем источники",
-                 "В материалах об истории, природе, культуре и людях Сурханской долины мы опираемся на архивные документы, научные публикации, сведения музеев и официальную статистику. Предания и личные воспоминания отмечаем отдельно. Если источники расходятся, указываем источник каждой версии."),
-                ("Связь человека с долиной",
-                 "Мы проверяем сведения о месте рождения и достижениях. Фамилия, нисба, место работы или проживания сами по себе не подтверждают место рождения. Для исторических деятелей различаем подтверждённое и вероятное место рождения, историческую связь, место жизни и работы, захоронение и памятник.",
-                 "Для включения государственного служащего по должности требуются документально подтверждённое место рождения и должность республиканского или областного значения. Одной местной должности недостаточно."),
-                ("Памятники, природа и путешествия",
-                 "Сведения о местоположении и истории объектов проверяем по источникам. Неизвестные даты и координаты оставляем пустыми. Тематические маршруты объединяют места по общей теме. Перед поездкой уточните состояние дорог и условия посещения."),
-                ("Почему цифры на карте и в каталоге различаются?",
-                 "Карта показывает число биографий из основной коллекции по территориям. В каталог также входят исторические деятели, памятники, природные объекты и территории. Числа отражают полноту коллекции и не позволяют судить о талантах жителей разных районов."),
-                ("Как сообщить об ошибке",
-                 "Пришлите ссылку на страницу, предлагаемую поправку и подтверждающий источник. Мы проверяем предложения перед публикацией."),
-            ],
-            "en": [
-                ("How we choose sources",
-                 "We draw on archival records, scholarly publications, museum records and official statistics to describe the Surkhan Valley’s people, history, culture and landscapes. We identify oral traditions and personal memories separately. When accounts differ, we cite the source of each version."),
-                ("How people are connected to the valley",
-                 "We check birthplaces and achievements against sources. A surname, geographic epithet, workplace or residence alone cannot establish a birthplace. For historical figures we distinguish confirmed and probable birthplaces from other historical ties, places of residence or work, burial sites and memorials.",
-                 "To qualify through public office, officials must have a documented birthplace and a position of national or regional significance. Local office alone is insufficient."),
-                ("Heritage, nature and travel",
-                 "We check the location and history of each site against sources and leave unknown dates and coordinates blank. Themed routes group sites by subject. Check road conditions and visitor requirements before travelling."),
-                ("Why do the map and catalogue counts differ?",
-                 "The map counts biographies in the main collection by area. The catalogue also includes historical figures, heritage sites, natural landmarks and areas. These figures describe the collection’s coverage. They cannot tell us which district has more talented people."),
-                ("How to report an error",
-                 "Send the page link, your suggested correction and a supporting source. We review suggestions before publication."),
-            ],
-        }[lang]
-        title = UI["method"][lang]
-        body = f'<h1 class="centre">{esc(title)}</h1>'
-        for heading, *paragraphs in sections:
-            body += f"<h2>{esc(heading)}</h2>"
-            body += "".join(f"<p>{esc(p)}</p>" for p in paragraphs)
-        action = self.L(lang, "Tuzatish taklif qilish", "Тузатиш таклиф қилиш", "Предложить исправление", "Suggest a correction")
-        body += f'<p><a href="{self.url(lang, "hissa/")}">{esc(action)}</a></p>'
-        self.page(lang, "metodologiya/", title, body, description=sections[0][1].split(". ")[0] + ".")
+        text = {
+         "uz": """<p>Har bir tarjimai hol tug'ilgan joy va yutuq bo'yicha tekshiriladigan manbaga tayanadi.
+         Familiya, nisba, ish yoki yashash joyidan tug'ilgan joy xulosa qilinmaydi. Tarixiy siymolarda
+         tug'ilgan joy tasdiqlangan, ehtimoliy, tarixiy bog'liqlik, yashash/faoliyat yoki dafn/yodgorlik
+         sifatida alohida belgilanadi. Aniqlanmagan ma'lumot bo'sh qoldiriladi — taxminiy sana yoki
+         koordinata yozilmaydi. Sonlar saytda e'lon qilingan tarjimai hollar soni bo'lib, hududlar
+         iste'dodi bo'yicha reyting emas. Xatolar tuzatiladi, tortishuvli da'volar manbalar bilan
+         birga saqlanadi. Davlat xizmatchilari faqat tug'ilgan joyi hujjatlashtirilgan va lavozimi respublika yoki viloyat darajasida ahamiyatli bo'lganda kiritiladi; mahalliy lavozimning o'zi yetarli emas.</p>""",
+         "en": """<p>Every biography rests on checkable evidence for birthplace and achievement.
+         Birthplace is never inferred from surname, nisba, work or residence. Historical figures are
+         labelled by association type: confirmed birthplace, probable, historical association,
+         residence/activity, or burial/memorial. Unknowns stay blank; no precise dates or coordinates
+         are manufactured. Counts are published biographies, not a ranking of districts. Officials are included only with documented birthplace and republic- or region-level office; local office alone is not enough.</p>""",
+        }
+        body = f'<h1 class="centre">{esc(UI["method"][lang])}</h1>{text.get(lang, text["uz"])}'
+        self.page(lang, "metodologiya/", UI["method"][lang], body)
+
+
 
     def stories_index(self, lang):
         by = {p["slug"]: p for p in self.atlas}
@@ -1091,49 +1047,44 @@ t.onchange=f;o.onchange=f;f();}})();</script>"""
         self.page(lang,"yonalishlar/","Mavzuli yo'nalishlar",f'<h1 class="centre">Mavzuli yo\'nalishlar</h1>{secs}')
 
     def contribute(self, lang):
-        def tr(*values):
-            return self.L(lang, *values)
-
-        title = tr("Hissa qo‘shish","Ҳисса қўшиш","Внести вклад","Contribute")
-        topics = [
-            tr("Shaxs","Шахс","Человек","Person"),
-            tr("Tarixiy voqea yoki obida","Тарихий воқеа ёки обида","Историческое событие или памятник","Historical event or monument"),
-            tr("Tabiat va diqqatga sazovor joylar","Табиат ва диққатга сазовор жойлар","Природа и достопримечательности","Nature and landmarks"),
-            tr("Urf-odat va an’analar","Урф-одат ва анъаналар","Обычаи и традиции","Customs and traditions"),
-            tr("Mahalliy hikoya yoki xotira","Маҳаллий ҳикоя ёки хотира","Местная история или воспоминание","Local story or memory"),
-            tr("Tuzatish yoki qo‘shimcha","Тузатиш ёки қўшимча","Исправление или дополнение","Correction or addition"),
-        ]
-        tips = [
-            tr("Kim yoki nima haqida yozmoqchisiz? Uning Surxon vohasi bilan bog‘liqligini tushuntiring.","Ким ёки нима ҳақида ёзмоқчисиз? Унинг Сурхон воҳаси билан боғлиқлигини тушунтиринг.","Расскажите, о ком или о чём вы пишете и как это связано с Сурханской долиной.","Tell us who or what you are writing about and how it relates to the Surkhan Valley."),
-            tr("Joy nomini va voqea qachon bo‘lganini bilsangiz, yozing.","Жой номини ва воқеа қачон бўлганини билсангиз, ёзинг.","Если известны место и дата, укажите их.","Include the place and date if known."),
-            tr("Manba sifatida havola yoki nashr nomi va yilini ko‘rsating. Shaxsiy xotira yoki rivoyat bo‘lsa, buni qayd eting.","Манба сифатида ҳавола ёки нашр номи ва йилини кўрсатинг. Шахсий хотира ёки ривоят бўлса, буни қайд этинг.","Приведите ссылку или название и год издания. Отметьте, если это личное воспоминание или предание.","Include a link or a publication title and year. Identify personal memories and oral traditions as such."),
-        ]
-        options = "".join(f"<option>{esc(t)}</option>" for t in topics)
+        terr_opts = "".join(f'<option>{esc(t["name"][lang])}</option>' for t in self.territories)
+        occ_opts = "".join(f'<option>{esc(o["name"][lang])}</option>' for o in self.occupations)
         body = f"""
-<h1 class="centre">{title}</h1>
-<p class="centre lede">{tr("Surxon vohasini birgalikda kashf etaylik!","Сурхон воҳасини биргаликда кашф этайлик!","Давайте вместе откроем для себя Сурханскую долину!","Let’s explore the Surkhan Valley together!")}</p>
-<p>{tr("Qishlog‘ingizda qanday an’analar saqlanib qolgan? Mahallangizda kimlarni faxr bilan eslashadi? Voha insonlari, tarixi va tabiati haqida bilganlaringizni biz bilan bo‘lishing.","Қишлоғингизда қандай анъаналар сақланиб қолган? Маҳаллангизда кимларни фахр билан эслашади? Воҳа инсонлари, тарихи ва табиати ҳақида билганларингизни биз билан бўлишинг.","Какие традиции сохранились в вашем селе? Кого с гордостью вспоминают в вашей махалле? Поделитесь тем, что знаете о людях, истории и природе долины.","Which traditions live on in your village? Who does your community remember with pride? Share what you know about the valley’s people, history and landscapes.")}</p>
-<h2 class="centre">{tr("Nimalarni yozish kerak?","Нималарни ёзиш керак?","Что указать?","What to include")}</h2>
-<ul>{''.join(f'<li>{tip}</li>' for tip in tips)}</ul>
-<h2 class="centre">{tr("Taklifingiz","Таклифингиз","Ваше предложение","Your contribution")}</h2>
+<h1 class="centre">{self.L(lang,"Hissa qo'shish","Ҳисса қўшиш","Внести вклад","Contribute")}</h1>
+<p class="centre lede">{self.L(lang,"Ro'yxatda yo'q, lekin o'rinli deb bilgan insoningiz bormi?","Рўйхатда йўқ, лекин ўринли деб билган инсонингиз борми?","Знаете достойного человека, которого нет в списке?","Know a worthy person missing from the list?")}</p>
+<p>{self.L(lang,"Surxon vohasidan chiqqan, ammo saytda hali yo'q insonni bilsangiz, tarjimai holini yozib yuboring. Tug'ilgan joyi va yutuqlari manbalar bilan tasdiqlangan shaxslar saytga qo'shiladi.","Сурхон воҳасидан чиққан, аммо сайтда ҳали йўқ инсонни билсангиз, таржимаи ҳолини ёзиб юборинг.","Если вы знаете человека из Сурханской долины, которого ещё нет на сайте, пришлите его биографию. Добавляются личности, чьё место рождения и достижения подтверждены источниками.","If you know a person from the Surkhan Valley not yet on the site, send their biography. People whose birthplace and achievements are source-verified are added.")}</p>
+<h2 class="centre">{self.L(lang,"Nima kerak?","Нима керак?","Что нужно?","What is needed?")}</h2>
+<ul>
+<li><strong>Tug'ilgan joyi</strong> — tuman (va bilsangiz, qishloq/mahalla), buni tasdiqlovchi manba havolasi bilan;</li>
+<li><strong>Yutuqlari</strong> — kitob, mukofot, chempionlik, ilmiy ish kabi tekshiriladigan natija;</li>
+<li><strong>Tarjimai holi</strong> — o'z so'zingiz bilan qisqa yozing, tayyor matnni ko'chirmang;</li>
+<li><strong>Manbalar</strong> — havolalar, kitob yoki gazeta nomi va yili.</li>
+</ul>
+<p>{self.L(lang,"Familiya, ish joyi yoki yashash joyidan tug'ilgan joy xulosa qilinmaydi. Har bir taklif e'lon qilinishi kafolatlanmaydi.","Фамилия, иш жойи ёки яшаш жойидан туғилган жой хулоса қилинмайди.","Место рождения не выводится из фамилии, места работы или проживания. Публикация каждого предложения не гарантируется.","Birthplace is never inferred from surname, workplace or residence. Publication of every suggestion is not guaranteed.")}</p>
+<h2 class="centre">{self.L(lang,"Taklif yozish","Таклиф ёзиш","Написать предложение","Write a suggestion")}</h2>
 <form class="filters contrib" id="contrib-form">
-<label>{tr("Mavzu","Мавзу","Тема","Topic")} *<select name="topic" required><option value="">—</option>{options}</select></label>
-<label>{tr("Ism yoki sarlavha","Исм ёки сарлавҳа","Имя или заголовок","Name or title")} *<input name="name" required></label>
-<div id="person-details" hidden>
-<p>{tr("Tug‘ilgan joyi va yutuqlarini manbalar bilan tasdiqlang. Familiya, ish yoki yashash joyiga qarab tug‘ilgan joyni taxmin qilmang.","Туғилган жойи ва ютуқларини манбалар билан тасдиқланг. Фамилия, иш ёки яшаш жойига қараб туғилган жойни тахмин қилманг.","Укажите источники для места рождения и достижений. Не определяйте место рождения по фамилии, работе или месту жительства.","Cite sources for birthplace and achievements. Never infer birthplace from a surname, workplace or residence.")}</p>
-<label>{tr("Tug‘ilgan joyi","Туғилган жойи","Место рождения","Birthplace")}<input name="birthplace"></label>
-<label>{tr("Soha","Соҳа","Сфера","Field")}<input name="field"></label>
-<label>{tr("Asosiy yutuqlari","Асосий ютуқлари","Основные достижения","Main achievements")}<textarea name="achievements" rows="3"></textarea></label>
-</div>
-<label>{tr("Joy nomi","Жой номи","Место","Place")}<input name="territory"></label>
-<label>{tr("Sana yoki davr","Сана ёки давр","Дата или период","Date or period")}<input name="period"></label>
-<label>{tr("Qisqacha ma’lumot","Қисқача маълумот","Краткое описание","Brief description")} *<textarea name="biography" rows="6" required></textarea></label>
-<label>{tr("Manba","Манба","Источник","Source")} *<textarea name="sources" rows="3" required></textarea></label>
-<label>{tr("Ismingiz (ixtiyoriy)","Исмингиз (ихтиёрий)","Ваше имя (необязательно)","Your name (optional)")}<input name="suggester"></label>
-<button type="submit" id="contrib-email">{tr("Elektron pochta orqali yuborish","Электрон почта орқали юбориш","Отправить по электронной почте","Send by email")}</button>
+<label>{self.L(lang,"Shaxs ismi","Шахс исми","Имя человека","Person's name")} *<input name="name" required></label>
+<label>{self.L(lang,"Tug'ilgan yili","Туғилган йили","Год рождения","Birth year")}<input name="birth_year" inputmode="numeric"></label>
+<label>{self.L(lang,"Tug'ilgan hududi","Туғилган ҳудуди","Территория рождения","Birth territory")} *<select name="territory">{terr_opts}</select></label>
+<label>{self.L(lang,"Qishloq / mahalla","Қишлоқ / маҳалла","Село / махалля","Village / mahalla")}<input name="settlement"></label>
+<label>{self.L(lang,"Soha","Соҳа","Сфера","Field")}<select name="field">{occ_opts}</select></label>
+<label>{self.L(lang,"Tarjimai holi","Таржимаи ҳоли","Биография","Biography")} *<textarea name="biography" rows="6" required></textarea></label>
+<label>{self.L(lang,"Asosiy yutuqlari","Асосий ютуқлари","Основные достижения","Main achievements")} *<textarea name="achievements" rows="3" required></textarea></label>
+<label>{self.L(lang,"Manbalar (havolalar)","Манбалар (ҳаволалар)","Источники (ссылки)","Sources (links)")} *<textarea name="sources" rows="3" required></textarea></label>
+<label>{self.L(lang,"Ismingiz (ixtiyoriy)","Исмингиз (ихтиёрий)","Ваше имя (необязательно)","Your name (optional)")}<input name="suggester"></label>
+<button type="button" id="contrib-email">{self.L(lang,"Email orqali yuborish","Email орқали юбориш","Отправить по email","Send by email")}</button>
 </form>
-<p class="small centre">{tr("Tugmani bossangiz, xat pochta ilovangizda ochiladi. Xatni o‘sha yerdan yuboring. Ilova ochilmasa, bizga bevosita yozing.","Тугмани боссангиз, хат почта иловасида очилади. Хатни ўша ердан юборинг. Илова очилмаса, бизга бевосита ёзинг.","Отправьте письмо в открывшемся почтовом приложении. Если оно не открылось, напишите нам напрямую.","Send the draft from your email app. If it doesn’t open, email us directly.")} <a href="mailto:sobirbek@gmail.com">sobirbek@gmail.com</a></p>"""
-        self.page(lang, "hissa/", title, body)
+<p class="small centre">{self.L(lang,"Taklif","Таклиф","Предложение","Suggestion")} <a href="mailto:sobirbek@gmail.com">sobirbek@gmail.com</a></p>"""
+        self.page(lang, "hissa/", "Hissa qo'shish", body+"""
+<section style="background:#164E43;color:#FAF9F6;border-radius:16px;padding:36px 24px;text-align:center;margin:32px 0">
+<div style="letter-spacing:3px;color:#B08D57;font-size:13px">SURXON VOHASI</div>
+<h2 style="color:#FAF9F6">{self.L(lang,"Har bir hikoya saqlanishi kerak","Ҳар бир ҳикоя сақланиши керак","Каждая история должна сохраниться","Every story deserves to be preserved")}</h2>
+<p style="max-width:560px;margin:0 auto;line-height:1.6">{self.L(lang,"Bu ensiklopediya mustaqil mehnat bilan yaratilmoqda. Sizning hissangiz yangi tadqiqotlar, fotosuratlar va sahifalarga aylanadi.","Бу энциклопедия мустақил меҳнат билан яратилмоқда. Сизнинг ҳиссангиз янги тадқиқотлар, фотосуратлар ва саҳифаларга айланади.","Эта энциклопедия создаётся независимым трудом. Ваш вклад превратится в новые исследования, фотографии и страницы.","This encyclopedia is built by independent work. Your contribution becomes new research, photographs and pages.")}</p>
+<div style="display:inline-block;border:1px solid #B08D57;border-radius:14px;padding:20px 32px;margin-top:22px">
+<div style="font-family:monospace;font-size:22px;letter-spacing:2px" id="donate-card">4067 0700 2780 3696</div>
+<button type="button" onclick="navigator.clipboard.writeText('4067070027803696');this.textContent='✓'" style="background:#B08D57;color:#164E43;font-weight:bold;border:0;border-radius:8px;padding:10px 26px;margin-top:12px;cursor:pointer">{self.L(lang,"Nusxalash","Нусхалаш","Скопировать","Copy")}</button>
+</div></section>
+""")
 
     def nominate(self, lang):
         body = f"""
