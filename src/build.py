@@ -18,8 +18,8 @@ LANG_LABEL = {"uz": "O'zbekcha", "uz_cyrl": "Ўзбекча", "ru": "Русск�
 
 UI = {
  "site": {"uz": "Surxon vohasi", "uz_cyrl": "Сурхон воҳаси", "ru": "Сурханская долина", "en": "Surkhan Valley"},
- "tagline": {"uz": "Bizning Surxon vohamizdan kimlar chiqqan?", "uz_cyrl": "Бизнинг Сурхон воҳамиздан кимлар чиққан?",
-             "ru": "Кто вышел из нашей Сурханской долины?", "en": "Who came from our Surkhan Valley?"},
+ "tagline": {"uz": "Surxon vohasini kashf eting", "uz_cyrl": "Сурхон воҳасини кашф этинг",
+             "ru": "Откройте для себя Сурханскую долину", "en": "Discover the Surkhan Valley"},
  "home": {"uz": "Bosh sahifa", "uz_cyrl": "Бош саҳифа", "ru": "Главная", "en": "Home"},
  "territories": {"uz": "Hududlar", "uz_cyrl": "Ҳудудлар", "ru": "Территории", "en": "Places"},
  "directory": {"uz": "Katalog", "uz_cyrl": "Каталог", "ru": "Каталог", "en": "Directory"},
@@ -342,7 +342,7 @@ class Site:
                     f'<script>window.HERO_POOL={_json.dumps(hero_pool, ensure_ascii=False)};</script>')
         body = f"""
 {hero}
-{'<p class="centre lede">' + self.L(lang, "Surxondaryoning tarixi, tabiati, madaniyati, tarixiy obidalari va mashhur shaxslari haqidagi raqamli ensiklopediya", "Сурхондарёнинг тарихи, табиати, маданияти, тарихий обидалари ва машҳур шахслари ҳақидаги рақамли энциклопедия", "Цифровая энциклопедия истории, природы, культуры, исторических памятников и известных людей Сурхандарьи", "A digital encyclopedia of Surkhandarya's history, nature, culture, historical monuments and famous people") + '</p>'}
+{'<p class="centre lede">' + self.L(lang, "Qadimiy tarix. Betakror tabiat. Boy madaniyat. Buyuk siymolar.", "Қадимий тарих. Бетакрор табиат. Бой маданият. Буюк сиймолар.", "Древняя история. Уникальная природа. Богатая культура. Выдающиеся личности.", "Ancient history. Remarkable landscapes. Rich culture. Extraordinary people.") + '</p>'}
 <form class="home-search" action="{self.url(lang, 'katalog/')}" method="get">
 <input type="search" name="q" placeholder="{self.L(lang, "Ism, tuman yoki kasb bo'yicha qidiring", "Исм, туман ёки касб бўйича қидиринг", "Поиск по имени, району или профессии", "Search by name, district or profession")}" aria-label="Search">
 <button type="submit">{self.L(lang, "Qidirish", "Қидириш", "Найти", "Search")}</button></form>
@@ -1075,19 +1075,11 @@ t.onchange=f;o.onchange=f;f();}})();</script>"""
 <button type="button" id="contrib-email">{self.L(lang,"Email orqali yuborish","Email орқали юбориш","Отправить по email","Send by email")}</button>
 </form>
 <p class="small centre">{self.L(lang,"Taklif","Таклиф","Предложение","Suggestion")} <a href="mailto:sobirbek@gmail.com">sobirbek@gmail.com</a></p>"""
-        if lang == "uz_cyrl":
-            appeal = """
-<p>Ҳар бир таржимаи ҳол, ҳар бир сурат ва ҳар бир ҳикоя ортида соатлаб изланиш, манбаларни ўрганиш ва машаққатли меҳнат мужассам.</p>
-<p>«Сурхон воҳаси» — юртимизга бўлган муҳаббат ва шахсий ташаббус асосида яратилаётган мустақил рақамли энциклопедия.</p>
-<p><strong>Агар ушбу меҳнатни қадрласангиз, лойиҳани молиявий қўллаб-қувватланг.</strong> Сизнинг кўмагингиз ҳали ўрганилмаган тарих саҳифаларини очишга, унутилаётган номларни тиклашга ва воҳамизнинг бой меросини асраб қолишга хизмат қилади.</p>"""
-            appeal = f'<div style="max-width:680px;margin:0 auto;line-height:1.65">{appeal}</div>'
-        else:
-            appeal = f"""<p style="max-width:580px;margin:0 auto;line-height:1.65;opacity:.92">{self.L(lang,"G'or rasmlaridan bugungi qahramonlargacha — bu ensiklopediya mustaqil mehnat bilan yaratilmoqda. Sizning hissangiz yangi tadqiqotlar, fotosuratlar va sahifalarga aylanadi.", "","От наскальных рисунков до героев наших дней — эта энциклопедия создаётся независимым трудом. Ваш вклад превратится в новые исследования, фотографии и страницы.","From cave paintings to today's heroes — this encyclopedia is built by independent work. Your contribution becomes new research, photographs and pages.")}</p>"""
         self.page(lang, "hissa/", "Hissa qo'shish", body+f"""
 <section style="background:linear-gradient(135deg,#164E43,#287664);color:#FAF9F6;border-radius:24px;padding:44px 28px;text-align:center;margin:36px 0;box-shadow:0 18px 40px rgba(22,78,67,.25)">
 <div style="letter-spacing:4px;color:#E8C98A;font-size:12px">✦ SURXON VOHASI ✦</div>
-<h2 style="color:#FAF9F6;font-size:32px;margin:14px 0 8px">{self.L(lang,"Har bir hikoya saqlanishi kerak","Сурхон тарихини келажак авлодларга бирга етказайлик!","Каждая история должна сохраниться","Every story deserves to be preserved")}</h2>
-{appeal}
+<h2 style="color:#FAF9F6;font-size:32px;margin:14px 0 8px">{self.L(lang,"Har bir hikoya saqlanishi kerak","Ҳар бир ҳикоя сақланиши керак","Каждая история должна сохраниться","Every story deserves to be preserved")}</h2>
+<p style="max-width:580px;margin:0 auto;line-height:1.65;opacity:.92">{self.L(lang,"G'or rasmlaridan bugungi qahramonlargacha — bu ensiklopediya mustaqil mehnat bilan yaratilmoqda. Sizning hissangiz yangi tadqiqotlar, fotosuratlar va sahifalarga aylanadi.","Ғор расмларидан бугунги қаҳрамонларгача — бу энциклопедия мустақил меҳнат билан яратилмоқда. Сизнинг ҳиссангиз янги тадқиқотлар, фотосуратлар ва саҳифаларга айланади.","От наскальных рисунков до героев наших дней — эта энциклопедия создаётся независимым трудом. Ваш вклад превратится в новые исследования, фотографии и страницы.","From cave paintings to today's heroes — this encyclopedia is built by independent work. Your contribution becomes new research, photographs and pages.")}</p>
 <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0 6px">
 <span style="background:rgba(255,255,255,.12);border-radius:999px;padding:6px 16px">338 {self.L(lang,"tarjimai hol","таржимаи ҳол","биографий","biographies")}</span>
 <span style="background:rgba(255,255,255,.12);border-radius:999px;padding:6px 16px">58 {self.L(lang,"maskan","маскан","мест","sights")}</span>
@@ -1095,9 +1087,9 @@ t.onchange=f;o.onchange=f;f();}})();</script>"""
 <div style="display:inline-block;background:rgba(255,255,255,.08);border:1px solid #B08D57;border-radius:18px;padding:24px 38px;margin-top:18px">
 <div style="font-family:monospace;font-size:24px;letter-spacing:3px">4067 0700 2780 3696</div>
 <div style="margin-top:6px;opacity:.85">Shukurov S.</div>
-<button type="button" onclick="navigator.clipboard.writeText('4067070027803696');this.textContent='✓'" style="background:#B08D57;color:#164E43;font-weight:bold;border:0;border-radius:999px;padding:12px 34px;margin-top:14px;cursor:pointer;font-size:16px">{self.L(lang,"Hissa qo'shish","Лойиҳани қўллаб-қувватлаш","Поддержать","Contribute")}</button>
+<button type="button" onclick="navigator.clipboard.writeText('4067070027803696');this.textContent='✓'" style="background:#B08D57;color:#164E43;font-weight:bold;border:0;border-radius:999px;padding:12px 34px;margin-top:14px;cursor:pointer;font-size:16px">{self.L(lang,"Hissa qo'shish","Ҳисса қўшиш","Поддержать","Contribute")}</button>
 </div>
-<p style="font-size:13px;opacity:.75;margin-top:18px">{self.L(lang,"Har bir so'm — vohamiz xotirasiga sarmoya","Бугунги ҳиссангиз — эртанги авлодларга қоладиган мерос.","Каждый сум — вклад в память нашей долины","Every som is an investment in our valley's memory")}</p>
+<p style="font-size:13px;opacity:.75;margin-top:18px">{self.L(lang,"Har bir so'm — vohamiz xotirasiga sarmoya","Ҳар бир сўм — воҳамиз хотирасига сармоя","Каждый сум — вклад в память нашей долины","Every som is an investment in our valley's memory")}</p>
 </section>
 """)
 
