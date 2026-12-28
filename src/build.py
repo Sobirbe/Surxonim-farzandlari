@@ -828,6 +828,8 @@ shunday deb belgilanadi.</p>
         for i,t in enumerate(self.territories):
             d=self.geometry["paths"].get(t["id"],"")
             if d: parts.append(f'<a href="{self.url(lang,"hudud/"+t["id"]+"/")}"><path class="bw-district" fill="{palette[i%len(palette)]}" d="{d}"><title>{esc(t["name"][lang])}</title></path></a>')
+        for rp in load("roads.json"):
+            parts.append(f'<path class="illus-road" d="{rp}"/>')
         # pins: project lat/lon linearly onto viewBox using region bounds
         vb=[float(x) for x in self.geometry["viewBox"].split()]
         for m in self.monuments:
