@@ -535,6 +535,7 @@ map.fitBounds(layer.getBounds());}});}})();</script>{self.info_cards(lang, t['id
 <label>{esc(UI['occupations'][lang])}<select id="f-occupation"><option value="">—</option>{occ_opts}</select></label>
 <button type="button" id="f-clear">{esc(UI['clear'][lang])}</button>
 </form>
+<p class="centre small">{len(self.atlas)} tarjimai hol · {len(self.historical)} tarixiy siymo · {len(self.monuments)} maskan · {len(self.territories)} hudud</p>
 <p class="centre" id="result-count" aria-live="polite"></p>
 <ul class="people" id="directory-list">{rows}</ul>
 <p class="empty centre" id="no-results" hidden>{esc(UI['none_yet'][lang])}</p>"""
