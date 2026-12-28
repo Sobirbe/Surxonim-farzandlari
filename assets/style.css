@@ -152,3 +152,5 @@ body.show-mahalla .mahalla-layer{display:block}
 [hidden]{display:none!important}
 
 .illus-pin{fill:#D6455B;stroke:#fff;stroke-width:2;cursor:pointer}.illus-pin:hover{fill:#164E43}
+
+.illus-label{font-size:15px;font-weight:700;fill:#7A2436;paint-order:stroke;stroke:#fff;stroke-width:3px}
