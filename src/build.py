@@ -318,11 +318,9 @@ class Site:
         body = f"""
 {hero}
 {'<p class="centre lede">' + self.L(lang, "Surxon vohasida tug'ilib, ilm-fan, adabiyot, san'at, sport va boshqa sohalarda iz qoldirgan insonlarni kashf eting.", "Сурхон воҳасида туғилиб, илм-фан, адабиёт, санъат, спорт ва бошқа соҳаларда из қолдирган инсонларни кашф этинг.", "Откройте людей, родившихся в Сурханской долине и оставивших след в науке, литературе, искусстве и спорте.", "Discover people born in the Surkhan Valley who left their mark on science, literature, art and sport.") + '</p>'}
-<p class="centre lede">{esc(UI['published'][lang])}: <strong>{len(self.atlas)}</strong> · {self.L(lang, "tumani aniqlanmagan", "тумани аниқланмаган", "район не установлен", "district not established")}: {sum(1 for p in self.atlas if not p.get("territory_id"))}</p>
 <form class="home-search" action="{self.url(lang, 'katalog/')}" method="get">
 <input type="search" name="q" placeholder="{self.L(lang, "Ism, tuman yoki kasb bo'yicha qidiring", "Исм, туман ёки касб бўйича қидиринг", "Поиск по имени, району или профессии", "Search by name, district or profession")}" aria-label="Search">
 <button type="submit">{self.L(lang, "Qidirish", "Қидириш", "Найти", "Search")}</button></form>
-{f'<section><h2 class="centre">{self.L(lang, "Bugungi siymo", "Бугунги сиймо", "Личность дня", "Personality of the day")}</h2><ul class="people">{self.person_row(lang, today)}</ul></section>' if today else ""}
 <div class="home-grid">
  <section>{self.bw_map(lang)}</section>
  <section><h2 class="centre">{esc(UI['territories'][lang])}</h2>
