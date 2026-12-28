@@ -199,7 +199,8 @@ class Site:
 <p class="small"><a href="{self.url(lang, 'hissa/')}">{self.L(lang, "Hissa qo'shish", "Ҳисса қўшиш", "Предложить", "Contribute")}</a> ·
 <a href="{self.url(lang, 'metodologiya/')}">{esc(UI['method'][lang])}</a> ·
 <a href="{self.url(lang, 'nomzod/')}">{esc(UI['nominate'][lang])}</a> ·
-<a href="{self.url(lang, 'nomzod/')}">{esc(UI['report_error'][lang])}</a></p>
+<a href="{self.url(lang, 'nomzod/')}">{esc(UI['report_error'][lang])}</a> ·
+<a href="{self.url(lang, 'davrlar/')}">Davrlar</a> · <a href="{self.url(lang, 'raqamlarda/')}">Surxon raqamlarda</a> · <a href="{self.url(lang, 'yonalishlar/')}">Yo'nalishlar</a></p>
 </div></footer>
 <script src="{BASE}/assets/app.js" defer></script></body></html>"""
         out = DIST / LANG_PREFIX[lang] / path / "index.html"
