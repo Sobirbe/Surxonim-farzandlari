@@ -276,7 +276,7 @@ class Site:
             for p in self.atlas: self.person_page(lang, p)
             self.historical_index(lang)
             for p in self.historical: self.historical_page(lang, p)
-            self.literature(lang); self.world(lang); self.methodology(lang); self.nominate(lang); self.contribute(lang); self.stories_index(lang); self.monuments_index(lang); self.tourism(lang); self.davrlar(lang); self.raqamlarda(lang)
+            self.literature(lang); self.world(lang); self.methodology(lang); self.nominate(lang); self.contribute(lang); self.stories_index(lang); self.monuments_index(lang); self.tourism(lang); self.davrlar(lang); self.raqamlarda(lang); self.routes(lang)
         # public JSON (allowlist only)
         public = [{k: p.get(k) for k in PUBLIC_PERSON_FIELDS} for p in self.people]
         (DIST / "data.json").write_text(json.dumps(
@@ -988,6 +988,22 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
         obars="".join(f'<p>{esc(self.omap.get(k,{}).get("name",{}).get(lang,k or "—"))} — {v}</p>' for k,v in sorted(occ.items(),key=lambda x:-x[1]))
         body=f'<h1 class="centre">Surxon raqamlarda</h1><p class="centre small">Bu raqamlar e\'lon qilingan to\'plamni tavsiflaydi, tumanlar iste\'dodini emas.</p><h2 class="centre">Hududlar</h2>{bars}<h2 class="centre">Sohalar</h2>{obars}'
         self.page(lang,"raqamlarda/","Surxon raqamlarda",body)
+
+
+    def routes(self, lang):
+        routes=[("Termiziylar izidan",["abu-iso-at-termiziy","al-hakim-at-termiziy"],["fayoztepa","sulton-saodat"]),
+        ("Kushonlar merosi",[],["fayoztepa","qoratepa","dalvarzintepa","kampirtepa","ayritom"]),
+        ("Boysun mo'jizalari",[],["teshiktosh","zarautsoy","machay-gori"]),
+        ("Qadimgi Baqtriya",[],["jarqorgon-minorasi","sopollitepa","xolchayon","bolaliktepa"])]
+        secs=""
+        for title,slugs,mslugs in routes:
+            people=[p for p in self.atlas+self.historical if p["slug"] in slugs]
+            mons=[m for m in self.monuments if m["slug"] in mslugs]
+            secs+=f'<section><h2 class="centre">{esc(title)}</h2>'
+            if people: secs+='<ul class="people">'+"".join(self.person_row(lang,q) for q in people)+'</ul>'
+            if mons: secs+=f'<div class="story-grid">{self.monument_cards(lang,mons)}</div>'
+            secs+='</section>'
+        self.page(lang,"yonalishlar/","Mavzuli yo'nalishlar",f'<h1 class="centre">Mavzuli yo\'nalishlar</h1>{secs}')
 
     def contribute(self, lang):
         terr_opts = "".join(f'<option>{esc(t["name"][lang])}</option>' for t in self.territories)
