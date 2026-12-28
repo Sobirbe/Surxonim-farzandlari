@@ -373,7 +373,6 @@ class Site:
 <a class="cat-tile" href="{self.url(lang, 'yonalishlar/')}">{self.L(lang,"Yo'nalishlar","Йўналишлар","Маршруты","Routes")}</a>
 <a class="cat-tile" href="{self.url(lang, 'hikoyalar/')}">{self.L(lang,"Hikoyalar","Ҳикоялар","Истории","Stories")}</a>
 <a class="cat-tile" href="{self.url(lang, 'sayyohlik/')}">{self.L(lang,"Sayyohlik","Сайёҳлик","Туризм","Tourism")}</a></div>
-<section>{self.bw_map(lang)}</section>
 """
         self.page(lang, "", UI["tagline"][lang], body, current="")
 
