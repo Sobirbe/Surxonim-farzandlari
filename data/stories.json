@@ -901,5 +901,25 @@
   "dek_ru": "Начало профессионального сценического искусства в области.",
   "narrative_ru": "Театр открылся в Термезе 5 ноября 1935 года спектаклем «Голибият» в постановке Афандихона Исмоилова. В 1948 году он был присоединён к Бухарскому театру, в 1957 году восстановлен как областной музыкально-драматический театр; в 1978 году ему присвоено имя Маннона Уйгура.",
   "legend_note_ru": "Название «областной музыкально-драматический театр» используется с 1957 года."
+ },
+ {
+  "slug": "bir-daqiqada-toda",
+  "title": "Bir daqiqada: 9 200 yillik don",
+  "dek": "Boysun toğlaridagi Töda ğorida topilgan qurollar va yovvoyi don izlari dehqonçilik bu yerda juda qadimdan boshlanganini körsatadi.",
+  "category": "tarix",
+  "title_en": "One minute: 9,200-year-old grain",
+  "dek_en": "Tools and wild-grain traces in Toda Cave show farming began very early here.",
+  "title_ru": "Одна минута: зерно возрастом 9 200 лет",
+  "dek_ru": "Орудия и следы дикого зерна в пещере Тода показывают раннее земледелие."
+ },
+ {
+  "slug": "bir-daqiqada-xazina",
+  "title": "Bir daqiqada: 1 136 tanga xazinasi",
+  "dek": "Sariosiyoda topilgan Ulug'bek davri xazinasi 1 136 dan ortiq tangani öz içiga olgan.",
+  "category": "tarix",
+  "title_en": "One minute: a hoard of 1,136 coins",
+  "dek_en": "An Ulugbek-era hoard found in Sariosiyo held over 1,136 coins.",
+  "title_ru": "Одна минута: клад из 1 136 монет",
+  "dek_ru": "Клад эпохи Улугбека из Сариасии насчитывал более 1 136 монет."
  }
 ]
