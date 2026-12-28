@@ -452,7 +452,17 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
 <p class="crumb"><a href="{self.url(lang, 'hudud/' + t['id'] + '/')}">{esc(t['name'][lang])}</a> / {esc(m['name'])}</p>
 <h1 class="centre">{esc(m['name'])} mahallasi</h1>
 <p class="centre lede">{esc(t['name'][lang])}, Surxondaryo</p>
-{''.join(parts)}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<div id="mahalla-map" class="district-map" style="height:560px"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>(function(){{var map=L.map('mahalla-map');
+var topo=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{{z}}/{{y}}/{{x}}',{{attribution:'Esri'}});
+var sat=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{{z}}/{{y}}/{{x}}',{{attribution:'Esri'}});
+topo.addTo(map);L.control.layers({{'Geografik':topo,'Satellite':sat}}).addTo(map);
+fetch('{BASE}/assets/geo/{t["soato"]}.json').then(function(r){{return r.json()}}).then(function(g){{
+var layer=L.geoJSON(g,{{style:function(f){{return f.properties.id=='{m["id"]}'?{{color:'#164E43',weight:1.5,fillColor:'#2E7D64',fillOpacity:.35}}:{{color:'#888',weight:.7,fillOpacity:.05}}}}}}).addTo(map);
+layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBounds(l.getBounds());}});
+}});}})();</script>
 <p class="centre">Mahalla chegarasi: pdlpad/SOATO (CC BY 4.0), rasmiy kadastr emas.</p>
 <p class="centre"><a href="https://ochiq-mahalla.fly.dev/mahalla/{esc(m['id'])}?lang={lang_code}">Ochiq Mahallada batafsil →</a></p>
 """
