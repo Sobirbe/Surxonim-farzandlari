@@ -1298,11 +1298,13 @@
   "birthplace_wording": "Abdusamat Polvon-Zoda 1949-yil 17-yanvarda Surxondaryo viloyati, Jarqo‘rg‘on tumanida tug‘ilgan",
   "birth_year": 1949,
   "death_year": null,
-  "occupation_id": null,
+  "occupation_id": "davlat",
   "summary": {
    "uz": "Huquqshunos, O'zbekiston Respublikasi adliya vaziri (2000–2005). Jarqörğon tumanida tug'ilgan."
   },
-  "achievements": [],
+  "achievements": [
+   "O'zbekiston Respublikasi adliya vaziri (2000–2005)"
+  ],
   "works": [],
   "international": [],
   "sources": [
