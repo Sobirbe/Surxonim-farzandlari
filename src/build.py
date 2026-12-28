@@ -200,7 +200,7 @@ class Site:
 <a href="{self.url(lang, 'metodologiya/')}">{esc(UI['method'][lang])}</a> ·
 <a href="{self.url(lang, 'nomzod/')}">{esc(UI['nominate'][lang])}</a> ·
 <a href="{self.url(lang, 'nomzod/')}">{esc(UI['report_error'][lang])}</a> ·
-<a href="{self.url(lang, 'davrlar/')}">Davrlar</a> · <a href="{self.url(lang, 'raqamlarda/')}">Surxon raqamlarda</a> · <a href="{self.url(lang, 'yonalishlar/')}">Yo'nalishlar</a></p>
+<a href="{self.url(lang, 'davrlar/')}">{self.L(lang,"Davrlar","Даврлар","Эпохи","Eras")}</a> · <a href="{self.url(lang, 'raqamlarda/')}">{self.L(lang,"Surxon raqamlarda","Сурхон рақамларда","Сурхан в цифрах","Surkhan in numbers")}</a> · <a href="{self.url(lang, 'yonalishlar/')}">{self.L(lang,"Yo'nalishlar","Йўналишлар","Маршруты","Routes")}</a></p>
 </div></footer>
 <script src="{BASE}/assets/app.js" defer></script></body></html>"""
         out = DIST / LANG_PREFIX[lang] / path / "index.html"
@@ -839,7 +839,7 @@ map.fitBounds(layer.getBounds());}});}})();</script>{self.info_cards(lang, t['id
                 parts.append(f'<a href="{self.url(lang,"yodgorliklar/"+m["slug"]+"/")}"><defs><clipPath id="cp-{m["slug"]}"><circle cx="{x:.0f}" cy="{y:.0f}" r="16"/></clipPath></defs><image href="{esc(ph["url"].replace("width=800","width=200"))}" x="{x-16:.0f}" y="{y-16:.0f}" width="32" height="32" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-{m["slug"]})"><title>{esc(m["name_uz"])}</title></image><circle class="illus-ring" cx="{x:.0f}" cy="{y:.0f}" r="16"/></a>')
             else:
                 parts.append(f'<a href="{self.url(lang,"yodgorliklar/"+m["slug"]+"/")}"><circle class="illus-pin" cx="{x:.0f}" cy="{y:.0f}" r="7"><title>{esc(m["name_uz"])}</title></circle></a>')
-            if m["slug"] in ("sangardak","darband","fayoztepa","jarqorgon-minorasi","zarautsoy","sulton-saodat","qoratepa","kampirtepa","dalvarzintepa","teshiktosh"):
+            if m["slug"] in ("sangardak","darband","fayoztepa","zarautsoy","sulton-saodat","qoratepa","kampirtepa","dalvarzintepa","teshiktosh"):
                 parts.append(f'<text class="illus-label" x="{x+10:.0f}" y="{y:.0f}">{esc(m["name_uz"][:28])}</text>')
         for t in self.territories:
             ms=[m for m in self.mahallas if m["district_id"]==t["id"]]
@@ -951,7 +951,7 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
             f'<span class="count">{counts.get(cid, 0)}</span></button>'
             for cid, uz, cy, ru, en in cats)
         featured_slugs = ["sangardak-sharsharasi", "darband-darasi-temir-darvoza", "fayoztepa",
-                          "jarqorgon-minorasi", "zarautsoy-qoyatosh-rasmlari", "sulton-saodat-majmuasi"]
+                           "zarautsoy-qoyatosh-rasmlari", "sulton-saodat-majmuasi"]
         featured = [m for slug in featured_slugs for m in self.monuments if m["slug"] == slug]
         pool = sorted(self.monuments, key=lambda m: m["slug"])
         today = pool[_dt.date.today().toordinal() % len(pool)] if pool else None
@@ -976,7 +976,7 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
             if y: bc[(y-1)//100+1].append(p)
         secs=""
         for c in sorted(bc):
-            secs+=f'<section><h2 class="centre">{c}-asr</h2><ul class="people">'+"".join(self.person_row(lang,q) for q in bc[c][:40])+'</ul></section>'
+            secs+=f'<section><h2 class="centre">{c}-asr</h2><ul class="people">'+"".join(self.person_row(lang,q) for q in bc[c])+'</ul></section>'
         self.page(lang,"davrlar/","Davrlar",f'<h1 class="centre">Davrlar</h1>{secs}')
 
     def raqamlarda(self, lang):
@@ -990,10 +990,10 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
 
 
     def routes(self, lang):
-        routes=[("Termiziylar izidan",["abu-iso-at-termiziy","al-hakim-at-termiziy"],["fayoztepa","sulton-saodat"]),
+        routes=[("Termiziylar izidan",["al-hakim-al-tirmidhi","sayyid-rahmatulloh-termiziy"],["sulton-saodat-majmuasi"]),
         ("Kushonlar merosi",[],["fayoztepa","qoratepa","dalvarzintepa","kampirtepa","ayritom"]),
-        ("Boysun mo'jizalari",[],["teshiktosh","zarautsoy","machay-gori"]),
-        ("Qadimgi Baqtriya",[],["jarqorgon-minorasi","sopollitepa","xolchayon","bolaliktepa"])]
+        ("Boysun mo'jizalari",[],["teshiktosh-gori","zarautsoy-qoyatosh-rasmlari","machay-gori","toda-gori"]),
+        ("Qadimgi Baqtriya",[],["sopollitepa","xolchayon","bolaliktepa"])]
         secs=""
         for title,slugs,mslugs in routes:
             people=[p for p in self.atlas+self.historical if p["slug"] in slugs]
