@@ -91,3 +91,7 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 ## 2026-12-28 · Place names
 - Added /tarix/joy-nomlari/ in four editions with 21 entries, six sources, cross-script search and links from all 15 local histories and profiles. The collection is selective. Keep proposed origins distinct from word meanings and historical usage.
 - 53 checks passed, 5,088 pages generated. Verified local links and tested dictionary search, filters, anchors and language switching in Chromium at 360 and 1,280 px.
+
+## 2026-12-29 · Through travellers’ eyes
+- Added five retellings at /tarix/sayyohlar/ in four editions. Links connect the stories to seven history chapters and four local histories. The Iron Gates comparison follows Burton and Iranica for 1404 and notes the conflicting date in the Washington introduction. 1937 dates Forbes’s book.
+- 57 checks passed, 5,092 pages built. Checked sitemap, reciprocal chapter links, fragments across languages, source disclosures, and dictionary search at 360 and 1,280 px. Verified the readings work without JS.

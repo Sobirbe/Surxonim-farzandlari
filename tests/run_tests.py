@@ -51,6 +51,16 @@ check("competing origins stay qualified", all(names[key]["kind"] == "debate"
 check("Denov has searchable variants and a page reference",
       {"Denau", "Deh-e Now"} <= set(names["denov"]["aliases"]) and
       any("#page=40" in site.toponyms.source("en", r) for r in names["denov"]["refs"]))
+travel = {s["slug"]: s for s in site.travellers.stories}
+check("travel stories preserve shareable fragments", {"temir-darvoza", "syuanszan", "ibn-battuta", "klavixo", "forbes"} <= set(travel))
+check("travel accounts have distinct texts in all four editions", all(
+    len(set(part["text"].values())) == 4 for s in travel.values() for part in s["parts"]))
+gates = travel["temir-darvoza"]
+check("Iron Gates comparison keeps both perspectives and route caveat",
+      len(gates["parts"]) == 2 and len(gates["refs"]) >= 2 and bool(gates["note"]))
+check("readers can find each travel account from its regional and local histories", all(
+    f'/tarix/sayyohlar/#{slug}"' in site.travellers.related("en", field, key)
+    for slug, story in travel.items() for field in ("areas", "chapters") for key in story[field]))
 chapters = site.history.chapters
 check("history spans prehistory to living heritage", {"teshiktosh", "viloyat", "boysun"} <= {c["slug"] for c in chapters})
 check("history covers every present-day territory",

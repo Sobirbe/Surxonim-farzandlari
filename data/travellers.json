@@ -1,0 +1,245 @@
+{
+  "sources": {
+    "x": {
+      "title": "Xuanzang · Record of the Western Regions · I · S. Beal, 1884 · 36–37",
+      "url": "https://depts.washington.edu/silkroad/texts/xuanzang.html#:~:text=Going%20along%20the%20mountains"
+    },
+    "t": {
+      "title": "Xuanzang · Record of the Western Regions · I · S. Beal, 1884 · 38–39",
+      "url": "https://depts.washington.edu/silkroad/texts/xuanzang.html#:~:text=TA-MI%20%5BTERMED%5D"
+    },
+    "g": {
+      "title": "Clavijo · Gates of Iron · University of Washington · §13",
+      "url": "https://depts.washington.edu/silkroad/texts/hhshu/notes13.html#:~:text=This%20pass%20is%20called"
+    },
+    "b": {
+      "title": "Audrey Burton · Itinéraires commerciaux et militaires entre Boukhara et l’Inde · 1996 · 15",
+      "url": "https://journals.openedition.org/asiecentrale/pdf/415#page=4"
+    },
+    "i": {
+      "title": "ابن بطوطة · رحلة ابن بطوطة · 269",
+      "url": "https://downloads.hindawi.org/books/30615370.pdf#page=269"
+    },
+    "c": {
+      "title": "Ruy González de Clavijo · The Embassy of Clavijo to Tamerlane · G. Le Strange, 1928 · XI · 201–203",
+      "url": "https://civilizationsincontact.org/1_cities/termez/termez_clavijo.html"
+    },
+    "f": {
+      "title": "Rosita Forbes · Forbidden Road—Kabul to Samarkand · 1937 · XXX · 151–152",
+      "url": "https://archive.org/details/in.ernet.dli.2015.89648/page/151/mode/2up"
+    },
+    "route": {
+      "title": "Encyclopaedia Iranica · Clavijo, Ruy González de",
+      "url": "https://www.iranicaonline.org/articles/clavijo-ruy-gonzlez-de-d/"
+    }
+  },
+  "stories": [
+    {
+      "slug": "temir-darvoza",
+      "title": {
+        "uz": "Temir darvozani kim qanday körgan?",
+        "uz_cyrl": "Темир дарвозани ким қандай кўрган?",
+        "ru": "Что запомнилось путникам у Железных ворот?",
+        "en": "What did travellers notice at the Iron Gates?"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "VII asr · Syuanszan",
+            "uz_cyrl": "VII аср · Сюаньцзан",
+            "ru": "VII век · Сюаньцзан",
+            "en": "7th century · Xuanzang"
+          },
+          "text": {
+            "uz": "Darvozaning özi yoğoçdan edi. Xitoylik buddaviy rohib Syuanszanning yozişiça, ikki tavaqali darvozani temir bilan mustahkamlab, unga köplab qönğiroqlar osişgan. Tor yölning ikki yonidagi qoyalar ham temir tusida edi.",
+            "uz_cyrl": "Дарвозанинг ўзи ёғочдан эди. Хитойлик буддавий роҳиб Сюаньцзаннинг ёзишича, икки тавақали дарвозани темир билан мустаҳкамлаб, унга кўплаб қўнғироқлар осишган. Тор йўлнинг икки ёнидаги қоялар ҳам темир тусида эди.",
+            "ru": "Сами ворота были деревянными. Китайский буддийский монах Сюаньцзан пишет, что обе створки укрепили железом и увешали колокольчиками. Даже скалы по сторонам узкой дороги казались ему цвета железа.",
+            "en": "The gates were wooden. Xuanzang, a Buddhist monk from China, describes two doors reinforced with iron and hung with bells. Even the cliffs on either side of the narrow road looked iron-grey to him."
+          }
+        },
+        {
+          "label": {
+            "uz": "1404 yil · Rui Gonsales de Klavixo",
+            "uz_cyrl": "1404 йил · Руи Гонсалес де Клавихо",
+            "ru": "1404 год · Руй Гонсалес де Клавихо",
+            "en": "1404 · Ruy González de Clavijo"
+          },
+          "text": {
+            "uz": "Kastiliya elçisi Klavixoga dara xuddi qölda öyilgandek tuyulgan. U dara içidagi qişloqni ham tilga oladi. Hindistondan kelgan savdogarlar şu yöldan ötişgan. Ular tölagan boj Amir Temurga katta daromad keltirgan, deb yozadi elçi.",
+            "uz_cyrl": "Кастилия элчиси Клавихога дара худди қўлда ўйилгандек туюлган. У дара ичидаги қишлоқни ҳам тилга олади. Ҳиндистондан келган савдогарлар шу йўлдан ўтишган. Улар тўлаган бож Амир Темурга катта даромад келтирган, деб ёзади элчи.",
+            "ru": "Кастильскому послу Клавихо показалось, будто проход вырубили в скале вручную. В самом ущелье он заметил селение. Здесь шли купцы из Индии, и, по словам посла, пошлины за проезд приносили Амиру Темуру немалый доход.",
+            "en": "To Clavijo, the Castilian envoy, the gorge looked as though someone had cut it by hand. He noticed a village inside it. Merchants coming from India took this road, and the tolls they paid brought Timur a considerable income, he writes."
+          }
+        }
+      ],
+      "refs": [
+        "x",
+        "g",
+        "b",
+        "route"
+      ],
+      "chapters": [
+        "darband"
+      ],
+      "areas": [
+        "boysun"
+      ],
+      "note": {
+        "uz": "Darband atrofida bir neçta dara bor. Ikki sayohatçi yölning aynan bir joyini tasvirlaganmi, buni aniq aytiş qiyin.",
+        "uz_cyrl": "Дарбанд атрофида бир нечта дара бор. Икки саёҳатчи йўлнинг айнан бир жойини тасвирлаганми, буни аниқ айтиш қийин.",
+        "ru": "В окрестностях Дарбанда несколько ущелий. Трудно установить, описывали ли путники один и тот же участок дороги.",
+        "en": "Several gorges lie near Darband. We cannot be sure the two men were describing the same stretch of road."
+      },
+      "source_note": {
+        "uz": "Vaşington universiteti saytida parça oldidan 1405 yil körsatilgan. Bu yerda Odri Berton keltirgan 1404 yilni oldik. «Iranica» ensiklopediyasiga köra, elçilar Termiz orqali ötib, 1404 yil sentabrida Samarqandga yetib kelgan.",
+        "uz_cyrl": "Вашингтон университети сайтида парча олдидан 1405 йил кўрсатилган. Бу ерда Одри Бертон келтирган 1404 йилни олдик. «Ираника» энциклопедиясига кўра, элчилар Термиз орқали ўтиб, 1404 йил сентябрида Самарқандга етиб келган.",
+        "ru": "В предисловии к отрывку на сайте Вашингтонского университета указан 1405 год. Мы следуем датировке Одри Бёртон. По данным энциклопедии «Ираника», послы проехали через Термез и в сентябре 1404 года прибыли в Самарканд.",
+        "en": "The University of Washington introduction to the passage gives 1405. We follow Audrey Burton’s dating of the crossing to 1404. Encyclopaedia Iranica places the envoys in Termez on their way to Samarkand, where they arrived in September 1404."
+      }
+    },
+    {
+      "slug": "syuanszan",
+      "title": {
+        "uz": "Rohib nimani sanagan?",
+        "uz_cyrl": "Роҳиб нимани санаган?",
+        "ru": "Что считал монах?",
+        "en": "What did the monk count?"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "VII asr · Syuanszan",
+            "uz_cyrl": "VII аср · Сюаньцзан",
+            "ru": "VII век · Сюаньцзан",
+            "en": "7th century · Xuanzang"
+          },
+          "text": {
+            "uz": "Syuanszan Termizni şarqdan ğarbga çözilgan ensiz şahar deb tasvirlaydi. Söng u yerda öntaça buddaviy monastir va mingga yaqin rohib borligini qayd etadi.\nÇağoniyon haqidagi keyingi satrlarda esa beştaça monastir tilga olinadi. Xöş, Çağoniyonda qança rohib yaşagan? Bu safar muallif ularning juda ozligini aytiş bilan kifoyalanadi.",
+            "uz_cyrl": "Сюаньцзан Термизни шарқдан ғарбга чўзилган энсиз шаҳар деб тасвирлайди. Сўнг у ерда ўнтача буддавий монастир ва мингга яқин роҳиб борлигини қайд этади.\nЧағониён ҳақидаги кейинги сатрларда эса бештача монастир тилга олинади. Хўш, Чағониёнда қанча роҳиб яшаган? Бу сафар муаллиф уларнинг жуда озлигини айтиш билан кифояланади.",
+            "ru": "Сюаньцзан описывает Термез как узкий город, вытянутый с востока на запад. Он упоминает около десяти буддийских монастырей и примерно тысячу монахов.\nВ следующем отрывке речь идёт о Чаганиане. Там монастырей примерно вполовину меньше, около пяти. А сколько в них монахов? На этот раз путешественник ограничивается замечанием, что их совсем мало.",
+            "en": "Xuanzang describes Termez as a long, narrow city stretching from east to west. He records about ten Buddhist monasteries and roughly a thousand monks.\nIn the very next passage he turns to Chaghaniyan. He lists about half as many monasteries there, around five. How many monks lived in them? This time he gives no figure. He says only that there were very few."
+          }
+        }
+      ],
+      "refs": [
+        "t"
+      ],
+      "chapters": [
+        "fayoztepa",
+        "chagoniyon"
+      ],
+      "areas": [
+        "termiz-tumani",
+        "denov"
+      ],
+      "note": null
+    },
+    {
+      "slug": "ibn-battuta",
+      "title": {
+        "uz": "Hammomda sut nima qilardi?",
+        "uz_cyrl": "Ҳаммомда сут нима қиларди?",
+        "ru": "Зачем в бане молоко?",
+        "en": "Why was there milk in the bathhouse?"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "XIV asr · Ibn Battuta",
+            "uz_cyrl": "XIV аср · Ибн Баттута",
+            "ru": "XIV век · Ибн Баттута",
+            "en": "14th century · Ibn Battuta"
+          },
+          "text": {
+            "uz": "Marokaşlik sayyoh Ibn Battuta Termizning uzumi bilan behisini maqtaydi. Sut ham möl ekan. Uning yozişiça, hammomda katta-katta idişlarda sut turgan. Kelgan kişi kiçik idişga sut quyib olib, soçini yuvgan.\nSayyoh şaharning örni ham özgarganini yozadi. Eski Termiz Jayhun, ya’ni Amudaryo böyida edi. Ibn Battuta mehmon bölgan şahar esa, uning hisobiça, daryodan ikki mil narida joylaşgan.",
+            "uz_cyrl": "Марокашлик сайёҳ Ибн Баттута Термизнинг узуми билан беҳисини мақтайди. Сут ҳам мўл экан. Унинг ёзишича, ҳаммомда катта-катта идишларда сут турган. Келган киши кичик идишга сут қуйиб олиб, сочини ювган.\nСайёҳ шаҳарнинг ўрни ҳам ўзгарганини ёзади. Эски Термиз Жайҳун, яъни Амударё бўйида эди. Ибн Баттута меҳмон бўлган шаҳар эса, унинг ҳисобича, дарёдан икки мил нарида жойлашган.",
+            "ru": "Марокканский путешественник Ибн Баттута хвалит термезский виноград и айву. Молока тоже было вдоволь. По его рассказу, в бане стояли большие сосуды с молоком. Посетитель отливал немного в маленькую посудину и мыл им голову.\nПутешественник замечает, что и сам город сменил место. Старый Термез стоял на берегу Джейхуна, нынешней Амударьи. От города, где остановился Ибн Баттута, до реки, по его оценке, было две мили.",
+            "en": "The Moroccan traveller Ibn Battuta praises the grapes and quinces of Termez. Milk was plentiful too. In the bathhouse, he writes, a visitor could dip a small bowl into a large vessel of milk and wash his hair with it.\nHe also tells us that the city had moved. Old Termez stood on the bank of the Jayhun, the river we call the Amu Darya. By his reckoning, the town where he stayed lay two miles from the river."
+          }
+        }
+      ],
+      "refs": [
+        "i"
+      ],
+      "chapters": [
+        "eski-termiz"
+      ],
+      "areas": [
+        "termiz-tumani"
+      ],
+      "note": null
+    },
+    {
+      "slug": "klavixo",
+      "title": {
+        "uz": "Elçilarni toliqtirgan şahar",
+        "uz_cyrl": "Элчиларни толиқтирган шаҳар",
+        "ru": "Город, утомивший послов",
+        "en": "Too tired to describe Termez"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "1404 yil · Rui Gonsales de Klavixo",
+            "uz_cyrl": "1404 йил · Руи Гонсалес де Клавихо",
+            "ru": "1404 год · Руй Гонсалес де Клавихо",
+            "en": "1404 · Ruy González de Clavijo"
+          },
+          "text": {
+            "uz": "Termiz qançalik katta edi? Klavixoning yozişiça, elçilar şaharga kirib, özlari uçun ajratilgan manzilga yetib borgunça çarçab qolişgan. Yöl-yölakay odam gavjum köça va maydonlardan ötişgan. Hamma yoqda savdo qizğin edi.\nŞahar haqida qisqagina yozgan elçi sovğa-salomlarni batafsil sanaydi. Mehmonlarga ipak tön tortiq qilişgan. Ular esa Amir Temurdan xabar olib kelgan çoparga zarbof tön, yölboşçilaridan biriga ot berişgan.",
+            "uz_cyrl": "Термиз қанчалик катта эди? Клавихонинг ёзишича, элчилар шаҳарга кириб, ўзлари учун ажратилган манзилга етиб боргунча чарчаб қолишган. Йўл-йўлакай одам гавжум кўча ва майдонлардан ўтишган. Ҳамма ёқда савдо қизғин эди.\nШаҳар ҳақида қисқагина ёзган элчи совға-саломларни батафсил санайди. Меҳмонларга ипак тўн тортиқ қилишган. Улар эса Амир Темурдан хабар олиб келган чопарга зарбоф тўн, йўлбошчиларидан бирига от беришган.",
+            "ru": "Велик ли был Термез? Клавихо пишет, что послы успели утомиться, пока добрались от въезда в город до отведённого им жилья. По пути они миновали людные улицы и площади, где вовсю шла торговля.\nО самом городе посол пишет кратко, зато подробно перечисляет подарки. Гостям поднесли шёлковый халат. Они в свою очередь подарили гонцу Амира Темура парчовый халат, а одному из проводников — коня.",
+            "en": "How big was Termez? Clavijo says the journey from the edge of town to the ambassadors’ lodgings wore them out. On the way they passed through crowded streets and squares full of goods for sale.\nThe envoy gives the city a few lines. He has much more to say about gifts. The visitors received a silk robe. In turn, they gave a robe of gold brocade to Timur’s messenger and a horse to one of their guides."
+          }
+        }
+      ],
+      "refs": [
+        "c"
+      ],
+      "chapters": [
+        "eski-termiz",
+        "kechuv"
+      ],
+      "areas": [
+        "termiz-tumani"
+      ],
+      "note": null
+    },
+    {
+      "slug": "forbes",
+      "title": {
+        "uz": "Tungi poyezdgaça",
+        "uz_cyrl": "Тунги поездгача",
+        "ru": "До ночного поезда",
+        "en": "Waiting for the night train"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "Rozita Forbs · Kitob 1937 yilda çop etilgan",
+            "uz_cyrl": "Розита Форбс · Китоб 1937 йилда чоп этилган",
+            "ru": "Розита Форбс · Книга вышла в 1937 году",
+            "en": "Rosita Forbes · Published in 1937"
+          },
+          "text": {
+            "uz": "Buxoroga ketadigan poyezd yarim keçaga yaqin jönaşi kerak edi. Termizda dam olişga joy izlagan ingliz adibasi Rozita Forbsni ikki qavatli oq uyga olib borişdi. Bir yoş ayol unga öz örnini böşatib berdi.\nGap orasida ayol turmuşga çiqqanidan beri uç oy ötganini aytdi. Eri duradgor ekan. Özi Stalinoboddan kelgan, bu yerda dugonalari bölişini istardi. Unga mehmonning römoli juda yoqdi. Forbs römolini unga sovğa qildi. Ayol şu zahotiyoq uni boşiga örab, kiçkina oynaga qarab soçini töğriladi.",
+            "uz_cyrl": "Бухорога кетадиган поезд ярим кечага яқин жўнаши керак эди. Термизда дам олишга жой излаган инглиз адибаси Розита Форбсни икки қаватли оқ уйга олиб боришди. Бир ёш аёл унга ўз ўрнини бўшатиб берди.\nГап орасида аёл турмушга чиққанидан бери уч ой ўтганини айтди. Эри дурадгор экан. Ўзи Сталинободдан келган, бу ерда дугоналари бўлишини истарди. Унга меҳмоннинг рўмоли жуда ёқди. Форбс рўмолини унга совға қилди. Аёл шу заҳотиёқ уни бошига ўраб, кичкина ойнага қараб сочини тўғрилади.",
+            "ru": "Поезд в Бухару должен был уйти около полуночи. В поисках места для отдыха английская писательница Розита Форбс попала в белый двухэтажный дом в Термезе. Молодая женщина уступила ей свою кровать.\nРазговорились. Три месяца назад хозяйка вышла замуж за плотника. Она приехала из Сталинабада, и ей хотелось с кем-нибудь подружиться. Ей так понравился платок гостьи, что Форбс подарила его ей. Женщина тут же повязала платок и принялась поправлять волосы перед крошечным зеркалом.",
+            "en": "The train to Bukhara was due to leave around midnight. Looking for somewhere to rest in Termez, the English writer Rosita Forbes was taken to a white two-storey house. A young woman offered her own bed.\nThey got talking. The woman had married a carpenter three months earlier. She had come from Stalinabad and wanted to make friends. She admired the visitor’s scarf, so Forbes gave it to her. The young woman tied it around her head at once and arranged her hair in a tiny mirror."
+          }
+        }
+      ],
+      "refs": [
+        "f"
+      ],
+      "chapters": [
+        "pattakesar",
+        "temir-yol"
+      ],
+      "areas": [
+        "termiz-shahri"
+      ],
+      "note": null
+    }
+  ]
+}
