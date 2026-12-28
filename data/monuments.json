@@ -2716,5 +2716,191 @@
   "era_en": "Mesolithic / early Neolithic",
   "centuries_ru": "примерно 9 200 лет назад (оценка источника)",
   "centuries_en": "about 9,200 years ago (source estimate)"
+ },
+ {
+  "slug": "tavka-qorgon",
+  "name_uz": "Tavka qörğon",
+  "name_ru": "Тавка-курган",
+  "name_en": "Tavka Kurgan",
+  "district_id": "sherobod",
+  "era": "İlk örta asr",
+  "era_ru": "İlk örta asr",
+  "era_en": "İlk örta asr",
+  "centuries": "V–VIII asrlar",
+  "centuries_ru": "V–VIII asrlar",
+  "centuries_en": "V–VIII asrlar",
+  "type": "Qörğon",
+  "description_uz": "Şerobod tumanidagi ilk örta asr qörğoni.",
+  "description_en": "Early medieval fortress in Sherobod district.",
+  "description_ru": "Раннесредневековая крепость в Шерабадском районе.",
+  "tradition_uz": null,
+  "lat": 37.71694,
+  "lon": 66.99639,
+  "photo": null,
+  "uncertainty_notes": null,
+  "sources": [
+   {
+    "title": "Manba",
+    "url": "https://en.wikipedia.org/wiki/Tavka_Kurgan"
+   }
+  ],
+  "fact_uz": "Şerobod tumanidagi ilk örta asr qörğoni.",
+  "fact_en": "Early medieval fortress in Sherobod district.",
+  "fact_ru": "Раннесредневековая крепость в Шерабадском районе."
+ },
+ {
+  "slug": "xatak-gori",
+  "name_uz": "Xatak ğori",
+  "name_ru": "Пещера Хатак",
+  "name_en": "Khatak Cave",
+  "district_id": "sherobod",
+  "era": "Paleolit",
+  "era_ru": "Paleolit",
+  "era_en": "Paleolit",
+  "centuries": "Neandertal davri",
+  "centuries_ru": "Neandertal davri",
+  "centuries_en": "Neandertal davri",
+  "type": "Ğor",
+  "description_uz": "Şerobodda neandertal odam yaşagan makon sifatida örganilgan ğor; sayyohlik obyekti emas.",
+  "description_en": "Cave studied as a Neanderthal habitation site; not a visitor site.",
+  "description_ru": "Пещера, изученная как место обитания неандертальца; не туристический объект.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": null,
+  "sources": [
+   {
+    "title": "Manba",
+    "url": "https://www.academy.uz/uz/news/janubiy-ozbekiston-neandertal-odam-yashagan-makon"
+   }
+  ],
+  "fact_uz": "Şerobodda neandertal odam yaşagan makon sifatida örganilgan ğor; sayyohlik obyekti emas.",
+  "fact_en": "Cave studied as a Neanderthal habitation site; not a visitor site.",
+  "fact_ru": "Пещера, изученная как место обитания неандертальца; не туристический объект."
+ },
+ {
+  "slug": "boysun-madaniy-makoni",
+  "name_uz": "Boysun madaniy makoni",
+  "name_ru": "Культурное пространство Байсуна",
+  "name_en": "Boysun Cultural Space",
+  "district_id": "boysun",
+  "era": "An'anaviy madaniyat",
+  "era_ru": "An'anaviy madaniyat",
+  "era_en": "An'anaviy madaniyat",
+  "centuries": "2008-yilda UNESCO royxatiga kiritilgan",
+  "centuries_ru": "2008-yilda UNESCO royxatiga kiritilgan",
+  "centuries_en": "2008-yilda UNESCO royxatiga kiritilgan",
+  "type": "Madaniy meros",
+  "description_uz": "Boysun tumani an'anaviy madaniyati 2008-yilda UNESCO Insoniyatning nomoddiy madaniy merosi royxatiga kiritilgan.",
+  "description_en": "Traditional culture of Boysun inscribed by UNESCO in 2008.",
+  "description_ru": "Традиционная культура Байсуна внесена ЮНЕСКО в 2008 году.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": null,
+  "sources": [
+   {
+    "title": "Manba",
+    "url": "https://ich.unesco.org/en/RL/cultural-space-of-boysun-district-00019"
+   }
+  ],
+  "fact_uz": "Boysun tumani an'anaviy madaniyati 2008-yilda UNESCO Insoniyatning nomoddiy madaniy merosi royxatiga kiritilgan.",
+  "fact_en": "Traditional culture of Boysun inscribed by UNESCO in 2008.",
+  "fact_ru": "Традиционная культура Байсуна внесена ЮНЕСКО в 2008 году."
+ },
+ {
+  "slug": "yuqori-topalang-milliy-bogi",
+  "name_uz": "Yuqori Töpalang milliy boği",
+  "name_ru": "Верхнетупалангский национальный парк",
+  "name_en": "Yukori Topalang National Park",
+  "district_id": "sariosiyo",
+  "era": "Tabiat",
+  "era_ru": "Tabiat",
+  "era_en": "Tabiat",
+  "centuries": "2022-yilda taşkil etilgan",
+  "centuries_ru": "2022-yilda taşkil etilgan",
+  "centuries_en": "2022-yilda taşkil etilgan",
+  "type": "Milliy boğ",
+  "description_uz": "Sariosiyo tumanidagi milliy boğ, maydoni 27 851 ga.",
+  "description_en": "National park in Sariosiyo district, 27,851 ha.",
+  "description_ru": "Национальный парк в Сариасийском районе, 27 851 га.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": null,
+  "sources": [
+   {
+    "title": "Manba",
+    "url": "https://en.wikipedia.org/wiki/Yukori_Topalang_National_Park"
+   }
+  ],
+  "fact_uz": "Sariosiyo tumanidagi milliy boğ, maydoni 27 851 ga.",
+  "fact_en": "National park in Sariosiyo district, 27,851 ha.",
+  "fact_ru": "Национальный парк в Сариасийском районе, 27 851 га."
+ },
+ {
+  "slug": "denov-dendrariysi",
+  "name_uz": "Denov dendrariysi",
+  "name_ru": "Денауский дендрарий",
+  "name_en": "Denov Arboretum",
+  "district_id": "denov",
+  "era": "Yangi davr",
+  "era_ru": "Yangi davr",
+  "era_en": "Yangi davr",
+  "centuries": "1921-yildan",
+  "centuries_ru": "1921-yildan",
+  "centuries_en": "1921-yildan",
+  "type": "Dendrariy",
+  "description_uz": "Denovda 1921-yilda taşkil etilgan dendrariy.",
+  "description_en": "Arboretum founded in Denov in 1921.",
+  "description_ru": "Дендрарий, основанный в Денау в 1921 году.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": null,
+  "sources": [
+   {
+    "title": "Manba",
+    "url": "https://uz.wikipedia.org/wiki/Denov_dendrariysi"
+   }
+  ],
+  "fact_uz": "Denovda 1921-yilda taşkil etilgan dendrariy.",
+  "fact_en": "Arboretum founded in Denov in 1921.",
+  "fact_ru": "Дендрарий, основанный в Денау в 1921 году."
+ },
+ {
+  "slug": "bandixontepa",
+  "name_uz": "Bandixontepa",
+  "name_ru": "Бандихантепа",
+  "name_en": "Bandikhantepa",
+  "district_id": "bandixon",
+  "era": "İlk temir davri",
+  "era_ru": "İlk temir davri",
+  "era_en": "İlk temir davri",
+  "centuries": "İlk temir davri",
+  "centuries_ru": "İlk temir davri",
+  "centuries_en": "İlk temir davri",
+  "type": "Tepe",
+  "description_uz": "Bandixondagi ilk temir davri tepaligi.",
+  "description_en": "Early Iron Age mound in Bandixon.",
+  "description_ru": "Холм раннего железного века в Бандихане.",
+  "tradition_uz": null,
+  "lat": null,
+  "lon": null,
+  "photo": null,
+  "uncertainty_notes": null,
+  "sources": [
+   {
+    "title": "Manba",
+    "url": "https://uz.wikipedia.org/wiki/Bandixon_tumani"
+   }
+  ],
+  "fact_uz": "Bandixondagi ilk temir davri tepaligi.",
+  "fact_en": "Early Iron Age mound in Bandixon.",
+  "fact_ru": "Холм раннего железного века в Бандихане."
  }
 ]
