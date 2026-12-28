@@ -787,7 +787,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
             self.story_page(lang, st, p)
         body = f"""
 <h1 class="centre">{self.L(lang, "Surxon hikoyalari", "Сурхон ҳикоялари", "Истории Сурхана", "Surkhan Stories")}</h1>
-<div class="story-grid">{cards}</div><p class="centre"><button onclick="window.scrollTo({{top:0,behavior:'smooth'}})">{self.L(lang,"Yuqoriga","Юқорига","Наверх","Go up")} ↑</button></p>"""
+<div class="story-grid">{cards}</div>"""
         self.page(lang, "hikoyalar/", "Surxon hikoyalari", body, current="hikoyalar/")
 
     def story_page(self, lang, st, p):
@@ -861,7 +861,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 <p class="centre lede">{self.L(lang,"Surxon vohasining moddiy merosi — buddaviy Termizdan Sulton Saodatgacha","Сурхон воҳасининг моддий мероси — буддавий Термиздан Султон Саодатгача","Материальное наследие Сурханской долины — от буддийского Термеза до Султан-Саадата","The material heritage of the Surkhan Valley — from Buddhist Termez to Sultan Saodat")}</p>
 {self.md_lite(self.monuments_intro.get(lang) or (to_cyrl(self.monuments_intro.get("uz","")) if lang=="uz_cyrl" else self.monuments_intro.get("uz","")))}
 {self.illustrated_map(lang)}
-<div class="story-grid">{cards}</div><p class="centre"><button onclick="window.scrollTo({{top:0,behavior:'smooth'}})">{self.L(lang,"Yuqoriga","Юқорига","Наверх","Go up")} ↑</button></p>"""
+<div class="story-grid">{cards}</div>"""
         self.page(lang, "yodgorliklar/", "Tarixiy yodgorliklar", body, current="yodgorliklar/")
 
 
