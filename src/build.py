@@ -228,6 +228,7 @@ class Site:
             for l, code in (("uz", "uz"), ("uz_cyrl", "uz-Cyrl"), ("ru", "ru"), ("en", "en")))
         hreflang += f'<link rel="alternate" hreflang="x-default" href="{SITE_ORIGIN}{self.url("uz", path)}">'
         canonical = f'<link rel="canonical" href="{SITE_ORIGIN}{self.url(lang, path)}">'
+        goup = "" if path in ("","sohalar/","hissa/") or path.startswith("soha/") else '<p class="centre"><button onclick="window.scrollTo({top:0,behavior:\'smooth\'})">' + self.L(lang,"Yuqoriga","Юқорига","Наверх","Go up") + ' ↑</button></p>'
         doc = f"""<!DOCTYPE html>
 <html lang="{lang.replace('_', '-')}">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -240,7 +241,7 @@ class Site:
 {canonical}{hreflang}
 <link rel="stylesheet" href="{BASE}/assets/style.css"></head>
 <body>{self.nav(lang, current)}
-<main class="wrap">{body}</main>
+<main class="wrap">{body}{goup}</main>
 <footer><div class="wrap footer-grid">
 <div><strong>{esc(UI["site"][lang])}</strong><p class="small">{self.L(lang,"Surxon vohasining tarixi, tabiati, madaniyati va siymolari haqida raqamli ensiklopediya.","Сурхон воҳасининг тарихи, табиати, маданияти ва сиймолари ҳақида рақамли энциклопедия.","Цифровая энциклопедия об истории, природе, культуре и людях Сурханской долины.","A digital encyclopedia of the history, nature, culture and people of the Surkhan Valley.")}</p></div>
 <div><strong>{self.L(lang,"Hududlar","Ҳудудлар","Территории","Places")}</strong><p class="small"><a href="{self.url(lang, 'xarita/')}">{self.L(lang,"Xarita","Харита","Карта","Map")}</a><br><a href="{self.url(lang, 'hududlar/')}">{esc(UI['territories'][lang])}</a><br><a href="{self.url(lang, 'sayyohlik/')}">{self.L(lang,"Sayyohlik","Сайёҳлик","Туризм","Sightseeing")}</a></p></div>
@@ -786,7 +787,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
             self.story_page(lang, st, p)
         body = f"""
 <h1 class="centre">{self.L(lang, "Surxon hikoyalari", "Сурхон ҳикоялари", "Истории Сурхана", "Surkhan Stories")}</h1>
-<div class="story-grid">{cards}</div>"""
+<div class="story-grid">{cards}</div><p class="centre"><button onclick="window.scrollTo({{top:0,behavior:'smooth'}})">{self.L(lang,"Yuqoriga","Юқорига","Наверх","Go up")} ↑</button></p>"""
         self.page(lang, "hikoyalar/", "Surxon hikoyalari", body, current="hikoyalar/")
 
     def story_page(self, lang, st, p):
@@ -860,7 +861,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 <p class="centre lede">{self.L(lang,"Surxon vohasining moddiy merosi — buddaviy Termizdan Sulton Saodatgacha","Сурхон воҳасининг моддий мероси — буддавий Термиздан Султон Саодатгача","Материальное наследие Сурханской долины — от буддийского Термеза до Султан-Саадата","The material heritage of the Surkhan Valley — from Buddhist Termez to Sultan Saodat")}</p>
 {self.md_lite(self.monuments_intro.get(lang) or (to_cyrl(self.monuments_intro.get("uz","")) if lang=="uz_cyrl" else self.monuments_intro.get("uz","")))}
 {self.illustrated_map(lang)}
-<div class="story-grid">{cards}</div>"""
+<div class="story-grid">{cards}</div><p class="centre"><button onclick="window.scrollTo({{top:0,behavior:'smooth'}})">{self.L(lang,"Yuqoriga","Юқорига","Наверх","Go up")} ↑</button></p>"""
         self.page(lang, "yodgorliklar/", "Tarixiy yodgorliklar", body, current="yodgorliklar/")
 
 
