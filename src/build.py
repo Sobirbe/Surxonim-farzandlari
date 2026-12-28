@@ -959,12 +959,12 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
         terr_opts = "".join(f'<option>{esc(t["name"][lang])}</option>' for t in self.territories)
         occ_opts = "".join(f'<option>{esc(o["name"][lang])}</option>' for o in self.occupations)
         body = f"""
-<h1 class="centre">Hissa qo'shish</h1>
-<p class="centre lede">Ro'yxatda yo'q, lekin o'rinli deb bilgan insoningiz bormi?</p>
+<h1 class="centre">{self.L(lang,"Hissa qo'shish","Ҳисса қўшиш","Внести вклад","Contribute")}</h1>
+<p class="centre lede">{self.L(lang,"Ro'yxatda yo'q, lekin o'rinli deb bilgan insoningiz bormi?","Рўйхатда йўқ, лекин ўринли деб билган инсонингиз борми?","Знаете достойного человека, которого нет в списке?","Know a worthy person missing from the list?")}</p>
 <p>Surxon vohasidan chiqqan, ammo saytda hali yo'q mashhur yoki xizmat ko'rsatgan
 insonni bilsangiz, uning tarjimai holini yozib yuboring. Takliflar ko'rib chiqiladi:
 tug'ilgan joyi va yutuqlari manbalar bilan tasdiqlangan shaxslar saytga qo'shiladi.</p>
-<h2 class="centre">Nima kerak?</h2>
+<h2 class="centre">{self.L(lang,"Nima kerak?","Нима керак?","Что нужно?","What is needed?")}</h2>
 <ul>
 <li><strong>Tug'ilgan joyi</strong> — tuman (va bilsangiz, qishloq/mahalla), buni tasdiqlovchi manba havolasi bilan;</li>
 <li><strong>Yutuqlari</strong> — kitob, mukofot, chempionlik, ilmiy ish kabi tekshiriladigan natija;</li>
@@ -973,20 +973,20 @@ tug'ilgan joyi va yutuqlari manbalar bilan tasdiqlangan shaxslar saytga qo'shila
 </ul>
 <p>Familiya, ish joyi yoki yashash joyidan tug'ilgan joy xulosa qilinmaydi.
 Har bir taklif e'lon qilinishi kafolatlanmaydi; tekshiruvdan o'tganlari qo'shiladi.</p>
-<h2 class="centre">Taklif yozish</h2>
+<h2 class="centre">{self.L(lang,"Taklif yozish","Таклиф ёзиш","Написать предложение","Write a suggestion")}</h2>
 <form class="filters contrib" id="contrib-form">
-<label>Shaxs ismi *<input name="name" required></label>
-<label>Tug'ilgan yili<input name="birth_year" inputmode="numeric"></label>
-<label>Tug'ilgan hududi *<select name="territory">{terr_opts}</select></label>
-<label>Qishloq / mahalla<input name="settlement"></label>
-<label>Soha<select name="field">{occ_opts}</select></label>
-<label>Tarjimai holi *<textarea name="biography" rows="6" required></textarea></label>
-<label>Asosiy yutuqlari *<textarea name="achievements" rows="3" required></textarea></label>
-<label>Manbalar (havolalar) *<textarea name="sources" rows="3" required></textarea></label>
-<label>Ismingiz (ixtiyoriy)<input name="suggester"></label>
-<button type="submit">GitHub orqali yuborish</button>
-<button type="button" id="contrib-email">Email orqali yuborish</button>
-<button type="button" id="contrib-download">Matn faylini yuklab olish</button>
+<label>{self.L(lang,"Shaxs ismi","Шахс исми","Имя человека","Person's name")} *<input name="name" required></label>
+<label>{self.L(lang,"Tug'ilgan yili","Туғилган йили","Год рождения","Birth year")}<input name="birth_year" inputmode="numeric"></label>
+<label>{self.L(lang,"Tug'ilgan hududi","Туғилган ҳудуди","Территория рождения","Birth territory")} *<select name="territory">{terr_opts}</select></label>
+<label>{self.L(lang,"Qishloq / mahalla","Қишлоқ / маҳалла","Село / махалля","Village / mahalla")}<input name="settlement"></label>
+<label>{self.L(lang,"Soha","Соҳа","Сфера","Field")}<select name="field">{occ_opts}</select></label>
+<label>{self.L(lang,"Tarjimai holi","Таржимаи ҳоли","Биография","Biography")} *<textarea name="biography" rows="6" required></textarea></label>
+<label>{self.L(lang,"Asosiy yutuqlari","Асосий ютуқлари","Основные достижения","Main achievements")} *<textarea name="achievements" rows="3" required></textarea></label>
+<label>{self.L(lang,"Manbalar (havolalar)","Манбалар (ҳаволалар)","Источники (ссылки)","Sources (links)")} *<textarea name="sources" rows="3" required></textarea></label>
+<label>{self.L(lang,"Ismingiz (ixtiyoriy)","Исмингиз (ихтиёрий)","Ваше имя (необязательно)","Your name (optional)")}<input name="suggester"></label>
+<button type="submit">{self.L(lang,"GitHub orqali yuborish","GitHub орқали юбориш","Отправить через GitHub","Send via GitHub")}</button>
+<button type="button" id="contrib-email">{self.L(lang,"Email orqali yuborish","Email орқали юбориш","Отправить по email","Send by email")}</button>
+<button type="button" id="contrib-download">{self.L(lang,"Matn faylini yuklab olish","Матн файлини юклаб олиш","Скачать текстовый файл","Download text file")}</button>
 </form>
 <p class="small centre">«GitHub orqali yuborish» tayyor matn bilan loyiha sahifasini ochadi —
 u yerda «Submit new issue» tugmasini bosasiz. Yoki taklifni
@@ -1002,7 +1002,7 @@ matn fayl tayyorlaydi. Uni saqlab, keyin tahririyatga yetkazishingiz mumkin.</p>
 <form class="filters" id="nominate-form">
 <label>Ism<input name="name" required></label>
 <label>Hudud<select name="territory">{''.join(f'<option>{esc(t["name"][lang])}</option>' for t in self.territories)}</select></label>
-<label>Soha<input name="field"></label>
+<label>{self.L(lang,"Soha","Соҳа","Сфера","Field")}<input name="field"></label>
 <label>Manba havolasi<input name="source" type="url"></label>
 <label>Izoh<textarea name="note" rows="4"></textarea></label>
 <button type="submit">Faylni yuklab olish</button></form>"""
