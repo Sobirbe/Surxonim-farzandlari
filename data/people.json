@@ -12455,5 +12455,474 @@
    }
   ],
   "status": "approved"
+ },
+ {
+  "id": "jonmurod-saidmurodov",
+  "slug": "jonmurod-saidmurodov",
+  "name": {
+   "uz": "Jonmurod Saidmurodov"
+  },
+  "birth_year": 1939,
+  "death_year": null,
+  "territory_id": "termiz-tumani",
+  "occupation_id": "fan",
+  "birthplace_wording": "Jolmurod Saidmurodov (1939. 11.02, Termiz tumani)",
+  "summary": {
+   "uz": "Termiz tumanida tugʻilgan biologiya oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (2002), jihozlagan biologiya kabineti viloyatda eng yaxshi deb topilgan."
+  },
+  "achievements": [
+   "Oʻzbekiston Respublikasi xalq oʻqituvchisi (2002)",
+   "Termiz shahridagi 2- va 12-maktablarda biologiya oʻqituvchisi"
+  ],
+  "sources": [
+   {
+    "title": "Jonmurod Saidmurodov — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Jonmurod_Saidmurodov"
+   }
+  ],
+  "photo": null,
+  "status": "approved"
+ },
+ {
+  "id": "ubaydulla-mingboyev",
+  "slug": "ubaydulla-mingboyev",
+  "name": {
+   "uz": "Ubaydulla Mingboyev"
+  },
+  "birth_year": 1935,
+  "death_year": null,
+  "territory_id": "denov",
+  "occupation_id": "davlat",
+  "birthplace_wording": "Ubaydulla Qurbonovich Mingboyev (28-yanvar 1935-yil, Denov tumani, Surxondaryo viloyati)",
+  "summary": {
+   "uz": "Denov tumanida tugʻilgan huquqshunos; Oʻzbekiston Respublikasi Oliy sudi raisi (1991–2001) boʻlgan, davlat mukofotlariga sazovor boʻlgan."
+  },
+  "achievements": [
+   "Oʻzbekiston Respublikasi Oliy sudi raisi (1991–2001)",
+   "Toshkent shahar sudi raisi (1990–1991)",
+   "Fidokorona xizmatlari uchun ordeni (2018)",
+   "Oʻzbekistonda xizmat koʻrsatgan yoshlar murabbiysi (2025)"
+  ],
+  "sources": [
+   {
+    "title": "Ubaydulla Mingboyev — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Ubaydulla_Mingboyev"
+   }
+  ],
+  "photo": null,
+  "status": "approved"
+ },
+ {
+  "id": "ahmad-abdullayev",
+  "slug": "ahmad-abdullayev",
+  "name": {
+   "uz": "Ahmad Abdullayev"
+  },
+  "birth_year": 1936,
+  "death_year": 2022,
+  "territory_id": "boysun",
+  "occupation_id": "fan",
+  "birthplace_wording": "Ahmad Abdullayev 1936-yil 15-martida Surxondaryo viloyati Boysun tumanidagi Bibishir uchastkasida tugʻilgan.",
+  "summary": {
+   "uz": "Boysun tumanida tugʻilgan adabiyotshunos; filologiya fanlari doktori (1984), Tojikiston Fanlar akademiyasi Rudakiy nomidagi til va adabiyot instituti professori, Adib Sobir Termiziy ijodi tadqiqotchisi."
+  },
+  "achievements": [
+   "Filologiya fanlari doktori (1984)",
+   "3 monografiya, jumladan «Adib Sobir Termiziy hayoti va ijodiyoti»",
+   "100 dan ortiq ilmiy ish"
+  ],
+  "sources": [
+   {
+    "title": "Ahmad Abdullayev — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Ahmad_Abdullayev"
+   }
+  ],
+  "photo": null,
+  "status": "approved"
+ },
+ {
+  "id": "ibrohim-yoldoshev",
+  "slug": "ibrohim-yoldoshev",
+  "name": {
+   "uz": "Ibrohim Yoʻldoshev"
+  },
+  "birth_year": 1941,
+  "death_year": null,
+  "territory_id": "jarqorgon",
+  "occupation_id": "fan",
+  "birthplace_wording": "Yoʻldoshev Ibrohim (1941, Jarqoʻrgʻon tumani)",
+  "summary": {
+   "uz": "Jarqoʻrgʻon tumanida tugʻilgan ona tili va adabiyoti oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995)."
+  },
+  "achievements": [
+   "Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995)",
+   "1965–1996-yillarda Jarqoʻrgʻon tumanidagi 15-maktab oʻqituvchisi"
+  ],
+  "sources": [
+   {
+    "title": "Ibrohim Yoʻldoshev — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Ibrohim_Yo%CA%BBldoshev"
+   }
+  ],
+  "photo": null,
+  "status": "approved"
+ },
+ {
+  "id": "azamjon-xoliqov",
+  "slug": "azamjon-xoliqov",
+  "name": {
+   "uz": "Aʼzamjon Xoliqov"
+  },
+  "birth_year": 1958,
+  "death_year": null,
+  "territory_id": "jarqorgon",
+  "occupation_id": "fan",
+  "birthplace_wording": "Aʼzamjon Xoliqov 1958-yil 10-mart Jarqoʻrgʻon tumanida ziyoli oilasida tugʻilgan.",
+  "summary": {
+   "uz": "Jarqoʻrgʻon tumanida tugʻilgan pedagogika olimi; pedagogika fanlari doktori va professor (2018), darslik va oʻquv qoʻllanmalar muallifi."
+  },
+  "achievements": [
+   "Pedagogika fanlari doktori (2018), professor (2018)",
+   "5 darslik, 20 oʻquv-metodik qoʻllanma, 60 dan ortiq ilmiy maqola",
+   "«Xalq taʼlimi aʼlochisi» koʻkrak nishoni (2015)"
+  ],
+  "sources": [
+   {
+    "title": "Aʼzamjon Xoliqov — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/A%CA%BCzamjon_Xoliqov"
+   }
+  ],
+  "photo": {
+   "commons_title": "File:Aʼzamjon_Xoliqov.jpg",
+   "kind": "portrait",
+   "author": "SIisj",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A%CA%BCzamjon_Xoliqov.jpg"
+  },
+  "status": "approved"
+ },
+ {
+  "id": "bobomurod-omonov",
+  "slug": "bobomurod-omonov",
+  "name": {
+   "uz": "Bobomurod Omonov"
+  },
+  "birth_year": 1917,
+  "death_year": null,
+  "territory_id": "sariosiyo",
+  "occupation_id": "mehnat",
+  "birthplace_wording": "1917-yil 15-noyabrda Oʻzbekistonning Surxondaryo viloyati Sariosiyo tumanidagi Umur qishlogʻida tugʻilgan.",
+  "summary": {
+   "uz": "Sariosiyo tumanida tugʻilgan paxtakor va kolxoz raisi; yuqori paxta hosili uchun Sotsialistik Mehnat Qahramoni unvonini olgan (1957), urush qatnashchisi."
+  },
+  "achievements": [
+   "Sotsialistik Mehnat Qahramoni (1957), Lenin ordeni",
+   "Qizil Yulduz ordeni, «Jasurlik uchun» medali",
+   "Oʻzbekiston SSR Oliy Soveti deputati (1962–1985)"
+  ],
+  "sources": [
+   {
+    "title": "Bobomurod Omonov — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Bobomurod_Omonov"
+   }
+  ],
+  "photo": null,
+  "status": "approved"
+ },
+ {
+  "id": "salomat-boboxonov",
+  "slug": "salomat-boboxonov",
+  "name": {
+   "uz": "Salomat Boboxonov"
+  },
+  "birth_year": 1930,
+  "death_year": null,
+  "territory_id": "shorchi",
+  "occupation_id": "fan",
+  "birthplace_wording": "Salomat Boboxonov (1930.18.3, Shoʻrchi tumani, Surxondaryo viloyati)",
+  "summary": {
+   "uz": "Shoʻrchi tumanida tugʻilgan ona tili va adabiyoti oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (2001)."
+  },
+  "achievements": [
+   "Oʻzbekiston Respublikasi xalq oʻqituvchisi (2001)",
+   "Shoʻrchi tuman maktablarida 1954–2003-yillarda oʻqituvchi va oʻquv boʻlimi mudiri"
+  ],
+  "sources": [
+   {
+    "title": "Salomat Boboxonov — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Salomat_Boboxonov"
+   }
+  ],
+  "photo": null,
+  "status": "approved"
+ },
+ {
+  "id": "sayriddin-gafforov",
+  "slug": "sayriddin-gafforov",
+  "name": {
+   "uz": "Sayriddin Gʻafforov"
+  },
+  "birth_year": 1990,
+  "death_year": 2024,
+  "territory_id": "sariosiyo",
+  "occupation_id": "sport",
+  "birthplace_wording": "Sayriddin Gʻafforov (29-avgust 1990-yil, Sariosiyo tumani, Surxondaryo viloyati, Oʻzbekiston SSR – 25-avgust 2024-yil, Oʻzbekiston)",
+  "summary": {
+   "uz": "Sariosiyo tumanida tugʻilgan futbolchi; Oʻzbekiston va Tojikiston klublarida oʻynagan, Tojikiston chempioni boʻlgan."
+  },
+  "achievements": [
+   "Tojikiston Oliy ligasi chempioni (2013)",
+   "Tojikiston Superkubogi sohibi (2013)"
+  ],
+  "sources": [
+   {
+    "title": "Sayriddin Gʻafforov — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Sayriddin_G%CA%BBafforov"
+   }
+  ],
+  "photo": null,
+  "status": "approved"
+ },
+ {
+  "id": "axmat-narzulloyev",
+  "slug": "axmat-narzulloyev",
+  "name": {
+   "uz": "Axmat Narzulloyev"
+  },
+  "birth_year": 1956,
+  "death_year": null,
+  "territory_id": "denov",
+  "occupation_id": "mehnat",
+  "birthplace_wording": "Axmat Imidovich Narzulloyev (1956.15.3, Surxondaryo viloyati Denov tumani)",
+  "summary": {
+   "uz": "Denov tumanida tugʻilgan muhandis-texnolog va fermer; «Lochin» fermer xoʻjaligi rahbari, Oʻzbekiston Qahramoni (2003)."
+  },
+  "achievements": [
+   "Oʻzbekiston Qahramoni (2003)",
+   "«Mehnat shuhrati» ordeni (2001)",
+   "«Lochin» fermer xoʻjaligida chorvachilikni rivojlantirgan"
+  ],
+  "sources": [
+   {
+    "title": "Axmat Narzulloyev — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Axmat_Narzulloyev"
+   }
+  ],
+  "photo": null,
+  "status": "approved"
+ },
+ {
+  "id": "karima-arabova",
+  "slug": "karima-arabova",
+  "name": {
+   "uz": "Karima Arabova"
+  },
+  "birth_year": 1932,
+  "death_year": null,
+  "territory_id": "denov",
+  "occupation_id": "fan",
+  "birthplace_wording": "Karima Arabova (1932.20.9, Denov tumani)",
+  "summary": {
+   "uz": "Denov tumanida tugʻilgan boshlangʻich sinf oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (2003)."
+  },
+  "achievements": [
+   "Oʻzbekiston Respublikasi xalq oʻqituvchisi (2003)",
+   "Denov, Pastdargʻom va Qiziriq tuman maktablarida oʻqituvchi"
+  ],
+  "sources": [
+   {
+    "title": "Karima Arabova — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Karima_Arabova"
+   }
+  ],
+  "photo": null,
+  "status": "approved"
+ },
+ {
+  "id": "zulpin-julboyeva",
+  "slug": "zulpin-julboyeva",
+  "name": {
+   "uz": "Zulpin Julboyeva"
+  },
+  "birth_year": 1951,
+  "death_year": null,
+  "territory_id": "sherobod",
+  "occupation_id": "fan",
+  "birthplace_wording": "Zulpin Julboyeva (1951.29.3, Sherobod tumani)",
+  "summary": {
+   "uz": "Sherobod tumanida tugʻilgan boshlangʻich sinf oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995)."
+  },
+  "achievements": [
+   "Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995)",
+   "Termiz, Sherobod va Qiziriq tuman maktablarida oʻqituvchi"
+  ],
+  "sources": [
+   {
+    "title": "Zulpin Julboyeva — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Zulpin_Julboyeva"
+   }
+  ],
+  "photo": null,
+  "status": "approved"
+ },
+ {
+  "id": "qarshi-muhammadiyev",
+  "slug": "qarshi-muhammadiyev",
+  "name": {
+   "uz": "Qarshi Muhammadiyev"
+  },
+  "birth_year": 1932,
+  "death_year": null,
+  "territory_id": "shorchi",
+  "occupation_id": "fan",
+  "birthplace_wording": "Qarshi Muhammadiyev (1932.20.7, Shoʻrchi tumani)",
+  "summary": {
+   "uz": "Shoʻrchi tumanida tugʻilgan ona tili va adabiyoti oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995)."
+  },
+  "achievements": [
+   "Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995)",
+   "1954–1997-yillarda Shoʻrchi tumanidagi 10-maktab oʻqituvchisi"
+  ],
+  "sources": [
+   {
+    "title": "Qarshi Muhammadiyev — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Qarshi_Muhammadiyev"
+   }
+  ],
+  "photo": null,
+  "status": "approved"
+ },
+ {
+  "id": "muhabbat-nuraliyeva",
+  "slug": "muhabbat-nuraliyeva",
+  "name": {
+   "uz": "Muhabbat Nuraliyeva"
+  },
+  "birth_year": 1954,
+  "death_year": null,
+  "territory_id": "sariosiyo",
+  "occupation_id": "fan",
+  "birthplace_wording": "Muhabbat Nuraliyeva (1954-yil, 5-oktyabr, Sariosiyo tumani)",
+  "summary": {
+   "uz": "Sariosiyo tumanida tugʻilgan matematika oʻqituvchisi; Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995)."
+  },
+  "achievements": [
+   "Oʻzbekiston Respublikasi xalq oʻqituvchisi (1995)",
+   "Denov tumanidagi 41- va 42-maktablarda matematika oʻqituvchisi"
+  ],
+  "sources": [
+   {
+    "title": "Muhabbat Nuraliyeva — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Muhabbat_Nuraliyeva"
+   }
+  ],
+  "photo": null,
+  "status": "approved"
+ },
+ {
+  "id": "behzod-shamsiyev",
+  "slug": "behzod-shamsiyev",
+  "name": {
+   "uz": "Behzod Shamsiyev"
+  },
+  "birth_year": 2001,
+  "death_year": null,
+  "territory_id": null,
+  "occupation_id": "sport",
+  "birthplace_wording": "Tavallud joyi: Surxondaryo (infobox); Turkum: Surxondaryoda tugʻilganlar",
+  "summary": {
+   "uz": "Surxondaryoda tugʻilgan futbolchi; Oʻzbekiston U23 va Olimpiya terma jamoalarida oʻynagan."
+  },
+  "achievements": [
+   "Oʻzbekiston U23 terma jamoasi — 7 oʻyin (2022–2023)",
+   "Oʻzbekiston Olimpiya terma jamoasi — 6 oʻyin (2022–2023)"
+  ],
+  "sources": [
+   {
+    "title": "Behzod Shamsiyev — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Behzod_Shamsiyev"
+   }
+  ],
+  "photo": {
+   "commons_title": "File:Behzod_Shamsiyev.jpg",
+   "kind": "portrait",
+   "author": "NOC of Uzbekistan",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Behzod_Shamsiyev.jpg"
+  },
+  "status": "approved"
+ },
+ {
+  "id": "anatoliy-ryaxov",
+  "slug": "anatoliy-ryaxov",
+  "name": {
+   "uz": "Anatoliy Ryaxov"
+  },
+  "birth_year": 1929,
+  "death_year": 2000,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "davlat",
+  "birthplace_wording": "Место рождения = {{МР|Термез}} (18 июня 1929 года); категория «Родившиеся в Термезе».",
+  "summary": {
+   "uz": "Termiz şahrida tuğilgan harbiy arbob; tank qoşinlari generali bölgan, 1981-yilda general-polkovnik unvonini olgan va 1981–1985-yillarda Privolje harbiy okrugiga qo'mondonlik qilgan."
+  },
+  "achievements": [
+   "General-polkovnik (1981)",
+   "Privolje harbiy okrugi qo'mondoni (1981–1985)",
+   "5-umumqoşin armiyasi qo'mondoni (1974-yildan)",
+   "SSSR Oliy Soveti Millatlar Soveti deputati, 11-çaqiriq (1984–1989)",
+   "Lenin ordeni va Qizil Bayroq ordeni sohibi"
+  ],
+  "sources": [
+   {
+    "title": "Ряхов, Анатолий Яковлевич — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%8F%D1%85%D0%BE%D0%B2%2C_%D0%90%D0%BD%D0%B0%D1%82%D0%BE%D0%BB%D0%B8%D0%B9_%D0%AF%D0%BA%D0%BE%D0%B2%D0%BB%D0%B5%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "title": "Anatoliy Ryakhov — Wikidata Q15088513 (P19: Termez)",
+    "url": "https://www.wikidata.org/wiki/Q15088513"
+   }
+  ],
+  "photo": null,
+  "status": "approved"
+ },
+ {
+  "id": "viktor-pavlyukov",
+  "slug": "viktor-pavlyukov",
+  "name": {
+   "uz": "Viktor Pavlyukov"
+  },
+  "birth_year": 1956,
+  "death_year": null,
+  "territory_id": "termiz-shahri",
+  "occupation_id": "sport",
+  "birthplace_wording": "Виктор Фёдорович Павлюков (27 сентября 1956, Термез, Сурхандарьинская область, Узбекская ССР); место рождения = {{МР|Термез}}.",
+  "summary": {
+   "uz": "Termiz şahrida tuğilgan futbolçi, darvozabon; Termiz jamoalarida öynagan, keyin Rossiyada murabbiy bölgan — «Energetik» (Uren) klubini 12 mavsum boşqargan."
+  },
+  "achievements": [
+   "Termizning «Spartak» va «Avtomobilist» jamoalari darvozaboni (SSSR ikkinçi ligasi)",
+   "«Energetik» (Uren) baş murabbiyi (1997–2008), 440 dan ortiq öyin",
+   "Rossiya Kubogi 1/8 finali (2000/01), «Alaniya» ustidan ğalaba",
+   "«Ximik» (Dzerjinsk) va «Znamya Truda» murabbiyi; «A» toifali murabbiylik litsenziyasi"
+  ],
+  "sources": [
+   {
+    "title": "Павлюков, Виктор Фёдорович — ru.wikipedia",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B2%D0%BB%D1%8E%D0%BA%D0%BE%D0%B2%2C_%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80_%D0%A4%D1%91%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "title": "Viktor Pavlyukov profile — footballfakts.ru",
+    "url": "https://footballfakts.ru/person/24294-pavlyukovviktorfedorovich"
+   },
+   {
+    "title": "Создание футбольного клуба «Энергетик» — Uren museum (сын пограничника из Термеза)",
+    "url": "https://uren-museum.ru/yarkie-sobytiya-50-letney-istorii-goroda/sozdanie-futbolnogo-kluba-energetik"
+   }
+  ],
+  "photo": null,
+  "status": "approved"
  }
 ]
