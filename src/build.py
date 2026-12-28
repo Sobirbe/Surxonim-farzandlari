@@ -205,6 +205,10 @@ class Site:
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)} · {esc(UI['site'][lang])}</title>
 <meta name="description" content="{esc(description or title)}">
+<meta property="og:title" content="{esc(title)} · {esc(UI['site'][lang])}">
+<meta property="og:description" content="{esc(description or title)}">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="{BASE}/assets/style.css"></head>
 <body>{self.nav(lang, current)}
 <main class="wrap">{body}</main>
