@@ -40,6 +40,17 @@ dup = [dict(id="a", slug="a", status="candidate", name={"uz": "A"}),
 check("duplicate ids rejected", any("duplicate" in e for e in validate(terr, occ, dup)))
 
 site = Site()
+names = {e["id"]: e for e in site.toponyms.entries}
+check("place names cover every district and the city", all(site.toponyms.by_area.values()))
+check("four distinct place-name explanations per entry",
+      all(len(set(e["text"].values())) == 4 for e in names.values()))
+check("city and district share the Termiz entry",
+      all("#termiz" in site.toponyms.link("en", area) for area in ("termiz-shahri", "termiz-tumani")))
+check("competing origins stay qualified", all(names[key]["kind"] == "debate"
+      for key in ("qiziriq", "sherobod", "termiz")))
+check("Denov has searchable variants and a page reference",
+      {"Denau", "Deh-e Now"} <= set(names["denov"]["aliases"]) and
+      any("#page=40" in site.toponyms.source("en", r) for r in names["denov"]["refs"]))
 chapters = site.history.chapters
 check("history spans prehistory to living heritage", {"teshiktosh", "viloyat", "boysun"} <= {c["slug"] for c in chapters})
 check("history covers every present-day territory",
