@@ -961,9 +961,7 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
         body = f"""
 <h1 class="centre">{self.L(lang,"Hissa qo'shish","Ҳисса қўшиш","Внести вклад","Contribute")}</h1>
 <p class="centre lede">{self.L(lang,"Ro'yxatda yo'q, lekin o'rinli deb bilgan insoningiz bormi?","Рўйхатда йўқ, лекин ўринли деб билган инсонингиз борми?","Знаете достойного человека, которого нет в списке?","Know a worthy person missing from the list?")}</p>
-<p>Surxon vohasidan chiqqan, ammo saytda hali yo'q mashhur yoki xizmat ko'rsatgan
-insonni bilsangiz, uning tarjimai holini yozib yuboring. Takliflar ko'rib chiqiladi:
-tug'ilgan joyi va yutuqlari manbalar bilan tasdiqlangan shaxslar saytga qo'shiladi.</p>
+<p>{self.L(lang,"Surxon vohasidan chiqqan, ammo saytda hali yo'q insonni bilsangiz, tarjimai holini yozib yuboring. Tug'ilgan joyi va yutuqlari manbalar bilan tasdiqlangan shaxslar saytga qo'shiladi.","Сурхон воҳасидан чиққан, аммо сайтда ҳали йўқ инсонни билсангиз, таржимаи ҳолини ёзиб юборинг.","Если вы знаете человека из Сурханской долины, которого ещё нет на сайте, пришлите его биографию. Добавляются личности, чьё место рождения и достижения подтверждены источниками.","If you know a person from the Surkhan Valley not yet on the site, send their biography. People whose birthplace and achievements are source-verified are added.")}</p>
 <h2 class="centre">{self.L(lang,"Nima kerak?","Нима керак?","Что нужно?","What is needed?")}</h2>
 <ul>
 <li><strong>Tug'ilgan joyi</strong> — tuman (va bilsangiz, qishloq/mahalla), buni tasdiqlovchi manba havolasi bilan;</li>
@@ -971,8 +969,7 @@ tug'ilgan joyi va yutuqlari manbalar bilan tasdiqlangan shaxslar saytga qo'shila
 <li><strong>Tarjimai holi</strong> — o'z so'zingiz bilan qisqa yozing, tayyor matnni ko'chirmang;</li>
 <li><strong>Manbalar</strong> — havolalar, kitob yoki gazeta nomi va yili.</li>
 </ul>
-<p>Familiya, ish joyi yoki yashash joyidan tug'ilgan joy xulosa qilinmaydi.
-Har bir taklif e'lon qilinishi kafolatlanmaydi; tekshiruvdan o'tganlari qo'shiladi.</p>
+<p>{self.L(lang,"Familiya, ish joyi yoki yashash joyidan tug'ilgan joy xulosa qilinmaydi. Har bir taklif e'lon qilinishi kafolatlanmaydi.","Фамилия, иш жойи ёки яшаш жойидан туғилган жой хулоса қилинмайди.","Место рождения не выводится из фамилии, места работы или проживания. Публикация каждого предложения не гарантируется.","Birthplace is never inferred from surname, workplace or residence. Publication of every suggestion is not guaranteed.")}</p>
 <h2 class="centre">{self.L(lang,"Taklif yozish","Таклиф ёзиш","Написать предложение","Write a suggestion")}</h2>
 <form class="filters contrib" id="contrib-form">
 <label>{self.L(lang,"Shaxs ismi","Шахс исми","Имя человека","Person's name")} *<input name="name" required></label>
