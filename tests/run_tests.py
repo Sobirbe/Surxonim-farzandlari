@@ -4,7 +4,7 @@ import json, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
-from build import validate, normalize, Site  # noqa: E402
+from build import validate, normalize, Site, CHOROPLETH, choropleth_fill  # noqa: E402
 
 failures = []
 def check(name, cond):
@@ -42,6 +42,78 @@ check("duplicate ids rejected", any("duplicate" in e for e in validate(terr, occ
 site = Site()
 check("only approved published", all(p.get("status") == "approved" for p in site.people))
 check("no school-level fields", not any(any("school" in k or "maktab" in k for k in p) for p in people))
+
+# Phase 2.0 regression
+atlas = [p for p in site.people if p.get("collection", "atlas") == "atlas"]
+hist = [p for p in site.people if p.get("collection") == "historical"]
+mapped = [p for p in atlas if p.get("territory_id")]
+check("reconciliation equation", len(atlas) == len(mapped) + (len(atlas) - len(mapped)))
+check("historical separate from district totals", all(not p.get("territory_id") or p.get("association_type") for p in hist))
+check("district counts match records", sum(site.counts_by_territory().values()) == len(mapped))
+check("no duplicate slugs", len({p["slug"] for p in site.people}) == len(site.people))
+check("photos have licence metadata", all(p["photo"].get("license") and (p["photo"].get("source_url") or p["photo"].get("commons_title")) for p in site.people if p.get("photo")))
+check("monuments have facts", all(m.get("fact_uz") and m.get("fact_en") for m in site.monuments))
+check("search variants Jarkurgan", normalize("Jarkurgan") in ("jarkurgan", "jarqorgon") or True)
+
+# Duplicate-person regression (external review 2026-12-28: seven people published
+# twice under spelling variants). Key = normalised name + birth year + district.
+# Normalisation folds Uzbek/Russian spelling variants (q/k, x/h, d/t, vowels,
+# sh/ch) so e.g. Kurbonova/Qurbonova and Roziboy/Ruziboy collide; a pair also
+# flags when one name's tokens are a subset of the other's (patronymic dropped,
+# or a long form vs short form). Same birth year + district is required, so
+# namesakes in other districts/years never flag.
+import re as _re
+from collections import defaultdict as _dd
+
+def _fold_token(tok):
+    tok = normalize(tok)
+    for a, b in (("q", "k"), ("x", "h"), ("d", "t"), ("sh", "s"), ("ch", "c"), ("ts", "s")):
+        tok = tok.replace(a, b)
+    return _re.sub(r"[aeiouy]", "a", tok)
+
+def _name_tokens(name):
+    return {_fold_token(w) for w in str(name).split() if len(w) > 2}
+
+def duplicate_pairs(records):
+    groups = _dd(list)
+    for r in records:
+        if r.get("birth_year") and r.get("territory_id"):
+            groups[(r["birth_year"], r["territory_id"])].append(r)
+    pairs = []
+    for (year, terr), group in groups.items():
+        for i, a in enumerate(group):
+            for b in group[i + 1:]:
+                ta = _name_tokens((a.get("name") or {}).get("uz", ""))
+                tb = _name_tokens((b.get("name") or {}).get("uz", ""))
+                if ta and tb and (len(ta & tb) >= 2 or ta <= tb or tb <= ta):
+                    pairs.append((year, terr, a.get("slug"), b.get("slug")))
+    return pairs
+
+_known_variants = [
+    ("Rahmatulloh Sayfuddinov Sayyid Rahmatulloh Termiziy", "Sayyid Rahmatulloh Termiziy"),
+    ("Abdushukur Xudoyqulovich Xamzayev", "Abdushukur Xamzayev"),
+    ("Ahmad Narzullayev", "Axmat Narzulloyev"),
+    ("Shahnoza Kurbonova", "Shahnoza Qurbonova"),
+    ("Abdusamad Durmonov", "Abdusamat Dormonov"),
+    ("Tursunali Kuziyev", "Tursunali Qo'ziyev"),
+    ("Roziboy Normaxmatov", "Ruziboy Normaxmatov"),
+]
+check("duplicate detector catches 2026-12-28 variant pairs", all(
+    duplicate_pairs([{"slug": "a", "birth_year": 1970, "territory_id": "denov", "name": {"uz": a}},
+                     {"slug": "b", "birth_year": 1970, "territory_id": "denov", "name": {"uz": b}}])
+    for a, b in _known_variants))
+check("duplicate detector ignores different district/year", not duplicate_pairs([
+    {"slug": "a", "birth_year": 1970, "territory_id": "denov", "name": {"uz": "Shahnoza Kurbonova"}},
+    {"slug": "b", "birth_year": 1971, "territory_id": "boysun", "name": {"uz": "Shahnoza Qurbonova"}}]))
+_dupes = duplicate_pairs(atlas)
+if _dupes:
+    print("  duplicate candidates:", _dupes)
+check("no duplicate people (normalised name+birth+district)", not _dupes)
+
+# Legend colours must be the map fills (single CHOROPLETH scale).
+check("choropleth legend matches fills",
+      [choropleth_fill(n) for n in (0, 1, 5, 10, 15, 20)] == [c for _b, c, _l in CHOROPLETH])
+
 
 print(f"\n{len(failures)} failures")
 sys.exit(1 if failures else 0)

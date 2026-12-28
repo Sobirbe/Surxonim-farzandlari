@@ -10,11 +10,20 @@ from collections import Counter, defaultdict
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = os.environ.get("BASE_PATH", "").rstrip("/")  # e.g. /Surxonim-farzandlari on GitHub Pages
+SITE_ORIGIN = os.environ.get("SITE_ORIGIN", "https://sobirbe.github.io").rstrip("/")
 DATA, DIST, ASSETS = ROOT / "data", ROOT / "dist", ROOT / "assets"
 
 LANGS = ["uz", "uz_cyrl", "ru", "en"]  # English restored 2026-12-27 for tourists
 LANG_PREFIX = {"uz": "", "uz_cyrl": "uz-cyrl/", "ru": "ru/", "en": "en/"}
 LANG_LABEL = {"uz": "O'zbekcha", "uz_cyrl": "Ўзбекча", "ru": "Русский", "en": "English"}
+# Single source of truth for choropleth fills AND legend swatches (review 2026-12-28:
+# legend had drifted from map fills). (upper bound inclusive or None, colour, label)
+CHOROPLETH = [(0, "#ECEEEB", "0"), (4, "#DCEFE8", "1–4"), (9, "#B4DCCE", "5–9"),
+              (14, "#6FB59B", "10–14"), (19, "#2E7D64", "15–19"), (None, "#164E43", "20+")]
+def choropleth_fill(n):
+    for bound, colour, _lab in CHOROPLETH:
+        if bound is None or n <= bound:
+            return colour
 
 UI = {
  "site": {"uz": "Surxon vohasi", "uz_cyrl": "Сурхон воҳаси", "ru": "Сурханская долина", "en": "Surkhan Valley"},
@@ -208,6 +217,11 @@ class Site:
 
     def page(self, lang, path, title, body, current=None, description=""):
         if current is None: current = path
+        hreflang = "".join(
+            f'<link rel="alternate" hreflang="{code}" href="{SITE_ORIGIN}{self.url(l, path)}">'
+            for l, code in (("uz", "uz"), ("uz_cyrl", "uz-Cyrl"), ("ru", "ru"), ("en", "en")))
+        hreflang += f'<link rel="alternate" hreflang="x-default" href="{SITE_ORIGIN}{self.url("uz", path)}">'
+        canonical = f'<link rel="canonical" href="{SITE_ORIGIN}{self.url(lang, path)}">'
         doc = f"""<!DOCTYPE html>
 <html lang="{lang.replace('_', '-')}">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -217,6 +231,7 @@ class Site:
 <meta property="og:description" content="{esc(description or title)}">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
+{canonical}{hreflang}
 <link rel="stylesheet" href="{BASE}/assets/style.css"></head>
 <body>{self.nav(lang, current)}
 <main class="wrap">{body}</main>
@@ -278,7 +293,7 @@ class Site:
             if not d: continue
             cls = "district" + (" hl" if t["id"] == highlight else "") + (" has" if counts.get(t["id"]) else "")
             n = counts.get(t["id"], 0)
-            fill = ("#ECEEEB" if n == 0 else "#DCEFE8" if n <= 4 else "#B4DCCE" if n <= 9 else "#6FB59B" if n <= 14 else "#2E7D64" if n <= 19 else "#164E43")
+            fill = choropleth_fill(n)
             title = f'{t["name"][lang]} — {n}'
             path = f'<path class="{cls}" fill="{fill}" data-district="{t["id"]}" data-count="{n}" d="{d}"><title>{esc(title)}</title></path>'
             if link:
@@ -382,7 +397,7 @@ class Site:
             d = self.geometry["paths"].get(t["id"], "")
             if not d: continue
             n = counts.get(t["id"], 0)
-            fill = ("#ECEEEB" if n == 0 else "#DCEFE8" if n <= 4 else "#B4DCCE" if n <= 9 else "#6FB59B" if n <= 14 else "#2E7D64" if n <= 19 else "#164E43")
+            fill = choropleth_fill(n)
             cls = "bw-district" + (" hl" if t["id"] == highlight else "") + (" has" if n else "")
             title = f'{t["name"][lang]} — {counts.get(t["id"], 0)}'
             path = f'<path class="{cls}" fill="{fill}" data-district="{t["id"]}" data-count="{n}" d="{d}"><title>{esc(title)}</title></path>'
@@ -419,8 +434,8 @@ class Site:
             f'<li><button type="button" class="dist-btn" data-district="{t["id"]}">{esc(t["name"][lang])}'
             f'<span class="count">{counts.get(t["id"], 0)}</span></button></li>'
             for t in sorted(self.territories, key=lambda t: -counts.get(t["id"], 0)))
-        legend = "".join(f'<span class="lg"><i style="background:{c}"></i>{lab}</span>' for c, lab in
-                         [("#ECEEEB", "0"), ("#DCEFE8", "1–4"), ("#B4DCCE", "5–9"), ("#7EBDAA", "10–14"), ("#429580", "15–19"), ("#17634F", "20+")])
+        legend = "".join(f'<span class="lg"><i style="background:{c}"></i>{lab}</span>'
+                         for _bound, c, lab in CHOROPLETH)
         import json as _json
         panel_data = {}
         for t in self.territories:
