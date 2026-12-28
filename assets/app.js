@@ -107,14 +107,14 @@
   document.querySelectorAll(".bw-district").forEach(function(p){p.classList.toggle("sel",p.dataset.district===id);});
   var occ=d.occ.map(function(o){return "<li>"+o[0]+" <span class='count'>"+o[1]+"</span></li>";}).join("");
   var ppl=d.people.map(function(p){return "<li><a href='"+p.url+"'>"+p.name+"</a> <span class='small'>"+p.meta+"</span></li>";}).join("");
-  panel.innerHTML="<h2>"+d.name+"</h2><p class='lede'>"+d.count+"</p><ul class='terr-list'>"+occ+"</ul><ul class='terr-list'>"+ppl+"</ul><p><a href='"+d.url+"'>"+window.VIEW_ALL+" →</a></p>";
+  panel.innerHTML="<h2>"+d.name+"</h2><p class='lede'>"+d.count+" tarjimai hol</p><ul class='terr-list'>"+occ+"</ul><ul class='terr-list'>"+ppl+"</ul><p><a href='"+d.url+"'>"+window.VIEW_ALL+" →</a></p>";
   history.replaceState(null,"","#"+id);
  }
  document.querySelectorAll(".dist-btn").forEach(function(b){b.addEventListener("click",function(){show(b.dataset.district);});});
  document.querySelectorAll(".bw-district").forEach(function(p){
-  p.addEventListener("mouseenter",function(){show(p.dataset.district);});
   p.addEventListener("click",function(e){e.preventDefault();show(p.dataset.district);});
  });
+ window.addEventListener("hashchange",function(){var h=location.hash.slice(1);if(window.DISTRICT_DATA[h]){show(h);panel.scrollIntoView({behavior:"smooth",block:"start"});}});
  var first=location.hash.slice(1);
  show(window.DISTRICT_DATA[first]?first:Object.keys(window.DISTRICT_DATA).sort(function(a,b){return window.DISTRICT_DATA[b].count-window.DISTRICT_DATA[a].count;})[0]);
 })();
