@@ -534,7 +534,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         body = f"""
 <p class="crumb"><a href="{self.url(lang, 'hududlar/')}">{esc(UI['territories'][lang])}</a> / {esc(t['name'][lang])}</p>
 <h1 class="centre">{esc(heading)}</h1>
-<div class="place-grid"><section>{self.info_cards(lang, t['id'])}</section>
+<div class="place-grid"><section></section>
 <section><div class="chips" style="flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start">{chips}</div>
 <h2 class="centre">{esc(UI['born_here'][lang])}</h2>
 <ul class="people">{rows or f'<li class="empty">{esc(UI["none_yet"][lang])}</li>'}</ul></section></div>
