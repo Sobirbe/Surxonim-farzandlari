@@ -1845,42 +1845,6 @@
   ]
  },
  {
-  "id": "rahmatulloh-sayfuddinov-sayyid-rahmatulloh-termiziy",
-  "slug": "rahmatulloh-sayfuddinov-sayyid-rahmatulloh-termiziy",
-  "collection": "atlas",
-  "status": "approved",
-  "name": {
-   "uz": "Rahmatulloh Sayfuddinov (Sayyid Rahmatulloh Termiziy)"
-  },
-  "aliases": [],
-  "territory_id": "muzrabot",
-  "birthplace_wording": "Rahmatulloh Sayfuddinov 1975-yil 18-mayda Surxondaryo viloyati Muzrabot tumanida tug'ilgan.",
-  "birth_year": 1975,
-  "death_year": null,
-  "occupation_id": "diniy-ilm",
-  "summary": {
-   "uz": "Muzrabotdan chiqqan diniy muallif; «Halol savdo» kabi kitoblar va yuzlab maqolalar yozgan, Toshkent shahri bosh imom-xatibi bo'lgan (2021–2023).",
-   "en": "A religious author from Muzrabot; he wrote books such as «Halol savdo» and hundreds of articles, and served as chief imam-khatib of the city of Toshkent (2021–2023).",
-   "ru": "Религиозный автор родом из Музрабада; написал книги, в том числе «Ҳалол савдо», и сотни статей, был главным имам-хатибом города Ташкента (2021–2023)."
-  },
-  "achievements": [
-   "«Halol savdo» va boshqa kitoblar, 500 ga yaqin maqola",
-   "«Eng namunali imom» (2011)"
-  ],
-  "works": [],
-  "international": [],
-  "sources": [
-   {
-    "title": "Tug'ilgan joy manbasi",
-    "url": "https://daryo.uz/en/2023/03/16/rahmatulloh-sayfuddinov-yana-minor-masjidi-imom-xatibi-etib-tayinlandi/"
-   },
-   {
-    "title": "Yutuq manbasi",
-    "url": "https://daryo.uz/ru/2014/10/02/surxondaryolik-rahmatulloh-qori-minor-jome-masjidining-imom-xatibi-etib-tayinlandi/"
-   }
-  ]
- },
- {
   "id": "tohir-shoymurodov",
   "slug": "tohir-shoymurodov",
   "collection": "atlas",
@@ -2134,6 +2098,10 @@
    {
     "title": "Tug'ilgan joy manbasi",
     "url": "https://daryo.uz/2024/11/01/ozbekiston-qahramoni-ahmad-narzulloyev-vafot-etdi/"
+   },
+   {
+    "title": "Axmat Narzulloyev — uz.wikipedia",
+    "url": "https://uz.wikipedia.org/wiki/Axmat_Narzulloyev"
    }
   ]
  },
@@ -3073,38 +3041,6 @@
   ]
  },
  {
-  "id": "shahnoza-kurbonova",
-  "slug": "shahnoza-kurbonova",
-  "collection": "atlas",
-  "status": "approved",
-  "name": {
-   "uz": "Shahnoza Kurbonova"
-  },
-  "aliases": [],
-  "territory_id": "denov",
-  "birthplace_wording": "Place of birth | Denov, Uzbekistan",
-  "birth_year": 2000,
-  "death_year": null,
-  "occupation_id": "sport",
-  "summary": {
-   "uz": "Denovdan chiqqan futbolchi, O'zbekiston ayollar terma jamoasi a'zosi.",
-   "en": "A footballer from Denov and a member of the Uzbekistan women's national team.",
-   "ru": "Футболистка родом из Денау, член женской сборной Узбекистана."
-  },
-  "achievements": [
-   "2018-yilgi CAFA ayollar chempionati g'olibi",
-   "«So'g'diyona» bilan AFC ayollar klublari chempionati (2022, G'arb) g'olibi"
-  ],
-  "works": [],
-  "international": [],
-  "sources": [
-   {
-    "title": "Tug'ilgan joy manbasi",
-    "url": "https://en.wikipedia.org/wiki/Shahnoza_Kurbonova"
-   }
-  ]
- },
- {
   "id": "sora-rakhmonova",
   "slug": "sora-rakhmonova",
   "collection": "atlas",
@@ -3524,42 +3460,6 @@
   ]
  },
  {
-  "id": "abdusamad-durmonov",
-  "slug": "abdusamad-durmonov",
-  "collection": "atlas",
-  "status": "approved",
-  "name": {
-   "uz": "Abdusamad Durmonov"
-  },
-  "aliases": [],
-  "territory_id": "termiz-shahri",
-  "birthplace_wording": "Place of birth | Termez, Uzbek SSR, Soviet Union; Born in Termez, Durmonov started his career at Avtomobilist Termez.",
-  "birth_year": 1965,
-  "death_year": 2026,
-  "occupation_id": "sport",
-  "summary": {
-   "uz": "Termiz şahridan chiqqan futbolchi, O'zbekiston terma jamoasi a'zosi, 1994-yilgi Osiyo o'yinlari chempioni.",
-   "en": "A footballer from the city of Termiz, member of the O'zbekiston national team and 1994 Asian Games champion.",
-   "ru": "Футболист родом из города Термеза, член сборной Узбекистана, чемпион Азиатских игр 1994 года."
-  },
-  "achievements": [
-   "Osiyo o'yinlari chempioni (1994); Xitoyga qarshi finalda to'liq o'ynagan",
-   "O'zbekiston terma jamoasida 7 o'yin (1992–1994)"
-  ],
-  "works": [],
-  "international": [],
-  "sources": [
-   {
-    "title": "Tug'ilgan joy manbasi",
-    "url": "https://en.wikipedia.org/wiki/Abdusamad_Durmonov"
-   },
-   {
-    "title": "Yutuq manbasi",
-    "url": "https://shaxs.uz/en/persons/abdusamad-durmonov"
-   }
-  ]
- },
- {
   "id": "rustam-durmonov",
   "slug": "rustam-durmonov",
   "collection": "atlas",
@@ -3926,41 +3826,6 @@
    {
     "title": "Tursunov Saypulla Narzullayevich — Vikipediya",
     "url": "https://uz.wikipedia.org/wiki/Tursunov_Saypulla_Narzullayevich"
-   }
-  ]
- },
- {
-  "id": "tursunali-kuziyev",
-  "slug": "tursunali-kuziyev",
-  "collection": "atlas",
-  "status": "approved",
-  "name": {
-   "uz": "Tursunali Kuziyev"
-  },
-  "aliases": [],
-  "territory_id": "jarqorgon",
-  "birthplace_wording": "Родился 18 ноября 1951 года в посёлке Македонский (Македон) Джаркурганского района Сурхандарьинской области Узбекской ССР.",
-  "birth_year": 1951,
-  "death_year": null,
-  "occupation_id": "sanat",
-  "summary": {
-   "uz": "Jarqörğonning Makedon qishlog'idan chiqqan rassom va madaniyat arbobi, O'zbekistonda xizmat ko'rsatgan san'at arbobi (1999). O'zbekiston Badiiy akademiyasiga rahbarlik qilgan, Toshkent san'at va foto biennalelari tashabbuskori.",
-   "en": "An artist and cultural figure from the village of Makedon in Jarqörğon, Honoured Art Worker of O'zbekiston (1999). He headed the Academy of Arts of O'zbekiston and initiated the Toshkent art and photography biennales.",
-   "ru": "Художник и деятель культуры родом из села Македон Джаркурганского района, заслуженный деятель искусств Узбекистана (1999). Руководил Академией художеств Узбекистана, инициатор ташкентских биеннале искусства и фотографии."
-  },
-  "achievements": [
-   "O'zbekistonda xizmat ko'rsatgan san'at arbobi (1999)",
-   "«Do'stlik» ordeni (2003)",
-   "O'zbekiston Badiiy akademiyasi rahbari (1997-yildan)",
-   "Madaniyat va sport vaziri (2011–2013)",
-   "Toshkent san'at/foto biennalelari va Fotosuratlar uyi tashabbuskori"
-  ],
-  "works": [],
-  "international": [],
-  "sources": [
-   {
-    "title": "Tug'ilgan joy manbasi",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%B7%D0%B8%D0%B5%D0%B2,_%D0%A2%D1%83%D1%80%D1%81%D1%83%D0%BD%D0%B0%D0%BB%D0%B8_%D0%9A%D0%B0%D1%80%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D1%87"
    }
   ]
  },
@@ -7441,7 +7306,14 @@
     "title": "OAK himoya e'loni",
     "url": "https://oak.uz/himoya-elonlari/1002835"
    }
-  ]
+  ],
+  "photo": {
+   "commons_title": "File:Normakhmatov.png",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Normakhmatov.png?width=800",
+   "author": "Farhod Shodiyorov",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  }
  },
  {
   "id": "qudrat-bekqulov",
@@ -9568,39 +9440,6 @@
   ]
  },
  {
-  "id": "abdushukur-xamzayev",
-  "name_uz": "Abdushukur Xamzayev",
-  "birth_year": 1973,
-  "death_year": null,
-  "territory_id": "uzun",
-  "occupation_id": "fan",
-  "birthplace_wording": "Abdushukur Xamzayev 1973-yil 10-dekabrda Surxondaryo viloyatining Uzun tumanida ziyoli oilasida tug‘ilgan.",
-  "summary_uz": "Uzun tumanida tuğilgan qishloq xöjaligi olimi, fan doktori va professor; 20 ga yaqin ekin navi hamda 16 ixtiro muallifi, Ekologik partiya yetakçisi.",
-  "achievements": [
-   "Qishloq xoʻjalik fanlari doktori, professor",
-   "20 ga yaqin qishloq xoʻjaligi ekin navlari va 16 ta ixtiro muallifi",
-   "Oʻrmon xoʻjaligi ilmiy-tadqiqot instituti direktori, Oʻrmon xoʻjaligi davlat qoʻmitasi raisi oʻrinbosari (2017–2021)",
-   "Oʻzbekiston Ekologik partiyasi Markaziy Kengashi Ijroiya qoʻmitasi raisi (2022-yil 19-dekabrdan)"
-  ],
-  "sources": [
-   {
-    "title": "Abdushukur Xamzayev — uz.wikipedia",
-    "url": "https://uz.wikipedia.org/wiki/%D0%90bdushukur_Xamzayev"
-   }
-  ],
-  "status": "approved",
-  "notes": "Page title begins with a Cyrillic А. Occupation set to fan (doctorate, varieties/inventions) rather than davlat. Not in data/people.json (640). No Commons photo found.",
-  "slug": "abdushukur-xamzayev",
-  "name": {
-   "uz": "Abdushukur Xamzayev"
-  },
-  "summary": {
-   "uz": "Uzun tumanida tuğilgan qishloq xöjaligi olimi, fan doktori va professor; 20 ga yaqin ekin navi hamda 16 ixtiro muallifi, Ekologik partiya yetakçisi.",
-   "ru": "Учёный-аграрник, родившийся в Узунском районе, доктор наук и профессор; автор около 20 сортов сельскохозяйственных культур и 16 изобретений, лидер Экологической партии.",
-   "en": "An agricultural scientist born in Uzun district, doctor of sciences and professor; author of about 20 crop varieties and 16 inventions, and a leader of the Ecological Party."
-  }
- },
- {
   "id": "aleksey-pervushin",
   "name_uz": "Aleksey Pervushin",
   "birth_year": 1905,
@@ -9975,47 +9814,6 @@
   }
  },
  {
-  "id": "ruziboy-normaxmatov",
-  "name_uz": "Ruziboy Normaxmatov",
-  "birth_year": 1949,
-  "death_year": null,
-  "territory_id": "boysun",
-  "occupation_id": "fan",
-  "birthplace_wording": "Ruziboy Normaxmatov - 1949 yil, Surxondaryo viloyati, Boysun tumanida tugʻilgan.",
-  "summary_uz": "Boysun tumanida tuğilgan texnika fanlari doktori, professor; 280 dan ortiq ilmiy ish, darslik va ixtiro patentlari muallifi, Samarqand iqtisodiyot va servis institutida professorlik qiladi.",
-  "achievements": [
-   "Texnika fanlari doktori, professor",
-   "Samarqand iqtisodiyot va servis instituti Servis kafedrasi professori (2020-yildan)",
-   "280 dan ortiq ilmiy ish, 2 monografiya, 7 darslik, 6 oʻquv qoʻllanma, 2 ixtiro patenti, 90 dan ortiq maqola muallifi",
-   "Oʻzbekiston mustaqilligining 15 va 30 yilligi koʻkrak nishonlari sohibi",
-   "Xalqaro konferensiyada 1-darajali diplom bilan taqdirlangan"
-  ],
-  "sources": [
-   {
-    "title": "Ruziboy Normaxmatov — uz.wikipedia",
-    "url": "https://uz.wikipedia.org/wiki/Ruziboy_Normaxmatov"
-   }
-  ],
-  "status": "approved",
-  "notes": "Birthplace stated explicitly in lead. Not in data/people.json (640). Death year not documented; left null. Commons photo search found no free-licence file.",
-  "slug": "ruziboy-normaxmatov",
-  "name": {
-   "uz": "Ruziboy Normaxmatov"
-  },
-  "summary": {
-   "uz": "Boysun tumanida tuğilgan texnika fanlari doktori, professor; 280 dan ortiq ilmiy ish, darslik va ixtiro patentlari muallifi, Samarqand iqtisodiyot va servis institutida professorlik qiladi.",
-   "ru": "Доктор технических наук, профессор, родившийся в Байсунском районе; автор более 280 научных работ, учебников и патентов на изобретения, профессор Самаркандского института экономики и сервиса.",
-   "en": "A doctor of technical sciences and professor born in Boysun district; author of more than 280 scholarly works, textbooks and invention patents, he is a professor at the Samarkand Institute of Economics and Service."
-  },
-  "photo": {
-   "commons_title": "File:Normakhmatov.png",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Normakhmatov.png?width=800",
-   "author": "Farhod Shodiyorov",
-   "license": "CC0",
-   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  }
- },
- {
   "id": "sayyid-rahmatulloh-termiziy",
   "name_uz": "Sayyid Rahmatulloh Termiziy",
   "birth_year": 1975,
@@ -10035,6 +9833,14 @@
    {
     "title": "Sayyid Rahmatulloh Termiziy — uz.wikipedia",
     "url": "https://uz.wikipedia.org/wiki/Sayyid_Rahmatulloh_Termiziy"
+   },
+   {
+    "title": "Tug'ilgan joy manbasi",
+    "url": "https://daryo.uz/en/2023/03/16/rahmatulloh-sayfuddinov-yana-minor-masjidi-imom-xatibi-etib-tayinlandi/"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://daryo.uz/ru/2014/10/02/surxondaryolik-rahmatulloh-qori-minor-jome-masjidining-imom-xatibi-etib-tayinlandi/"
    }
   ],
   "status": "approved",
@@ -10986,6 +10792,10 @@
    {
     "title": "Futbol faxriysi Abdusamat Doʻrmonov vafot etdi — Nova24.uz",
     "url": "https://nova24.uz/en/incidents/uzbek-football-veteran-abdusamad-durmonov-has-passed-away/"
+   },
+   {
+    "title": "Yutuq manbasi",
+    "url": "https://shaxs.uz/en/persons/abdusamad-durmonov"
    }
   ],
   "status": "approved"
@@ -12822,36 +12632,6 @@
    {
     "title": "Sayriddin Gʻafforov — uz.wikipedia",
     "url": "https://uz.wikipedia.org/wiki/Sayriddin_G%CA%BBafforov"
-   }
-  ],
-  "photo": null,
-  "status": "approved"
- },
- {
-  "id": "axmat-narzulloyev",
-  "slug": "axmat-narzulloyev",
-  "name": {
-   "uz": "Axmat Narzulloyev"
-  },
-  "birth_year": 1956,
-  "death_year": null,
-  "territory_id": "denov",
-  "occupation_id": "mehnat",
-  "birthplace_wording": "Axmat Imidovich Narzulloyev (1956.15.3, Surxondaryo viloyati Denov tumani)",
-  "summary": {
-   "uz": "Denov tumanida tugʻilgan muhandis-texnolog va fermer; «Lochin» fermer xoʻjaligi rahbari, Oʻzbekiston Qahramoni (2003).",
-   "en": "An engineer-technologist and farmer born in Denov district; head of the Lochin farming enterprise and Hero of Uzbekistan (2003).",
-   "ru": "Инженер-технолог и фермер, родившийся в Денауском районе; руководитель фермерского хозяйства «Лочин», Герой Узбекистана (2003)."
-  },
-  "achievements": [
-   "Oʻzbekiston Qahramoni (2003)",
-   "«Mehnat shuhrati» ordeni (2001)",
-   "«Lochin» fermer xoʻjaligida chorvachilikni rivojlantirgan"
-  ],
-  "sources": [
-   {
-    "title": "Axmat Narzulloyev — uz.wikipedia",
-    "url": "https://uz.wikipedia.org/wiki/Axmat_Narzulloyev"
    }
   ],
   "photo": null,
