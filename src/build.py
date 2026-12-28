@@ -452,6 +452,7 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
 <p class="crumb"><a href="{self.url(lang, 'hudud/' + t['id'] + '/')}">{esc(t['name'][lang])}</a> / {esc(m['name'])}</p>
 <h1 class="centre">{esc(m['name'])} mahallasi</h1>
 <p class="centre lede">{esc(t['name'][lang])}, Surxondaryo</p>
+<p class="centre">Aholi: {f"{m['population_2026']:,}".replace(',',' ') if m.get('population_2026') else '—'} kishi · 2026 · Hududi: {m.get('area_km2','—')} km²</p>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <div id="mahalla-map" class="district-map" style="height:560px"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
