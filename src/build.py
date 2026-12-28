@@ -1076,14 +1076,21 @@ t.onchange=f;o.onchange=f;f();}})();</script>"""
 </form>
 <p class="small centre">{self.L(lang,"Taklif","Таклиф","Предложение","Suggestion")} <a href="mailto:sobirbek@gmail.com">sobirbek@gmail.com</a></p>"""
         self.page(lang, "hissa/", "Hissa qo'shish", body+f"""
-<section style="background:#164E43;color:#FAF9F6;border-radius:16px;padding:36px 24px;text-align:center;margin:32px 0">
-<div style="letter-spacing:3px;color:#B08D57;font-size:13px">SURXON VOHASI</div>
-<h2 style="color:#FAF9F6">{self.L(lang,"Har bir hikoya saqlanishi kerak","Ҳар бир ҳикоя сақланиши керак","Каждая история должна сохраниться","Every story deserves to be preserved")}</h2>
-<p style="max-width:560px;margin:0 auto;line-height:1.6">{self.L(lang,"Bu ensiklopediya mustaqil mehnat bilan yaratilmoqda. Sizning hissangiz yangi tadqiqotlar, fotosuratlar va sahifalarga aylanadi.","Бу энциклопедия мустақил меҳнат билан яратилмоқда. Сизнинг ҳиссангиз янги тадқиқотлар, фотосуратлар ва саҳифаларга айланади.","Эта энциклопедия создаётся независимым трудом. Ваш вклад превратится в новые исследования, фотографии и страницы.","This encyclopedia is built by independent work. Your contribution becomes new research, photographs and pages.")}</p>
-<div style="display:inline-block;border:1px solid #B08D57;border-radius:14px;padding:20px 32px;margin-top:22px">
-<div style="font-family:monospace;font-size:22px;letter-spacing:2px" id="donate-card">4067 0700 2780 3696</div><div style="margin-top:6px;opacity:.85">Shukurov S.</div>
-<button type="button" onclick="navigator.clipboard.writeText('4067070027803696');this.textContent='✓'" style="background:#B08D57;color:#164E43;font-weight:bold;border:0;border-radius:8px;padding:10px 26px;margin-top:12px;cursor:pointer">{self.L(lang,"Nusxalash","Нусхалаш","Скопировать","Copy")}</button>
-</div></section>
+<section style="background:linear-gradient(135deg,#164E43,#287664);color:#FAF9F6;border-radius:24px;padding:44px 28px;text-align:center;margin:36px 0;box-shadow:0 18px 40px rgba(22,78,67,.25)">
+<div style="letter-spacing:4px;color:#E8C98A;font-size:12px">✦ SURXON VOHASI ✦</div>
+<h2 style="color:#FAF9F6;font-size:32px;margin:14px 0 8px">{self.L(lang,"Har bir hikoya saqlanishi kerak","Ҳар бир ҳикоя сақланиши керак","Каждая история должна сохраниться","Every story deserves to be preserved")}</h2>
+<p style="max-width:580px;margin:0 auto;line-height:1.65;opacity:.92">{self.L(lang,"G'or rasmlaridan bugungi qahramonlargacha — bu ensiklopediya mustaqil mehnat bilan yaratilmoqda. Sizning hissangiz yangi tadqiqotlar, fotosuratlar va sahifalarga aylanadi.","Ғор расмларидан бугунги қаҳрамонларгача — бу энциклопедия мустақил меҳнат билан яратилмоқда. Сизнинг ҳиссангиз янги тадқиқотлар, фотосуратлар ва саҳифаларга айланади.","От наскальных рисунков до героев наших дней — эта энциклопедия создаётся независимым трудом. Ваш вклад превратится в новые исследования, фотографии и страницы.","From cave paintings to today's heroes — this encyclopedia is built by independent work. Your contribution becomes new research, photographs and pages.")}</p>
+<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0 6px">
+<span style="background:rgba(255,255,255,.12);border-radius:999px;padding:6px 16px">338 {self.L(lang,"tarjimai hol","таржимаи ҳол","биографий","biographies")}</span>
+<span style="background:rgba(255,255,255,.12);border-radius:999px;padding:6px 16px">58 {self.L(lang,"maskan","маскан","мест","sights")}</span>
+<span style="background:rgba(255,255,255,.12);border-radius:999px;padding:6px 16px">724 {self.L(lang,"mahalla","маҳалла","махалли","mahallas")}</span></div>
+<div style="display:inline-block;background:rgba(255,255,255,.08);border:1px solid #B08D57;border-radius:18px;padding:24px 38px;margin-top:18px">
+<div style="font-family:monospace;font-size:24px;letter-spacing:3px">4067 0700 2780 3696</div>
+<div style="margin-top:6px;opacity:.85">Shukurov S.</div>
+<button type="button" onclick="navigator.clipboard.writeText('4067070027803696');this.textContent='✓'" style="background:#B08D57;color:#164E43;font-weight:bold;border:0;border-radius:999px;padding:12px 34px;margin-top:14px;cursor:pointer;font-size:16px">{self.L(lang,"Hissa qo'shish","Ҳисса қўшиш","Поддержать","Contribute")}</button>
+</div>
+<p style="font-size:13px;opacity:.75;margin-top:18px">{self.L(lang,"Har bir so'm — vohamiz xotirasiga sarmoya","Ҳар бир сўм — воҳамиз хотирасига сармоя","Каждый сум — вклад в память нашей долины","Every som is an investment in our valley's memory")}</p>
+</section>
 """)
 
     def nominate(self, lang):
