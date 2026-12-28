@@ -454,7 +454,6 @@ mahalla chegaralari: pdlpad/SOATO (CC BY 4.0). Ranglar baza qamrovini bildiradi,
 <p class="centre lede">{esc(t['name'][lang])}, Surxondaryo</p>
 {''.join(parts)}
 <p class="centre">Mahalla chegarasi: pdlpad/SOATO (CC BY 4.0), rasmiy kadastr emas.</p>
-<iframe class="gmap" loading="lazy" title="Google Maps" src="https://www.google.com/maps?q={esc(m['name'])}+mahallasi,+{esc(t['short_uz'])}+tumani,+Surxondaryo&output=embed"></iframe>
 <p class="centre"><a href="https://ochiq-mahalla.fly.dev/mahalla/{esc(m['id'])}?lang={lang_code}">Ochiq Mahallada batafsil →</a></p>
 """
         self.page(lang, f"mahalla/{m['id']}/", f"{m['name']} mahallasi", body, current="xarita/")
