@@ -13,6 +13,10 @@
       const story = document.getElementById(location.hash.slice(1));
       const hash = story && travel.contains(story) ? location.hash : '';
       document.querySelectorAll('.langs a').forEach(a => { a.hash = hash; });
+      travel.querySelectorAll('aside a').forEach(link => {
+        if (link.getAttribute('href') === hash) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
     }
     window.addEventListener('hashchange', shareStory);
     shareStory();

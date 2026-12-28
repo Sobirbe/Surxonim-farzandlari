@@ -95,3 +95,7 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 ## 2026-12-29 · Through travellers’ eyes
 - Added five retellings at /tarix/sayyohlar/ in four editions. Links connect the stories to seven history chapters and four local histories. The Iron Gates comparison follows Burton and Iranica for 1404 and notes the conflicting date in the Washington introduction. 1937 dates Forbes’s book.
 - 57 checks passed, 5,092 pages built. Checked sitemap, reciprocal chapter links, fragments across languages, source disclosures, and dictionary search at 360 and 1,280 px. Verified the readings work without JS.
+
+## 2026-12-29 · The lost cities of Surkhandarya
+- Added /tarix/yoqolgan-shaharlar/ in four editions. Five accounts connect Kampirtepa, Jondavlattepa, Dalvarzintepa, Budrach and Old Termez with their histories and available monument pages. Map links show current districts. The Alexandria identification remains open.
+- Shared reading layout and source checks with the travellers section. 62 checks passed and 5,096 pages built. Chromium verified the four editions at 320, 360, 768 and 1,280 px, including keyboard map links, language switching and no-JS reading.
