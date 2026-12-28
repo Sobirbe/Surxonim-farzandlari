@@ -63,7 +63,7 @@
 // Mahalla layer toggle on the B&W map
 (function(){var t=document.getElementById("toggle-mahalla");if(!t)return;
  t.addEventListener("change",function(){document.querySelectorAll(".mahalla-layer").forEach(function(g){g.style.display=t.checked?"":"none";});});})();
-// Contribution form: prefilled GitHub issue or local draft download
+// Contribution form: open a prefilled email draft
 (function(){
  var form=document.getElementById("contrib-form"); if(!form) return;
  var topic=form.elements.topic, details=document.getElementById("person-details");
@@ -86,18 +86,7 @@
  }
  form.addEventListener("submit",function(e){
   e.preventDefault();var t=draft();
-  window.open("https://github.com/Sobirbe/Surxonim-farzandlari/issues/new?title="+
-   encodeURIComponent(t.title)+"&body="+encodeURIComponent(t.body),"_blank","noopener");
- });
- document.getElementById("contrib-email").addEventListener("click",function(){
-  if(!form.reportValidity()) return;
-  var t=draft();
   location.href="mailto:sobirbek@gmail.com?subject="+encodeURIComponent(t.title)+"&body="+encodeURIComponent(t.body);
- });
- document.getElementById("contrib-download").addEventListener("click",function(){
-  var t=draft(),blob=new Blob([t.body],{type:"text/plain;charset=utf-8"});
-  var a=document.createElement("a");a.href=URL.createObjectURL(blob);
-  a.download="taklif.txt";a.click();URL.revokeObjectURL(a.href);
  });
 })();
 // Map: district panel + mahalla toggle
