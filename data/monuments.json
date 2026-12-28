@@ -508,7 +508,13 @@
   "tradition_uz": null,
   "lat": 37.3762,
   "lon": 67.2511,
-  "photo": null,
+  "photo": {
+   "commons_title": "File:Balalyk Tepe painting, 1st half of 7th century CE.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Balalyk%20Tepe%20painting%2C%201st%20half%20of%207th%20century%20CE.jpg?width=800",
+   "author": "ALFGRN",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
   "sources": [
    {
     "title": "Balalyk Tepe — Wikipedia (dating debate, murals)",
@@ -684,7 +690,13 @@
   "tradition_uz": "Mahalliy rivoyatga köra bu yerdagi qabr Payğambar sahobalaridan biri Abdurahmon ibn Avfga tegishli deb hisoblanadi; bu nisbat tarixiy jihatdan isbotlanmagan va rivoyat sifatida berilişi kerak.",
   "lat": null,
   "lon": null,
-  "photo": null,
+  "photo": {
+   "commons_title": "File:Ho'jaipok ota ziyoratgohi.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ho%27jaipok%20ota%20ziyoratgohi.jpg?width=800",
+   "author": "Xabibulla7989",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
   "sources": [
    {
     "title": "Xo'jaipok ota ziyoratgohi, Oltinsoy — UzA (official news agency)",
@@ -943,7 +955,13 @@
   "tradition_uz": null,
   "lat": 37.639867,
   "lon": 66.770088,
-  "photo": null,
+  "photo": {
+   "commons_title": "File:Ayol kishi qiyofasi Mil.avv. XVII-XV asrlar.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayol%20kishi%20qiyofasi%20Mil.avv.%20XVII-XV%20asrlar.jpg?width=800",
+   "author": "Kenjayev Jaloliddin",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
   "sources": [
    {
     "title": "Sapallitepa — TRIDM",
@@ -1089,7 +1107,13 @@
   "tradition_uz": null,
   "lat": 37.5825598,
   "lon": 66.5472905,
-  "photo": null,
+  "photo": {
+   "commons_title": "File:HLPH0p16583012623690 b.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HLPH0p16583012623690%20b.jpg?width=800",
+   "author": "Humoyun Ilhomov",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
   "uncertainty_notes": "Uzunligi taxminan 155 m deb beriladi; davolaş samarasi haqidagi da'volar rasmiy turizm matnidan, tibbiy xulosa sifatida yozilmadi.",
   "sources": [
    {
@@ -1117,7 +1141,13 @@
   "tradition_uz": null,
   "lat": 38.578611,
   "lon": 67.800833,
-  "photo": null,
+  "photo": {
+   "commons_title": "File:To'palang suv ombori yuqoridan ko'rinishi (To'polon).jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/To%27palang%20suv%20ombori%20yuqoridan%20ko%27rinishi%20%28To%27polon%29.jpg?width=800",
+   "author": "Yormatov Javohir",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
   "uncertainty_notes": "Yaqinida 2022-yilda taşkil etilgan Yuqori Töpalang milliy tabiat boği ham bor; u alohida yozuv sifatida qöşilişi mumkin. Koordinata RU Vikipediyadagi 38°34′43″N 67°48′03″E dan ögirilgan.",
   "sources": [
    {
@@ -1413,7 +1443,13 @@
   "tradition_uz": null,
   "lat": 37.3775328,
   "lon": 67.3110484,
-  "photo": null,
+  "photo": {
+   "commons_title": "File:Varanus griseus caspius Kattakum.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Varanus%20griseus%20caspius%20Kattakum.jpg?width=800",
+   "author": "Alexander A. Fomichev",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
   "uncertainty_notes": "Massiv Termiz, Angor va Jarqörğon tumanlari tutaşgan hududda deb körsatiladi; district_id sifatida Angor tanlandi, sayyohlik obyekti sifatida rasmiy maqomi tasdiqlanmadi.",
   "sources": [
    {
@@ -1499,7 +1535,13 @@
   "tradition_uz": null,
   "lat": 37.233105,
   "lon": 67.429382,
-  "photo": null,
+  "photo": {
+   "commons_title": "File:Hermitage hall 053 - 02.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermitage%20hall%20053%20-%2002.jpg?width=800",
+   "author": "Netelo",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
   "uncertainty_notes": "District and border-zone address from the national heritage register entry (uz.wikipedia summary); period there is given as I-IV centuries, while Russian/academic sources give late II c. BC to III-IV c. AD - the wider range is used. Coordinates withheld: ru.wikipedia infobox coordinates (67°06'E) contradict the 18 km east of Termez location in every textual source.",
   "sources": [
    {
@@ -1796,7 +1838,13 @@
   "tradition_uz": null,
   "lat": 38.1461104,
   "lon": 66.9475239,
-  "photo": null,
+  "photo": {
+   "commons_title": "File:2023.06.08 Kashkadarya&Surhandarya 080.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2023.06.08%20Kashkadarya%26Surhandarya%20080.jpg?width=800",
+   "author": "Relisa Granovskaya",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
   "uncertainty_notes": "Near the already-listed Darband/Temir Darvoza pass but a distinct fortress; do not merge the two entries. Some tourism sources misdate it to III-IV c. BC; academic sources give early III to mid-II c. BC.",
   "sources": [
    {
