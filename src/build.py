@@ -321,6 +321,12 @@ class Site:
 <form class="home-search" action="{self.url(lang, 'katalog/')}" method="get">
 <input type="search" name="q" placeholder="{self.L(lang, "Ism, tuman yoki kasb bo'yicha qidiring", "Исм, туман ёки касб бўйича қидиринг", "Поиск по имени, району или профессии", "Search by name, district or profession")}" aria-label="Search">
 <button type="submit">{self.L(lang, "Qidirish", "Қидириш", "Найти", "Search")}</button></form>
+<div class="cat-tiles">
+<a class="cat-tile" href="{self.url(lang, 'davrlar/')}">{self.L(lang,"Davrlar","Даврлар","Эпохи","Eras")}</a>
+<a class="cat-tile" href="{self.url(lang, 'raqamlarda/')}">{self.L(lang,"Surxon raqamlarda","Сурхон рақамларда","Сурхан в цифрах","Surkhan in numbers")}</a>
+<a class="cat-tile" href="{self.url(lang, 'yonalishlar/')}">{self.L(lang,"Yo'nalishlar","Йўналишлар","Маршруты","Routes")}</a>
+<a class="cat-tile" href="{self.url(lang, 'hikoyalar/')}">{self.L(lang,"Hikoyalar","Ҳикоялар","Истории","Stories")}</a>
+<a class="cat-tile" href="{self.url(lang, 'sayyohlik/')}">{self.L(lang,"Sayyohlik","Сайёҳлик","Туризм","Tourism")}</a></div>
 <div class="home-grid">
  <section>{self.bw_map(lang)}</section>
  <section><h2 class="centre">{esc(UI['territories'][lang])}</h2>
