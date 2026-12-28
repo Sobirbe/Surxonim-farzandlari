@@ -813,7 +813,7 @@ map.fitBounds(layer.getBounds());}});}})();</script></section>
 
     def illustrated_map(self, lang):
         palette=["#F6C6C6","#F9DFB8","#D9EBC0","#BFE3D0","#BFD9EA","#DCCFEE","#F6D3E0","#E8E3B8","#CDE8C5","#F9CFC0","#C5E0E8","#E5D8F0","#D8EBC8","#F3E2B3","#C8DCE8"]
-        parts=[f'<div class="map-zoom"><button type="button" onclick="zoomMap(this,1.25)">+</button><button type="button" onclick="zoomMap(this,0.8)">−</button></div><svg class="bwmap illus" viewBox="{self.geometry["viewBox"]}" role="img" aria-label="Surxon maskanlari xaritasi"><g class="map-g">']
+        parts=[f'<svg class="bwmap illus" viewBox="{self.geometry["viewBox"]}" role="img" aria-label="Surxon maskanlari xaritasi"><g class="map-g">']
         for i,t in enumerate(self.territories):
             d=self.geometry["paths"].get(t["id"],"")
             if d: parts.append(f'<path fill="{palette[i%len(palette)]}" stroke="#fff" d="{d}"/>')
