@@ -145,6 +145,7 @@ class History:
                 prev = self.link(lang, self.chapters[i-1], before='← ') if i else ''
                 nxt = self.link(lang, self.chapters[i+1], after=' →') if i+1 < total else f'<a href="{home}">{title} ↑</a>'
                 footer = f'<nav class="chron-next">{prev}{nxt}</nav>'
+            journeys = site.travellers.related(lang, 'areas', key) if key else site.travellers.related(lang, 'chapters', c['slug'])
             nearby = ' · '.join(f'<a href="{site.url(lang,"hudud/"+k+"/")}">{places[k]}</a>' for k in active)
             links = []
             for k in c['sites']:
@@ -163,7 +164,7 @@ class History:
 <h1>{heading}</h1><p class="chron-lead">{lead}</p>{paras}{self.evidence(lang,c)}
 <p class="chron-links">{' · '.join(links)}</p>
 <details><summary>{L('Manbalar','Манбалар','Источники','Sources')} ({len(c['sources'])})</summary><ul>{refs}</ul></details>
-{footer}</article>
+{journeys}{footer}</article>
 <aside>{locator(active)}<strong>{today}</strong><p>{nearby}</p>
 <a href="{share}">Telegram ↗</a></aside></div>"""
             site.page(lang, path, heading, page, description=c['lead'][lang])
@@ -176,6 +177,7 @@ class History:
 <header><h1>{title}</h1><p class="chron-lead">{intro}</p>
 <a class="chron-local" href="{local_home}">{local_title} →</a>
 <a class="chron-local" href="{site.url(lang,site.toponyms.path)}">{site.toponyms.title(lang)} →</a>
+<a class="chron-local" href="{site.url(lang,site.travellers.path)}">{site.travellers.title(lang)} →</a>
 <a href="{site.url(lang,'davrlar/')}">{directory} →</a></header>
 <aside>{locator([], True)}<label hidden>{today}
 <select><option value="">{all_places}</option>{options}</select>

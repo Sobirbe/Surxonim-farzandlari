@@ -7,6 +7,17 @@
     Object.keys(repl).forEach(function (k) { s = s.split(k).join(repl[k]); });
     s=s.normalize("NFKD").replace(/[\u0300-\u036f]/g,""); return s.replace(/[^a-z0-9' ]/g, " ").trim();
   }
+  const travel = document.querySelector('.chronicle.travel');
+  if (travel) {
+    function shareStory() {
+      const story = document.getElementById(location.hash.slice(1));
+      const hash = story && travel.contains(story) ? location.hash : '';
+      document.querySelectorAll('.langs a').forEach(a => { a.hash = hash; });
+    }
+    window.addEventListener('hashchange', shareStory);
+    shareStory();
+    return;
+  }
   const dictionary = document.querySelector('.names .name-tools');
   if (dictionary) {
     const search = dictionary.querySelector('input');

@@ -73,3 +73,18 @@
  .name-tools{gap:.6rem}.name-tools label:first-child{flex-basis:100%}
  .name-list article{scroll-margin-top:1rem}.name-list article p{font-size:1.1rem}
 }
+
+/* Travel accounts, including the two readings of the Iron Gates. */
+.chronicle.travel{display:block;max-width:51rem}
+.travel nav{display:flex;flex-wrap:wrap;gap:.55rem 1.4rem;margin:1.6rem 0}
+.travel nav a,.travel-links a,.travel details a{text-decoration:underline;text-underline-offset:.2em}
+.travel article{border-top:1px solid var(--rule);padding:1.45rem 0;scroll-margin-top:7rem}
+.travel article:target{border-color:#855716;box-shadow:inset 0 2px #855716}
+.travel h2{margin:0 0 .85rem}
+.travel article h2 a{font:inherit;color:inherit}
+.travel-parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:.6rem 2rem}
+.travel-parts h3{margin:0}
+.travel-parts p{margin:.6rem 0}
+.travel-links{font:1rem/1.7 var(--font-body);margin:.6rem 0 1rem}
+.travel details ul{padding-left:1.25rem;margin:.2rem 0}
+.travel details li{margin-bottom:.6rem}

@@ -8,6 +8,7 @@ import json, html, os, re, shutil, unicodedata
 from pathlib import Path
 from history import History
 from toponyms import Toponyms
+from travellers import Travellers
 from collections import Counter, defaultdict
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -208,6 +209,7 @@ class Site:
         self.omap = {o["id"]: o for o in self.occupations}
         self.history = History(self, load("history.json"), LANGS, name_of, mname)
         self.toponyms = Toponyms(self, load("toponyms.json"), LANGS)
+        self.travellers = Travellers(self, load("travellers.json"), LANGS)
         self.pages = []  # (relative path) for sitemap
 
     # ---------- helpers ----------
@@ -232,7 +234,7 @@ class Site:
          (t("Şaxslar","Шахслар","Личности","People"),
           [("katalog/",UI["directory"][lang]),("tarixiy-siymolar/",UI["historical"][lang]),("sohalar/",UI["occupations"][lang])]),
          (t("Tarix","Тарих","История","History"),
-          [("tarix/",self.history.title(lang)),("tarix/hudud/",self.history.local_title(lang)),(self.toponyms.path,self.toponyms.title(lang)),("yodgorliklar/",t("Tarixiy yodgorliklar","Тарихий ёдгорликлар","Памятники","Monuments")),("davrlar/",t("Asrlar böyiça şaxslar","Асрлар бўйича шахслар","Люди по векам","People by century"))]),
+          [("tarix/",self.history.title(lang)),("tarix/hudud/",self.history.local_title(lang)),(self.toponyms.path,self.toponyms.title(lang)),(self.travellers.path,self.travellers.title(lang)),("yodgorliklar/",t("Tarixiy yodgorliklar","Тарихий ёдгорликлар","Памятники","Monuments")),("davrlar/",t("Asrlar böyiça şaxslar","Асрлар бўйича шахслар","Люди по векам","People by century"))]),
          (t("Madaniyat","Маданият","Культура","Culture"),
           [("hikoyalar/",t("Surxon hikoyalari","Сурхон ҳикоялари","Истории Сурхана","Surkhan Stories")),("adabiy-meros/",UI["literature"][lang])]),
          (t("Sayohat","Саёҳат","Путешествие","Travel"),
@@ -350,6 +352,7 @@ class Site:
         for lang in LANGS:
             self.history.build(lang, SITE_ORIGIN)
             self.toponyms.build(lang)
+            self.travellers.build(lang)
             self.home(lang); self.map_page(lang); self.territories_index(lang)
             for m in self.mahallas: self.mahalla_page(lang, m)
             for t in self.territories: self.territory_page(lang, t)
