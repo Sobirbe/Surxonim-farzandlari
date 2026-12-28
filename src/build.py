@@ -367,16 +367,8 @@ class Site:
 <a class="cat-tile" href="{self.url(lang, 'yonalishlar/')}">{self.L(lang,"Yo'nalishlar","Йўналишлар","Маршруты","Routes")}</a>
 <a class="cat-tile" href="{self.url(lang, 'hikoyalar/')}">{self.L(lang,"Hikoyalar","Ҳикоялар","Истории","Stories")}</a>
 <a class="cat-tile" href="{self.url(lang, 'sayyohlik/')}">{self.L(lang,"Sayyohlik","Сайёҳлик","Туризм","Tourism")}</a></div>
-<div class="home-grid">
- <section>{self.bw_map(lang)}</section>
- <section><h2 class="centre">{esc(UI['territories'][lang])}</h2>
- <ul class="terr-list">{rows}</ul></section>
-</div>
-<section><h2 class="centre">{esc(UI['directory'][lang])}</h2>
-<ul class="people">{featured or f'<li class="empty">{esc(UI["none_yet"][lang])}</li>'}</ul>
-<p class="centre"><a href="{self.url(lang, 'katalog/')}">{esc(UI['directory'][lang])} →</a></p></section>
-<section class="hist-band"><h2 class="centre"><a href="{self.url(lang, 'tarixiy-siymolar/')}">{esc(UI['historical'][lang])}</a></h2>
-<ul class="people">{hist}</ul></section>"""
+<section>{self.bw_map(lang)}</section>
+"""
         self.page(lang, "", UI["tagline"][lang], body, current="")
 
 
