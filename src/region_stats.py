@@ -70,5 +70,5 @@ class RegionStats:
 <h2 id="yillar">{heading}</h2><p>{note}</p>
 <small>SIAT · Surxondaryo ({self.data['code']}) · {self.data['as_of']}</small>
 {''.join(charts)}<h2 id="hisob">{archive}</h2>{records}
-<p>{site.history.link(lang,chapter,after=' →')}</p></div>"""
+{site.women.related(lang,"statistics_links","hisob")}<p>{site.history.link(lang,chapter,after=' →')}</p></div>"""
         site.page(lang, self.path, title, body, description=lead)
