@@ -136,7 +136,7 @@ class History:
 <div><small>{places[key]}</small><h2>{heading}</h2><p>{lead}</p></div></a></li>""")
                 crumb, parent, kicker = local_title, local_home, places[key]
                 active = [key]
-                footer = site.toponyms.link(lang,key) + self.related(lang,"districts",key)
+                footer = site.photos.link(lang,key) + site.toponyms.link(lang,key) + self.related(lang,"districts",key)
             else:
                 path = 'tarix/'+c['slug']+'/'
                 period = escape(c['period'][lang])
@@ -179,7 +179,7 @@ class History:
 <ol>{''.join(local_index)}</ol></div>'''
         site.page(lang,'tarix/hudud/',local_title,index)
         reading_links = ''.join(f'<a class="chron-local" href="{site.url(lang,r.path)}">{r.title(lang)} →</a>'
-                                for r in site.readings)
+                                for r in (*site.readings, site.photos))
         html = f"""<div class="chronicle chron-index">
 <header><h1>{title}</h1><p class="chron-lead">{intro}</p>
 <a class="chron-local" href="{local_home}">{local_title} →</a>

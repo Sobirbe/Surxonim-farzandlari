@@ -40,6 +40,23 @@ dup = [dict(id="a", slug="a", status="candidate", name={"uz": "A"}),
 check("duplicate ids rejected", any("duplicate" in e for e in validate(terr, occ, dup)))
 
 site = Site()
+albums = site.photos.albums
+photos = [photo for album in albums.values() for photo in album]
+check("photographs cover every district and Termez city", set(albums) == set(site.tmap) and all(albums.values()))
+check("distinct sourced pictures with local copies", len({p["source"] for p in photos}) == len(photos)
+      and {p["file"] for p in photos} == {p.name for p in (ROOT / "assets/album").iterdir()}
+      and all(p["source"].startswith("https://commons.wikimedia.org/wiki/File:") and
+              (p["author"] or p["license"] == "Public domain") and
+              p["license"] in {"CC BY 2.0", "CC BY 3.0", "CC BY 4.0", "CC BY-SA 2.0", "CC BY-SA 3.0",
+                               "CC BY-SA 4.0", "CC0", "Public domain"} for p in photos))
+check("all album captions and locations match", all(
+    ("site" not in p or site.history.sites[p["site"]]["district_id"] == key)
+    and all(site.photos.caption(lang, p).strip() for lang in ("uz","uz_cyrl","ru","en"))
+    for key, album in albums.items() for p in album))
+check("matched minaret views in chronological order",
+      [(p["site"],p["year"]) for p in albums["jarqorgon"][:2]] ==
+      [("jarqorgon-minorasi","2021"),("jarqorgon-minorasi","2026")])
+
 names = {e["id"]: e for e in site.toponyms.entries}
 check("place names cover every district and the city", all(site.toponyms.by_area.values()))
 check("four distinct place-name explanations per entry",
