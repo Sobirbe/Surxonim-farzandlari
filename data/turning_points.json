@@ -1,0 +1,349 @@
+[
+  {
+    "year": {
+      "uz": "Milodiy I asr",
+      "uz_cyrl": "Милодий I аср",
+      "ru": "I век н. э.",
+      "en": "1st century CE"
+    },
+    "chapter": "fayoztepa",
+    "districts": [
+      "termiz-tumani"
+    ],
+    "sources": [
+      "fay"
+    ],
+    "title": {
+      "uz": "Fayoztepada katta stupa qad kötardi",
+      "uz_cyrl": "Фаёзтепада катта ступа қад кўтарди",
+      "ru": "В Фаязтепа возвели большую ступу",
+      "en": "A great stupa rose at Fayaztepa"
+    },
+    "change": {
+      "uz": "Budda ziyoratgohi yonida rohiblar yaşagan. Şu yerdan yana bir monastir — Qoratepa ham körinib turgan. Termiz atrofida bir neçta buddaviy jamoa şakllangan.",
+      "uz_cyrl": "Будда зиёратгоҳи ёнида роҳиблар яшаган. Шу ердан яна бир монастир — Қоратепа ҳам кўриниб турган. Термиз атрофида бир нечта буддавий жамоа шаклланган.",
+      "ru": "Рядом с буддийской святыней жили монахи. Отсюда был виден и другой монастырь, Каратепа. Так вокруг Термеза сложилось несколько буддийских общин.",
+      "en": "Monks lived beside the Buddhist shrine. From here they could see another monastery at Kara-tepe, one of several communities that grew up around Termez."
+    }
+  },
+  {
+    "year": "676",
+    "chapter": "kechuv",
+    "districts": [
+      "termiz-tumani"
+    ],
+    "sources": [
+      "city"
+    ],
+    "title": {
+      "uz": "Xuroson voliysi Termizni egalladi",
+      "uz_cyrl": "Хуросон волийси Термизни эгаллади",
+      "ru": "Наместник Хорасана взял Термез",
+      "en": "The governor of Khorasan took Termez"
+    },
+    "change": {
+      "uz": "Said ibn Usmonning ğalabasidan söng ham şahar uçun kuraş davom etdi. 689 yoki 690 yilda hokimiyat Muso ibn Abdulloh qöliga ötdi.",
+      "uz_cyrl": "Саид ибн Усмоннинг ғалабасидан сўнг ҳам шаҳар учун кураш давом этди. 689 ёки 690 йилда ҳокимият Мусо ибн Абдуллоҳ қўлига ўтди.",
+      "ru": "После победы Саида ибн Усмана борьба за город продолжалась. В 689 или 690 году власть перешла к Мусе ибн Абдаллаху.",
+      "en": "Saʿid ibn Uthman’s victory left control of the city contested. In 689 or 690, power changed hands again when Musa ibn Abdallah seized the city."
+    }
+  },
+  {
+    "year": "1220",
+    "chapter": "eski-termiz",
+    "districts": [
+      "termiz-tumani"
+    ],
+    "sources": [
+      "city",
+      "houses"
+    ],
+    "title": {
+      "uz": "Möğullar Termizni vayron qildi",
+      "uz_cyrl": "Мўғуллар Термизни вайрон қилди",
+      "ru": "Монголы разрушили Термез",
+      "en": "The Mongol army devastated Termez"
+    },
+    "change": {
+      "uz": "Eski şahar butunlay huvillab qolmadi. Arxeologlar şahristonning ğarbida uylar xarobalari ustiga keyinroq qurilgan kulolçilik xumdonlarini topişdi.",
+      "uz_cyrl": "Эски шаҳар бутунлай ҳувиллаб қолмади. Археологлар шаҳристоннинг ғарбида уйлар харобалари устига кейинроқ қурилган кулолчилик хумдонларини топишди.",
+      "ru": "Жизнь в старом городе продолжалась. В западной части шахристана археологи нашли гончарные печи, построенные позднее на развалинах домов.",
+      "en": "People still used parts of the old city after the attack. In the western quarter, archaeologists found pottery kilns built over the remains of homes."
+    }
+  },
+  {
+    "year": {
+      "uz": "XIX asr oxiri",
+      "uz_cyrl": "XIX аср охири",
+      "ru": "Конец XIX века",
+      "en": "Late 19th century"
+    },
+    "chapter": "pattakesar",
+    "districts": [
+      "termiz-shahri",
+      "termiz-tumani"
+    ],
+    "sources": [
+      "city",
+      "post"
+    ],
+    "title": {
+      "uz": "Pattakesar yaqinida harbiy post qurildi",
+      "uz_cyrl": "Паттакесар яқинида ҳарбий пост қурилди",
+      "ru": "У Паттакесара появился военный пост",
+      "en": "A military post went up near Pattakesar"
+    },
+    "change": {
+      "uz": "Rossiya imperiyasi qurgan post eski şahar xarobalaridan bir neça kilometr narida edi. Bugungi Termiz ana şu post atrofida ösib bordi.",
+      "uz_cyrl": "Россия империяси қурган пост эски шаҳар харобаларидан бир неча километр нарида эди. Бугунги Термиз ана шу пост атрофида ўсиб борди.",
+      "ru": "Российская империя построила его в нескольких километрах от руин старого города. Вокруг поста вырос современный Термез.",
+      "en": "The Russian Empire built the post several kilometres from the ruins of the old city. Modern Termez grew up around it."
+    }
+  },
+  {
+    "year": "1941",
+    "chapter": "viloyat",
+    "districts": [
+      "termiz-shahri",
+      "boysun",
+      "denov",
+      "jarqorgon",
+      "sariosiyo",
+      "termiz-tumani",
+      "sherobod",
+      "shorchi"
+    ],
+    "sources": [
+      "province"
+    ],
+    "title": {
+      "uz": "Surxondaryo viloyati taşkil topdi",
+      "uz_cyrl": "Сурхондарё вилояти ташкил топди",
+      "ru": "Образована Сурхандарьинская область",
+      "en": "Surkhandarya became a region"
+    },
+    "change": {
+      "uz": "6 mart kuni Termiz şahri va yetti tumandan iborat viloyat tuzildi. 1960 yilda u Qaşqadaryo bilan birlaştirildi. 1964 yilda ikki viloyat yana ajraldi.",
+      "uz_cyrl": "6 март куни Термиз шаҳри ва етти тумандан иборат вилоят тузилди. 1960 йилда у Қашқадарё билан бирлаштирилди. 1964 йилда икки вилоят яна ажралди.",
+      "ru": "6 марта в состав новой области вошли Термез и семь районов. В 1960 году область объединили с Кашкадарьинской. В 1964 году их снова разделили.",
+      "en": "On 6 March, the new region comprised Termez city and seven districts. Surkhandarya and Kashkadarya merged in 1960 and became separate regions again in 1964."
+    }
+  },
+  {
+    "year": "1942–1945",
+    "chapter": "evakuatsiya",
+    "districts": [
+      "boysun",
+      "termiz-shahri",
+      "shorchi",
+      "sherobod",
+      "denov",
+      "jarqorgon",
+      "sariosiyo"
+    ],
+    "sources": [
+      "children"
+    ],
+    "title": {
+      "uz": "Front yaqinidan bolalar köçirib keltirildi",
+      "uz_cyrl": "Фронт яқинидан болалар кўчириб келтирилди",
+      "ru": "В область эвакуировали детей из прифронтовых районов",
+      "en": "Children arrived from the war zones"
+    },
+    "change": {
+      "uz": "Bolalarning bir qismini oilalar öz tarbiyasiga oldi, boşqalari bolalar uylariga joylaştirildi. 1943 yil 1 iyuldagi jadvalda birgina Şörçida sakkiz yoşga tölmagan 285 bola qayd etilgan.",
+      "uz_cyrl": "Болаларнинг бир қисмини оилалар ўз тарбиясига олди, бошқалари болалар уйларига жойлаштирилди. 1943 йил 1 июлдаги жадвалда биргина Шўрчида саккиз ёшга тўлмаган 285 бола қайд этилган.",
+      "ru": "Одних детей приняли семьи, других разместили в детских домах. На 1 июля 1943 года в одном только Шурчинском районе учли 285 эвакуированных детей младше восьми лет.",
+      "en": "Local families took in children separated from their parents. Others entered children’s homes. On 1 July 1943, Sho‘rchi alone recorded 285 evacuees under eight."
+    }
+  },
+  {
+    "year": "1954",
+    "chapter": "kochirish",
+    "districts": [
+      "angor",
+      "boysun",
+      "muzrabot",
+      "sherobod"
+    ],
+    "sources": [
+      "migration"
+    ],
+    "title": {
+      "uz": "Toğ qişloqlaridagi oilalar paxtakor hududlarga köçirildi",
+      "uz_cyrl": "Тоғ қишлоқларидаги оилалар пахтакор ҳудудларга кўчирилди",
+      "ru": "Переселение из горных сёл к хлопковым полям",
+      "en": "From mountain villages to cotton fields"
+    },
+    "change": {
+      "uz": "Sovet hokimiyati Darbanddan 150 xöjalikni bugungi Muzrabot hududiga köçirdi. Angorning Tallimaron hududiga mart oyida köçirilgan oilalar esa bunga majbur etilgan.",
+      "uz_cyrl": "Совет ҳокимияти Дарбанддан 150 хўжаликни бугунги Музработ ҳудудига кўчирди. Ангорнинг Таллимарон ҳудудига март ойида кўчирилган оилалар эса бунга мажбур этилган.",
+      "ru": "Советские власти переселили 150 хозяйств из Дарбанда на территорию нынешнего Музрабадского района. В марте того же года семьи принудительно переселили в Таллимарон в Ангорском районе.",
+      "en": "Soviet authorities moved 150 households from Darband to what is now Muzrabot. A separate move to Tallimaron in Angor that March was compulsory."
+    }
+  },
+  {
+    "year": "1981",
+    "chapter": "manzil",
+    "districts": [
+      "oltinsoy",
+      "shorchi",
+      "denov"
+    ],
+    "sources": [
+      "oltinsoy"
+    ],
+    "title": {
+      "uz": "Oltinsoy tumani tuzildi",
+      "uz_cyrl": "Олтинсой тумани тузилди",
+      "ru": "Появился Алтынсайский район",
+      "en": "Oltinsoy became a district"
+    },
+    "change": {
+      "uz": "23 noyabrda Şörçi va Denovning ayrim hududlari yangi tumanga ötdi. Oltinsoydagi qişloqning eski maktab hujjati şu ikki tumandan birida saqlangan bölişi mumkin.",
+      "uz_cyrl": "23 ноябрда Шўрчи ва Деновнинг айрим ҳудудлари янги туманга ўтди. Олтинсойдаги қишлоқнинг эски мактаб ҳужжати шу икки тумандан бирида сақланган бўлиши мумкин.",
+      "ru": "23 ноября в новый район вошли части Шурчинского и Денауского районов. Старые школьные документы по сёлам Алтынсая стоит искать и в этих двух районах.",
+      "en": "On 23 November, parts of Sho‘rchi and Denov became Oltinsoy. Older school records for a village in Oltinsoy may still be filed under either of those names."
+    }
+  },
+  {
+    "year": "1989",
+    "chapter": "hayraton",
+    "districts": [
+      "termiz-tumani",
+      "termiz-shahri"
+    ],
+    "sources": [
+      "ungomap",
+      "footage"
+    ],
+    "title": {
+      "uz": "Sovet qöşinlarini Afğonistondan olib çiqiş yakunlandi",
+      "uz_cyrl": "Совет қўшинларини Афғонистондан олиб чиқиш якунланди",
+      "ru": "Завершился вывод советских войск из Афганистана",
+      "en": "The Soviet withdrawal from Afghanistan ended"
+    },
+    "change": {
+      "uz": "15 fevral kuni general Boris Gromov Döstlik köprigidan ötib qaytdi. Bu lavha qöşinlar olib çiqilişining ramziga aylandi. Afğonistonda janglar davom etdi.",
+      "uz_cyrl": "15 февраль куни генерал Борис Громов Дўстлик кўпригидан ўтиб қайтди. Бу лавҳа қўшинлар олиб чиқилишининг рамзига айланди. Афғонистонда жанглар давом этди.",
+      "ru": "15 февраля генерал Борис Громов вернулся по мосту Дружбы. Кадры его перехода стали символом вывода войск. В самом Афганистане бои продолжались.",
+      "en": "On 15 February, General Boris Gromov walked back across the Friendship Bridge. Television images of the crossing came to symbolise the withdrawal. Fighting continued in Afghanistan."
+    }
+  },
+  {
+    "year": "1991",
+    "chapter": "manzil",
+    "districts": [
+      "uzun",
+      "sariosiyo"
+    ],
+    "sources": [
+      "uzun"
+    ],
+    "title": {
+      "uz": "Uzun yana alohida tuman böldi",
+      "uz_cyrl": "Узун яна алоҳида туман бўлди",
+      "ru": "Узун снова стал отдельным районом",
+      "en": "Uzun regained district status"
+    },
+    "change": {
+      "uz": "1959 yilda Sariosiyoga qöşilgan Uzun 29 mart kuni qayta tiklandi. Bir oilaning ikki davrga oid hujjatlarida turli tuman nomi uçraşi şundan bölişi mumkin.",
+      "uz_cyrl": "1959 йилда Сариосиёга қўшилган Узун 29 март куни қайта тикланди. Бир оиланинг икки даврга оид ҳужжатларида турли туман номи учраши шундан бўлиши мумкин.",
+      "ru": "В 1959 году Узун вошёл в Сариасийский район. 29 марта 1991 года район восстановили. Поэтому в документах одной семьи могут встречаться оба названия.",
+      "en": "Uzun had been part of Sariosiyo since 1959. When it became a district again on 29 March, a family could acquire a new official address without moving house."
+    }
+  },
+  {
+    "year": "2007",
+    "chapter": "darband",
+    "districts": [
+      "boysun",
+      "qumqorgon"
+    ],
+    "sources": [
+      "line",
+      "route"
+    ],
+    "title": {
+      "uz": "Boysun orqali poyezdlar qatnay boşladi",
+      "uz_cyrl": "Бойсун орқали поездлар қатнай бошлади",
+      "ru": "Поезда пошли через Байсун",
+      "en": "Trains began running through Boysun"
+    },
+    "change": {
+      "uz": "24 avgust kuni Toşguzar–Boysun–Qumqörğon temir yölida qatnov oçildi. Endi Qaşqadaryodan Surxondaryoga poyezdda Turkmaniston hududiga kirmay boriş mumkin edi.",
+      "uz_cyrl": "24 август куни Тошгузар–Бойсун–Қумқўрғон темир йўлида қатнов очилди. Энди Қашқадарёдан Сурхондарёга поездда Туркманистон ҳудудига кирмай бориш мумкин эди.",
+      "ru": "24 августа открылось сквозное движение по линии Ташгузар — Байсун — Кумкурган. Из Кашкадарьинской области в Сурхандарьинскую теперь можно было проехать по железной дороге без пересечения границы Туркменистана.",
+      "en": "The Tashguzar–Boysun–Qumqo‘rg‘on line opened to through traffic on 24 August. Passengers could now travel by rail from Kashkadarya to Surkhandarya without crossing into Turkmenistan."
+    }
+  },
+  {
+    "year": "2008",
+    "chapter": "boysun",
+    "districts": [
+      "boysun"
+    ],
+    "sources": [
+      "living"
+    ],
+    "title": {
+      "uz": "Boysun madaniy muhiti YUNESKO röyxatiga kiritildi",
+      "uz_cyrl": "Бойсун маданий муҳити ЮНЕСКО рўйхатига киритилди",
+      "ru": "Культурное пространство Байсуна вошло в список ЮНЕСКО",
+      "en": "Boysun joined UNESCO’s Representative List"
+    },
+    "change": {
+      "uz": "2001 yilda YUNESKO e’tirof etgan Boysun madaniy muhiti yetti yildan söng Insoniyat nomoddiy madaniy merosining reprezentativ röyxatiga kirdi. Bu meros Navröz udumlari, töy marosimlari va qöşiqlarni ham öz içiga oladi.",
+      "uz_cyrl": "2001 йилда ЮНЕСКО эътироф этган Бойсун маданий муҳити етти йилдан сўнг Инсоният номоддий маданий меросининг репрезентатив рўйхатига кирди. Бу мерос Наврўз удумлари, тўй маросимлари ва қўшиқларни ҳам ўз ичига олади.",
+      "ru": "В 2001 году ЮНЕСКО признала культурное пространство Байсуна шедевром устного и нематериального наследия. Семь лет спустя его включили в Репрезентативный список. Среди местных традиций — обряды Навруза, свадьбы и песни.",
+      "en": "UNESCO first recognised Boysun’s cultural space in 2001. Seven years later, it entered the Representative List of the Intangible Cultural Heritage of Humanity. The traditions include Navruz rituals, weddings and songs."
+    }
+  },
+  {
+    "year": "2019–2020",
+    "chapter": "manzil",
+    "districts": [
+      "bandixon",
+      "qiziriq",
+      "boysun",
+      "qumqorgon"
+    ],
+    "sources": [
+      "bandixon"
+    ],
+    "title": {
+      "uz": "Bandixon tumani taşkil etildi",
+      "uz_cyrl": "Бандихон тумани ташкил этилди",
+      "ru": "Образован Бандиханский район",
+      "en": "Bandixon’s new district boundaries"
+    },
+    "change": {
+      "uz": "2019 yil 30 noyabrdagi qarorlar bilan Qiziriq, Boysun va Qumqörğon çegaralari özgardi. 2020 yil 31 yanvarda hukumat Bandixon tumani hokimligi faoliyatini taşkil etiş tartibini belgiladi.",
+      "uz_cyrl": "2019 йил 30 ноябрдаги қарорлар билан Қизириқ, Бойсун ва Қумқўрғон чегаралари ўзгарди. 2020 йил 31 январда ҳукумат Бандихон тумани ҳокимлиги фаолиятини ташкил этиш тартибини белгилади.",
+      "ru": "Постановления от 30 ноября 2019 года изменили границы Кизирикского, Байсунского и Кумкурганского районов. 31 января 2020 года правительство определило порядок организации работы хокимията Бандихана.",
+      "en": "Resolutions on 30 November 2019 changed the boundaries of Qiziriq, Boysun and Qumqo‘rg‘on. On 31 January 2020 the government set out how Bandixon’s district administration would operate."
+    }
+  },
+  {
+    "year": "2021–2025",
+    "chapter": "hayraton",
+    "districts": [
+      "termiz-shahri"
+    ],
+    "sources": [
+      "stock"
+    ],
+    "title": {
+      "uz": "Termizdan dunyoga insonparvarlik yordami",
+      "uz_cyrl": "Термиздан дунёга инсонпарварлик ёрдами",
+      "ru": "Из Термеза отправляют гуманитарную помощь",
+      "en": "Termez joined a global relief network"
+    },
+    "change": {
+      "uz": "BMTning Qoçoqlar böyiça oliy komissarligi 2021 yilda Afğonistonga yordam yetkaziş uçun Termizda markaz oçdi. 2025 yilda u taşkilotning favqulodda yordam zaxiralari saqlanadigan sakkizinçi xalqaro markaziga aylandi.",
+      "uz_cyrl": "БМТнинг Қочоқлар бўйича олий комиссарлиги 2021 йилда Афғонистонга ёрдам етказиш учун Термизда марказ очди. 2025 йилда у ташкилотнинг фавқулодда ёрдам захиралари сақланадиган саккизинчи халқаро марказига айланди.",
+      "ru": "В 2021 году Управление Верховного комиссара ООН по делам беженцев открыло здесь центр для помощи Афганистану. В 2025 году Термез стал восьмым складом в мировой сети запасов экстренной помощи управления.",
+      "en": "The UN Refugee Agency opened a logistics hub here in 2021 to respond to the emergency in Afghanistan. In 2025 Termez became the eighth site in the agency’s global network of emergency stockpiles."
+    }
+  }
+]

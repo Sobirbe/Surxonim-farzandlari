@@ -147,3 +147,23 @@
 @media(max-width:560px){.ph-grid,.ph-views{grid-template-columns:1fr}.ph-pair .ph-grid{gap:.8rem}.ph-pair label:not([hidden]){display:block}.ph-pair input{display:block;width:100%;margin:0}.ph-history p{font-size:1rem}}
 .ph-history details{margin:2rem 0}
 .ph-history summary{color:var(--accent);cursor:pointer;padding:1rem 0;border-top:1px solid var(--rule)}
+
+/* Both timelines are ordinary same-page links, including without scripts. */
+.chron-main,.chron-main header{scroll-margin-top:6rem}
+.chron-switch{display:flex;white-space:normal;overflow:visible;align-items:stretch;gap:.5rem;margin:1.2rem 0 .8rem}
+.chron-switch a{display:flex;align-items:center;justify-content:center;border:1px solid var(--accent);border-radius:.5rem;padding:.65rem .85rem;font-weight:600;text-align:center;line-height:1.35}
+.chron-switch a:first-child{flex-shrink:0;max-width:40%}
+.chron-main:not(:target) .chron-switch a:first-child,.chron-main:target .chron-switch a:last-child{background:var(--accent);color:#fff}
+.chron-main:not(:target) .chron-events,.chron-main:target .chron-chapters{display:none}
+.chron-topics a{display:inline-block;padding:.35rem 0}
+.chron-events>li{padding:1.25rem 0 .5rem 1.4rem;border-left:2px solid #ccdace;position:relative}
+.chron-events>li::before{content:"";position:absolute;left:-.42rem;top:1.68rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--bg)}
+.chronicle .chron-events a{display:inline;padding:0;border:0;text-decoration:underline;text-underline-offset:3px}
+.chronicle .chron-events>li>a{display:inline-block;font-weight:600;margin-top:.65rem}
+.chron-events details{border:0;font-size:.95rem}
+.chron-events summary{width:fit-content;color:var(--accent);padding:.45rem 0}
+@media(max-width:760px){
+ .chron-switch a{padding:.6rem .4rem;font-size:.91rem}
+ .chron-main,.chron-main header{scroll-margin-top:8rem}
+ .chron-main .chron-events{margin-left:.45rem}
+}

@@ -109,6 +109,20 @@ with patch.object(site, "page") as page:
           markup.count('<details class="reading-sources" open>') == len(life)
           and markup.count('<details class="life-answer">') == 2)
 chapters = site.history.chapters
+events = site.history.events
+check("turning points cover every current district and city",
+      {k for e in events for k in e["districts"]} == set(site.tmap))
+check("turning points use their chapter's references and locations", all(
+      e["sources"] and e["districts"] and all(
+          set(e[k]) <= set(site.history.by_slug[e["chapter"]][k]) for k in ("districts","sources"))
+      for e in events))
+for lang in ("uz", "uz_cyrl", "ru", "en"):
+    timeline = site.history.event_list(lang)
+    check(f"turning points link to chapters and sources in {lang}", all(
+        e['title'][lang] in timeline and e['change'][lang] in timeline
+        and site.history.url(lang, site.history.by_slug[e["chapter"]]) in timeline
+        and all(site.history.sources[k]["url"] in timeline for k in e["sources"])
+        for e in events))
 check("history spans prehistory to living heritage", {"teshiktosh", "viloyat", "boysun"} <= {c["slug"] for c in chapters})
 check("history covers every present-day territory",
       {k for c in chapters for k in c["districts"]} == set(site.tmap))

@@ -4,7 +4,7 @@ from urllib.parse import quote
 
 
 class History:
-    def __init__(self, site, data, locales, person_name, monument_name):
+    def __init__(self, site, data, events, locales, person_name, monument_name):
         self.site = site
         self.sources = data['sources']
         self.chapters = data['chapters']
@@ -45,6 +45,38 @@ class History:
                 for lang in locales:
                     if not c[field].get(lang, '').strip():
                         raise ValueError(f"{c['slug']}: missing {field}.{lang}")
+
+        self.events = events
+        self.by_slug = {c['slug']: c for c in self.chapters}
+        for event in events:
+            chapter = self.by_slug[event['chapter']]
+            for key in ('districts', 'sources'):
+                if not event[key] or not set(event[key]).issubset(chapter[key]):
+                    raise ValueError(f"Invalid {key} for event {event['year']}")
+            fields = [event['title'], event['change']]
+            if isinstance(event['year'], dict):
+                fields.append(event['year'])
+            if not event['year'] or any(not field.get(l, '').strip() for l in locales for field in fields):
+                raise ValueError(f"Incomplete event for {event['chapter']}")
+
+    def event_title(self, lang):
+        return self.site.L(lang, 'Surxon tarixini özgartirgan voqealar', 'Сурхон тарихини ўзгартирган воқеалар',
+                           'События, изменившие историю Сурхана', 'Events that changed Surkhandarya’s history')
+
+    def event_list(self, lang):
+        rows = []
+        label = self.site.L(lang, 'Manbalar', 'Манбалар', 'Источники', 'Sources')
+        for event in self.events:
+            year = event['year']
+            date = escape(year[lang] if isinstance(year, dict) else year)
+            chapter = self.by_slug[event['chapter']]
+            refs = ' · '.join(f'<a href="{escape(self.sources[k]["url"])}">{escape(self.sources[k]["title"])}</a>'
+                              for k in event['sources'])
+            rows.append(f"""<li data-places="{' '.join(event['districts'])}">
+<small>{date}</small><h2>{escape(event['title'][lang])}</h2><p>{escape(event['change'][lang])}</p>
+{self.link(lang, chapter, after=' →')}
+<details><summary>{label} ({len(event['sources'])})</summary>{refs}</details></li>""")
+        return ''.join(rows)
 
     def title(self, lang):
         return self.site.L(lang, 'Surxon tarixi', 'Сурхон тарихи', 'История Сурхана', 'History of Surkhandarya')
@@ -149,6 +181,8 @@ class History:
                 prev = self.link(lang, self.chapters[i-1], before='← ') if i else ''
                 nxt = self.link(lang, self.chapters[i+1], after=' →') if i+1 < total else f'<a href="{home}">{title} ↑</a>'
                 footer = f'<nav class="chron-next">{prev}{nxt}</nav>'
+                if any(event['chapter'] == c['slug'] for event in self.events):
+                    footer += f'<a href="{home}#voqealar">← {self.event_title(lang)}</a>'
             field, value = ('areas', key) if key else ('chapters', c['slug'])
             related_readings = ''.join(group.related(lang,field,value) for group in site.readings)
             nearby = ' · '.join(f'<a href="{site.url(lang,"hudud/"+k+"/")}">{places[k]}</a>' for k in active)
@@ -180,16 +214,25 @@ class History:
         site.page(lang,'tarix/hudud/',local_title,index)
         reading_links = ''.join(f'<a class="chron-local" href="{site.url(lang,r.path)}">{r.title(lang)} →</a>'
                                 for r in (*site.readings, site.photos))
-        html = f"""<div class="chronicle chron-index">
-<header><h1>{title}</h1><p class="chron-lead">{intro}</p>
+        all_chapters = L('Barça boblar', 'Барча боблар', 'Все главы', 'All chapters')
+        topics = L('Mavzular va hududlar', 'Мавзулар ва ҳудудлар', 'Темы и районы', 'Topics and places')
+        html = f"""<div class="chronicle chron-index chron-main" id="voqealar">
+<header id="boblar"><h1>{title}</h1><p class="chron-lead">{intro}</p>
+<nav class="chron-switch" aria-label="{title}">
+<a href="#boblar">{all_chapters} ({total})</a>
+<a href="#voqealar">{self.event_title(lang)} ({len(self.events)})</a></nav>
+<details class="chron-topics"><summary>{topics}</summary>
 <a class="chron-local" href="{local_home}">{local_title} →</a>
 <a class="chron-local" href="{site.url(lang,site.toponyms.path)}">{site.toponyms.title(lang)} →</a>
 {reading_links}
 <a class="chron-local" href="{site.legends.url(lang)}">{site.legends.title(lang)} →</a>
-<a href="{site.url(lang,'davrlar/')}">{directory} →</a></header>
+<a href="{site.url(lang,'davrlar/')}">{directory} →</a></details></header>
 <aside>{self.locator(lang,[],local_links,today)}<label hidden>{today}
 <select><option value="">{all_places}</option>{options}</select>
 <output aria-live="polite"></output></label>
 <div class="chron-picks">{''.join(f'<p data-story="{k}" hidden>{self.local_link(lang,k)}</p>' for k in places)}</div></aside>
-<ol>{''.join(entries)}</ol></div>"""
+<div class="chron-stream">
+<ol class="chron-chapters" aria-label="{all_chapters}">{''.join(entries)}</ol>
+<ol class="chron-events" aria-label="{self.event_title(lang)}">{self.event_list(lang)}</ol>
+</div></div>"""
         site.page(lang, 'tarix/', title, html, description=intro)

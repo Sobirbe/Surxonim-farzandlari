@@ -113,3 +113,7 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 - Six expandable questions at /hikoyalar/#afsona-va-haqiqat in all four editions. Reused Culture → Surkhan Stories, kept all 37 stories, linked from History, six monuments and the Guloyim story. No new menu item or page.
 - Separate local tradition, documented evidence and disputed or unconfirmed conclusions. The Sayrob sources give approximate ages. The mausoleum date cannot identify a burial.
 - 79 checks, 5,164 pages. Tested question links, language switching, keyboard access, no-script reading and 320–1,280 px layouts.
+
+## 2026-12-29 · Events that changed Surkhandarya
+- /tarix/#voqealar switches the history index to 14 events with sources and links to 11 chapters. /tarix/#boblar keeps the full 20 chapters. Topic links live under one disclosure, and Culture → Surkhan Stories stays separate.
+- 85 checks, 5,164 pages. Tested both views in all four languages, 15 district/city selections, keyboard, language links, narrow labels at 320–360 px and browsing without scripts. Some original reference providers restrict automated access.
