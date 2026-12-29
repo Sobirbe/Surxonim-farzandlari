@@ -11,8 +11,8 @@ class EverydayLife(Readings):
 
     def intro(self, lang):
         L = lambda *args: self.site.L(lang, *args)
-        title = L('Qadimgi Surxon vohasida kundalik hayot', 'Қадимги Сурхон воҳасида кундалик ҳаёт',
-                  'Повседневная жизнь древней Сурханской долины', 'Everyday life in ancient Surkhandarya')
+        title = L('Surxon vohasida kundalik hayot', 'Сурхон воҳасида кундалик ҳаёт',
+                  'Повседневная жизнь Сурханской долины', 'Everyday life in Surkhandarya')
         lead = L('Pista pöçoği, ikkita mis tanga, bir dona muhr. Turli davrlardan qolgan şu buyumlar orqali voha aholisining uyiga, ustaxonasiga va bozoriga nazar taşlaymiz.',
                  'Писта пўчоғи, иккита мис танга, бир дона муҳр. Турли даврлардан қолган шу буюмлар орқали воҳа аҳолисининг уйига, устахонасига ва бозорига назар ташлаймиз.',
                  'Скорлупа фисташек, две медные монеты и глиняная печать. Находки разных эпох позволяют заглянуть в дома, мастерские и на рынки долины.',

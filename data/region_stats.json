@@ -1,0 +1,173 @@
+{
+  "start": 2010,
+  "code": "1722",
+  "as_of": "2026-12-29",
+  "series": {
+    "population": {
+      "siat": 246,
+      "values": [
+        2100.1,
+        2142.4,
+        2186.3,
+        2228.5,
+        2275.9,
+        2326.2,
+        2380.3,
+        2432.1,
+        2482.5,
+        2535.9,
+        2593.7,
+        2645.7,
+        2706.8,
+        2774.2,
+        2846.8,
+        2916.1,
+        2981.9
+      ]
+    },
+    "urban": {
+      "siat": 248,
+      "values": [
+        772.1,
+        795.2,
+        817.8,
+        838.8,
+        861.2,
+        884.7,
+        910.5,
+        936.2,
+        961.2,
+        987.1,
+        1015.7,
+        1042.1,
+        1073.3,
+        1107.3,
+        1142.5,
+        1177.5,
+        1210.5
+      ]
+    },
+    "pupils": {
+      "siat": 1440,
+      "values": [
+        390224,
+        380187,
+        368227,
+        363974,
+        365383,
+        373733,
+        383376,
+        422079,
+        472269,
+        496084,
+        504318,
+        510475,
+        529351,
+        549186,
+        559937,
+        572789
+      ]
+    },
+    "grain": {
+      "siat": 275,
+      "values": [
+        629.7,
+        614.0,
+        632.3,
+        647.6,
+        655.8,
+        660.3,
+        660.6,
+        631.3,
+        546.0,
+        618.5,
+        682.2,
+        723.5,
+        729.3,
+        762.1,
+        765.5,
+        1007.6
+      ]
+    },
+    "trips": {
+      "siat": 599,
+      "values": [
+        163.2,
+        167.3,
+        181.6,
+        209.9,
+        223.2,
+        237.7,
+        240.5,
+        248.0,
+        257.5,
+        243.1,
+        225.0,
+        265.1,
+        281.3,
+        303.3,
+        310.1,
+        336.9
+      ]
+    }
+  },
+  "records": [
+    {
+      "year": "1924–1926",
+      "title": {
+        "uz": "Savodli deb kimni sanaşgan?",
+        "uz_cyrl": "Саводли деб кимни санашган?",
+        "ru": "Кого считали грамотным?",
+        "en": "Who counted as literate?"
+      },
+      "body": {
+        "uz": "1924/25 öquv yilida vohada savod çiqariş uçun oçilgan sakkizta maktabda 272 kişi öqigan. Tarixçi N. Hasanova keltirgan 1926 yil ma’lumotida Surxon hududidagi qariyb 202 ming aholidan 10 285 nafari savodli deb qayd etilgan. Bu jami aholining taxminan 5 foizi. Hasanova sovet maktablaridan taşqarida savod çiqarganlar qanday hisobga olinganini savol ostiga qöyadi.",
+        "uz_cyrl": "1924/25 ўқув йилида воҳада савод чиқариш учун очилган саккизта мактабда 272 киши ўқиган. Тарихчи Н. Ҳасанова келтирган 1926 йил маълумотида Сурхон ҳудудидаги қарийб 202 минг аҳолидан 10 285 нафари саводли деб қайд этилган. Бу жами аҳолининг тахминан 5 фоизи. Ҳасанова совет мактабларидан ташқарида савод чиқарганлар қандай ҳисобга олинганини савол остига қўяди.",
+        "ru": "В 1924/25 учебном году в восьми школах ликвидации неграмотности в долине учились 272 человека. По данным за 1926 год, которые приводит историк Н. Хасанова, из примерно 202 тысяч жителей Сурхана грамотными записали 10 285 человек, около 5% всего населения. Хасанова ставит вопрос о том, как учитывали людей, научившихся читать вне советской школы.",
+        "en": "In the 1924/25 school year, 272 people attended eight literacy schools in the valley. Historian N. Hasanova cites a 1926 count in which 10,285 of roughly 202,000 inhabitants of the Surkhan area were recorded as literate, about 5% of the whole population. She questions how the count treated people who had learned to read outside Soviet schools."
+      },
+      "source": {
+        "title": "N. Ҳасанова · Ўзбекистонда совет ҳукуматининг маданий-маънавий сиёсати ва унинг натижалари (Сурхон воҳаси ҳудуди мисолида, 1917–1941 йй.) · 2022 · 69–70",
+        "url": "https://api.scienceweb.uz/storage/publication_files/1856/4063/637b43a788f83___%D0%A5%D0%90%D0%A1%D0%90%D0%9D%D0%9E%D0%92%D0%90%20%D0%9D%D0%9E%D0%94%D0%98%D0%A0%D0%90%20%285%29.pdf#page=70"
+      }
+    },
+    {
+      "year": "1989",
+      "title": {
+        "uz": "Har beş kişidan biri şaharda",
+        "uz_cyrl": "Ҳар беш кишидан бири шаҳарда",
+        "ru": "Каждый пятый жил в городе",
+        "en": "One in five lived in an urban area"
+      },
+      "body": {
+        "uz": "Aholini röyxatga oliş jadvalida Surxondaryoning 1 million 254 ming aholisidan 244 mingi şahar, 1 million 10 mingi qişloq aholisi deb körsatilgan. Raqamlar ming kişigaça yaxlitlangan. Keyingi yillar bilan taqqoslaganda, bir qişloqqa şaharça maqomi berilsa, heç kim köçmasa ham şahar aholisining uluşi ortişini hisobga oliş kerak.",
+        "uz_cyrl": "Аҳолини рўйхатга олиш жадвалида Сурхондарёнинг 1 миллион 254 минг аҳолисидан 244 минги шаҳар, 1 миллион 10 минги қишлоқ аҳолиси деб кўрсатилган. Рақамлар минг кишигача яхлитланган. Кейинги йиллар билан таққослаганда, бир қишлоққа шаҳарча мақоми берилса, ҳеч ким кўчмаса ҳам шаҳар аҳолисининг улуши ортишини ҳисобга олиш керак.",
+        "ru": "Из 1 254 000 жителей Сурхандарьинской области перепись отнесла 244 000 к городскому населению и 1 010 000 к сельскому. Числа округлены до тысяч. При сравнении с последующими годами важно помнить, что перевод села в категорию городских посёлков увеличивает долю горожан, даже если никто не переехал.",
+        "en": "The census listed 244,000 urban and 1,010,000 rural residents out of a regional population of 1,254,000. The table rounds to thousands. When comparing these figures with later counts, consider what happens when a village becomes an urban settlement. The urban share can rise without anyone moving house."
+      },
+      "source": {
+        "title": "Госкомстат СССР · Численность населения СССР по данным Всесоюзной переписи населения 1989 г. · PDF 17",
+        "url": "https://finlibrary.ru/files/original/4a5b046df0078d8a0a0bd92145b12fe623c42845.pdf#page=17"
+      }
+    },
+    {
+      "year": "2021–2022",
+      "title": {
+        "uz": "99,8 foiz kimlarga tegişli?",
+        "uz_cyrl": "99,8 фоиз кимларга тегишли?",
+        "ru": "К кому относятся 99,8%?",
+        "en": "Who does the 99.8% refer to?"
+      },
+      "body": {
+        "uz": "MICS tadqiqotida bu körsatkiç Qaşqadaryo va Surxondaryoni birlaştirgan Janubiy hududdagi 15–49 yoşli ayollarga tegişli. Örta yoki undan yuqori bosqiçda öqigan yoxud oddiy gapni öqiy olgan ayollar savodli deb hisoblangan. Bu ikki viloyatning umumiy natijasini 1926 yilgi butun aholi hisobiga bevosita qiyoslab bölmaydi.",
+        "uz_cyrl": "MICS тадқиқотида бу кўрсаткич Қашқадарё ва Сурхондарёни бирлаштирган Жанубий ҳудуддаги 15–49 ёшли аёлларга тегишли. Ўрта ёки ундан юқори босқичда ўқиган ёхуд оддий гапни ўқий олган аёллар саводли деб ҳисобланган. Бу икки вилоятнинг умумий натижасини 1926 йилги бутун аҳоли ҳисобига бевосита қиёслаб бўлмайди.",
+        "ru": "В обследовании MICS это показатель грамотности женщин 15–49 лет в Южном регионе, объединяющем Кашкадарью и Сурхандарью. Учитывали тех, кто учился на средней или более высокой ступени либо мог прочесть простое предложение. Этот общий результат двух областей нельзя напрямую сравнивать с подсчётом всего населения в 1926 году.",
+        "en": "The MICS survey reports this literacy estimate for women aged 15–49 across the Southern region, which combines Kashkadarya and Surkhandarya. It counted women who had attended secondary school or higher, or could read a simple sentence. This two-region estimate cannot be compared directly with the 1926 count of the entire population."
+      },
+      "source": {
+        "title": "State Committee on Statistics & UNICEF · Uzbekistan MICS 2021–2022 · SR.6.1W · 53",
+        "url": "https://stat.uz/files/626/Mics-results/4512/Uzbekistan-2021-2022-MICS-Survey-Findings-Report.pdf#page=71"
+      }
+    }
+  ]
+}

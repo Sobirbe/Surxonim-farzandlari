@@ -112,12 +112,15 @@ class PhotoHistory:
             cards.append(f'''<a href="{self.url(lang,key)}"><img loading="lazy" alt="" src="{cover}">
 <span>{name} <b>{count}</b></span></a>''')
             note = self.note(lang,key)
+            reading = site.history.places[key]
+            context = escape(reading['lead'][lang]) + ' ' + escape(reading['body'][lang].splitlines()[0])
             feature = self.comparison(lang) if key == 'jarqorgon' else ''
             figures = ''.join(self.figure(lang,p) for p in (photos[2:] if feature else photos))
             album = f'''<div class="ph-history"><a href="{index}#albums">← {title}</a>
 <h1>{name}</h1>{f'<p>{note}</p>' if note else ''}{feature}
 <div class="ph-grid">{figures}</div>
-<p>{site.history.local_link(lang,key)}</p>
+<h2>{escape(reading["title"][lang])}</h2>
+<p>{context}<br><a href="{site.history.local_url(lang,key)}">{site.history.local_title(lang)} →</a></p>
 <p><a href="{site.url(lang,'hissa/')}">{contribute}</a></p>
 <a href="{index}#albums">← {places}</a></div>'''
             site.page(lang, self.path + key + '/', name + ' · ' + title, album)

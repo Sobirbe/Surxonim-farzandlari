@@ -316,7 +316,7 @@
  },
  {
   "centuries": "IX–X asrlar (sanasi bahsli; keyingi asrlarda qayta qurilgan)",
-  "description_uz": "Termiz tumanidagi Namuna qişloği yaqinida, örta asr Termiz devorlaridan taşqarida joylaşgan, rejada deyarli kvadrat (53,3×54,8 m) xom ğişt bino; burçaklarida minoralar, tört tomondan kiriş joylari va markazda hovli/zal bor, xonalari soni 50 dan ortiq. Köpçilik tadqiqotçilar uni IX–X asrlarda Somoniylar davrida qurilgan deb hisoblaydi va XV asrgaça bir neça bor qayta qurilganini aytadi, ammo VI–VII, VIII–IX va XIV–XV asrlarga oid muqobil sanalar ham taklif qilingan. Vazifasi ham aniq emas: qişloq saroyi, xonaqoh, karvonsaroy yoki qal'a-outpost degan talqinlar bor.",
+  "description_uz": "Termiz tumani, Namuna qişloği yaqinida, örta asr Termizi devorlaridan taşqarida deyarli kvadrat şakldagi xom ğiştli bino saqlangan. Uning tomonlari taxminan 54 metrdan.\n\nBino rejasini köz oldingizga keltiring. Tört burçakda tört dumaloq minora. Har bir devorning örtasidan eşik oçilgan. Qaysi tomondan kirmang, ravoqli yölak sizni markazga olib boradi. Kesişgan yölaklar binoni tört qismga böladi.\n\nMinoralarga qarab bu yerda soqçilar turgan deb öylaş oson. Ammo «Moziydan sado» jurnalidagi me’moriy tahlil muallifi taşqi devorlardagi yoruğlik tuşadigan tuynuklar va tört tomondagi keng ravoqlarga e’tibor qaratadi. Uningça, minoralar binoni bezaş uçun qurilgan. Qirqqizni dala saroyi, xonaqoh yoki karvonsaroy deb talqin qilganlar ham bor. Dastlab u nima maqsadda qurilgani hamon bahsli.\n\nQirqqiz neça yoşda? Me’morçilikka oid köplab naşrlarda IX–XII asrlar körsatilgan. Barselona universiteti e’lon qilgan arxeologik hisobotda esa E. Nekrasova qazişmalariga tayanib XIV–XV asrlar taklif etilgan. Manbalardagi bu farq bir neça asrga teng.",
   "district_id": "termiz-tumani",
   "era": "Örta asrlar, islomiy (Somoniylar davri deb hisoblanadi)",
   "lat": 37.2666,
@@ -334,6 +334,14 @@
   "slug": "qirq-qiz-qalasi",
   "sources": [
    {
+    "title": "IPAEB · Vol. II · Uz-SD-363a · Kyrk Kyz · PDF 99",
+    "url": "https://diposit.ub.edu/dspace/bitstream/2445/11503/16/IPAEB-2007-pIII.pdf#page=99"
+   },
+   {
+    "title": "Moziydan sado · 2013 · 2 (58) · PDF 27",
+    "url": "https://www.ziyouz.com/books/jurnallar/moziydan_sado/Moziydan%20sado%20-%202013-2.pdf#page=27"
+   },
+   {
     "title": "Qirqqiz Fortress — Wikipedia (EN)",
     "url": "https://en.wikipedia.org/wiki/Qirqqiz_Fortress"
    },
@@ -350,23 +358,27 @@
     "url": "https://whc.unesco.org/en/tentativelists/5298"
    }
   ],
-  "tradition_uz": "Nom «qirq qiz» ma'nosini beradi. Rivoyatda jasur Guloyim va uning 40 dugonasi şu yerda yaşab duşman hujumini qaytargan deyiladi; mahalliy an'anada bino qizlar uçun birinçi akademiya/madrasa bölgan, yana bir rivoyatda esa hukmdorning 40 xotini şu yerga surgun qilingan deb aytiladi — bularning bari afsona.",
+  "tradition_uz": "Qirqqiz nomi bilan boğliq rivoyatlarda Guloyim va uning safdoşlari qal’ani himoya qiladi. Qizlar bu yerda tahsil olgani haqidagi hikoya ham xalq orasida tarqalgan. Madrasaga oid bu taxmin hali tasdiqlanmagan.",
   "type": "Qal'a şaklidagi me'moriy yodgorlik (vazifasi bahsli)",
   "uncertainty_notes": null,
-  "fact_uz": "Binoda jami 54 xona bor; arxeologlar ikkinçi bölim oşxona bölganini u yerdan topilgan tandir, idişlar va öçoqlar asosida aniqlagan.",
-  "fact_en": "The building has 54 rooms in total; archaeologists identified the second section as a kitchen from the tandoor, bowls and cooking hearths found there.",
-  "description_en": "A mud-brick building, almost square in plan (53.3×54.8 m), near Namuna village in Termez district, outside the walls of medieval Termez, with towers at its corners, entrances from four sides, a courtyard/hall in the centre and more than 50 rooms. Most researchers think it was built in the 9th–10th centuries under the Samanids and rebuilt several times up to the 15th century, although alternative dates in the 6th–7th, 8th–9th and 14th–15th centuries have also been proposed. Its function is also unclear: interpretations include a country palace, a khanqah, a caravanserai and a fortress-outpost.",
-  "description_ru": "Здание из сырцового кирпича, почти квадратное в плане (53,3×54,8 м), расположенное близ села Намуна в Термезском районе, за пределами средневековых стен Термеза; по углам — башни, входы с четырёх сторон, в центре — двор/зал, число помещений — более 50. Большинство исследователей считают, что оно построено в IX–X веках, в саманидский период, и несколько раз перестраивалось вплоть до XV века, однако предлагались и альтернативные датировки — VI–VII, VIII–IX и XIV–XV века. Его назначение также неясно: существуют толкования как загородного дворца, ханаки, караван-сарая или крепости-аванпоста.",
-  "fact_ru": "Всего в здании 54 помещения; археологи установили, что второй блок был кухней, на основании найденных там тандыра, посуды и очагов.",
+  "fact_uz": "«Moziydan sado»da berilgan tavsifga köra, örtadagi hovlining har bir tomoni 11,5 metr bölgan. Atrofidagi xonalar ikki qavatda joylaşgan.",
+  "fact_en": "The study in Moziydan sado describes a courtyard measuring 11.5 metres on each side, with rooms on two floors around it.",
+  "description_en": "Outside the walls of medieval Termez, near Namuna village, stands a nearly square mud-brick building about 54 metres on each side.\n\nPicture the building from above. A round tower stands at each corner and an entrance opens halfway along each wall. Choose any of the four doors and a vaulted passage leads you towards the centre. The crossing passages divide the building into four quarters.\n\nFrom a distance you can almost picture sentries in the towers. The architectural study in Moziydan sado draws attention to the broad arches on all four sides and openings that let daylight through the outer walls. It interprets the towers as ornamental. Other proposed uses for Qirqqiz include a country palace, a Sufi lodge and a caravanserai. Its original purpose remains open to debate.\n\nHow old is Qirqqiz? Many architectural studies put it somewhere between the ninth and twelfth centuries. An archaeological survey published by the University of Barcelona draws on E. Nekrasova’s excavations to argue for the fourteenth or fifteenth century. The two readings place the building centuries apart.",
+  "description_ru": "Кырккыз находится у селения Намуна, за стенами средневекового Термеза. Здание из сырцового кирпича почти квадратное, со сторонами около 54 метров.\n\nПредставьте здание сверху. На четырёх углах стоят круглые башни, а посередине каждой стены есть вход. С какой бы стороны вы ни вошли, сводчатый коридор приведёт к центру. Пересекаясь, проходы делят здание на четыре части.\n\nИздали легко представить на угловых башнях дозорных. Но автор архитектурного разбора в журнале «Moziydan sado» обращает внимание на широкие арочные проходы со всех четырёх сторон и световые проёмы в наружных стенах. По его мнению, башни служили украшением. Среди других версий назначения здания есть загородный дворец, ханака и караван-сарай. Вопрос остаётся открытым.\n\nСколько лет Кырккызу? Многие труды по архитектуре относят постройку к IX–XII векам. Авторы археологического отчёта, опубликованного Барселонским университетом, опираются на раскопки Е. Некрасовой и предлагают XIV–XV века. Оценки расходятся на несколько столетий.",
+  "fact_ru": "По описанию в журнале «Moziydan sado», каждая сторона внутреннего двора составляла 11,5 метра. Вокруг него в два этажа располагались комнаты.",
   "tradition_ru": "Название означает «сорок девушек». В предании говорится, что отважная Гулоим и её 40 подруг жили здесь и отразили нападение врага; по местной традиции, здание было первой академией/медресе для девушек, а по другому преданию, сюда были сосланы 40 жён правителя, — всё это легенды.",
   "name_en": "Kyrk-Kyz Fortress",
-  "era_ru": "Средневековье, исламский (считается саманидским)",
-  "era_en": "Medieval, Islamic (considered Samanid)",
-  "centuries_ru": "IX–X вв. (датировка спорна; перестраивалась в последующие века)",
-  "centuries_en": "9th–10th centuries (dating disputed; rebuilt in later centuries)",
+  "era_ru": "Средние века",
+  "era_en": "Middle Ages",
+  "centuries_ru": "IX–XII или XIV–XV вв. (датировка спорная)",
+  "centuries_en": "9th–12th or 14th–15th centuries (disputed)",
   "type_en": "Fortress-like building of debated function",
   "type_ru": "Здание крепостного типа, назначение спорно",
-  "tradition_en": "Qirqqiz means “forty girls”. Legend tells how Guloyim and her companions defended the fortress. Its identification as a girls’ school remains uncertain."
+  "tradition_en": "Qirqqiz means “forty girls”. Legend tells how Guloyim and her companions defended the fortress. Its identification as a girls’ school remains uncertain.",
+  "era_uz": "Örta asrlar",
+  "centuries_uz": "IX–XII yoki XIV–XV asrlar (bahsli)",
+  "description_uz_cyrl": "Термиз тумани, Намуна қишлоғи яқинида, ўрта аср Термизи деворларидан ташқарида деярли квадрат шаклдаги хом ғиштли бино сақланган. Унинг томонлари тахминан 54 метрдан.\n\nБино режасини кўз олдингизга келтиринг. Тўрт бурчакда тўрт думалоқ минора. Ҳар бир деворнинг ўртасидан эшик очилган. Қайси томондан кирманг, равоқли йўлак сизни марказга олиб боради. Кесишган йўлаклар бинони тўрт қисмга бўлади.\n\nМинораларга қараб бу ерда соқчилар турган деб ўйлаш осон. Аммо «Мозийдан садо» журналидаги меъморий таҳлил муаллифи ташқи деворлардаги ёруғлик тушадиган туйнуклар ва тўрт томондаги кенг равоқларга эътибор қаратади. Унингча, миноралар бинони безаш учун қурилган. Қирққизни дала саройи, хонақоҳ ёки карвонсарой деб талқин қилганлар ҳам бор. Дастлаб у нима мақсадда қурилгани ҳамон баҳсли.\n\nҚирққиз неча ёшда? Меъморчиликка оид кўплаб нашрларда IX–XII асрлар кўрсатилган. Барселона университети эълон қилган археологик ҳисоботда эса Э. Некрасова қазишмаларига таяниб XIV–XV асрлар таклиф этилган. Манбалардаги бу фарқ бир неча асрга тенг.",
+  "fact_uz_cyrl": "«Мозийдан садо»да берилган тавсифга кўра, ўртадаги ҳовлининг ҳар бир томони 11,5 метр бўлган. Атрофидаги хоналар икки қаватда жойлашган."
  },
  {
   "centuries": "miloddan avvalgi IV – milodiy II asrlar",
@@ -388,6 +400,10 @@
   "slug": "kampirtepa",
   "sources": [
    {
+    "title": "Visit Silk Road · Kampir Tepe",
+    "url": "https://visitsilkroad.org/destination/kampir-tepe/"
+   },
+   {
     "title": "Kampir Tepe — Wikipedia (EN)",
     "url": "https://en.wikipedia.org/wiki/Kampir_Tepe"
    },
@@ -402,13 +418,17 @@
    {
     "title": "Kampir Tepe — Maskanlar.uz (Muzrabot tumani, koordinatalar)",
     "url": "https://maskanlar.uz/en/places/kampirtepa"
+   },
+   {
+    "title": "L. Stančo · Southern Uzbekistan · The Graeco-Bactrian and Indo-Greek World · 2021, 249–285 · Ancient place names",
+    "url": "https://doi.org/10.4324/9781315108513-14"
    }
   ],
   "tradition_uz": "Ba'zi tadqiqotçilar, jumladan qazişma rahbari E. Rtveladze, Kampirtepa Ptolemey tilga olgan Oks (Amudaryo) böyidagi Aleksandriya şahri ekanini da'vo qiladi; bu aniqlaş bahsli bölib, xuddi şu nom Afğonistondagi Oyxonimga ham nisbat berilgan.",
   "type": "Qadimgi şahar-qal'a va daryo porti xarobasi (arxeologik yodgorlik)",
   "uncertainty_notes": null,
-  "fact_uz": "Kampirtepa sun'iy supa ustidagi xom ğişt şahar bölib, Amudaryodagi daryo porti tepasida joylaşgan; port çetida kemalarni yölga başlaş uçun mayoq bölgan.",
-  "fact_en": "Kampirtepa was a mud-brick town on an artificial terrace above a river port on the Amu Darya, with a lighthouse at the edge of the harbour to guide ships across the river.",
+  "fact_uz": "Kampirtepada Yunon-Baqtriya podşosi Yevtidem I davrida zarb etilgan tangalar topilgan. Lekin şahar nomi hali bahsli. Amudaryo böyidagi Iskandariya deb taxmin qilingan manzillar orasida Kampirtepa ham, Eski Termiz ham bor.",
+  "fact_en": "The finds include coins minted during the reign of the Greco-Bactrian king Euthydemus I. The town’s ancient name remains uncertain. Both Kampyrtepa and Old Termez have been proposed as sites of Alexandria on the Oxus.",
   "description_en": "The ruins of an ancient fortified town on a hill on the right bank of the Amu Darya, near Shorob village in Muzrabot district, about 30 km west of Termez. Its construction went through three stages — Hellenistic, Saka-Parthian and Kushan; the oldest part goes back to the 4th century BCE, while most of the fortifications visible today belong to the Kushan period of the 1st–2nd centuries CE. It was found in 1972 by E. Rtveladze; the inhabitants are thought to have left the place after the river changed its course.",
   "museum_exhibits": [
    {
@@ -422,7 +442,7 @@
    }
   ],
   "description_ru": "Руины древнего укреплённого города на холме на правом берегу Амударьи, в Музрабадском районе, близ села Шороб, примерно в 30 км к западу от Термеза. Его строительство проходило в три этапа — эллинистический, сако-парфянский и кушанский периоды; самая древняя часть восходит к IV веку до н. э., а большинство видимых сейчас укреплений относится к кушанскому периоду I–II веков. Город обнаружен в 1972 году Э. Ртвеладзе; считается, что жители покинули это место после того, как изменилось русло реки.",
-  "fact_ru": "Кампыртепа — город из сырцового кирпича на искусственной платформе, расположенный над речным портом на Амударье; на краю порта был маяк для направления судов.",
+  "fact_ru": "Здесь нашли монеты времени греко-бактрийского царя Евтидема I. Древнее имя города пока под вопросом. Среди мест, где исследователи ищут Александрию на Оксе, есть и Кампыртепа, и Старый Термез.",
   "tradition_ru": "Некоторые исследователи, в том числе руководитель раскопок Э. Ртвеладзе, утверждают, что Кампыртепа — это упоминаемый Птолемеем город Александрия на Оксе (Амударье); эта идентификация спорна, и то же название приписывали также Ай-Ханум в Афганистане.",
   "name_en": "Kampyrtepa",
   "era_ru": "От эллинистического до кушанского периода",
@@ -431,7 +451,8 @@
   "centuries_en": "4th century BCE – 2nd century CE",
   "type_en": "Fortified city and river port ruins",
   "type_ru": "Руины укреплённого города и речного порта",
-  "tradition_en": "Excavation director E. Rtveladze and other researchers proposed that Kampirtepa was Alexandria on the Oxus. Scholars continue to debate this identification."
+  "tradition_en": "Excavation director E. Rtveladze and other researchers proposed that Kampirtepa was Alexandria on the Oxus. Scholars continue to debate this identification.",
+  "fact_uz_cyrl": "Кампиртепада Юнон-Бақтрия подшоси Евтидем I даврида зарб этилган тангалар топилган. Лекин шаҳар номи ҳали баҳсли. Амударё бўйидаги Искандария деб тахмин қилинган манзиллар орасида Кампиртепа ҳам, Эски Термиз ҳам бор."
  },
  {
   "centuries": "XXI asr (2002-yilda oçilgan)",
@@ -493,7 +514,7 @@
   "era": "Yunon-Baqtriya – Kuşon – ilk örta asrlar",
   "centuries": "miloddan avvalgi III asr – milodiy VII asr (gullagan davri I–III asrlar)",
   "type": "arxeologik şahar xarobasi",
-  "description_uz": "Dalvarzintepa Şörçi tumanida, Şörçidan taxminan 10 km şimoli-şarqda joylaşgan, maydoni 47 gektarga yaqin qadimgi şahar xarobasidir. Yunon-Baqtriya davrida kiçik mustahkam manzil sifatida başlanib, Kuşon davrida (I–III asrlar) yirik şaharga aylangan; bu yerda buddaviy ibodatxonalar topilgan. 1972-yilda topilgan, umumiy oğirligi taxminan 36 kg bölgan I asrga oid oltin xazina Markaziy Osiyodagi eng yirik oltin xazinalardan biri hisoblanadi.",
+  "description_uz": "Dalvarzintepa Şörçi tumanida, Şörçidan taxminan 10 km şimoli-şarqda joylaşgan, maydoni 47 gektarga yaqin qadimgi şahar xarobasidir. Yunon-Baqtriya davrida kiçik mustahkam manzil sifatida başlanib, Kuşon davrida (I–III asrlar) yirik şaharga aylangan; bu yerda buddaviy ibodatxonalar topilgan. 1972-yilda topilgan, umumiy oğirligi taxminan 36 kg bölgan I asrga oid oltin xazina Markaziy Osiyodagi eng yirik oltin xazinalardan biri hisoblanadi.\n\nŞahar uylariga suv yer ostidagi quvurlardan kelgan. Katta uylarda ustunli ayvondan dahlizga, undan markaziy zalga ötilgan. Zalni yölak örab turgan. Uyda ibodat uçun ham joy ajratilgan. Şahar çetida esa kulollar mahallasi, ustaxonalar va xumdonlar topilgan.",
   "tradition_uz": "Mahalliy rivoyatda bu yerda bir vaqtlar gullab-yaşnagan şahar bölganı, qon tökilgani sababli odamlar bu yerga qayta joylaşişga jur'at etmagani va şahar tepaga aylangani aytiladi (TRIDM yozib olgan rivoyat).",
   "lat": 38.10111,
   "lon": 67.86056,
@@ -524,9 +545,9 @@
    }
   ],
   "uncertainty_notes": "District is Shorchi (TRIDM/maskanlar), not Denov, although often described as 'near Denau'. Pugachenkova's hypothesis that it was the first Kushan/Yuezhi capital is a hypothesis, not settled fact. Wikipedia infobox coordinates (38°06′04″N 67°51′38″E); approximate site centre. | G. Pugachenkova Dalvarzintepani Kushonlarning dastlabki poytaxti deb hisoblagan — bu ilmiy faraz, isbotlangan fakt emas. Koordinata en.wikipedia dagi 38°06′04″N 67°51′38″E dan olindi.",
-  "fact_uz": "Xazinadagi köp oltin yombilarda xaroşti yozuvlari bor: ularda yombining oğirligi va şartnomalar homiysi Mitra nomi körsatilgan, bu ularni Kuşon pul tizimi bilan boğlaydi.",
-  "fact_en": "Many gold ingots in the hoard bear Kharoshthi inscriptions giving the ingot's weight and naming Mitra, protector of contracts, linking them to the Kushan monetary system.",
-  "description_en": "Dalvarzintepa is the ruin of an ancient town of nearly 47 hectares in Shorchi district, about 10 km north-east of Shorchi. It began as a small fortified settlement in the Greco-Bactrian period and became a large town in the Kushan period (1st–3rd centuries CE); Buddhist temples have been found here. The 1st-century gold hoard found in 1972, weighing about 36 kg in total, is considered one of the largest gold hoards in Central Asia.",
+  "fact_uz": "Bir uydan marjon, bilaguzuk, sirğa va quyma oltin topilgan. Ayrim quymalarga vazni kxaroştxi yozuvida tuşirilgan.",
+  "fact_en": "In one house gold ingots were found alongside necklaces, bracelets and earrings. Some carried their weight engraved in Kharoshthi script.",
+  "description_en": "Dalvarzintepa is the ruin of an ancient town of nearly 47 hectares in Shorchi district, about 10 km north-east of Shorchi. It began as a small fortified settlement in the Greco-Bactrian period and became a large town in the Kushan period (1st–3rd centuries CE); Buddhist temples have been found here. The 1st-century gold hoard found in 1972, weighing about 36 kg in total, is considered one of the largest gold hoards in Central Asia.\n\nUnderground conduits carried water to the houses. In a large home a porch with columns led into a vestibule, then a hall ringed by a corridor. There was space for a household shrine too. At the edge of town excavators uncovered a whole quarter of potters’ workshops and kilns.",
   "museum_exhibits": [
    {
     "name_uz": "Kuşan oltin tangasi (Kanişka tasviri)",
@@ -565,8 +586,8 @@
     "period_ru": "Кушанский период"
    }
   ],
-  "description_ru": "Дальверзинтепа — руины древнего города площадью около 47 гектаров в Шурчинском районе, примерно в 10 км к северо-востоку от Шурчи. Начавшись в греко-бактрийский период как небольшое укреплённое поселение, в кушанский период (I–III века) он превратился в крупный город; здесь найдены буддийские храмы. Обнаруженный в 1972 году золотой клад I века общим весом около 36 кг считается одним из крупнейших золотых кладов Центральной Азии.",
-  "fact_ru": "На многих золотых слитках из клада есть надписи письмом кхароштхи: в них указаны вес слитка и имя Митры, покровителя договоров, что связывает их с кушанской денежной системой.",
+  "description_ru": "Дальверзинтепа — руины древнего города площадью около 47 гектаров в Шурчинском районе, примерно в 10 км к северо-востоку от Шурчи. Начавшись в греко-бактрийский период как небольшое укреплённое поселение, в кушанский период (I–III века) он превратился в крупный город; здесь найдены буддийские храмы. Обнаруженный в 1972 году золотой клад I века общим весом около 36 кг считается одним из крупнейших золотых кладов Центральной Азии.\n\nВ дома вода поступала по подземным водоводам. В большой усадьбе за айваном с колоннами находилась прихожая, дальше — зал, опоясанный коридором. В доме было и своё святилище. За пределами жилых кварталов, на окраине, археологи нашли мастерские и печи гончаров.",
+  "fact_ru": "В одном доме вместе с ожерельями, браслетами и серьгами нашли золотые слитки. На некоторых письмом кхароштхи обозначен вес.",
   "tradition_ru": "В местном предании говорится, что здесь когда-то был процветающий город, но из-за пролитой крови люди не решались селиться здесь вновь, и город превратился в холм (предание, записанное TRIDM).",
   "name_en": "Dalverzin-tepe",
   "era_ru": "Греко-Бактрия – Кушаны – раннее средневековье",
@@ -575,7 +596,9 @@
   "centuries_en": "3rd century BCE – 7th century CE (flourishing in the 1st–3rd centuries)",
   "type_en": "Ancient city ruins",
   "type_ru": "Руины древнего города",
-  "tradition_en": "A local story tells of a prosperous town abandoned after bloodshed. People feared returning, and a mound gradually covered the ruins."
+  "tradition_en": "A local story tells of a prosperous town abandoned after bloodshed. People feared returning, and a mound gradually covered the ruins.",
+  "description_uz_cyrl": "Далварзинтепа Шўрчи туманида, Шўрчидан тахминан 10 км шимоли-шарқда жойлашган, майдони 47 гектарга яқин қадимги шаҳар харобасидир. Юнон-Бақтрия даврида кичик мустаҳкам манзил сифатида бошланиб, Кушон даврида (I–III асрлар) йирик шаҳарга айланган; бу ерда буддавий ибодатхоналар топилган. 1972-йилда топилган, умумий оғирлиги тахминан 36 кг бўлган I асрга оид олтин хазина Марказий Осиёдаги энг йирик олтин хазиналардан бири ҳисобланади.\n\nШаҳар уйларига сув ер остидаги қувурлардан келган. Катта уйларда устунли айвондан даҳлизга, ундан марказий залга ўтилган. Зални йўлак ўраб турган. Уйда ибодат учун ҳам жой ажратилган. Шаҳар четида эса кулоллар маҳалласи, устахоналар ва хумдонлар топилган.",
+  "fact_uz_cyrl": "Бир уйдан маржон, билагузук, сирға ва қуйма олтин топилган. Айрим қуймаларга вазни кхароштхи ёзувида туширилган."
  },
  {
   "slug": "xolchayon",
@@ -585,7 +608,7 @@
   "era": "Yueçji / ilk Kuşon",
   "centuries": "miloddan avvalgi I asr örtalari (saroyning bezagi); manzil undan avvalgi ellinistik davrga ham boradi",
   "type": "arxeologik manzil, saroy/qabul zali xarobasi",
-  "description_uz": "Xolçayon Denov yaqinida, Surxon daryosi vodiysidagi arxeologik manzildir; bu yerda Yueçji (ilk Kuşon) hukmdorlarining kiçik saroyi yoki qabul zali deb hisoblanadigan bino qazib örgänilgan. 1959–1963-yillarda Galina Pugaçenkova qazişmalarida miloddan avvalgi I asr örtalariga oid, deyarli odam böyi barobar rangli loy haykallar va devoriy rasmlar topilgan. Haykallarda hukmdorlar, jangçilar va homiy xudolar tasvirlangan bölib, ular hozir Toşkent va Termiz muzeylarida saqlanadi.",
+  "description_uz": "Xolçayon Denov yaqinida, Surxon daryosi vodiysidagi arxeologik manzildir; bu yerda Yueçji (ilk Kuşon) hukmdorlarining kiçik saroyi yoki qabul zali deb hisoblanadigan bino qazib örgänilgan. 1959–1963-yillarda Galina Pugaçenkova qazişmalarida miloddan avvalgi I asr örtalariga oid, deyarli odam böyi barobar rangli loy haykallar va devoriy rasmlar topilgan. Haykallarda hukmdorlar, jangçilar va homiy xudolar tasvirlangan bölib, ular hozir Toşkent va Termiz muzeylarida saqlanadi.\n\nHaykallar zalning qayerida turgan? Pugaçenkova tiklagan manzarada uç devorning yuqori qismini börtma tasvirlar egallaydi. Törtinçi devorga rasm işlangan. Tasvirlarning ayrim parçalarigina saqlanib qolgan. Otliqlar kim ustidan ğalaba qozongani va saroy qaçon qurilgani haqida turli talqinlar bor.",
   "tradition_uz": null,
   "lat": 38.29361,
   "lon": 67.97889,
@@ -618,7 +641,7 @@
   "uncertainty_notes": "Palace date (mid-1st c. BCE, built by Heraus) is disputed; some sculptures may be later (e.g. Parthian king portrait possibly c.45–47 CE). Encyclopaedia Iranica: 38°17′37″N 67°58′44″E, converted to decimal. | Saroyning aniq vazifasi (hukmdor qarorgohi yoki ajdodlar ibodatxonasi) va sanasi bahsli. Koordinatalar Encyclopaedia Iranica dagi 38°17′37″N 67°58′44″E ga yaqin qiymatlardan olindi (38.2936, 67.9789).",
   "fact_uz": "Xolçayon haykallari 2022–2023-yillarda Parijdagi Luvr muzeyida ötkazilgan Özbekiston vohalariga bağışlangan körgazmaning eng e'tiborli eksponatlaridan biri bölgan.",
   "fact_en": "The Khalchayan statues were among the star attractions of the Louvre exhibition on the oases of Uzbekistan held in Paris in 2022–2023.",
-  "description_en": "Khalchayan is an archaeological site near Denov, in the Surkhan Darya valley, where a building thought to be a small palace or reception hall of the Yuezhi (early Kushan) rulers has been excavated. In Galina Pugachenkova's excavations of 1959–1963, nearly life-size coloured clay statues and wall paintings dating to the mid-1st century BCE were found. The statues depict rulers, warriors and patron deities, and are now kept in museums in Tashkent and Termez.",
+  "description_en": "Khalchayan is an archaeological site near Denov, in the Surkhan Darya valley, where a building thought to be a small palace or reception hall of the Yuezhi (early Kushan) rulers has been excavated. In Galina Pugachenkova's excavations of 1959–1963, nearly life-size coloured clay statues and wall paintings dating to the mid-1st century BCE were found. The statues depict rulers, warriors and patron deities, and are now kept in museums in Tashkent and Termez.\n\nWhere did the figures stand? In Pugachenkova’s reconstruction the groups occupied the upper parts of three walls of the hall. The fourth held paintings, now surviving only in fragments. The identity of the horsemen’s opponents and the date of the palace are still debated.",
   "museum_exhibits": [
    {
     "name_uz": "Xolçayon saroyi maketi",
@@ -630,7 +653,7 @@
     "period_ru": "Кушанский период"
    }
   ],
-  "description_ru": "Халчаян — археологический памятник близ Денау, в долине реки Сурхан; здесь раскопано здание, которое считается небольшим дворцом или приёмным залом правителей юэчжи (ранних кушан). При раскопках Галины Пугаченковой в 1959–1963 годах найдены относящиеся к середине I века до н. э. почти в человеческий рост раскрашенные глиняные статуи и настенные росписи. Статуи изображают правителей, воинов и божеств-покровителей и сейчас хранятся в музеях Ташкента и Термеза.",
+  "description_ru": "Халчаян — археологический памятник близ Денау, в долине реки Сурхан; здесь раскопано здание, которое считается небольшим дворцом или приёмным залом правителей юэчжи (ранних кушан). При раскопках Галины Пугаченковой в 1959–1963 годах найдены относящиеся к середине I века до н. э. почти в человеческий рост раскрашенные глиняные статуи и настенные росписи. Статуи изображают правителей, воинов и божеств-покровителей и сейчас хранятся в музеях Ташкента и Термеза.\n\nГде стояли фигуры? В реконструкции Пугаченковой скульптурные группы занимают верхнюю часть трёх стен зала. На четвёртой была роспись, от которой уцелели лишь фрагменты. Кого победили изображённые всадники и когда был построен дворец, исследователи продолжают обсуждать.",
   "fact_ru": "Статуи Халчаяна были одними из самых заметных экспонатов выставки, посвящённой оазисам Узбекистана, проходившей в 2022–2023 годах в Лувре в Париже.",
   "name_en": "Khalchayan",
   "era_ru": "Юэчжи / ранние Кушаны",
@@ -638,7 +661,8 @@
   "centuries_ru": "середина I в. до н. э. (украшение дворца); поселение восходит и к предшествующему эллинистическому периоду",
   "centuries_en": "mid-1st century BCE (palace decoration); the settlement also goes back to the preceding Hellenistic period",
   "type_en": "Palace and reception hall ruins",
-  "type_ru": "Руины дворца и приёмного зала"
+  "type_ru": "Руины дворца и приёмного зала",
+  "description_uz_cyrl": "Холчаён Денов яқинида, Сурхон дарёси водийсидаги археологик манзилдир; бу ерда Юечжи (илк Кушон) ҳукмдорларининг кичик саройи ёки қабул зали деб ҳисобланадиган бино қазиб ўргäнилган. 1959–1963-йилларда Галина Пугаченкова қазишмаларида милоддан аввалги I аср ўрталарига оид, деярли одам бўйи баробар рангли лой ҳайкаллар ва деворий расмлар топилган. Ҳайкалларда ҳукмдорлар, жангчилар ва ҳомий худолар тасвирланган бўлиб, улар ҳозир Тошкент ва Термиз музейларида сақланади.\n\nҲайкаллар залнинг қаерида турган? Пугаченкова тиклаган манзарада уч деворнинг юқори қисмини бўртма тасвирлар эгаллайди. Тўртинчи деворга расм ишланган. Тасвирларнинг айрим парчаларигина сақланиб қолган. Отлиқлар ким устидан ғалаба қозонгани ва сарой қачон қурилгани ҳақида турли талқинлар бор."
  },
  {
   "slug": "bolaliktepa",
@@ -1882,7 +1906,7 @@
   "era": "Ellinistik – Kuşon – örta asrlar",
   "centuries": "miloddan avvalgi IV–III asrlarda vujudga kelgan; 1220-yilda moğullar vayron qilgan, XVI–XVII asrlarda qisman qayta jonlangan",
   "type": "Qadimgi şahar xarobalari (arxeologik yodgorlik)",
-  "description_uz": "Hozirgi Termizdan taxminan 5 km şimoli-ğarbda, Amudaryo böyida joylaşgan, umumiy maydoni taxminan 500 gektar bölgan qadimgi şahar xarobalari bölib, ark (qal'a), ikki şahriston va raboddan iborat. Kuşon davrida Şimoliy Baqtriyaning yirik ma'muriy va mafkuraviy markazi bölgan şahar 1220-yilda moğullar tomonidan vayron qilingan va keyinçalik faqat qisman qayta jonlangan.",
+  "description_uz": "Hozirgi Termizdan taxminan 5 km şimoli-ğarbda, Amudaryo böyida joylaşgan, umumiy maydoni taxminan 500 gektar bölgan qadimgi şahar xarobalari bölib, ark (qal'a), ikki şahriston va raboddan iborat. Kuşon davrida Şimoliy Baqtriyaning yirik ma'muriy va mafkuraviy markazi bölgan şahar 1220-yilda moğullar tomonidan vayron qilingan va keyinçalik faqat qisman qayta jonlangan.\n\nBu yerda kosa siniği ham uzoq savdo aloqalaridan darak bera oladi. Olimlar TA6 deb belgilagan namunaning tarkibi Iroqdagi Samarro va Basra sopoliga yaqin çiqqan. Uning sirtini qalayli sir qoplagan. Mahalliy kulollar ham oq idiş yasagan. Ular yupqa oq loy ustidan şaffof sir yurgizgan.",
   "tradition_uz": "UNESCO hujjatida şaharning ellinistik davrda Demetriya, Kuşon davrida Tarmit deb atalgani aytiladi; bu identifikatsiyalar ilmiy taxmin sifatida qaralişi kerak, aniq isbotlangan nom emas.",
   "lat": 37.263889,
   "lon": 67.193056,
@@ -1898,6 +1922,10 @@
   "uncertainty_notes": "Coordinates are the UNESCO Tentative List centre point for the 500 ha property, not a single building. The site overlaps in space with already-listed Fayoztepa, Qoratepa, Sulton Saodat and Hakim at-Termiziy; it is included as the city ruins themselves, distinct from those components.",
   "sources": [
    {
+    "title": "Islamic glazed wares from ancient Termez (southern Uzbekistan) · TA1, TA6, TS1",
+    "url": "https://upcommons.upc.edu/bitstream/handle/2117/340648/Termez-final.pdf?sequence=3"
+   },
+   {
     "title": "UNESCO Tentative List — Ancient Termiz (5298)",
     "url": "https://whc.unesco.org/en/tentativelists/5298"
    },
@@ -1908,7 +1936,7 @@
   ],
   "fact_uz": "Eski Termiz arkidagi madaniy qatlamlar qalinligi 2 metrdan 19 metrgaça yetadi. Bu şahar hayotining ming yilliklar davomida bir joyning özida qatlam-qatlam bölib saqlanganini körsatadi.",
   "fact_en": "The cultural layers on the citadel of Old Termiz are between 2 and 19 metres thick. This shows that the city's life was preserved layer upon layer in the same place over millennia.",
-  "description_en": "The ruins of the ancient city, located approximately 5 km north-west of present-day Termiz on the bank of the Amudaryo and covering a total area of approximately 500 hectares, consist of a citadel (ark), two shahristans and a rabad. The city, which in the Kushan period was a major administrative and ideological centre of Northern Bactria, was destroyed by the Mongols in 1220 and later revived only partially.",
+  "description_en": "The ruins of the ancient city, located approximately 5 km north-west of present-day Termiz on the bank of the Amudaryo and covering a total area of approximately 500 hectares, consist of a citadel (ark), two shahristans and a rabad. The city, which in the Kushan period was a major administrative and ideological centre of Northern Bactria, was destroyed by the Mongols in 1220 and later revived only partially.\n\nEven a broken bowl can hint at the reach of trade. The clay in sample TA6 resembles pottery from Samarra and Basra in Iraq. An opaque tin glaze covers it. Potters in and around Termez also made white vessels, applying a transparent glaze over a thin coat of white clay.",
   "museum_exhibits": [
    {
     "name_uz": "Fil tasvirlangan me'moriy bezak",
@@ -1947,7 +1975,7 @@
     "period_ru": "Раннее Средневековье"
    }
   ],
-  "description_ru": "Руины древнего города общей площадью около 500 гектаров, расположенные примерно в 5 км к северо-западу от современного Термеза, на берегу Амударьи, состоят из арка (цитадели), двух шахристанов и рабада. Город, в кушанский период бывший крупным административным и идеологическим центром Северной Бактрии, был разрушен монголами в 1220 году и впоследствии лишь частично возродился.",
+  "description_ru": "Руины древнего города общей площадью около 500 гектаров, расположенные примерно в 5 км к северо-западу от современного Термеза, на берегу Амударьи, состоят из арка (цитадели), двух шахристанов и рабада. Город, в кушанский период бывший крупным административным и идеологическим центром Северной Бактрии, был разрушен монголами в 1220 году и впоследствии лишь частично возродился.\n\nО дальних связях города рассказывает даже черепок. Образец TA6 по составу близок керамике из Самарры и Басры в Ираке. Сверху лежит непрозрачная оловянная глазурь. Термезские мастера тоже делали светлую посуду, нанося прозрачную глазурь поверх тонкого слоя белой глины.",
   "fact_ru": "Толщина культурных слоёв в арке Старого Термеза достигает от 2 до 19 метров. Это показывает, что жизнь города тысячелетиями сохранялась слой за слоем на одном и том же месте.",
   "tradition_ru": "В документе ЮНЕСКО говорится, что в эллинистический период город назывался Деметрией, а в кушанский — Тармитом; эти идентификации следует рассматривать как научные предположения, а не как точно доказанные названия.",
   "name_en": "Old Termez Ruins",
@@ -1957,7 +1985,8 @@
   "centuries_en": "arose in the 4th–3rd centuries BCE; destroyed by the Mongols in 1220, partly revived in the 16th–17th centuries",
   "type_en": "Ancient city ruins",
   "type_ru": "Руины древнего города",
-  "tradition_en": "A UNESCO description associates the settlement with Hellenistic Demetria and Kushan Tarmit. Both identifications remain hypotheses."
+  "tradition_en": "A UNESCO description associates the settlement with Hellenistic Demetria and Kushan Tarmit. Both identifications remain hypotheses.",
+  "description_uz_cyrl": "Ҳозирги Термиздан тахминан 5 км шимоли-ғарбда, Амударё бўйида жойлашган, умумий майдони тахминан 500 гектар бўлган қадимги шаҳар харобалари бўлиб, арк (қалъа), икки шаҳристон ва рабоддан иборат. Кушон даврида Шимолий Бақтриянинг йирик маъмурий ва мафкуравий маркази бўлган шаҳар 1220-йилда моғуллар томонидан вайрон қилинган ва кейинчалик фақат қисман қайта жонланган.\n\nБу ерда коса синиғи ҳам узоқ савдо алоқаларидан дарак бера олади. Олимлар ТА6 деб белгилаган намунанинг таркиби Ироқдаги Самарро ва Басра сополига яқин чиққан. Унинг сиртини қалайли сир қоплаган. Маҳаллий кулоллар ҳам оқ идиш ясаган. Улар юпқа оқ лой устидан шаффоф сир юргизган."
  },
  {
   "slug": "ayritom",
@@ -2248,13 +2277,17 @@
   "era": "Ilk temir davri – Kuşon – ilk örta asrlar",
   "centuries": "miloddan avvalgi I mingyillik örtalaridan milodiy I mingyillik örtalarigaça (milliy röyxatda mil. avv. VII–V asrlar deb körsatilgan)",
   "type": "Istehkomli şahar xarobalari (arxeologik yodgorlik)",
-  "description_uz": "Şerobodning şimoli-şarqida joylaşgan, maydoni taxminan 8 gektar bölgan köp burçakli şahar xarobalari bölib, ikki darvozasi minoralar bilan mustahkamlangan va şimoli-ğarbiy burçagida baland ark bölgan. Şerobod vohasining eng yirik istehkomli manzilgohi hisoblanadi, Kuşon davrida gullab-yaşnagan va 2002–2006-yillarda çex-özbek ekspeditsiyasi tomonidan qazilgan.",
+  "description_uz": "Şerobodning şimoli-şarqida joylaşgan, maydoni taxminan 8 gektar bölgan köp burçakli şahar xarobalari bölib, ikki darvozasi minoralar bilan mustahkamlangan va şimoli-ğarbiy burçagida baland ark bölgan. Şerobod vohasining eng yirik istehkomli manzilgohi hisoblanadi, Kuşon davrida gullab-yaşnagan va 2002–2006-yillarda çex-özbek ekspeditsiyasi tomonidan qazilgan.\n\nQazişma rejasida 7B deb belgilangan joyda polning ayrim qismlari saqlangan. Şu yerdan labiga kiyik tasviri bosilgan xum parçalari topilgan. Öşa xumning yana bir bölagi bir metrça yuqoridan çiqqan. Faqat çuqurligiga qarab hukm qilinganda, bir idişning siniqlari ikki davrga ajralib ketar edi.",
   "tradition_uz": null,
   "lat": 37.619396,
   "lon": 67.088516,
   "photo": null,
   "uncertainty_notes": "Area given as 7.5-8 ha in Uzbek/Czech sources and 12.3 ha in Vici; identification with ancient Branchides is a hypothesis and is not stated as fact. Coordinates from Vici (sourced to Stanco 2020).",
   "sources": [
+   {
+    "title": "K. Abdullaev, L. Stančo · Excavation of Jandavlattepa · CIAA Newsletter 19 · 2004, 8 · Area 7B",
+    "url": "https://mc.dlib.nyu.edu/files/books/isaw_ciaa000019/isaw_ciaa000019_lo.pdf#page=14"
+   },
    {
     "title": "Jondavlattepa — Özbekiston milliy ensiklopediyasi (uz.wikipedia)",
     "url": "https://uz.wikipedia.org/wiki/Jondavlattepa"
@@ -2270,8 +2303,8 @@
   ],
   "fact_uz": "Jondavlattepa qadimgi Branxidlar şahri bölgan bölüşi mumkin degan taxmin bor. Bu hali isbotlanmagan ilmiy faraz bölib, yodgorlikning qadimgi nomi aniq belgilanmagan.",
   "fact_en": "Jondavlattepa has been proposed as a candidate for the ancient city of Branchides. This remains an unproven scholarly hypothesis, and the site's ancient name has not been firmly established.",
-  "description_en": "Polygonal city ruins of about 8 hectares north-east of Sherobod, with two gates strengthened by towers and a high citadel in the north-western corner. It is considered the largest fortified settlement of the Sherobod oasis, flourished in the Kushan period and was excavated by a Czech–Uzbek expedition in 2002–2006.",
-  "description_ru": "Руины многоугольного города площадью около 8 гектаров, расположенные к северо-востоку от Шерабада; двое его ворот были укреплены башнями, а в северо-западном углу находился высокий арк. Он считается крупнейшим укреплённым поселением Шерабадского оазиса, процветал в кушанский период и раскапывался в 2002–2006 годах чешско-узбекской экспедицией.",
+  "description_en": "Polygonal city ruins of about 8 hectares north-east of Sherobod, with two gates strengthened by towers and a high citadel in the north-western corner. It is considered the largest fortified settlement of the Sherobod oasis, flourished in the Kushan period and was excavated by a Czech–Uzbek expedition in 2002–2006.\n\nIn the trench labelled 7B just patches of floor survived. Nearby lay pieces of a storage jar with a deer stamped on its rim. Another piece of the same jar surfaced about a metre higher. Dating the finds by depth alone could have put pieces of one vessel in two different periods.",
+  "description_ru": "Руины многоугольного города площадью около 8 гектаров, расположенные к северо-востоку от Шерабада; двое его ворот были укреплены башнями, а в северо-западном углу находился высокий арк. Он считается крупнейшим укреплённым поселением Шерабадского оазиса, процветал в кушанский период и раскапывался в 2002–2006 годах чешско-узбекской экспедицией.\n\nНа участке 7Б местами сохранился пол. Там нашли фрагменты большого сосуда с оттиском оленя на венчике. Ещё один его фрагмент лежал примерно на метр выше. Если бы о времени судили только по глубине, части одного сосуда могли бы отнести к разным эпохам.",
   "fact_ru": "Существует предположение, что Джандавлаттепа могла быть древним городом Бранхидов. Это пока недоказанная научная гипотеза, и древнее название памятника точно не установлено.",
   "name_en": "Jondavlattepa",
   "era_ru": "Ранний железный век – Кушаны – раннее средневековье",
@@ -2279,7 +2312,8 @@
   "centuries_ru": "от середины I тысячелетия до н. э. до середины I тысячелетия н. э. (в национальном реестре указано VII–V вв. до н. э.)",
   "centuries_en": "from the mid-1st millennium BCE to the mid-1st millennium CE (national register lists 7th–5th centuries BCE)",
   "type_en": "Fortified city ruins",
-  "type_ru": "Руины укреплённого города"
+  "type_ru": "Руины укреплённого города",
+  "description_uz_cyrl": "Шерободнинг шимоли-шарқида жойлашган, майдони тахминан 8 гектар бўлган кўп бурчакли шаҳар харобалари бўлиб, икки дарвозаси миноралар билан мустаҳкамланган ва шимоли-ғарбий бурчагида баланд арк бўлган. Шеробод воҳасининг энг йирик истеҳкомли манзилгоҳи ҳисобланади, Кушон даврида гуллаб-яшнаган ва 2002–2006-йилларда чех-ўзбек экспедицияси томонидан қазилган.\n\nҚазишма режасида 7Б деб белгиланган жойда полнинг айрим қисмлари сақланган. Шу ердан лабига кийик тасвири босилган хум парчалари топилган. Ўша хумнинг яна бир бўлаги бир метрча юқоридан чиққан. Фақат чуқурлигига қараб ҳукм қилинганда, бир идишнинг синиқлари икки даврга ажралиб кетар эди."
  },
  {
   "slug": "budrach",
@@ -2289,13 +2323,17 @@
   "era": "Antik davr – örta asrlar (Çağoniyon poytaxti)",
   "centuries": "miloddan avvalgi ilk asrlardan XVI asr başigaça deb beriladi; gullagan davri ilk örta asrlar va Somoniylar davri",
   "type": "Şahar xarobalari (arxeologik yodgorlik)",
-  "description_uz": "Denovdan 6 km janubi-şarqda, Qizilsuvning Surxondaryoga quyiliş joyida joylaşgan şahar xarobalari bölib, örta asr Çağoniyon (Sağoniyon) poytaxti bilan aynanlaştiriladi. Ark va taxminan 50 gektarlik şahriston devor hamda xandak bilan öralgan bölib, Dunyotepa qismida X–XI asrlarga oid xonalar qazilgan.",
+  "description_uz": "Denovdan 6 km janubi-şarqda, Qizilsuvning Surxondaryoga quyiliş joyida joylaşgan şahar xarobalari bölib, örta asr Çağoniyon (Sağoniyon) poytaxti bilan aynanlaştiriladi. Ark va taxminan 50 gektarlik şahriston devor hamda xandak bilan öralgan bölib, Dunyotepa qismida X–XI asrlarga oid xonalar qazilgan.\n\nDunyotepadan 180 metr şimolda topilgan öraning çuqurligi 2,2 metrça saqlangan. Bronza buyumlar ostidagi ğiştlardan ham pastroqda suyaklar, sopol parçalari va oq sirli piyola bor edi. Piyolaning tubiga kök rangda bir qator arabça yozuv tuşirilgan. Bir joyning özida xazina bilan kundalik turmuş izlari yonma-yon saqlanib qolgan.",
   "tradition_uz": "«Budraç» nomi ba'zan buddaviylik bilan boğlab izohlanadi; ilmiy adabiyotda u kişi ismi (yaboqu qabilasi başliği) sifatida ham keltiriladi, şuning uçun etimologiya aniq emas.",
   "lat": null,
   "lon": null,
   "photo": null,
   "uncertainty_notes": "Identification with medieval Chaghaniyan is the Pugachenkova/Rtveladze consensus ('in all probability'), not epigraphically proven. Ark/shahristan hill names (Amozortepa/Dunyotepa) are swapped between some sources.",
   "sources": [
+   {
+    "title": "Клад средневековых бронзовых изделий с городища Будрач · 26–27 · NYU ISAW",
+    "url": "https://archive.nyu.edu/bitstream/2451/43024/1/isawdca_000553.pdf#page=28"
+   },
    {
     "title": "Ilyasov — Central Asian Ceramics / Budrach site (San'at)",
     "url": "https://sanat.orexca.com/2008/2008-3/jangar_ilyasov-2/"
@@ -2309,11 +2347,11 @@
     "url": "https://woscu.org/news/detail/news/1450"
    }
   ],
-  "fact_uz": "1987-yilda Budraçda XI asr örtasiga oid katta bronza buyumlar xazinasi topildi. U Çağoniyon nafaqat poytaxt, balki bronza metallga işlov beriş markazi bölganini körsatadi.",
-  "fact_en": "In 1987 a large hoard of bronze objects dating to the mid-11th century was found at Budrach. It shows that Chaghaniyan was not only a capital but also a centre of bronze metalworking.",
-  "description_en": "City ruins 6 km south-east of Denov, where the Qizilsuv flows into the Surkhandarya, identified with the medieval capital of Chaghaniyan (Saghaniyan). The citadel and the roughly 50-hectare shahristan were surrounded by a wall and moat, and 10th–11th-century rooms were excavated in the Dunyotepa part.",
-  "description_ru": "Руины города, расположенные в 6 км к юго-востоку от Денау, у впадения Кызылсу в Сурхандарью, отождествляются со средневековой столицей Чаганиана (Саганиана). Арк и шахристан площадью около 50 гектаров окружены стеной и рвом, а в части Дуньётепа раскопаны помещения X–XI веков.",
-  "fact_ru": "В 1987 году в Будраче был найден большой клад бронзовых изделий, относящийся к середине XI века. Он показывает, что Чаганиан был не только столицей, но и центром обработки бронзового металла.",
+  "fact_uz": "1987 yilgi topilmalar orasida qariyb 36 ta bronza hovonça bor edi. Buyumlarning bir qismi siniq bölganidan, qazişma haqida yozgan olimlar ularning umumiy sonini aniq aytişga şoşilmagan.",
+  "fact_en": "The 1987 finds included about 36 bronze mortars. Some pieces were broken, so the excavators held back from giving an exact count of all the objects in the hoard.",
+  "description_en": "City ruins 6 km south-east of Denov, where the Qizilsuv flows into the Surkhandarya, identified with the medieval capital of Chaghaniyan (Saghaniyan). The citadel and the roughly 50-hectare shahristan were surrounded by a wall and moat, and 10th–11th-century rooms were excavated in the Dunyotepa part.\n\nA pit 180 metres north of Dunyotepa survived to a depth of 2.2 metres. Below the bronzes lay a layer of bricks. Deeper still were animal bones, pottery and a white-glazed bowl with a line of Arabic painted in blue on the bottom. Beneath the treasure lay traces of ordinary meals.",
+  "description_ru": "Руины города, расположенные в 6 км к юго-востоку от Денау, у впадения Кызылсу в Сурхандарью, отождествляются со средневековой столицей Чаганиана (Саганиана). Арк и шахристан площадью около 50 гектаров окружены стеной и рвом, а в части Дуньётепа раскопаны помещения X–XI веков.\n\nВ 180 метрах к северу от Дунётепа уцелела яма глубиной 2,2 метра. Под бронзой был слой кирпичей, ещё ниже — кости животных, керамика и пиала под белой глазурью. На её дне синей краской вывели строку по-арабски. Под кладом уцелели следы повседневной жизни.",
+  "fact_ru": "Среди находок 1987 года было около 36 бронзовых ступок. Часть вещей сохранилась в обломках, поэтому авторы первого отчёта воздержались от точного подсчёта всех предметов клада.",
   "tradition_ru": "Название «Будрач» иногда объясняют, связывая его с буддизмом; в научной литературе оно приводится и как имя человека (вождя племени ябаку), поэтому этимология неясна.",
   "name_en": "Budrach-tepa (Chaghanian)",
   "era_ru": "Античность – средневековье (столица Чаганиана)",
@@ -2322,7 +2360,9 @@
   "centuries_en": "from the first centuries BCE to the early 16th century; flourishing in the early medieval and Samanid periods",
   "type_en": "City ruins",
   "type_ru": "Руины города",
-  "tradition_en": "Some accounts connect the name Budrach to Buddhism. Scholars also record it as the name of a Yabaqu leader. Its origin remains uncertain."
+  "tradition_en": "Some accounts connect the name Budrach to Buddhism. Scholars also record it as the name of a Yabaqu leader. Its origin remains uncertain.",
+  "description_uz_cyrl": "Деновдан 6 км жануби-шарқда, Қизилсувнинг Сурхондарёга қуйилиш жойида жойлашган шаҳар харобалари бўлиб, ўрта аср Чағониён (Сағониён) пойтахти билан айнанлаштирилади. Арк ва тахминан 50 гектарлик шаҳристон девор ҳамда хандак билан ўралган бўлиб, Дунётепа қисмида X–XI асрларга оид хоналар қазилган.\n\nДунётепадан 180 метр шимолда топилган ўранинг чуқурлиги 2,2 метрча сақланган. Бронза буюмлар остидаги ғиштлардан ҳам пастроқда суяклар, сопол парчалари ва оқ сирли пиёла бор эди. Пиёланинг тубига кўк рангда бир қатор арабча ёзув туширилган. Бир жойнинг ўзида хазина билан кундалик турмуш излари ёнма-ён сақланиб қолган.",
+  "fact_uz_cyrl": "1987 йилги топилмалар орасида қарийб 36 та бронза ҳовонча бор эди. Буюмларнинг бир қисми синиқ бўлганидан, қазишма ҳақида ёзган олимлар уларнинг умумий сонини аниқ айтишга шошилмаган."
  },
  {
   "slug": "bandixontepa-2",

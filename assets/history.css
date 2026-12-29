@@ -167,3 +167,14 @@
  .chron-main,.chron-main header{scroll-margin-top:8rem}
  .chron-main .chron-events{margin-left:.45rem}
 }
+
+.travel .trade-heading,.regional h2[id]{scroll-margin-top:8rem;margin:2rem 0 1rem}
+.travel .trade-heading{padding:1.2rem;background:#e8efe8;border-left:.25rem solid var(--accent)}
+.regional details.annual{border-top:1px solid var(--rule);padding:.65rem 0;font-variant-numeric:tabular-nums}
+.regional .annual summary{font-size:1.1rem;cursor:pointer;line-height:1.5}
+.regional .annual small,.regional .stat-source{display:block;font:normal .97rem/1.5 var(--font-body)}
+.regional table{display:table;table-layout:fixed;width:100%}
+.regional th{width:3.6rem;text-align:left;font-weight:500}
+.regional td:last-child{width:5.6rem;text-align:right}
+.regional td span{display:block;height:.7rem;background:var(--accent);border-radius:0 .2rem .2rem 0}
+.regional .annual a,.regional .stat-source{text-decoration:underline;text-underline-offset:.18em}

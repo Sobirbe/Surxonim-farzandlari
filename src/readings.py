@@ -50,6 +50,9 @@ class Readings:
         articles = []
         for s in self.stories:
             slug, heading = s['slug'], escape(s['title'][lang])
+            if 'section' in s:
+                section = s['section']
+                articles.append(f'<h2 class="trade-heading" id="{escape(section["id"])}">{escape(section["title"][lang])}</h2>')
             parts = []
             for part in s['parts']:
                 body = ''.join(f'<p>{escape(line)}</p>' for line in part['text'][lang].splitlines())
@@ -81,7 +84,8 @@ class Readings:
 
     def layout(self, lang, title, lead, articles):
         site = self.site
-        nav = ''.join(f'<a href="#{s["slug"]}">{escape(s["title"][lang])}</a>' for s in self.stories)
+        choices = [s["section"] for s in self.stories if "section" in s] + self.stories
+        nav = ''.join(f'<a href="#{s.get("id") or s["slug"]}">{escape(s["title"][lang])}</a>' for s in choices)
         return f"""<div class="chronicle travel">
 <a href="{site.url(lang,'tarix/')}">← {site.history.title(lang)}</a>
 <h1>{title}</h1><p class="chron-lead">{lead}</p>

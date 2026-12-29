@@ -11,6 +11,7 @@ from toponyms import Toponyms
 from travellers import Travellers
 from cities import LostCities
 from everyday import EverydayLife
+from region_stats import RegionStats
 from photos import PhotoHistory
 from legends import Legends
 from collections import Counter, defaultdict
@@ -173,7 +174,7 @@ def story_text(st, field, lang):
     value = st.get(field+"_"+lang) or st.get(field+"_uz") or st.get(field) or ""
     if isinstance(value, list):
         value = " · ".join(f"{row['label']}: {row['value']}" for row in value)
-    return to_cyrl(value) if lang == "uz_cyrl" else value
+    return to_cyrl(value) if lang == "uz_cyrl" and not st.get(field+"_uz_cyrl") else value
 
 
 def mname(m,lang):
@@ -184,7 +185,7 @@ def mname(m,lang):
                        for part in re.split(r"(\b[IVXLCDM]+\b)", name))
     return m.get("name_"+lang) or m.get("name_uz","")
 def mfield(m,field,lang):
-    if lang=="uz_cyrl": return to_cyrl(m.get(field+"_uz") or m.get(field) or "")
+    if lang=="uz_cyrl": return m.get(field+"_uz_cyrl") or to_cyrl(m.get(field+"_uz") or m.get(field) or "")
     return m.get(field+"_"+lang) or m.get(field+"_uz") or m.get(field) or ""
 
 
@@ -216,7 +217,14 @@ class Site:
         self.travellers = Travellers(self, load("travellers.json"), LANGS)
         self.cities = LostCities(self, load("lost_cities.json"), LANGS)
         self.everyday = EverydayLife(self, load("everyday.json"), LANGS)
+        self.stats = RegionStats(self, load("region_stats.json"))
         self.photos = PhotoHistory(self, load("photo_history.json"), BASE)
+        # Use the credited local copy only when it is the same Commons photograph.
+        self.album_sources = {p["source"]: p for album in self.photos.albums.values() for p in album}
+        for item in self.monuments + self.stories:
+            photo = item.get("photo") or {}
+            if photo.get("source_url") in self.album_sources:
+                photo["url"] = self.photos.assets + self.album_sources[photo["source_url"]]["file"]
         self.legends = Legends(self, load("legends.json"), LANGS)
         self.readings = (self.travellers, self.cities, self.everyday)
         self.pages = []  # (relative path) for sitemap
@@ -243,7 +251,7 @@ class Site:
          (t("Şaxslar","Шахслар","Личности","People"),
           [("katalog/",UI["directory"][lang]),("tarixiy-siymolar/",UI["historical"][lang]),("sohalar/",UI["occupations"][lang])]),
          (t("Tarix","Тарих","История","History"),
-          [("tarix/",self.history.title(lang)),("tarix/hudud/",self.history.local_title(lang)),(self.toponyms.path,self.toponyms.title(lang)),*((group.path,group.title(lang)) for group in self.readings),(self.photos.path,self.photos.title(lang)),("yodgorliklar/",t("Tarixiy yodgorliklar","Тарихий ёдгорликлар","Памятники","Monuments")),("davrlar/",t("Asrlar böyiça şaxslar","Асрлар бўйича шахслар","Люди по векам","People by century"))]),
+          [("tarix/",self.history.title(lang)),("tarix/hudud/",self.history.local_title(lang)),(self.toponyms.path,self.toponyms.title(lang)),*((group.path,group.title(lang)) for group in self.readings),(self.stats.path,self.stats.title(lang)),(self.photos.path,self.photos.title(lang)),("yodgorliklar/",t("Tarixiy yodgorliklar","Тарихий ёдгорликлар","Памятники","Monuments")),("davrlar/",t("Asrlar böyiça şaxslar","Асрлар бўйича шахслар","Люди по векам","People by century"))]),
          (t("Madaniyat","Маданият","Культура","Culture"),
           [("hikoyalar/",t("Surxon hikoyalari","Сурхон ҳикоялари","Истории Сурхана","Surkhan Stories")),("adabiy-meros/",UI["literature"][lang])]),
          (t("Sayohat","Саёҳат","Путешествие","Travel"),
@@ -361,6 +369,7 @@ class Site:
         for lang in LANGS:
             self.history.build(lang, SITE_ORIGIN)
             self.photos.build(lang)
+            self.stats.build(lang)
             self.toponyms.build(lang)
             for group in self.readings:
                 group.build(lang)
@@ -972,6 +981,10 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         terr = self.tmap.get(st.get("district_id"), {})
         ph = st.get("photo") or {}
         img = f'<img class="story-hero" src="{esc(ph["url"])}" alt="" loading="lazy">' if ph.get("url") else ""
+        if img and ph["url"].startswith(self.photos.assets):
+            alt = esc(story_text(st, "place", lang))
+            credit = self.photos.credit(lang, self.album_sources[ph['source_url']])
+            img = f'<img class="story-hero" src="{esc(ph["url"])}" alt="{alt}" loading="lazy"><div class="small">{credit}</div>'
         paras = "".join(f"<p>{esc(x)}</p>" for x in story_text(st,"narrative",lang).split("\n\n") if x.strip())
         body = f"""
 <p class="centre eyebrow">{esc(story_text(st,"place",lang))}{" · " + esc(terr["name"][lang]) if terr else ""}</p>
@@ -982,7 +995,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 <h2 class="centre">{self.L(lang,"Rivoyat va talqin","Ривоят ва талқин","Предания и интерпретации","Tradition and interpretation") if not isinstance(st.get("documented_note_uz"),list) else self.L(lang,"Izoh","Изоҳ","Примечание","Context")}</h2>
 <p>{esc(story_text(st,"legend_note",lang))}</p>
 <h2 class="centre">{self.L(lang,"Manbalarda","Манбаларда","Что говорят источники","What the sources say")}</h2>
-<p>{esc(story_text(st,"documented_note",lang))}</p>
+{self.md_lite(story_text(st,"documented_note",lang))}
 {self.legends.related(lang, "story", st["slug"])}
 {self.sources_html(lang, st)}"""
         self.page(lang, f"hikoyalar/{st['slug']}/", story_text(st,"title",lang), body, current="hikoyalar/")
@@ -1097,6 +1110,8 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
                   f'<a href="{esc(ph.get("license_url",""))}">{esc(ph.get("license",""))}</a>, '
                   f'<a href="{esc(ph.get("source_url",""))}">Wikimedia Commons</a></p>') if ph else ""
         srcs = "".join(f'<li><a href="{esc(x.get("url",""))}">{esc(x.get("title",""))}</a></li>' for x in m.get("sources", []))
+        intro, *rest = mfield(m,"description",lang).split("\n\n")
+        description = f'<p class="intro">{esc(intro)}</p>' + ''.join(f'<p>{esc(p)}</p>' for p in rest)
         coords = (f' · {m["lat"]:.5f}, {m["lon"]:.5f} · '
                   f'<a href="https://www.openstreetmap.org/?mlat={m["lat"]}&mlon={m["lon"]}#map=13/{m["lat"]}/{m["lon"]}">{self.L(lang,"Xaritada oçiş","Харитада очиш","Открыть карту","Open map")}</a>'
                   ) if m.get("lat") and m.get("lon") else ""
@@ -1106,8 +1121,8 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
 <p class="centre lede">{esc(mfield(m,"era",lang))} · {esc(mfield(m,"centuries",lang))}</p>
 <div class="centre">{self.monument_img(m,lang, "story-hero")}
 <p class="small centre"><strong>{self.L(lang, "Manzil", "Манзил", "Адрес", "Address")}:</strong> {esc(terr["name"][lang]) if terr else ""}, {self.L(lang, "Surxondaryo viloyati", "Сурхондарё вилояти", "Сурхандарьинская область", "Surkhandarya region")}{coords}</p>{credit}</div>
-<p class="intro">{esc(m.get("description_"+lang) or (to_cyrl(m.get("description_uz","")) if lang=="uz_cyrl" else m.get("description_uz","")))}</p>
-{f'<p class="fact"><strong>{self.L(lang,"Qiziqarli fakt","Қизиқарли факт","Интересный факт","Interesting fact")}:</strong> {esc(m.get("fact_"+lang) or (to_cyrl(m.get("fact_uz","")) if lang=="uz_cyrl" else m.get("fact_uz","")))}</p>' if m.get("fact_uz") else ""}
+{description}
+{f'<p class="fact"><strong>{self.L(lang,"Qiziqarli fakt","Қизиқарли факт","Интересный факт","Interesting fact")}:</strong> {esc(mfield(m,"fact",lang))}</p>' if m.get("fact_uz") else ""}
 {f'<h2 class="centre">{self.L(lang,"Rivoyat","Ривоят","Предание","Tradition")}</h2><p>{esc(m.get("tradition_"+lang) or (to_cyrl(m.get("tradition_uz","")) if lang=="uz_cyrl" else m.get("tradition_uz","")))}</p>' if m.get("tradition_uz") else ""}
 {f'<h2 class="centre">{esc(UI["sources"][lang])}</h2><ul>{srcs}</ul>' if srcs else ""}
 {self.legends.related(lang, "site", m["slug"])}
@@ -1188,8 +1203,16 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
             y=p.get("birth_year") or p.get("death_year")
             if y: bc[(y-1)//100+1].append(p)
         secs=""
+        periods = {8:'kechuv', 9:'termiziylar', 10:'bozor', 11:'chagoniyon', 12:'kulol',
+                   17:'pattakesar', 20:'viloyat', 21:'darband'}
+        chapters = {chapter['slug']:chapter for chapter in self.history.chapters}
         for c in sorted(bc):
-            secs+=f'<section data-century="{c}"><h2 class="centre">{self.century(lang,c)}</h2><ul class="people">'+"".join(self.person_row(lang,q) for q in bc[c])+'</ul></section>'
+            context = ""
+            if c in periods:
+                chapter = chapters[periods[c]]
+                context = (f'<p class="centre">{esc(chapter["lead"][lang])}<br>'
+                           f'{self.history.link(lang,chapter,after=" →")}</p>')
+            secs+=f'<section data-century="{c}"><h2 class="centre">{self.century(lang,c)}</h2>{context}<ul class="people">'+"".join(self.person_row(lang,q) for q in bc[c])+'</ul></section>'
         chips="".join(f'<button type="button" class="chip" onclick="document.querySelectorAll(\'[data-century]\').forEach(function(x){{x.style.display=(x.dataset.century==\'{c}\'||\'{c}\'==\'all\')?\'\':\'none\'}})">{self.century(lang,c)}</button>' for c in sorted(bc))
         title = self.L(lang,"Asrlar böyiça şaxslar","Асрлар бўйича шахслар","Люди по векам","People by century")
         back = f'<p class="centre"><a href="{self.url(lang,"tarix/")}">← {self.history.title(lang)}</a></p>'
