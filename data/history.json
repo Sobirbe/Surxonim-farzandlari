@@ -94,7 +94,7 @@
     },
     "ungomap": {
       "title": "United Nations · UNGOMAP · Withdrawal of Soviet troops",
-      "url": "https://unmas.un.org/sites/default/files/past/ungomap/background.html"
+      "url": "https://police.un.org/sites/default/files/past/ungomap/background.html"
     },
     "footage": {
       "title": "Claire Bigg · Soviet-Era Journalist, Face Of Afghan War, Looks Back On Pullout · RFE/RL, 14.02.2014",
@@ -106,7 +106,23 @@
     },
     "stock": {
       "title": "UNHCR · Termez hub in Uzbekistan joins global stockpile network · 18.02.2025",
-      "url": "https://www.unhcr.org/centralasia/en/64293-unhcr-integrates-termez-hub-in-uzbekistan-into-global-stockpile-network.html"
+      "url": "https://www.unhcr.org/central-asia/en/news/unhcr-integrates-termez-hub-uzbekistan-global-stockpile-network"
+    },
+    "houses": {
+      "title": "Adaptive Dynamics of Settlement Models in the Urban Landscape of Termez · Land 12, 1550 · 2023, 6",
+      "url": "https://zaguan.unizar.es/record/127706/files/texto_completo.pdf#page=6"
+    },
+    "post": {
+      "title": "Д. Н. Логофет · Термез старый и новый · На границах Средней Азии",
+      "url": "https://kh-davron.uz/russian-rus-tilida/d-n-logofet-termez-staryj-i-novyj-iz-knigi-na-granicax-srednej-azii.html"
+    },
+    "route": {
+      "title": "JICA · Tashguzar–Kumkurgan · UZB-P8 · PDF 14",
+      "url": "https://openjicareport.jica.go.jp/pdf/12125985.pdf#page=14"
+    },
+    "line": {
+      "title": "UzDaily · Tashguzar–Baysun–Kumkurgan · 24 August 2007",
+      "url": "https://www.uzdaily.uz/en/uzbekistan-temir-yollari-starts-to-run-new-railroad/"
     },
     "jica": {
       "title": "Hisae Takahashi · JICA · Tashguzar–Kumkurgan New Railway Construction Project · Ex-post evaluation, table 5, note 14, Darband case study",
@@ -559,7 +575,8 @@
       "people": [],
       "sources": [
         "old",
-        "city"
+        "city",
+        "houses"
       ],
       "period": {
         "uz": "1220–1407",
@@ -637,7 +654,7 @@
       "people": [],
       "sources": [
         "city",
-        "rail"
+        "post"
       ],
       "period": {
         "uz": "XVI–XIX asrlar",
@@ -1065,7 +1082,9 @@
       ],
       "people": [],
       "sources": [
-        "jica"
+        "jica",
+        "route",
+        "line"
       ],
       "period": {
         "uz": "2003–2013",

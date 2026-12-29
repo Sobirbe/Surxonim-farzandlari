@@ -211,7 +211,7 @@ class Site:
         self.historical = [p for p in self.people if p.get("collection") == "historical"]
         self.tmap = {t["id"]: t for t in self.territories}
         self.omap = {o["id"]: o for o in self.occupations}
-        self.history = History(self, load("history.json"), LANGS, name_of, mname)
+        self.history = History(self, load("history.json"), load("turning_points.json"), LANGS, name_of, mname)
         self.toponyms = Toponyms(self, load("toponyms.json"), LANGS)
         self.travellers = Travellers(self, load("travellers.json"), LANGS)
         self.cities = LostCities(self, load("lost_cities.json"), LANGS)
