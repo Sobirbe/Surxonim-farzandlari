@@ -99,3 +99,7 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 ## 2026-12-29 · The lost cities of Surkhandarya
 - Added /tarix/yoqolgan-shaharlar/ in four editions. Five accounts connect Kampirtepa, Jondavlattepa, Dalvarzintepa, Budrach and Old Termez with their histories and available monument pages. Map links show current districts. The Alexandria identification remains open.
 - Shared reading layout and source checks with the travellers section. 62 checks passed and 5,096 pages built. Chromium verified the four editions at 320, 360, 768 and 1,280 px, including keyboard map links, language switching and no-JS reading.
+
+## 2026-12-29 · Everyday life in ancient Surkhandarya
+- Added six readings at /tarix/kundalik-hayot/ with sources expanded by default and two optional questions. The bucket exercise illustrates capacity. No local price or daily income is inferred from coin or workshop finds.
+- Verified citation links are present for 72 history entries per edition (28 have one reference). This counts references, not independent confirmation of every claim. 68 checks passed and 5,100 pages built. Chromium checked four languages at 320, 360, 768 and 1,280 px, source visibility, deep links, keyboard and no-JS reading.

@@ -106,3 +106,9 @@
  .cities nav span{font-size:.85rem}
 }
 @media(max-height:650px){.cities aside{position:static}}
+
+.travel .life-answer{margin:.8rem 0 1rem;padding:0 1rem;background:#e8efe8;border:0;border-radius:.35rem}
+.life-answer summary{color:var(--accent);font-weight:600}
+.life-answer p{padding:0 0 1rem;margin:0}
+.travel .reading-sources[open] summary{color:var(--muted);padding-bottom:.25rem}
+.travel .reading-sources[open] li{font-size:.95rem}

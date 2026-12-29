@@ -10,6 +10,7 @@ from history import History
 from toponyms import Toponyms
 from travellers import Travellers
 from cities import LostCities
+from everyday import EverydayLife
 from collections import Counter, defaultdict
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -212,7 +213,8 @@ class Site:
         self.toponyms = Toponyms(self, load("toponyms.json"), LANGS)
         self.travellers = Travellers(self, load("travellers.json"), LANGS)
         self.cities = LostCities(self, load("lost_cities.json"), LANGS)
-        self.readings = (self.travellers, self.cities)
+        self.everyday = EverydayLife(self, load("everyday.json"), LANGS)
+        self.readings = (self.travellers, self.cities, self.everyday)
         self.pages = []  # (relative path) for sitemap
 
     # ---------- helpers ----------
@@ -1101,7 +1103,7 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
 {f'<h2 class="centre">{self.L(lang,"Rivoyat","Ривоят","Предание","Tradition")}</h2><p>{esc(m.get("tradition_"+lang) or (to_cyrl(m.get("tradition_uz","")) if lang=="uz_cyrl" else m.get("tradition_uz","")))}</p>' if m.get("tradition_uz") else ""}
 {f'<h2 class="centre">{esc(UI["sources"][lang])}</h2><ul>{srcs}</ul>' if srcs else ""}
 {self.history.related(lang, "sites", m["slug"])}
-{self.cities.related(lang, "sites", m["slug"])}
+{''.join(group.related(lang, "sites", m["slug"]) for group in self.readings)}
 {self.related_monuments(lang, m)}"""
         self.page(lang, f"yodgorliklar/{m['slug']}/", mname(m,lang), body, current="yodgorliklar/")
 
