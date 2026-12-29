@@ -7,6 +7,21 @@
     Object.keys(repl).forEach(function (k) { s = s.split(k).join(repl[k]); });
     s=s.normalize("NFKD").replace(/[\u0300-\u036f]/g,""); return s.replace(/[^a-z0-9' ]/g, " ").trim();
   }
+  const album = document.querySelector('.ph-history');
+  if (album) {
+    const pair = album.querySelector('.ph-views');
+    if (pair) {
+      const slider = album.querySelector('input[type="range"]');
+      function reveal() {
+        pair.style.setProperty('--cut', slider.value + '%');
+      }
+      slider.addEventListener('input', reveal);
+      reveal();
+      pair.classList.add('ready');
+      slider.parentElement.hidden = false;
+    }
+    return;
+  }
   const travel = document.querySelector('.chronicle.travel');
   if (travel) {
     function shareStory() {

@@ -11,6 +11,7 @@ from toponyms import Toponyms
 from travellers import Travellers
 from cities import LostCities
 from everyday import EverydayLife
+from photos import PhotoHistory
 from collections import Counter, defaultdict
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -214,6 +215,7 @@ class Site:
         self.travellers = Travellers(self, load("travellers.json"), LANGS)
         self.cities = LostCities(self, load("lost_cities.json"), LANGS)
         self.everyday = EverydayLife(self, load("everyday.json"), LANGS)
+        self.photos = PhotoHistory(self, load("photo_history.json"), BASE)
         self.readings = (self.travellers, self.cities, self.everyday)
         self.pages = []  # (relative path) for sitemap
 
@@ -239,7 +241,7 @@ class Site:
          (t("Şaxslar","Шахслар","Личности","People"),
           [("katalog/",UI["directory"][lang]),("tarixiy-siymolar/",UI["historical"][lang]),("sohalar/",UI["occupations"][lang])]),
          (t("Tarix","Тарих","История","History"),
-          [("tarix/",self.history.title(lang)),("tarix/hudud/",self.history.local_title(lang)),(self.toponyms.path,self.toponyms.title(lang)),*((group.path,group.title(lang)) for group in self.readings),("yodgorliklar/",t("Tarixiy yodgorliklar","Тарихий ёдгорликлар","Памятники","Monuments")),("davrlar/",t("Asrlar böyiça şaxslar","Асрлар бўйича шахслар","Люди по векам","People by century"))]),
+          [("tarix/",self.history.title(lang)),("tarix/hudud/",self.history.local_title(lang)),(self.toponyms.path,self.toponyms.title(lang)),*((group.path,group.title(lang)) for group in self.readings),(self.photos.path,self.photos.title(lang)),("yodgorliklar/",t("Tarixiy yodgorliklar","Тарихий ёдгорликлар","Памятники","Monuments")),("davrlar/",t("Asrlar böyiça şaxslar","Асрлар бўйича шахслар","Люди по векам","People by century"))]),
          (t("Madaniyat","Маданият","Культура","Culture"),
           [("hikoyalar/",t("Surxon hikoyalari","Сурхон ҳикоялари","Истории Сурхана","Surkhan Stories")),("adabiy-meros/",UI["literature"][lang])]),
          (t("Sayohat","Саёҳат","Путешествие","Travel"),
@@ -356,6 +358,7 @@ class Site:
         shutil.copytree(ASSETS, DIST / "assets")
         for lang in LANGS:
             self.history.build(lang, SITE_ORIGIN)
+            self.photos.build(lang)
             self.toponyms.build(lang)
             for group in self.readings:
                 group.build(lang)
@@ -591,6 +594,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 <p class="crumb"><a href="{self.url(lang, 'hududlar/')}">{esc(UI['territories'][lang])}</a> / {esc(t['name'][lang])}</p>
 <h1 class="centre">{esc(heading)}</h1>
 <p class="centre">{self.history.local_link(lang,t["id"])}</p>
+{self.photos.link(lang,t["id"])}
 {self.toponyms.link(lang,t["id"])}
 {self.history.related(lang, "districts", t["id"])}
 <div class="place-grid"><section>{self.bw_map(lang, highlight=t["id"], mahallas=False, link=False, labels=False)}{self.info_cards(lang,t["id"])}</section>
