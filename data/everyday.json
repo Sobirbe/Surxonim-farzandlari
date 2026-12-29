@@ -5,8 +5,8 @@
       "url": "https://pure.mpg.de/rest/items/item_3702036_1/component/file_3702048/content#page=6"
     },
     "pots": {
-      "title": "K. Kaniuth · Life in the Countryside · 473",
-      "url": "https://www.vorderas-archaeologie.uni-muenchen.de/personen/wiss_mitarbeiter/kaniuth/publikationen/kaniuth-2020_pashkhurt-valley.pdf#page=17"
+      "title": "Islamic glazed wares from ancient Termez (southern Uzbekistan) · TA1, TA6, TS1",
+      "url": "https://upcommons.upc.edu/bitstream/handle/2117/340648/Termez-final.pdf?sequence=3"
     },
     "house": {
       "title": "Дж. Я. Ильясов · Декор тарной керамической посуды в период Канишки I · МАИАСП 19 (2025) · 370",
@@ -35,6 +35,18 @@
     "painting": {
       "title": "A. Filigenzi · Mes Aynak · Fayaz Tepe, Fig. 10",
       "url": "https://www.academia.edu/126999925/Mes_Aynak_Anna_Filigenzi_compressed"
+    },
+    "bath": {
+      "title": "ابن بطوطة · رحلة ابن بطوطة · 269",
+      "url": "https://downloads.hindawi.org/books/30615370.pdf#page=269"
+    },
+    "janda": {
+      "title": "O‘zA · Boysundagi o‘z muzeyiga ega hunarmandchilik markazi · 2023",
+      "url": "https://uza.uz/uz/posts/boysundagi-oz-muzeyiga-ega-hunarmandchilik-markazi_495164"
+    },
+    "songs": {
+      "title": "Yangi O‘zbekiston · 17.11.2023 · № 239 · 6",
+      "url": "https://yuz.uz/file/newspaper/1b9be90cd967e6c1122ff56bdceb683a.pdf#page=6"
     }
   },
   "stories": [
@@ -281,6 +293,131 @@
         "ru": "Изображение будет вдавленным. На обожжённых кирпичах, с которыми археолог Джангар Ильясов сравнил находку, узор выступает над поверхностью. Этой печатью такие оттиски получить нельзя. Для чего именно она служила, пока неизвестно.",
         "en": "The deer would sink in. Archaeologist Jangar Ilyasov compared the stamp with marks on fired bricks. Those patterns stood out from the surface, so this stamp could not have made them. Its purpose remains a mystery."
       }
+    },
+    {
+      "slug": "sovungar",
+      "areas": [
+        "termiz-tumani"
+      ],
+      "sites": [
+        "eski-termiz"
+      ],
+      "chapters": [
+        "bozor"
+      ],
+      "title": {
+        "uz": "Termiz sovungarlari",
+        "uz_cyrl": "Термиз совунгарлари",
+        "ru": "Мыловары Термеза",
+        "en": "The soap makers of Termez"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "X va XIV asrlar",
+            "uz_cyrl": "X ва XIV асрлар",
+            "ru": "X и XIV века",
+            "en": "10th and 14th centuries"
+          },
+          "text": {
+            "uz": "Şaharning nimasi maşhur? X asr geograflari Termiz haqida yozar ekan, ğişt terilgan köçalar, bozor va masjid qatorida sovunni ham tilga olişgan. Sovunning sifati maqtovga sazovor bölgan. Uni qaynatgan ustaning ismi ham, qozonga nimalar solgani ham bu qisqa tavsiflardan bizga yetib kelmagan.\nOradan qariyb tört asr ötib, Ibn Battuta Termiz hammomida bir odatni köradi. Odamlar katta idişdan kosa bilan sut olib, boş yuvarkan. Xöş, bu hammomda öşa maşhur sovun ham bölganmi? Sayyohning hikoyasida buning javobi yöq.",
+            "uz_cyrl": "Шаҳарнинг нимаси машҳур? X аср географлари Термиз ҳақида ёзар экан, ғишт терилган кўчалар, бозор ва масжид қаторида совунни ҳам тилга олишган. Совуннинг сифати мақтовга сазовор бўлган. Уни қайнатган устанинг исми ҳам, қозонга нималар солгани ҳам бу қисқа тавсифлардан бизга етиб келмаган.\nОрадан қарийб тўрт аср ўтиб, Ибн Баттута Термиз ҳаммомида бир одатни кўради. Одамлар катта идишдан коса билан сут олиб, бош юваркан. Хўш, бу ҳаммомда ўша машҳур совун ҳам бўлганми? Сайёҳнинг ҳикоясида бунинг жавоби йўқ.",
+            "ru": "Чем славится город? В рассказах географов X века о Термезе рядом с мощёнными кирпичом улицами, рынком и мечетью нашлось место и мылу. Авторы хвалят его качество. А вот как звали мыловара и что он клал в котёл, из этих кратких описаний мы не узнаем.\nПочти четыре века спустя Ибн Баттута описал обычай в термезской бане. Посетители черпали молоко чашей из большого сосуда и мыли им голову. Было ли под рукой и прославленное термезское мыло? Путешественник об этом умалчивает.",
+            "en": "What would you tell a stranger about your town? Alongside brick-paved streets, a market and a mosque, tenth-century accounts of Termez singled out the quality of its soap. The brief descriptions give us neither a maker’s name nor a recipe for the boiling pot.\nNearly four centuries later Ibn Battuta described a custom in a Termez bathhouse. Bathers dipped a bowl into a large vessel of milk and washed their hair with it. Was the town’s celebrated soap on hand too? The traveller leaves that question unanswered."
+          }
+        }
+      ],
+      "refs": [
+        "city",
+        "bath"
+      ],
+      "note": null,
+      "section": {
+        "id": "kasb-hunarlar",
+        "title": {
+          "uz": "Surxonning an’anaviy kasb-hunarlari",
+          "uz_cyrl": "Сурхоннинг анъанавий касб-ҳунарлари",
+          "ru": "Традиционные ремёсла Сурхандарьи",
+          "en": "Traditional trades of Surkhandarya"
+        }
+      }
+    },
+    {
+      "slug": "sir",
+      "areas": [
+        "termiz-tumani"
+      ],
+      "sites": [
+        "eski-termiz"
+      ],
+      "chapters": [
+        "kulol"
+      ],
+      "title": {
+        "uz": "Kulol kosani qanday oqartirgan?",
+        "uz_cyrl": "Кулол косани қандай оқартирган?",
+        "ru": "Как гончар добивался белизны чаши?",
+        "en": "How did a potter make a bowl white?"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "Eski Termiz · IX–XI asrlar",
+            "uz_cyrl": "Эски Термиз · IX–XI асрлар",
+            "ru": "Старый Термез · IX–XI века",
+            "en": "Old Termez · 9th–11th centuries"
+          },
+          "text": {
+            "uz": "Bir qaraşda ikki kosa ham oppoq. Sirning tagida-çi? Termizdan topilgan sopol parçalarini olimlar yupqa qilib kesib, mikroskopda tekşirişdi. Mahalliy va yaqin atrofdagi ustalar yasagan ayrim idişlarda oq rangni yupqa loy qatlami — angob bergan. Kulol uning ustidan şaffof sir yurgizgan.\nÇetdan keltirilgan üçta idişda esa qalay qöşilgan sirning özi ostidagi loyni bekitgan. TA6 deb belgilangan namunaning sopoli tarkiban Iroqning Samarro va Basra şaharlaridagi topilmalarga yaqin. Demak, bir şahar xarobasidan topilgan idişlar turli ustaxonalardan kelgan.",
+            "uz_cyrl": "Бир қарашда икки коса ҳам оппоқ. Сирнинг тагида-чи? Термиздан топилган сопол парчаларини олимлар юпқа қилиб кесиб, микроскопда текширишди. Маҳаллий ва яқин атрофдаги усталар ясаган айрим идишларда оқ рангни юпқа лой қатлами — ангоб берган. Кулол унинг устидан шаффоф сир юргизган.\nЧетдан келтирилган учта идишда эса қалай қўшилган сирнинг ўзи остидаги лойни бекитган. TA6 деб белгиланган намунанинг сополи таркибан Ироқнинг Самарро ва Басра шаҳарларидаги топилмаларга яқин. Демак, бир шаҳар харобасидан топилган идишлар турли устахоналардан келган.",
+            "ru": "На вид обе чаши белые. А что под глазурью? Учёные сделали тонкие срезы термезской керамики и рассмотрели их под микроскопом. У части посуды из местных и соседних мастерских белизну давал ангоб, тонкий слой жидкой глины. Поверх него гончар наносил прозрачную глазурь.\nУ трёх привозных сосудов сам слой глазури с оловом скрывал цвет черепка. По составу керамика образца TA6 оказалась близка находкам из Самарры и Басры в Ираке. В одном городе пользовались посудой из очень разных мастерских.",
+            "en": "Two bowls can look equally white. What lies under the shine? Researchers cut thin sections of pottery from Termez and examined them under a microscope. On some vessels made in or near the town, a fine coating of white clay supplied the colour. The potter applied a clear glaze over it.\nOn three imported vessels an opaque tin glaze concealed the clay beneath. The clay body of one sample, labelled TA6, closely resembled pottery from Samarra and Basra in Iraq. The bowls used in a single town had come from very different workshops."
+          }
+        }
+      ],
+      "refs": [
+        "pots",
+        "glaze",
+        "kilns"
+      ],
+      "note": null
+    },
+    {
+      "slug": "janda",
+      "areas": [
+        "boysun"
+      ],
+      "sites": [],
+      "chapters": [
+        "boysun"
+      ],
+      "title": {
+        "uz": "Boysun jandasi va töquvçi qöşiği",
+        "uz_cyrl": "Бойсун жандаси ва тўқувчи қўшиғи",
+        "ru": "Жанда и песни ткачей Байсуна",
+        "en": "Janda cloth and the songs of Boysun"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "Tuzbozor · 2023",
+            "uz_cyrl": "Тузбозор · 2023",
+            "ru": "Тузбозор · 2023",
+            "en": "Tuzbozor · 2023"
+          },
+          "text": {
+            "uz": "Matoning ovozi böladimi? «Boysun» ansambli ijro etadigan mehnat qöşiqlarida olaça, janda va alifbo kabi mahalliy matolarni töqiş tilga olinadi. Kuyni tinglagan odam bir yöla bir neça matoning nomini ham eşitadi.\n2023 yili ÖzA muxbiri Tuzbozordagi hunarmandçilik markazi haqida yozdi. Bu yerda olti usta janda töqiş, kaştaçilik, döppidözlik va gilamdözlik bilan şuğullangan. Markaz muzeyida esa XIX–XX asrlarga oid buyumlar saqlangan. Janda tarixini örganiş uçun muzeydan ustaxonaga ötiş kifoya edi.",
+            "uz_cyrl": "Матонинг овози бўладими? «Бойсун» ансамбли ижро этадиган меҳнат қўшиқларида олача, жанда ва алифбо каби маҳаллий матоларни тўқиш тилга олинади. Куйни тинглаган одам бир йўла бир неча матонинг номини ҳам эшитади.\n2023 йили ЎзА мухбири Тузбозордаги ҳунармандчилик маркази ҳақида ёзди. Бу ерда олти уста жанда тўқиш, каштачилик, дўппидўзлик ва гиламдўзлик билан шуғулланган. Марказ музейида эса XIX–XX асрларга оид буюмлар сақланган. Жанда тарихини ўрганиш учун музейдан устахонага ўтиш кифоя эди.",
+            "ru": "Как звучит ткань? В трудовых песнях из репертуара ансамбля «Бойсун» поют о том, как ткут местные ткани. Слушая их, можно запомнить сразу несколько названий — алача, жанда, алифбо.\nВ 2023 году корреспондент УзА рассказал о ремесленном центре в Тузбозоре. Между шестью мастерами здесь делились ткачество жанда, вышивка, шитьё тюбетеек и изготовление ковров. В музее центра хранились предметы XIX и XX веков. А чтобы увидеть, как ткут жанда, достаточно было пройти в мастерскую.",
+            "en": "What does a fabric sound like? Work songs performed by the Boysun ensemble tell of weaving local textiles. Listen for the names of three fabrics in the songs — alacha, janda and alifbo.\nIn 2023 a reporter from UzA described a crafts centre in Tuzbozor. Its six artisans worked across several trades, weaving janda, embroidering, sewing skullcaps and making carpets. The centre kept objects from the nineteenth and twentieth centuries in its museum. A visitor could walk from the collection to a workshop where janda was still being made."
+          }
+        }
+      ],
+      "refs": [
+        "janda",
+        "songs"
+      ],
+      "note": null
     }
   ]
 }

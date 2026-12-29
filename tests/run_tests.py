@@ -108,6 +108,28 @@ with patch.object(site, "page") as page:
     check("sources start expanded and answers stay optional",
           markup.count('<details class="reading-sources" open>') == len(life)
           and markup.count('<details class="life-answer">') == 2)
+check("traditional trades stay together inside everyday life",
+      life["sovungar"]["section"]["id"] == "kasb-hunarlar" and all(
+          len(life[k]["refs"]) >= 2 for k in ("sovungar", "sir", "janda")))
+series = site.stats.data["series"]
+check("regional SIAT coverage and units", site.stats.data["code"] == "1722" and
+      [len(series[k]["values"]) for k in ("population", "urban", "trips", "grain", "pupils")] == [17,17,16,16,16]
+      and [series[k]["values"][15] for k in ("population", "urban", "trips", "grain", "pupils")]
+      == [2916.1,1177.5,336.9,1007.6,572789])
+check("urban population stays within total", all(0 <= u <= p for u,p in zip(
+    series["urban"]["values"], series["population"]["values"], strict=True)))
+with patch.object(site, "page") as page:
+    for lang in ("uz","uz_cyrl","ru","en"):
+        site.stats.build(lang)
+        markup = page.call_args.args[3]
+        check("annual data and independent historical sources in "+lang,
+              markup.count('<th scope="row">2026</th>') == 3 and markup.count('<th scope="row">2025</th>') == 6
+              and markup.count('class="stat-source"') == 3 and "SR.6.1W" in markup and "15–49" in markup)
+qirqqiz = site.history.sites["qirq-qiz-qalasi"]
+check("Qirqqiz keeps the credited local image and both chronologies",
+      qirqqiz["photo"]["url"].startswith(site.photos.assets)
+      and all("IX–XII" in qirqqiz["description_"+k] and "XIV–XV" in qirqqiz["description_"+k]
+              for k in ("uz","uz_cyrl","ru")) and "Nekrasova" in qirqqiz["description_en"])
 chapters = site.history.chapters
 events = site.history.events
 check("turning points cover every current district and city",

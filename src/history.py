@@ -213,7 +213,7 @@ class History:
 <ol>{''.join(local_index)}</ol></div>'''
         site.page(lang,'tarix/hudud/',local_title,index)
         reading_links = ''.join(f'<a class="chron-local" href="{site.url(lang,r.path)}">{r.title(lang)} →</a>'
-                                for r in (*site.readings, site.photos))
+                                for r in (*site.readings, site.stats, site.photos))
         all_chapters = L('Barça boblar', 'Барча боблар', 'Все главы', 'All chapters')
         topics = L('Mavzular va hududlar', 'Мавзулар ва ҳудудлар', 'Темы и районы', 'Topics and places')
         html = f"""<div class="chronicle chron-index chron-main" id="voqealar">

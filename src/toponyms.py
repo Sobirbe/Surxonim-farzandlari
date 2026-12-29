@@ -76,7 +76,7 @@ class Toponyms:
                 places = f'<a href="{site.url(lang,"tarix/")}">{site.history.title(lang)} →</a>'
             articles.append(f"""<article id="{key}" tabindex="-1" data-names="{names}" data-kind="{kind}">
 <header><h2><a href="#{key}">{name}</a></h2><small>{L(*self.kinds[kind])}</small></header>
-<p>{escape(e['text'][lang])}</p>
+{''.join(f'<p>{escape(line)}</p>' for line in e['text'][lang].splitlines())}
 <div class="name-places">{places}</div>
 <details><summary>{source_label} ({len(e['refs'])})</summary><ul>{refs}</ul></details>
 </article>""")

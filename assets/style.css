@@ -175,7 +175,7 @@ body{font-family:var(--font-body)}h1,h2,h3,.wordmark{font-family:var(--font-head
 .nav-group summary::-webkit-details-marker{display:none}
 .nav-group summary::after{content:" ▾";font-size:10px;color:var(--muted)}
 .nav-group.cur summary{color:var(--accent);font-weight:700;border-bottom:2px solid var(--accent)}
-.nav-menu{position:absolute;top:100%;left:0;z-index:20;background:var(--card);border:1px solid var(--rule);border-radius:10px;box-shadow:0 8px 24px rgba(32,37,34,.14);padding:8px;min-width:200px;display:flex;flex-direction:column}
+.nav-menu{max-height:70vh;overflow-y:auto;position:absolute;top:100%;left:0;z-index:20;background:var(--card);border:1px solid var(--rule);border-radius:10px;box-shadow:0 8px 24px rgba(32,37,34,.14);padding:8px;min-width:200px;display:flex;flex-direction:column}
 .nav-menu a{padding:8px 10px;border-radius:6px;white-space:nowrap}
 .nav-menu a:hover,.nav-menu a:focus{background:#EEF4F1;text-decoration:none}
 /* Phase 15 mobile overflow audit fixes */

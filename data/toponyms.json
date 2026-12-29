@@ -23,6 +23,14 @@
     "o": {
       "title": "Oltinsoy tumani hokimligi · Oltinsoy tumani",
       "url": "https://gov.uz/en/oltinsoy/pages/about"
+    },
+    "travelt": {
+      "title": "Xuanzang · Record of the Western Regions · I · S. Beal, 1884 · 38–39",
+      "url": "https://depts.washington.edu/silkroad/texts/xuanzang.html#:~:text=TA-MI%20%5BTERMED%5D"
+    },
+    "travelx": {
+      "title": "Xuanzang · Record of the Western Regions · I · S. Beal, 1884 · 36–37",
+      "url": "https://depts.washington.edu/silkroad/texts/xuanzang.html#:~:text=Going%20along%20the%20mountains"
     }
   },
   "entries": [
@@ -143,15 +151,19 @@
         "Iron Gates"
       ],
       "text": {
-        "uz": "Toğ yölining ikki qoya orasida toraygan joyini tasavvur qiling. “Darband” sözi ana şunday tor yölakni ham anglatgan. Tursunov Boysundagi qişloq nomini şu ma’noda şarhlab, mahalliy talaffuzda “Derbent” şaklini ham qayd etadi.",
-        "uz_cyrl": "Тоғ йўлининг икки қоя орасида торайган жойини тасаввур қилинг. «Дарбанд» сўзи ана шундай тор йўлакни ҳам англатган. Турсунов Бойсундаги қишлоқ номини шу маънода шарҳлаб, маҳаллий талаффузда «Дербент» шаклини ҳам қайд этади.",
-        "ru": "Представьте дорогу, которая сужается между двумя скалами. Словом дарбанд обозначали и такой тесный горный проход. Турсунов связывает с ним название села в Байсунском районе и отмечает местное произношение Дербент.",
-        "en": "Picture a road narrowing between two rock faces. Darband could describe just such a mountain passage. Tursunov connects the village in Boysun district to this meaning and also records the local pronunciation Derbent."
+        "uz": "Toğ yölining ikki qoya orasida toraygan joyini tasavvur qiling. “Darband” sözi ana şunday tor yölakni ham anglatgan. Tursunov Boysundagi qişloq nomini şu ma’noda şarhlab, mahalliy talaffuzda “Derbent” şaklini ham qayd etadi.\nSyuan Szan «Temir darvoza» deb tasvirlagan yölda ikki tomondan qoyalar qisib kelgan. Darvozaning tabaqalari yoğoçdan, qoplamasi temirdan edi. Sayyohning tasviri dovon nega darvozaga öxşatilganini tuşuntiradi. Bugungi qişloq qaçon Darband deb atala boşlaganini undan bila olmaymiz.",
+        "uz_cyrl": "Тоғ йўлининг икки қоя орасида торайган жойини тасаввур қилинг. «Дарбанд» сўзи ана шундай тор йўлакни ҳам англатган. Турсунов Бойсундаги қишлоқ номини шу маънода шарҳлаб, маҳаллий талаффузда «Дербент» шаклини ҳам қайд этади.\nСюань Цзан «Темир дарвоза» деб тасвирлаган йўлда икки томондан қоялар қисиб келган. Дарвозанинг табақалари ёғочдан, қопламаси темирдан эди. Сайёҳнинг тасвири довон нега дарвозага ўхшатилганини тушунтиради. Бугунги қишлоқ қачон Дарбанд деб атала бошлаганини ундан била олмаймиз.",
+        "ru": "Представьте дорогу, которая сужается между двумя скалами. Словом дарбанд обозначали и такой тесный горный проход. Турсунов связывает с ним название села в Байсунском районе и отмечает местное произношение Дербент.\nУ Железных ворот Сюаньцзана скалы с двух сторон сжимают дорогу. Створки ворот деревянные, с железной обивкой. По описанию понятно, почему проход сравнивали с воротами. Когда нынешний посёлок получил имя Дарбанд, из рассказа узнать нельзя.",
+        "en": "Picture a road narrowing between two rock faces. Darband could describe just such a mountain passage. Tursunov connects the village in Boysun district to this meaning and also records the local pronunciation Derbent.\nAt Xuanzang’s Iron Gates the cliffs press in on both sides of the road. The doors were wood reinforced with iron. His description helps explain the image of a gateway. It leaves open when the modern village acquired the name Darband."
       },
       "refs": [
         {
           "source": "t",
           "page": 37
+        },
+        {
+          "source": "travelx",
+          "page": null
         }
       ]
     },
@@ -570,10 +582,10 @@
         "Тирмиз"
       ],
       "text": {
-        "uz": "Termiz, Tirmiz, Tarmiz. Turli asarlarda bir şahar nomini har xil yozilgan holda uçratamiz. Bir talqin uni daryo keçuvi bilan boğlasa, “Islom ensiklopediyasi”da suv böyidagi qal’a yoki bandargoh talqini keltirilgan. Har ikki izoh Amudaryoga işora qiladi. Şaharning eng qadimgi nomi qanday ma’no bergani hali bahsli.",
-        "uz_cyrl": "Термиз, Тирмиз, Тармиз. Турли асарларда бир шаҳар номини ҳар хил ёзилган ҳолда учратамиз. Бир талқин уни дарё кечуви билан боғласа, «Ислом энциклопедияси»да сув бўйидаги қалъа ёки бандаргоҳ талқини келтирилган. Ҳар икки изоҳ Амударёга ишора қилади. Шаҳарнинг энг қадимги номи қандай маъно бергани ҳали баҳсли.",
-        "ru": "Термез, Тирмиз, Тармиз. В разных текстах одно и то же место названо по-разному. По одной версии, в основе имени лежит понятие переправы. Энциклопедия ислама TDV приводит толкование «крепость у воды» или «пристань». Обе версии напоминают об Амударье, но первоначальное значение имени остаётся спорным.",
-        "en": "Termez, Tirmiz and Tarmiz appear in different accounts of the same city. One proposal connects its name with a river crossing. The TDV Encyclopaedia of Islam gives the sense of a waterside fort or port. Both point to the Amu Darya. The original meaning remains disputed."
+        "uz": "Termiz, Tirmiz, Tarmiz. Turli asarlarda bir şahar nomini har xil yozilgan holda uçratamiz. Bir talqin uni daryo keçuvi bilan boğlasa, “Islom ensiklopediyasi”da suv böyidagi qal’a yoki bandargoh talqini keltirilgan. Har ikki izoh Amudaryoga işora qiladi. Şaharning eng qadimgi nomi qanday ma’no bergani hali bahsli.\nSyuan Szanning safarnomasini Samuel Bilning 1884 yilgi inglizça tarjimasidan qidirsangiz, «Ta-mi» sarlavhasiga qarang. Tarjimon yoniga qavs içida «Termed» deb yozgan. Biri xitoyça talaffuzni, ikkinçisi tarjimon qaysi şaharni nazarda tutganini körsatadi.",
+        "uz_cyrl": "Термиз, Тирмиз, Тармиз. Турли асарларда бир шаҳар номини ҳар хил ёзилган ҳолда учратамиз. Бир талқин уни дарё кечуви билан боғласа, «Ислом энциклопедияси»да сув бўйидаги қалъа ёки бандаргоҳ талқини келтирилган. Ҳар икки изоҳ Амударёга ишора қилади. Шаҳарнинг энг қадимги номи қандай маъно бергани ҳали баҳсли.\nСюань Цзаннинг сафарномасини Самуэл Билнинг 1884 йилги инглизча таржимасидан қидирсангиз, «Ta-mi» сарлавҳасига қаранг. Таржимон ёнига қавс ичида «Termed» деб ёзган. Бири хитойча талаффузни, иккинчиси таржимон қайси шаҳарни назарда тутганини кўрсатади.",
+        "ru": "Термез, Тирмиз, Тармиз. В разных текстах одно и то же место названо по-разному. По одной версии, в основе имени лежит понятие переправы. Энциклопедия ислама TDV приводит толкование «крепость у воды» или «пристань». Обе версии напоминают об Амударье, но первоначальное значение имени остаётся спорным.\nВ английском переводе записок Сюаньцзана, изданном Сэмюэлом Билом в 1884 году, ищите заголовок Ta-mi. Рядом в скобках стоит Termed. Первое слово передаёт китайскую форму названия, второе указывает, какой город имел в виду переводчик.",
+        "en": "Termez, Tirmiz and Tarmiz appear in different accounts of the same city. One proposal connects its name with a river crossing. The TDV Encyclopaedia of Islam gives the sense of a waterside fort or port. Both point to the Amu Darya. The original meaning remains disputed.\nIn Samuel Beal’s 1884 translation of Xuanzang, look for the heading Ta-mi. Beside it, in brackets, is Termed. The first gives the Chinese form of the name. The second tells you which city the translator identified."
       },
       "refs": [
         {
@@ -587,6 +599,10 @@
         {
           "source": "t",
           "page": 77
+        },
+        {
+          "source": "travelt",
+          "page": null
         }
       ]
     },
@@ -710,10 +726,10 @@
         "Чоғониён"
       ],
       "text": {
-        "uz": "Bir manbada Çağoniyon şahar, boşqasida butun bir ölka. Örta asr matnini öqiganda muallif qaysi birini nazarda tutganiga e’tibor bering. Nom Surxondaryoning örta va yuqori oqimidagi tarixiy hududga ham tegişli. Uning çegaralarini bugungi Denov tumani xaritasidan aniqlab bölmaydi.",
-        "uz_cyrl": "Бир манбада Чағониён шаҳар, бошқасида бутун бир ўлка. Ўрта аср матнини ўқиганда муаллиф қайси бирини назарда тутганига эътибор беринг. Ном Сурхондарёнинг ўрта ва юқори оқимидаги тарихий ҳудудга ҳам тегишли. Унинг чегараларини бугунги Денов тумани харитасидан аниқлаб бўлмайди.",
-        "ru": "В одном источнике Чаганиан — город, в другом — целая область. Читая средневековый текст, стоит проверить, о чём говорит автор. Название относилось и к исторической территории в среднем и верхнем течении Сурхандарьи. По карте современного Денауского района её границы не установить.",
-        "en": "In one account Chaghaniyan is a town. In another it is a whole region. Check which sense a medieval writer has in mind. The historical territory extended along the middle and upper reaches of the Surkhandarya. Today’s Denov district map cannot show its former boundaries."
+        "uz": "Bir manbada Çağoniyon şahar, boşqasida butun bir ölka. Örta asr matnini öqiganda muallif qaysi birini nazarda tutganiga e’tibor bering. Nom Surxondaryoning örta va yuqori oqimidagi tarixiy hududga ham tegişli. Uning çegaralarini bugungi Denov tumani xaritasidan aniqlab bölmaydi.\nSyuan Szan yöl qaydlarida Termizdan keyin «Ch’i-ngoh-yen-na» keladi. Muallif ölkani şarqdan ğarbga 400 li deb çamalaydi. Poytaxt aylanasi esa atigi 10 li. Qadimgi Xitoy masofa ölçovi bilan berilgan şu ikki son ölkani şahardan ajratişga yordam beradi.",
+        "uz_cyrl": "Бир манбада Чағониён шаҳар, бошқасида бутун бир ўлка. Ўрта аср матнини ўқиганда муаллиф қайси бирини назарда тутганига эътибор беринг. Ном Сурхондарёнинг ўрта ва юқори оқимидаги тарихий ҳудудга ҳам тегишли. Унинг чегараларини бугунги Денов тумани харитасидан аниқлаб бўлмайди.\nСюань Цзан йўл қайдларида Термиздан кейин «Ch’i-ngoh-yen-na» келади. Муаллиф ўлкани шарқдан ғарбга 400 ли деб чамалайди. Пойтахт айланаси эса атиги 10 ли. Қадимги Хитой масофа ўлчови билан берилган шу икки сон ўлкани шаҳардан ажратишга ёрдам беради.",
+        "ru": "В одном источнике Чаганиан — город, в другом — целая область. Читая средневековый текст, стоит проверить, о чём говорит автор. Название относилось и к исторической территории в среднем и верхнем течении Сурхандарьи. По карте современного Денауского района её границы не установить.\nВ переводе Била вслед за Термезом идёт Ch’i-ngoh-yen-na. Сюаньцзан оценил протяжённость страны с востока на запад в 400 ли. А окружность столицы составила всего 10 ли. Два расстояния в старинной китайской мере помогают различить область и город.",
+        "en": "In one account Chaghaniyan is a town. In another it is a whole region. Check which sense a medieval writer has in mind. The historical territory extended along the middle and upper reaches of the Surkhandarya. Today’s Denov district map cannot show its former boundaries.\nIn Beal’s translation Ch’i-ngoh-yen-na follows Termez. Xuanzang estimates 400 li across the country from east to west, then just 10 li around its capital. Two measurements in an old Chinese unit of distance help us tell the territory from the town."
       },
       "refs": [
         {
@@ -722,6 +738,10 @@
         },
         {
           "source": "r",
+          "page": null
+        },
+        {
+          "source": "travelt",
           "page": null
         }
       ]

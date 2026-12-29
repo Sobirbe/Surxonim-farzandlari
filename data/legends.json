@@ -39,6 +39,14 @@
     "museum": {
       "title": "Australian Museum · Did the Neanderthals Bury their Dead?",
       "url": "https://museum-publications.australian.museum/media/dd/documents/ams370_vXXIII_09_LowRes.6fb0e53.pdf#page=17"
+    },
+    "plan": {
+      "title": "IPAEB · Vol. II · Uz-SD-363a · Kyrk Kyz · PDF 99",
+      "url": "https://diposit.ub.edu/dspace/bitstream/2445/11503/16/IPAEB-2007-pIII.pdf#page=99"
+    },
+    "vault": {
+      "title": "Moziydan sado · 2013 · 2 (58) · PDF 27",
+      "url": "https://www.ziyouz.com/books/jurnallar/moziydan_sado/Moziydan%20sado%20-%202013-2.pdf#page=27"
     }
   },
   "questions": [
@@ -48,7 +56,9 @@
       "status": "tradition",
       "refs": [
         "guloyim",
-        "fortress"
+        "fortress",
+        "plan",
+        "vault"
       ],
       "story": "qirqqiz-guloyim-kokildor",
       "question": {
@@ -64,10 +74,10 @@
         "en": "In a local legend, Guloyim and her companions defend the fortress against invaders."
       },
       "finding": {
-        "uz": "Termiz yaqinidagi imoratning devorlari saqlangan. Bino dastlab nima maqsadda qurilgani aniq emas. Ayrim olimlar uni saroy deb, boşqalari madrasa yoki karvonsaroy deb taxmin qilişadi.",
-        "uz_cyrl": "Термиз яқинидаги иморатнинг деворлари сақланган. Бино дастлаб нима мақсадда қурилгани аниқ эмас. Айрим олимлар уни сарой деб, бошқалари мадраса ёки карвонсарой деб тахмин қилишади.",
-        "ru": "Стены здания близ Термеза сохранились. О его первоначальном назначении спорят. Среди версий есть дворец, медресе и караван-сарай.",
-        "en": "The walls still stand near Termez. Scholars have proposed several uses for the building, including a palace, a madrasa and a caravanserai."
+        "uz": "Termiz yaqinidagi imoratning devorlari saqlangan. Bino dastlab nima maqsadda qurilgani aniq emas. Ayrim olimlar uni saroy deb, boşqalari madrasa yoki karvonsaroy deb taxmin qilişadi.\n«Moziydan sado»dagi me’moriy tahlilda burçak minoralari bezak deb talqin qilinadi. Demak, minoralarning özi bu yerda jang bölganini isbotlamaydi.",
+        "uz_cyrl": "Термиз яқинидаги иморатнинг деворлари сақланган. Бино дастлаб нима мақсадда қурилгани аниқ эмас. Айрим олимлар уни сарой деб, бошқалари мадраса ёки карвонсарой деб тахмин қилишади.\n«Мозийдан садо»даги меъморий таҳлилда бурчак миноралари безак деб талқин қилинади. Демак, минораларнинг ўзи бу ерда жанг бўлганини исботламайди.",
+        "ru": "Стены здания близ Термеза сохранились. О его первоначальном назначении спорят. Среди версий есть дворец, медресе и караван-сарай.\nВ журнале «Moziydan sado» угловые башни трактуются как украшение. Сами по себе они не доказывают, что здесь шёл бой.",
+        "en": "The walls still stand near Termez. Scholars have proposed several uses for the building, including a palace, a madrasa and a caravanserai.\nAn architectural study in Moziydan sado interprets the corner towers as decorative. The towers alone cannot tell us whether a battle took place here."
       },
       "answer": {
         "uz": "Qal’aning nomi rivoyatni eslatadi. Bu yerda aynan qirq qiz yaşaganini tasdiqlovçi dalil hozirça yöq.",

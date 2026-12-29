@@ -117,3 +117,8 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 ## 2026-12-29 · Events that changed Surkhandarya
 - /tarix/#voqealar switches the history index to 14 events with sources and links to 11 chapters. /tarix/#boblar keeps the full 20 chapters. Topic links live under one disclosure, and Culture → Surkhan Stories stays separate.
 - 85 checks, 5,164 pages. Tested both views in all four languages, 15 district/city selections, keyboard, language links, narrow labels at 320–360 px and browsing without scripts. Some original reference providers restrict automated access.
+
+## 2026-12-29 · Expanded history readings
+- Four editions. Expanded 15 local histories, 5 chapters, all 5 traveller and 5 lost-city entries, 3 place names and 7 monuments. Qirqqiz separates legend, architecture and competing dates. Albums and century lists now lead into local readings.
+- /tarix/kundalik-hayot/#kasb-hunarlar covers soap, pottery and janda. /tarix/raqamlarda/ keeps historical evidence separate from SIAT series (1722, year columns 2010–25 plus 2026 population). The atlas biography counts remain separate.
+- 93 checks, 5,168 pages, 2,288 distinct internal targets verified. Compared all five series with SIAT CSVs. Tested 10 pages per edition at 320 and 1,280 px, including keyboard charts, photo loading and article anchors.
