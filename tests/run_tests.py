@@ -312,6 +312,27 @@ check("place and museum fields localized", all(
     for m in site.monuments for l in ("en","ru")))
 check("source caution remains on Wikipedia-only entries", "Wikipedia" in site.sources_html("en", {
     "sources":[{"url":"https://ru.wikipedia.org/wiki/A"},{"url":"https://uz.wikipedia.org/wiki/B"}]}))
+check("a single Wikipedia article also carries the evidence warning", all(
+    label in site.sources_html(lang, {"sources":[{"url":"https://uz.wikipedia.org/wiki/A"}]})
+    for lang,label in zip(LANGS, ("Vikipediya","Википедия","Википедию","Wikipedia"))))
+check("a limited sports reference is labelled by scope", "Sporting record" in site.sources_html("en", {
+    "sources":[{"url":"https://example.org/result","scope":"sport"}]}))
+from content_audit import review
+entries = list(review(site))
+check("every editorial unit has a body and sources", all(
+    "missing body" not in row[-1] and "missing source" not in row[-1] for row in entries))
+check("no repeated monument facts or short monument stubs", all(
+    row[3] >= 40 and "repeated fact" not in row[-1] for row in entries if row[0]=="monument"))
+check("only designated archival cases can still rely solely on Wikipedia", all(
+    row[1].rstrip("/").split("/")[-1] in {"mamlakat-begimkulova","nasir-kasimov","tatsyana-kozlova"}
+    for row in entries if "Wikipedia only" in row[-1]))
+for slug in ("bir-daqiqada-toda", "bir-daqiqada-xazina"):
+    item = next(st for st in site.stories if st["slug"]==slug)
+    check(slug+" has a complete localised reading", item.get("district_id") in site.tmap
+          and len({s["url"] for s in item["sources"]}) >= 2
+          and all(len(story_text(item,"narrative",lang).split("\n\n")) >= 3
+                  and all(story_text(item,key,lang) for key in ("place","legend_note","documented_note"))
+                  for lang in LANGS))
 
 print(f"\n{len(failures)} failures")
 sys.exit(1 if failures else 0)

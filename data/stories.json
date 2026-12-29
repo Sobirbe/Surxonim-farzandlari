@@ -610,6 +610,10 @@
   "documented_note_uz": "Hujjatlangan qism: 689-yilda qal'aning egallanişi, 704-yilda Musoning halokati va 705-yildan Qutayba yurişlari arab solnomalari asosida yozilgan. Sanalar manbalarda ba'zan bir yil farq qiladi.",
   "sources": [
    {
+    "title": "TDV İslâm Ansiklopedisi · Tirmiz",
+    "url": "https://islamansiklopedisi.org.tr/tirmiz"
+   },
+   {
     "title": "Muslim conquest of Transoxiana",
     "url": "https://en.wikipedia.org/wiki/Muslim_conquest_of_Transoxiana"
    },
@@ -962,6 +966,14 @@
   ],
   "sources": [
    {
+    "title": "Denov · Subtropik mevalarni iqlimlaştiriş, PDF",
+    "url": "https://musicjournal.uz/index.php/journals/issue/download/3/3#page=140"
+   },
+   {
+    "title": "Milliycha · Janubiy O‘zbekiston tajriba stansiyasi",
+    "url": "https://milliycha.uz/janubiy-ozbekiston-tajriba-stantsiyasi/"
+   },
+   {
     "url": "https://uz.wikipedia.org/wiki/Janubiy_O%CA%BBzbekiston_tajriba_stansiyasi"
    }
   ],
@@ -1100,22 +1112,80 @@
  },
  {
   "slug": "bir-daqiqada-toda",
-  "title": "Bir daqiqada: 9 200 yillik don",
-  "dek": "Boysun toğlaridagi Töda ğorida topilgan qurollar va yovvoyi don izlari dehqonçilik bu yerda juda qadimdan boşlanganini körsatadi.",
+  "title": "Toş tiği nega yaltiraydi?",
+  "dek": "Boysun toğlaridagi ğordan topilgan mayda toş tiğlar töqqiz ming yil avval odamlar arpani qanday örganini aytib beradi.",
   "category": "tarix",
-  "title_en": "One minute: 9,200-year-old grain",
-  "dek_en": "Tools and wild-grain traces in Toda Cave show farming began very early here.",
-  "title_ru": "Одна минута: зерно возрастом 9 200 лет",
-  "dek_ru": "Орудия и следы дикого зерна в пещере Тода показывают раннее земледелие."
+  "title_en": "Why does a stone blade shine?",
+  "dek_en": "Tiny blades from a cave in the Boysun mountains reveal how people harvested barley some 9,000 years ago.",
+  "title_ru": "Почему блестит каменное лезвие?",
+  "dek_ru": "Крошечные каменные лезвия из пещеры в горах Байсуна помогли понять, как здесь жали ячмень девять тысяч лет назад.",
+  "district_id": "boysun",
+  "place": "Töda-1 ğori",
+  "place_uz_cyrl": "Тўда-1 ғори",
+  "place_ru": "Пещера Тода-1",
+  "place_en": "Toda Cave 1",
+  "title_uz_cyrl": "Тош тиғи нега ялтирайди?",
+  "dek_uz_cyrl": "Бойсун тоғларидаги ғордан топилган майда тош тиғлар тўққиз минг йил аввал одамлар арпани қандай ўрганини айтиб беради.",
+  "narrative_uz": "Bir tutam poyani öroq bilan örsangiz, tiğda özgariş sezilmaydi. Minglab poyani örsangiz-çi? Poyaga qayta-qayta işqalangan toşning qirrasi silliqlanib, yaltiray boşlaydi. Töda-1 ğoridan topilgan mayda toş tiğlarda olimlar xuddi şunday izni körişdi. Bu tiğlarni öroqqa qadab işlatişgan.\n\nXöş, nimani örişgan? Ğorning sopol idişlar hali paydo bölmagan davrga oid qatlamidan arpa donlari va dukkakli ösimliklar qoldiqlari çiqdi. Don yançiladigan toşlarda ham har ikkisining izi saqlangan.\n\nArpaning qariyb yarmi pöstidan oson ajraladigan xilga mansub ekan. Bunday donni ovqatga tayyorlaş osonroq. Odamlar uni ataylab tanlab terişganmi?",
+  "narrative_uz_cyrl": "Бир тутам пояни ўроқ билан ўрсангиз, тиғда ўзгариш сезилмайди. Минглаб пояни ўрсангиз-чи? Пояга қайта-қайта ишқаланган тошнинг қирраси силлиқланиб, ялтирай бошлайди. Тўда-1 ғоридан топилган майда тош тиғларда олимлар худди шундай изни кўришди. Бу тиғларни ўроққа қадаб ишлатишган.\n\nХўш, нимани ўришган? Ғорнинг сопол идишлар ҳали пайдо бўлмаган даврга оид қатламидан арпа донлари ва дуккакли ўсимликлар қолдиқлари чиқди. Дон янчиладиган тошларда ҳам ҳар иккисининг изи сақланган.\n\nАрпанинг қарийб ярми пўстидан осон ажраладиган хилга мансуб экан. Бундай донни овқатга тайёрлаш осонроқ. Одамлар уни атайлаб танлаб теришганми?",
+  "narrative_ru": "После одного взмаха серпом на лезвии вряд ли что-то заметишь. А если срезать тысячи стеблей? От постоянного трения кромка камня полируется и начинает блестеть. Такой блеск исследователи увидели на маленьких каменных пластинках из Тода-1. Их вставляли в серп.\n\nЧто же здесь жали? В слое, который образовался ещё до появления керамики, нашли зёрна ячменя и остатки бобовых. На камнях для растирания пищи сохранились следы обработки и злаков, и бобовых.\n\nПочти половина ячменя оказалась голозёрной. У такого зерна при обмолоте легко отделяется оболочка, и его проще готовить. Выбирали ли люди такие колосья специально?",
+  "narrative_en": "Cut a handful of stalks with a sickle and you might see little change in its edge. Cut thousands and the rubbing polishes the stone to a shine. Researchers spotted this distinctive gloss on tiny stone blades from Toda Cave 1. The blades had served as inserts in sickles.\n\nWhat were people cutting? In a layer laid down before pottery came into use, the team found barley grains and the remains of pulses. Grinding stones still bore traces of processing both cereals and pulses.\n\nAlmost half the barley was of a kind whose husks come away easily during threshing. That would have saved work in preparing food. Were people deliberately picking those ears?",
+  "legend_note_uz": "Donning eni va qalinligi yovvoyi arpaga xos. Uni örib, yançişganini bilamiz. Arpani özlari ekkan-ekmagani hozirça noma’lum.",
+  "legend_note_uz_cyrl": "Доннинг эни ва қалинлиги ёввойи арпага хос. Уни ўриб, янчишганини биламиз. Арпани ўзлари эккан-экмагани ҳозирча номаълум.",
+  "legend_note_ru": "По соотношению толщины и ширины зёрна похожи на дикий ячмень. Люди его жали и растирали. Сеяли ли они его, пока неизвестно.",
+  "legend_note_en": "The proportions of the grains match wild barley. The evidence shows that people harvested and ground it. Whether they sowed it remains an open question.",
+  "documented_note_uz": "Eng qadimgi arpa donlarining yoşi radiouglerod usulida aniqlandi. Natija 1950 yildan orqaga hisoblaganda 8 970–9 133 yil oraliğiga töğri keladi.",
+  "documented_note_uz_cyrl": "Энг қадимги арпа донларининг ёши радиоуглерод усулида аниқланди. Натижа 1950 йилдан орқага ҳисоблаганда 8 970–9 133 йил оралиғига тўғри келади.",
+  "documented_note_ru": "Радиоуглеродный анализ самых древних зёрен ячменя дал интервал от 8 970 до 9 133 календарных лет до 1950 года, принятого за точку отсчёта.",
+  "documented_note_en": "Radiocarbon dating places the oldest barley grains between 8,970 and 9,133 calendar years before 1950, the standard reference year for these dates.",
+  "sources": [
+   {
+    "title": "PNAS · 9,000-year-old barley consumption in the foothills of central Asia (2025)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12435284/"
+   },
+   {
+    "title": "Chinese Academy of Sciences · Toda Cave 1 (2025)",
+    "url": "https://english.cas.cn/newsroom/research_news/life/202508/t20250829_1051663.shtml"
+   }
+  ]
  },
  {
   "slug": "bir-daqiqada-xazina",
-  "title": "Bir daqiqada: 1 136 tanga xazinasi",
-  "dek": "Sariosiyoda topilgan Uluğbek davri xazinasi 1 136 dan ortiq tangani öz içiga olgan.",
+  "title": "1 136 tanga va bir dona şaxmat toşi",
+  "dek": "Sariosiyodagi xazina hisobini çiqariş uçun uçta sonni qöşiş kerak. Şaxmat donasi esa hisobga kirmaydi.",
   "category": "tarix",
-  "title_en": "One minute: a hoard of 1,136 coins",
-  "dek_en": "An Ulugbek-era hoard found in Sariosiyo held over 1,136 coins.",
-  "title_ru": "Одна минута: клад из 1 136 монет",
-  "dek_ru": "Клад эпохи Улугбека из Сариасии насчитывал более 1 136 монет."
+  "title_en": "1,136 coins and a single chess piece",
+  "dek_en": "To count the coins from Sariosiyo, add three numbers. Set the chess piece aside.",
+  "title_ru": "1 136 монет и одна шахматная фигура",
+  "dek_ru": "Чтобы сосчитать монеты из Сариасии, нужно сложить три числа. Шахматную фигуру придётся отложить в сторону.",
+  "district_id": "sariosiyo",
+  "place": "Töpalang daryosi",
+  "place_uz_cyrl": "Тўпаланг дарёси",
+  "place_ru": "Река Тупаланг",
+  "place_en": "Topalang River",
+  "title_uz_cyrl": "1 136 танга ва бир дона шахмат тоши",
+  "dek_uz_cyrl": "Сариосиёдаги хазина ҳисобини чиқариш учун учта сонни қўшиш керак. Шахмат донаси эса ҳисобга кирмайди.",
+  "narrative_uz": "2022 yil 2 mart kuni Sariosiyo aholisi Töpalang böyidan mis tangalar topdi. Ertasiga mutaxassislar mahalliy aholidan 512 ta tangani qabul qilib, Termiz arxeologiya muzeyi fondiga topşirişdi.\n\nKeyin odamlar yana 620 ta mis tanga va bir dona şaxmat toşini ixtiyoriy ravişda topşirişdi. Şu tariqa tangalar soni 1 132 taga yetdi. Şaxmat donasi kimniki edi? U tangalar bilan bir vaqtda daryo böyiga kelib qolganmi? Xabarda bu savollar oçiq qolgan.\n\n9 mart kuni ekspeditsiya a’zolari yana törtta mis tanga topişdi. Şunday qilib, xabar e’lon qilingan paytda hisob 1 136 taga yetgan edi. Qaziş işlari esa hali davom etayotgandi.",
+  "narrative_uz_cyrl": "2022 йил 2 март куни Сариосиё аҳолиси Тўпаланг бўйидан мис тангалар топди. Эртасига мутахассислар маҳаллий аҳолидан 512 та тангани қабул қилиб, Термиз археология музейи фондига топширишди.\n\nКейин одамлар яна 620 та мис танга ва бир дона шахмат тошини ихтиёрий равишда топширишди. Шу тариқа тангалар сони 1 132 тага етди. Шахмат донаси кимники эди? У тангалар билан бир вақтда дарё бўйига келиб қолганми? Хабарда бу саволлар очиқ қолган.\n\n9 март куни экспедиция аъзолари яна тўртта мис танга топишди. Шундай қилиб, хабар эълон қилинган пайтда ҳисоб 1 136 тага етган эди. Қазиш ишлари эса ҳали давом этаётганди.",
+  "narrative_ru": "2 марта 2022 года жители Сариасии нашли на берегу Тупаланга медные монеты. На следующий день специалисты приняли у местных жителей 512 монет и передали их в фонды Термезского археологического музея.\n\nЗатем жители добровольно передали ещё 620 медных монет и одну шахматную фигуру. Монет стало 1 132. Кому принадлежала фигура? Попала ли она на берег одновременно с деньгами? В сообщении об этом ничего не сказано.\n\n9 марта участники экспедиции нашли ещё четыре медные монеты. К моменту публикации удалось насчитать 1 136 монет. Раскопки ещё продолжались.",
+  "narrative_en": "On 2 March 2022, residents of Sariosiyo found copper coins on the bank of the Topalang. The next day, heritage and museum staff collected 512 coins from residents and placed them in the Termez Archaeological Museum.\n\nResidents then voluntarily handed over another 620 copper coins and one chess piece. That brought the coin count to 1,132. Who owned the chess piece? Did it reach the riverbank at the same time as the money? The report leaves both questions open.\n\nOn 9 March the expedition found four more copper coins. That brings the count to 1,136 at the time of the report. Excavations were still underway.",
+  "legend_note_uz": "«Uluğbek xazinasi» degan ibora çalğitişi mumkin. Dastlabki xulosaga köra, tangalar XV asrda Mirzo Uluğbek hukmronligi davrida zarb etilgan. Xazina kimga tegişli bölgani noma’lum.",
+  "legend_note_uz_cyrl": "«Улуғбек хазинаси» деган ибора чалғитиши мумкин. Дастлабки хулосага кўра, тангалар XV асрда Мирзо Улуғбек ҳукмронлиги даврида зарб этилган. Хазина кимга тегишли бўлгани номаълум.",
+  "legend_note_ru": "Название «клад Улугбека» может ввести в заблуждение. По предварительной оценке археологов, монеты чеканили в XV веке при Улугбеке. Имя владельца клада неизвестно.",
+  "legend_note_en": "The nickname “Ulugh Beg’s treasure” can be misleading. Archaeologists provisionally dated the minting of the coins to his reign in the fifteenth century. The owner remains unknown.",
+  "documented_note_uz": "ÖzA xabaridagi hisob şunday — 512 + 620 + 4 = 1 136. Keyinroq «Yangi Özbekiston» şu hududdan bronza ot haykalçasi ham topilganini yozdi. Uni şaxmat donasi bilan aynan bir buyum deyişga asos yöq.",
+  "documented_note_uz_cyrl": "ЎзА хабаридаги ҳисоб шундай — 512 + 620 + 4 = 1 136. Кейинроқ «Янги Ўзбекистон» шу ҳудуддан бронза от ҳайкалчаси ҳам топилганини ёзди. Уни шахмат донаси билан айнан бир буюм дейишга асос йўқ.",
+  "documented_note_ru": "По данным УзА, 512 + 620 + 4 = 1 136. Позднее «Янги Ўзбекистон» сообщила о находке в том же районе бронзовой фигурки коня. Отождествлять её с шахматной фигурой оснований нет.",
+  "documented_note_en": "UzA’s figures give 512 + 620 + 4 = 1,136. Yangi O‘zbekiston later reported a small bronze horse from the same area. The reports give no grounds for identifying it as the chess piece.",
+  "sources": [
+   {
+    "title": "ÖzA · Sariosiyoda topilgan mis tangalar (2022)",
+    "url": "https://uza.uz/oz/posts/sariosiyoda-mirzo-ulugbek-hukmronligi-davrida-zarb-etilgan-mis-tangalar-topildi_353555"
+   },
+   {
+    "title": "Янги Ўзбекистон · Тўпаланг дарёсидан яна бир ноёб топилма (2022)",
+    "url": "https://yuz.uz/index.php/oz/news/topalang-daryosidan-yana-bir-noyob-topilma-chiqdi"
+   }
+  ]
  }
 ]
