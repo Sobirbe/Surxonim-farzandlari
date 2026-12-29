@@ -1,0 +1,286 @@
+{
+  "sources": {
+    "floor": {
+      "title": "B. Mir-Makhamad et al. · Seeds of Time · Human Ecology 54 (2026) · 5–6",
+      "url": "https://pure.mpg.de/rest/items/item_3702036_1/component/file_3702048/content#page=6"
+    },
+    "pots": {
+      "title": "K. Kaniuth · Life in the Countryside · 473",
+      "url": "https://www.vorderas-archaeologie.uni-muenchen.de/personen/wiss_mitarbeiter/kaniuth/publikationen/kaniuth-2020_pashkhurt-valley.pdf#page=17"
+    },
+    "house": {
+      "title": "Дж. Я. Ильясов · Декор тарной керамической посуды в период Канишки I · МАИАСП 19 (2025) · 370",
+      "url": "https://sciup.org/dekor-tarnoj-keramicheskoj-posudy-v-period-kanishki-i-po-materialam-gorodishha-14135320"
+    },
+    "amulet": {
+      "title": "J. Ilyasov · Works of Applied Art from Kushan Bactria · San’at · Fig. 4",
+      "url": "https://sanat.orexca.com/works-of-applied-art-from-kushan-bactria/#:~:text=In%202007%20on%20Kampyrtepa"
+    },
+    "seal": {
+      "title": "J. Ilyasov · Works of Applied Art from Kushan Bactria · San’at · Fig. 3",
+      "url": "https://sanat.orexca.com/works-of-applied-art-from-kushan-bactria/#:~:text=One%20more%20unique%20find"
+    },
+    "jonda": {
+      "title": "K. Abdullaev, L. Stančo · Jandavlattepa · CIAA Newsletter 19 (2004) · 5, Area 8",
+      "url": "https://mc.dlib.nyu.edu/files/books/isaw_ciaa000019/isaw_ciaa000019_lo.pdf#page=11"
+    },
+    "handicraft": {
+      "title": "A. R. Mukhamedjanov · History of Civilizations of Central Asia II · UNESCO · 269",
+      "url": "https://www.unesco.org/en/articles/history-civilizations-central-asia-v-2-development-sedentary-and-nomadic-civilizations-700-bc-ad-250"
+    },
+    "market": {
+      "title": "A. R. Mukhamedjanov · History of Civilizations of Central Asia II · UNESCO · 272, 276",
+      "url": "https://www.unesco.org/en/articles/history-civilizations-central-asia-v-2-development-sedentary-and-nomadic-civilizations-700-bc-ad-250"
+    },
+    "painting": {
+      "title": "A. Filigenzi · Mes Aynak · Fayaz Tepe, Fig. 10",
+      "url": "https://www.academia.edu/126999925/Mes_Aynak_Anna_Filigenzi_compressed"
+    }
+  },
+  "stories": [
+    {
+      "slug": "dasturxon",
+      "title": {
+        "uz": "Pista pöçoği nimadan darak beradi?",
+        "uz_cyrl": "Писта пўчоғи нимадан дарак беради?",
+        "ru": "О чём расскажет скорлупка фисташки?",
+        "en": "What can a pistachio shell tell us?"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "Tillabuloq · Miloddan avvalgi taxminan 1950–1800 yillar",
+            "uz_cyrl": "Тиллабулоқ · Милоддан аввалги тахминан 1950–1800 йиллар",
+            "ru": "Тиллабулок · Около 1950–1800 годов до н. э.",
+            "en": "Tilla Bulak · About 1950–1800 BCE"
+          },
+          "text": {
+            "uz": "Şeroboddagi Tillabuloq manzilgohida arxeologlar qadimgi uylarning polidan 30 ta namuna olişdi. Aksariyatida pista pöçoği siniqlari va uzum uruğlari bor edi. Qazişmada arpa, buğdoy va tariq donlari ham topildi.\nUylarda don yançadigan toşlar, ovqat pişiradigan va dasturxonga tortadigan idişlar saqlanib qolgan. Ayrim xumlarga 175 litrgaça suv siğgan. 175 litrli xumni töldiriş uçun ön litrli çelak bilan neça marta suvga boriş kerak?",
+            "uz_cyrl": "Шерободдаги Тиллабулоқ манзилгоҳида археологлар қадимги уйларнинг полидан 30 та намуна олишди. Аксариятида писта пўчоғи синиқлари ва узум уруғлари бор эди. Қазишмада арпа, буғдой ва тариқ донлари ҳам топилди.\nУйларда дон янчадиган тошлар, овқат пиширадиган ва дастурхонга тортадиган идишлар сақланиб қолган. Айрим хумларга 175 литргача сув сиғган. 175 литрли хумни тўлдириш учун ўн литрли челак билан неча марта сувга бориш керак?",
+            "ru": "В поселении Тиллабулок близ Шерабада археологи взяли 30 проб с полов древних домов. В большинстве проб оказались кусочки фисташковой скорлупы и виноградные косточки. На поселении нашли также зёрна ячменя, пшеницы и проса.\nВ домах сохранились зернотёрки, кухонная и столовая посуда. Некоторые сосуды для припасов вмещали до 175 литров. Сколько раз пришлось бы сходить за водой с десятилитровым ведром, чтобы наполнить такой сосуд?",
+            "en": "At Tilla Bulak near Sherobod, archaeologists took 30 samples from the floors of ancient homes. Most contained fragments of pistachio shell and grape pips. The team also found barley, wheat and millet at the settlement.\nThe rooms held grinding stones, cooking pots and dishes for serving food. Some storage jars held as much as 175 litres. How many trips would it take to fill one with a ten-litre bucket?"
+          }
+        }
+      ],
+      "refs": [
+        "floor",
+        "pots"
+      ],
+      "chapters": [
+        "jarqoton"
+      ],
+      "areas": [
+        "sherobod"
+      ],
+      "sites": [],
+      "note": null,
+      "answer": {
+        "uz": "18 marta. Dastlabki 17 çelakdan söng yana 5 litr kerak böladi. Bu hisob xumning kattaligini tasavvur qiliş uçun. Uning içida aslida nima saqlangani boşqa masala.",
+        "uz_cyrl": "18 марта. Дастлабки 17 челакдан сўнг яна 5 литр керак бўлади. Бу ҳисоб хумнинг катталигини тасаввур қилиш учун. Унинг ичида аслида нима сақлангани бошқа масала.",
+        "ru": "18 раз. После 17 полных вёдер останется долить 5 литров. Так легче представить размер сосуда. Что именно в нём хранили, мы из этого расчёта не узнаем.",
+        "en": "Eighteen trips. After 17 full buckets you would still need five litres. The comparison gives a sense of the jar’s size. Its capacity alone cannot tell us what it held."
+      }
+    },
+    {
+      "slug": "kiyim",
+      "title": {
+        "uz": "Kiyimning rangi qayerdan ma’lum?",
+        "uz_cyrl": "Кийимнинг ранги қаердан маълум?",
+        "ru": "Как узнать, какого цвета была одежда?",
+        "en": "How do we know what colour people wore?"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "Kampirtepa va Fayoztepa · Qadimgi Baqtriya",
+            "uz_cyrl": "Кампиртепа ва Фаёзтепа · Қадимги Бақтрия",
+            "ru": "Кампыртепа и Фаязтепа · Древняя Бактрия",
+            "en": "Kampyrtepa and Fayaztepa · Ancient Bactria"
+          },
+          "text": {
+            "uz": "Kampirtepadan topilgan tumorning böyi tört santimetrga ham yetmaydi. Undagi odam qöllarini köksiga qovuştirib turibdi. U kalta çopon va keng işton kiygan. Örtadan ikkiga ajratilgan soçi iyagigaça tuşgan.\nRangni esa Fayoztepadagi devoriy suratda köramiz. Ibodat qilayotgan ikki kişining biri oq, ikkinçisi sariq köylakda. Har ikkisining yoqasiga qizil hoşiya tuşirilgan. Dalada işlagan odamlar qanday kiyinganini bu suratdan bilib bölmaydi.",
+            "uz_cyrl": "Кампиртепадан топилган туморнинг бўйи тўрт сантиметрга ҳам етмайди. Ундаги одам қўлларини кўксига қовуштириб турибди. У калта чопон ва кенг иштон кийган. Ўртадан иккига ажратилган сочи иягигача тушган.\nРангни эса Фаёзтепадаги деворий суратда кўрамиз. Ибодат қилаётган икки кишининг бири оқ, иккинчиси сариқ кўйлакда. Ҳар иккисининг ёқасига қизил ҳошия туширилган. Далада ишлаган одамлар қандай кийинганини бу суратдан билиб бўлмайди.",
+            "ru": "Амулет из Кампыртепы меньше четырёх сантиметров в высоту. Человек на нём скрестил руки на груди. На нём короткий кафтан и широкие штаны. Волосы до подбородка разделены прямым пробором.\nА цвет сохранила настенная роспись из Фаязтепы. Один из двух молящихся одет в белую тунику, другой в жёлтую. У обоих по краю ворота идёт красная полоса. Мы видим, как художник изобразил этих двоих. О том, в чём люди выходили работать в поле, роспись умалчивает.",
+            "en": "The amulet from Kampyrtepa stands less than four centimetres tall. The figure folds his arms across a short coat and wears loose trousers. His hair falls to his chin, parted down the middle.\nFor colour, look at a wall painting from Fayaztepa. One worshipper wears a white tunic, the other a yellow one. A red band runs around both necklines. We can see how the artist chose to dress these two men. What someone wore to work in the fields is still an open question."
+          }
+        }
+      ],
+      "refs": [
+        "amulet",
+        "painting"
+      ],
+      "chapters": [
+        "fayoztepa"
+      ],
+      "areas": [
+        "muzrabot",
+        "termiz-tumani"
+      ],
+      "sites": [
+        "kampirtepa",
+        "fayoztepa"
+      ],
+      "note": null
+    },
+    {
+      "slug": "ombor",
+      "title": {
+        "uz": "Uyning qaysi xonasi ombor bölgan?",
+        "uz_cyrl": "Уйнинг қайси хонаси омбор бўлган?",
+        "ru": "Как узнать кладовую?",
+        "en": "Which room was the pantry?"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "Kampirtepa · Milodiy II asr",
+            "uz_cyrl": "Кампиртепа · Милодий II аср",
+            "ru": "Кампыртепа · II век н. э.",
+            "en": "Kampyrtepa · 2nd century CE"
+          },
+          "text": {
+            "uz": "Kampirtepadagi uyga kirsangiz, qaysi xonadan un izlagan bölardingiz? Arxeolog Jangar Ilyasov tasvirlagan ikki, uç va tört xonali uylarning deyarli har birida katta xumlar bir xonaga jamlangan. Ba’zilarini polga kömişgan, boşqalarini devor böylab terib qöyişgan.\nBunday omborni arxeologlar «xumxona» deb ataşadi. Xumlarda don, un yoki suv saqlaş mumkin edi. Qalin sopol qopqoq zaxirani namlik va siçqonlardan asragan.",
+            "uz_cyrl": "Кампиртепадаги уйга кирсангиз, қайси хонадан ун излаган бўлардингиз? Археолог Жангар Илясов тасвирлаган икки, уч ва тўрт хонали уйларнинг деярли ҳар бирида катта хумлар бир хонага жамланган. Баъзиларини полга кўмишган, бошқаларини девор бўйлаб териб қўйишган.\nБундай омборни археологлар «хумхона» деб аташади. Хумларда дон, ун ёки сув сақлаш мумкин эди. Қалин сопол қопқоқ захирани намлик ва сичқонлардан асраган.",
+            "ru": "В какой комнате дома в Кампыртепе вы стали бы искать муку? Почти в каждом из описанных археологом Джангаром Ильясовым домов на две, три или четыре комнаты большие сосуды для припасов стояли в одном помещении. Одни вкопали в пол, другие расставили вдоль стен.\nТакую кладовую археологи называют хумханой по названию больших сосудов — хумов. В них можно было хранить зерно, муку или воду. Толстая керамическая крышка защищала припасы от сырости и мышей.",
+            "en": "Where would you look for flour in a house at Kampyrtepa? In nearly every two-, three- or four-room home that archaeologist Jangar Ilyasov describes, large jars were grouped in one room. Some were sunk into the floor. Others lined the walls.\nArchaeologists call this storeroom a khumkhana, after the large jars known as khums. They could hold grain, flour or water. A thick clay lid helped keep out damp and mice."
+          }
+        }
+      ],
+      "refs": [
+        "house"
+      ],
+      "chapters": [
+        "baqtriya"
+      ],
+      "areas": [
+        "muzrabot"
+      ],
+      "sites": [
+        "kampirtepa"
+      ],
+      "note": null
+    },
+    {
+      "slug": "kulol",
+      "title": {
+        "uz": "Kulol bir kunda qança topgan?",
+        "uz_cyrl": "Кулол бир кунда қанча топган?",
+        "ru": "Сколько за день зарабатывал гончар?",
+        "en": "What did a potter earn in a day?"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "Dalvarzintepa · Kuşonlar davri",
+            "uz_cyrl": "Далварзинтепа · Кушонлар даври",
+            "ru": "Дальверзинтепа · Кушанская эпоха",
+            "en": "Dalverzin Tepe · Kushan period"
+          },
+          "text": {
+            "uz": "Şahar çetida kulollar mahallasi bölgan. Arxeologlar bu yerdan ustaxonalar va bir neçta xumdon topişgan. Dalvarzintepa kulollarining yupqa devorli kosa va qadahlari hozir ham ularning mahoratidan darak beradi.\nŞahardagi uylardan birida oltin quymalar ham topilgan. Ayrimlariga hatto oğirligi yozib qöyilgan. Kulolning bir kunlik daromadini biliş uçun esa yana boşqa dalillar kerak. U bir kunda neçta idiş sotgan? Loy va yoqilğiga qança sarflagan? Biz foydalangan manbalarda bu hisob-kitoblar yöq.",
+            "uz_cyrl": "Шаҳар четида кулоллар маҳалласи бўлган. Археологлар бу ердан устахоналар ва бир нечта хумдон топишган. Далварзинтепа кулолларининг юпқа деворли коса ва қадаҳлари ҳозир ҳам уларнинг маҳоратидан дарак беради.\nШаҳардаги уйлардан бирида олтин қуймалар ҳам топилган. Айримларига ҳатто оғирлиги ёзиб қўйилган. Кулолнинг бир кунлик даромадини билиш учун эса яна бошқа далиллар керак. У бир кунда нечта идиш сотган? Лой ва ёқилғига қанча сарфлаган? Биз фойдаланган манбаларда бу ҳисоб-китоблар йўқ.",
+            "ru": "На окраине города был квартал гончаров. Археологи нашли здесь мастерские и несколько печей для обжига. О мастерстве местных гончаров можно судить по тому, какими тонкими они делали стенки чаш и кубков.\nВ одном из домов города нашли и золотые слитки. На некоторых даже указан вес. А чтобы узнать дневной заработок гончара, нужны совсем другие сведения. Сколько посуды он продал за день? Во что обошлись глина и топливо? В наших источниках таких расчётов нет.",
+            "en": "A neighbourhood of potters stood on the edge of town. Archaeologists found workshops and several kilns there. You can judge the potters’ skill by the thin walls of the bowls and goblets found at Dalverzin Tepe.\nIn one house excavators found gold bars. Some even carried inscriptions giving their weight. A potter’s daily earnings are harder to pin down. How many pieces did the potter sell that day? What did clay and fuel cost? The sources here give us no such accounts."
+          }
+        }
+      ],
+      "refs": [
+        "gold",
+        "handicraft"
+      ],
+      "chapters": [
+        "kulol"
+      ],
+      "areas": [
+        "shorchi"
+      ],
+      "sites": [
+        "dalvarzintepa"
+      ],
+      "note": null
+    },
+    {
+      "slug": "bozor",
+      "title": {
+        "uz": "Ikki mis tangaga nima olsa bölardi?",
+        "uz_cyrl": "Икки мис тангага нима олса бўларди?",
+        "ru": "Что можно было купить за две медные монеты?",
+        "en": "What could two copper coins buy?"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "Jondavlattepa · Kuşonlar davri",
+            "uz_cyrl": "Жондавлаттепа · Кушонлар даври",
+            "ru": "Джандавлаттепа · Кушанская эпоха",
+            "en": "Jondavlattepa · Kushan period"
+          },
+          "text": {
+            "uz": "Şeroboddagi Jondavlattepada arxeologlar turar joylarni qaziyotganda Kuşonlar davriga oid qatlamlardan ikkita mis tanga topişgan. Birida oyoqlarini çaliştirib ötirgan hukmdor tasvirlangan.\nTarixçi A. R. Muhammadjonovning yozişiça, Kuşonlar davrida kundalik oldi-sotdida mis tangalar işlatilgan. Bozorlarda don, meva, mato va sopol idişlar sotilgan bölişi mumkin. Lekin şu ikki tangaga bitta kosa oliş mumkinmidi? Buni aytiş uçun öşa davrda Jondavlattepada kosa qança turganini ham bilişimiz kerak.",
+            "uz_cyrl": "Шерободдаги Жондавлаттепада археологлар турар жойларни қазиётганда Кушонлар даврига оид қатламлардан иккита мис танга топишган. Бирида оёқларини чалиштириб ўтирган ҳукмдор тасвирланган.\nТарихчи А. Р. Муҳаммаджоновнинг ёзишича, Кушонлар даврида кундалик олди-сотдида мис тангалар ишлатилган. Бозорларда дон, мева, мато ва сопол идишлар сотилган бўлиши мумкин. Лекин шу икки тангага битта коса олиш мумкинмиди? Буни айтиш учун ўша даврда Жондавлаттепада коса қанча турганини ҳам билишимиз керак.",
+            "ru": "При раскопках жилого квартала в Джандавлаттепе близ Шерабада археологи нашли в слоях кушанского времени две медные монеты. На одной изображён правитель, сидящий со скрещёнными ногами.\nПо данным историка А. Р. Мухамеджанова, в Кушанском царстве медными монетами расплачивались за повседневные покупки. На рынках, вероятно, торговали зерном, фруктами, тканями и глиняной посудой. Хватило бы этих двух монет на одну чашу? Для ответа нужна ещё одна цифра — цена чаши в самой Джандавлаттепе в те годы.",
+            "en": "While excavating a residential quarter at Jondavlattepa near Sherobod, archaeologists found two copper coins in layers dating to the Kushan period. One shows a ruler sitting cross-legged.\nHistorian A. R. Mukhamedjanov describes copper coins as the money of everyday purchases across the Kushan Empire. Grain, fruit, cloth and pottery were likely market goods. Would those two coins have bought a bowl? We would need one more piece of evidence to answer that question — the local price of a bowl at the time."
+          }
+        }
+      ],
+      "refs": [
+        "jonda",
+        "market"
+      ],
+      "chapters": [
+        "bozor"
+      ],
+      "areas": [
+        "sherobod"
+      ],
+      "sites": [
+        "jondavlattepa"
+      ],
+      "note": null
+    },
+    {
+      "slug": "muhr",
+      "title": {
+        "uz": "Kiyik tasviri qanday iz qoldiradi?",
+        "uz_cyrl": "Кийик тасвири қандай из қолдиради?",
+        "ru": "Какой след оставит олень?",
+        "en": "What mark would the deer leave?"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "Kampirtepa · Milodiy II asr",
+            "uz_cyrl": "Кампиртепа · Милодий II аср",
+            "ru": "Кампыртепа · II век н. э.",
+            "en": "Kampyrtepa · 2nd century CE"
+          },
+          "text": {
+            "uz": "Kampirtepadagi 16-xonaning polidan tutqiçli, törtburçak sopol muhr topilgan. Har bir tomoni 7,5 santimetr. Yuzida şoxdor kiyik tasviri börtib turibdi.\nMuhrni yumşoq loyga bosib körganingizni tasavvur qiling. Loydagi kiyik tasviri börtib çiqadimi yoki botiq böladimi?",
+            "uz_cyrl": "Кампиртепадаги 16-хонанинг полидан тутқичли, тўртбурчак сопол муҳр топилган. Ҳар бир томони 7,5 сантиметр. Юзида шохдор кийик тасвири бўртиб турибди.\nМуҳрни юмшоқ лойга босиб кўрганингизни тасаввур қилинг. Лойдаги кийик тасвири бўртиб чиқадими ёки ботиқ бўладими?",
+            "ru": "На полу комнаты № 16 в Кампыртепе нашли квадратную керамическую печать с ручкой. Длина каждой стороны — 7,5 сантиметра. Над поверхностью печати выступает фигурка оленя с ветвистыми рогами.\nПредставьте, что вы прижали печать к мягкой глине. Каким получится изображение оленя на глине — выпуклым или вдавленным?",
+            "en": "On the floor of Room 16 at Kampyrtepa, excavators found a square clay stamp with a handle. Each side measures 7.5 centimetres. A deer with branching antlers stands out in relief.\nImagine pressing the stamp into soft clay. Would the deer on the clay stand out or sink in?"
+          }
+        }
+      ],
+      "refs": [
+        "seal"
+      ],
+      "chapters": [
+        "baqtriya"
+      ],
+      "areas": [
+        "muzrabot"
+      ],
+      "sites": [
+        "kampirtepa"
+      ],
+      "note": null,
+      "answer": {
+        "uz": "Tasvir botiq böladi. Arxeolog Jangar Ilyasov soliştirgan pişiq ğiştlarda esa naqşlar börtib çiqqan. Demak, öşa naqşlarni bu muhr bilan tuşirib bölmaydi. Usta undan nima uçun foydalangani hali noma’lum.",
+        "uz_cyrl": "Тасвир ботиқ бўлади. Археолог Жангар Илясов солиштирган пишиқ ғиштларда эса нақшлар бўртиб чиққан. Демак, ўша нақшларни бу муҳр билан тушириб бўлмайди. Уста ундан нима учун фойдалангани ҳали номаълум.",
+        "ru": "Изображение будет вдавленным. На обожжённых кирпичах, с которыми археолог Джангар Ильясов сравнил находку, узор выступает над поверхностью. Этой печатью такие оттиски получить нельзя. Для чего именно она служила, пока неизвестно.",
+        "en": "The deer would sink in. Archaeologist Jangar Ilyasov compared the stamp with marks on fired bricks. Those patterns stood out from the surface, so this stamp could not have made them. Its purpose remains a mystery."
+      }
+    }
+  ]
+}

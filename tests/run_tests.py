@@ -73,6 +73,24 @@ check("Alexandria identification remains qualified in every edition",
 check("city stories link back from corresponding histories and monuments", all(
     f'/tarix/yoqolgan-shaharlar/#{slug}"' in site.cities.related("en", field, key)
     for slug, s in cities.items() for field in ("sites", "areas", "chapters") for key in s[field]))
+life = {s["slug"]: s for s in site.everyday.stories}
+check("everyday life covers food, clothing, storage, livelihoods, trade and the stamp",
+      {"dasturxon", "kiyim", "ombor", "kulol", "bozor", "muhr"} <= life.keys())
+check("daily life texts differ in each edition", all(
+    len(set(part["text"].values())) == 4 for s in life.values() for part in s["parts"]))
+check("both reader questions have localized answers", all(
+    len(set(life[k]["answer"].values())) == 4 for k in ("dasturxon", "muhr")))
+check("the coin story cites local finds and regional evidence", {"jonda", "market"} <= set(life["bozor"]["refs"]))
+check("everyday life backlinks match histories and sites", all(
+    f'/tarix/kundalik-hayot/#{slug}"' in site.everyday.related("en", field, key)
+    for slug, s in life.items() for field in ("sites", "areas", "chapters") for key in s[field]))
+from unittest.mock import patch
+with patch.object(site, "page") as page:
+    site.everyday.build("uz_cyrl")
+    markup = page.call_args.args[3]
+    check("sources start expanded and answers stay optional",
+          markup.count('<details class="reading-sources" open>') == len(life)
+          and markup.count('<details class="life-answer">') == 2)
 chapters = site.history.chapters
 check("history spans prehistory to living heritage", {"teshiktosh", "viloyat", "boysun"} <= {c["slug"] for c in chapters})
 check("history covers every present-day territory",

@@ -178,12 +178,13 @@ class History:
 <aside>{self.locator(lang,[],local_links,today)}<strong>{today}</strong></aside>
 <ol>{''.join(local_index)}</ol></div>'''
         site.page(lang,'tarix/hudud/',local_title,index)
+        reading_links = ''.join(f'<a class="chron-local" href="{site.url(lang,r.path)}">{r.title(lang)} →</a>'
+                                for r in site.readings)
         html = f"""<div class="chronicle chron-index">
 <header><h1>{title}</h1><p class="chron-lead">{intro}</p>
 <a class="chron-local" href="{local_home}">{local_title} →</a>
 <a class="chron-local" href="{site.url(lang,site.toponyms.path)}">{site.toponyms.title(lang)} →</a>
-<a class="chron-local" href="{site.url(lang,site.travellers.path)}">{site.travellers.title(lang)} →</a>
-<a class="chron-local" href="{site.url(lang,site.cities.path)}">{site.cities.title(lang)} →</a>
+{reading_links}
 <a href="{site.url(lang,'davrlar/')}">{directory} →</a></header>
 <aside>{self.locator(lang,[],local_links,today)}<label hidden>{today}
 <select><option value="">{all_places}</option>{options}</select>

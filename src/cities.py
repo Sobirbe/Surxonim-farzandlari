@@ -14,9 +14,6 @@ class LostCities(Readings):
             if area in self.districts or area not in site.geometry['paths']:
                 raise ValueError(f'Invalid city locator: {area}')
             self.districts[area] = '#' + s['slug']
-            for key in s['sites']:
-                if site.history.sites[key]['district_id'] != area:
-                    raise ValueError(f'Misplaced site: {key}')
 
     def title(self, lang):
         return self.site.L(lang, 'Yöqolgan şaharlar', 'Йўқолган шаҳарлар',
@@ -31,16 +28,6 @@ class LostCities(Readings):
                  'У Кампыртепы река сменила русло. В Термезе переместился сам город. Что осталось сегодня от пяти древних городов долины?',
                  'At Kampyrtepa, the river moved. At Termez, the city did. What remains of five towns that once flourished in the valley?')
         return title, lead
-
-    def links(self, lang, story):
-        site = self.site
-        links = []
-        for key in story['sites']:
-            name = escape(site.history.monument_name(site.history.sites[key], lang))
-            links.append(f'<a href="{site.url(lang, "yodgorliklar/"+key+"/")}">{name} →</a>')
-        if not links:
-            links.append(site.history.local_link(lang, story['areas'][0]))
-        return links + super().links(lang, story)
 
     def layout(self, lang, title, lead, articles):
         site = self.site
