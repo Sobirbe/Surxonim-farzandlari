@@ -12,6 +12,7 @@ from travellers import Travellers
 from cities import LostCities
 from everyday import EverydayLife
 from photos import PhotoHistory
+from legends import Legends
 from collections import Counter, defaultdict
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -216,6 +217,7 @@ class Site:
         self.cities = LostCities(self, load("lost_cities.json"), LANGS)
         self.everyday = EverydayLife(self, load("everyday.json"), LANGS)
         self.photos = PhotoHistory(self, load("photo_history.json"), BASE)
+        self.legends = Legends(self, load("legends.json"), LANGS)
         self.readings = (self.travellers, self.cities, self.everyday)
         self.pages = []  # (relative path) for sitemap
 
@@ -943,7 +945,8 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
             self.story_page(lang, st, p)
         body = f"""
 <h1 class="centre">{self.L(lang, "Surxon hikoyalari", "Сурхон ҳикоялари", "Истории Сурхана", "Surkhan Stories")}</h1>
-<div class="story-grid">{cards}</div>"""
+{self.legends.render(lang, mname, story_text, UI["sources"][lang])}
+<div class="story-grid" id="stories">{cards}</div>"""
         self.page(lang, "hikoyalar/", self.L(lang,"Surxon hikoyalari","Сурхон ҳикоялари","Истории Сурхана","Surkhan Stories"), body, current="hikoyalar/")
 
     def story_page(self, lang, st, p):
@@ -980,6 +983,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 <p>{esc(story_text(st,"legend_note",lang))}</p>
 <h2 class="centre">{self.L(lang,"Manbalarda","Манбаларда","Что говорят источники","What the sources say")}</h2>
 <p>{esc(story_text(st,"documented_note",lang))}</p>
+{self.legends.related(lang, "story", st["slug"])}
 {self.sources_html(lang, st)}"""
         self.page(lang, f"hikoyalar/{st['slug']}/", story_text(st,"title",lang), body, current="hikoyalar/")
 
@@ -1106,6 +1110,7 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
 {f'<p class="fact"><strong>{self.L(lang,"Qiziqarli fakt","Қизиқарли факт","Интересный факт","Interesting fact")}:</strong> {esc(m.get("fact_"+lang) or (to_cyrl(m.get("fact_uz","")) if lang=="uz_cyrl" else m.get("fact_uz","")))}</p>' if m.get("fact_uz") else ""}
 {f'<h2 class="centre">{self.L(lang,"Rivoyat","Ривоят","Предание","Tradition")}</h2><p>{esc(m.get("tradition_"+lang) or (to_cyrl(m.get("tradition_uz","")) if lang=="uz_cyrl" else m.get("tradition_uz","")))}</p>' if m.get("tradition_uz") else ""}
 {f'<h2 class="centre">{esc(UI["sources"][lang])}</h2><ul>{srcs}</ul>' if srcs else ""}
+{self.legends.related(lang, "site", m["slug"])}
 {self.history.related(lang, "sites", m["slug"])}
 {''.join(group.related(lang, "sites", m["slug"]) for group in self.readings)}
 {self.related_monuments(lang, m)}"""

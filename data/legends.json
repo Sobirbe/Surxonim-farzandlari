@@ -1,0 +1,246 @@
+{
+  "sources": {
+    "guloyim": {
+      "title": "Advantour · Гулаим и сорок девушек",
+      "url": "https://www.advantour.com/rus/uzbekistan/termez/kirk-kiz.htm"
+    },
+    "fortress": {
+      "title": "Uzbekistan Travel · Qirqqiz qal’asi",
+      "url": "https://uzbekistan.travel/uz/o/janubga-boryapmiz-surxondaryo-osmoni-ostidagi-20-ta-tarixiy-va-tabiat-yodgorliklari/"
+    },
+    "rtveladze": {
+      "title": "E. V. Rtveladze · Alexandria of Oxiana — Kampyrtepa",
+      "url": "https://society.uz/edition/13"
+    },
+    "shrine": {
+      "title": "Uzbekistan Travel · Zulkifl maqbarasi",
+      "url": "https://uzbekistan.travel/uz/o/surxondaryo-viloyati/"
+    },
+    "island": {
+      "title": "UzA · The Island of the Prophet (2020)",
+      "url": "https://uza.uz/en/posts/the-island-of-the-prophet-charming-place-you-have-not-seen-05-02-2020"
+    },
+    "ruins": {
+      "title": "Land 12 (2023), 1550 · Termez",
+      "url": "https://www.mdpi.com/2073-445X/12/8/1550"
+    },
+    "tree": {
+      "title": "UzA · Qariyb 950 yoshli Sayrob chinori",
+      "url": "https://uza.uz/oz/posts/qariyb-950-yoshli-sayrob-chinori_632243"
+    },
+    "ministry": {
+      "title": "Ekologiya vazirligi · 24.04.2025",
+      "url": "https://gov.uz/oz/eco/news/view/48279"
+    },
+    "burial": {
+      "title": "R. H. Gargett · Current Anthropology 30 (1989), 157–190",
+      "url": "https://doi.org/10.1086/203725"
+    },
+    "museum": {
+      "title": "Australian Museum · Did the Neanderthals Bury their Dead?",
+      "url": "https://museum-publications.australian.museum/media/dd/documents/ams370_vXXIII_09_LowRes.6fb0e53.pdf#page=17"
+    }
+  },
+  "questions": [
+    {
+      "slug": "qirqqiz",
+      "site": "qirq-qiz-qalasi",
+      "status": "tradition",
+      "refs": [
+        "guloyim",
+        "fortress"
+      ],
+      "story": "qirqqiz-guloyim-kokildor",
+      "question": {
+        "uz": "Qirqqiz qal’asida rostdan ham qirq qiz yaşaganmi?",
+        "uz_cyrl": "Қирққиз қалъасида ростдан ҳам қирқ қиз яшаганми?",
+        "ru": "Жили ли в крепости Кырккыз сорок девушек?",
+        "en": "Did forty girls really live at Qirqqiz?"
+      },
+      "claim": {
+        "uz": "Rivoyatda Guloyim dugonalari bilan birga qal’ani bosqinçilardan himoya qiladi.",
+        "uz_cyrl": "Ривоятда Гулойим дугоналари билан бирга қалъани босқинчилардан ҳимоя қилади.",
+        "ru": "По преданию, Гулойим и её подруги защищали крепость от захватчиков.",
+        "en": "In a local legend, Guloyim and her companions defend the fortress against invaders."
+      },
+      "finding": {
+        "uz": "Termiz yaqinidagi imoratning devorlari saqlangan. Bino dastlab nima maqsadda qurilgani aniq emas. Ayrim olimlar uni saroy deb, boşqalari madrasa yoki karvonsaroy deb taxmin qilişadi.",
+        "uz_cyrl": "Термиз яқинидаги иморатнинг деворлари сақланган. Бино дастлаб нима мақсадда қурилгани аниқ эмас. Айрим олимлар уни сарой деб, бошқалари мадраса ёки карвонсарой деб тахмин қилишади.",
+        "ru": "Стены здания близ Термеза сохранились. О его первоначальном назначении спорят. Среди версий есть дворец, медресе и караван-сарай.",
+        "en": "The walls still stand near Termez. Scholars have proposed several uses for the building, including a palace, a madrasa and a caravanserai."
+      },
+      "answer": {
+        "uz": "Qal’aning nomi rivoyatni eslatadi. Bu yerda aynan qirq qiz yaşaganini tasdiqlovçi dalil hozirça yöq.",
+        "uz_cyrl": "Қалъанинг номи ривоятни эслатади. Бу ерда айнан қирқ қиз яшаганини тасдиқловчи далил ҳозирча йўқ.",
+        "ru": "Название означает «сорок девушек». Подтверждения тому, что здесь жили именно сорок девушек, пока нет.",
+        "en": "Qirqqiz means “forty girls”. The surviving evidence does not tell us that forty girls lived here."
+      }
+    },
+    {
+      "slug": "kampirtepa",
+      "site": "kampirtepa",
+      "status": "debated",
+      "refs": [
+        "rtveladze",
+        "stanco"
+      ],
+      "question": {
+        "uz": "Amudaryo böyidagi Aleksandriya Kampirtepa örnida bölganmi?",
+        "uz_cyrl": "Амударё бўйидаги Александрия Кампиртепа ўрнида бўлганми?",
+        "ru": "Кампыртепа и есть Александрия на Оксе?",
+        "en": "Was Kampyrtepa Alexander’s city on the Oxus?"
+      },
+      "claim": {
+        "uz": "Qadimgi geograf Ptolemey Oks böyidagi Aleksandriyani tilga olgan. Oks — Amudaryoning qadimgi nomi.",
+        "uz_cyrl": "Қадимги географ Птолемей Окс бўйидаги Александрияни тилга олган. Окс — Амударёнинг қадимги номи.",
+        "ru": "Античный географ Птолемей упоминает Александрию на Оксе. Оксом в древности называли Амударью.",
+        "en": "The ancient geographer Ptolemy mentions an Alexandria on the Oxus, the river we call the Amu Darya."
+      },
+      "finding": {
+        "uz": "Arxeolog Edvard Rtveladze qazilma topilmalari, yozma manbalar va xaritalarni soliştirib, bu şaharni Kampirtepa bilan boğlagan. Boşqa olimlar esa Aleksandriya Eski Termiz örnida bölgan degan fikrni ilgari surişgan.",
+        "uz_cyrl": "Археолог Эдвард Ртвеладзе қазилма топилмалари, ёзма манбалар ва хариталарни солиштириб, бу шаҳарни Кампиртепа билан боғлаган. Бошқа олимлар эса Александрия Эски Термиз ўрнида бўлган деган фикрни илгари суришган.",
+        "ru": "Археолог Эдвард Ртвеладзе сопоставил находки, письменные свидетельства и карты и отождествил город с Кампыртепой. Другие исследователи предлагали Старый Термез.",
+        "en": "Archaeologist Edvard Rtveladze compared excavated objects, written accounts and maps. He identified the city with Kampyrtepa. Other scholars have proposed Old Termez."
+      },
+      "answer": {
+        "uz": "Kampirtepa Aleksandriya bölişi mumkin. Şaharga aynan Iskandar asos solgani ham, uning aniq örni ham bahsli.",
+        "uz_cyrl": "Кампиртепа Александрия бўлиши мумкин. Шаҳарга айнан Искандар асос солгани ҳам, унинг аниқ ўрни ҳам баҳсли.",
+        "ru": "Кампыртепа остаётся одной из версий. Ни точное место города, ни личное участие Александра в его основании пока не установлены.",
+        "en": "Kampyrtepa is a candidate. The evidence leaves open both the location of Alexandria and whether Alexander personally founded a city here."
+      }
+    },
+    {
+      "slug": "zulkifl",
+      "site": "zulkifl-maqbarasi",
+      "status": "tradition",
+      "refs": [
+        "shrine",
+        "island"
+      ],
+      "question": {
+        "uz": "Zulkifl payğambar Payğambar orolida dafn etilganmi?",
+        "uz_cyrl": "Зулкифл пайғамбар Пайғамбар оролида дафн этилганми?",
+        "ru": "Похоронен ли пророк Зулькифль на Острове Пророка?",
+        "en": "Is the prophet Dhul-Kifl buried on the Island of the Prophet?"
+      },
+      "claim": {
+        "uz": "Mahalliy rivoyatga köra, Zulkifl payğambarning qabri Amudaryodagi şu orolda.",
+        "uz_cyrl": "Маҳаллий ривоятга кўра, Зулкифл пайғамбарнинг қабри Амударёдаги шу оролда.",
+        "ru": "Местное предание помещает могилу пророка Зулькифля на этом острове в Амударье.",
+        "en": "Local tradition places the prophet’s grave on this island in the Amu Darya."
+      },
+      "finding": {
+        "uz": "Orolda Zulkifl nomi bilan tanilgan maqbara bor. Özbekistonning rasmiy sayyohlik portali uni XI–XII asrlarga oid deb körsatadi.",
+        "uz_cyrl": "Оролда Зулкифл номи билан танилган мақбара бор. Ўзбекистоннинг расмий сайёҳлик портали уни XI–XII асрларга оид деб кўрсатади.",
+        "ru": "На острове стоит мавзолей, известный под именем Зулькифля. Официальный туристический портал Узбекистана относит его к XI–XII векам.",
+        "en": "The island has a mausoleum known by the name Zulkifl. Uzbekistan’s official tourism portal dates the building to the 11th or 12th century."
+      },
+      "answer": {
+        "uz": "Bu sana maqbaraga tegişli. Manbalarda bu yerda kim dafn etilganini mustaqil tasdiqlaydigan dalil keltirilmagan.",
+        "uz_cyrl": "Бу сана мақбарага тегишли. Манбаларда бу ерда ким дафн этилганини мустақил тасдиқлайдиган далил келтирилмаган.",
+        "ru": "Датировка относится к зданию. Приведённые источники не дают независимого подтверждения личности погребённого.",
+        "en": "That date belongs to the building. The sources here offer no independent evidence identifying the person buried there."
+      }
+    },
+    {
+      "slug": "termiz",
+      "site": "eski-termiz",
+      "status": "unconfirmed",
+      "refs": [
+        "city",
+        "ruins"
+      ],
+      "question": {
+        "uz": "Termizga kim asos solgan?",
+        "uz_cyrl": "Термизга ким асос солган?",
+        "ru": "Кто основал Термез?",
+        "en": "Who founded Termez?"
+      },
+      "claim": {
+        "uz": "Bir taxminga köra, şaharga Iskandar Maqduniy asos solgan. Qazilmalar bu haqda nima deydi?",
+        "uz_cyrl": "Бир тахминга кўра, шаҳарга Искандар Мақдуний асос солган. Қазилмалар бу ҳақда нима дейди?",
+        "ru": "По одной из версий, город основал Александр Македонский. Что показали раскопки?",
+        "en": "One account credits Alexander the Great. What do the excavations tell us?"
+      },
+      "finding": {
+        "uz": "Arxeologlar Eski Termiz arkidagi eng qadimgi qatlamlarni miloddan avvalgi IV asr oxiri va III asr boşlariga oid deb hisoblaşadi.",
+        "uz_cyrl": "Археологлар Эски Термиз аркидаги энг қадимги қатламларни милоддан аввалги IV аср охири ва III аср бошларига оид деб ҳисоблашади.",
+        "ru": "Самые ранние слои в цитадели Старого Термеза археологи датируют концом IV и началом III века до н. э.",
+        "en": "Archaeologists date the earliest layers in the citadel of Old Termez to the late fourth and early third centuries BCE."
+      },
+      "answer": {
+        "uz": "Qatlamlardan bu yerda odamlar qaçon yaşaganini biliş mumkin. Şahar asosçisining ismi esa hozirça noma’lum.",
+        "uz_cyrl": "Қатламлардан бу ерда одамлар қачон яшаганини билиш мумкин. Шаҳар асосчисининг исми эса ҳозирча номаълум.",
+        "ru": "По этим слоям можно судить о том, когда здесь жили люди. Имя основателя остаётся неизвестным.",
+        "en": "The layers tell us when people lived here. The founder’s name remains unknown."
+      }
+    },
+    {
+      "slug": "sayrob",
+      "site": "sayrob-chinori",
+      "status": "unconfirmed",
+      "refs": [
+        "tree",
+        "ministry"
+      ],
+      "question": {
+        "uz": "Sayrob çinori ming yoşdan oşganmi?",
+        "uz_cyrl": "Сайроб чинори минг ёшдан ошганми?",
+        "ru": "Платану в Сайробе больше тысячи лет?",
+        "en": "Is the Sayrob plane tree over a thousand years old?"
+      },
+      "claim": {
+        "uz": "Sayrobda ikki tup keksa çinor bor. Ulardan birining kavagida bir vaqtlar kutubxona ham bölgan. Daraxtning özi neça yoşda?",
+        "uz_cyrl": "Сайробда икки туп кекса чинор бор. Улардан бирининг кавагида бир вақтлар кутубхона ҳам бўлган. Дарахтнинг ўзи неча ёшда?",
+        "ru": "В Сайробе растут два старых платана. В дупле одного из них когда-то помещалась библиотека. Сколько лет самому дереву?",
+        "en": "Two old plane trees grow in Sayrob. The hollow trunk of one once housed a library. How old is the tree itself?"
+      },
+      "finding": {
+        "uz": "ÖzA xabarida çinor qariyb 950 yoşda deyiladi. Ekologiya vazirligi esa Sayrobdagi çinorning yoşini 900 yil deb körsatgan.",
+        "uz_cyrl": "ЎзА хабарида чинор қарийб 950 ёшда дейилади. Экология вазирлиги эса Сайробдаги чинорнинг ёшини 900 йил деб кўрсатган.",
+        "ru": "УзА пишет о платане возрастом около 950 лет. Министерство экологии указывает для платана в Сайробе 900 лет.",
+        "en": "The national news agency UzA gives an age of nearly 950 years. The Ministry of Ecology lists a plane tree in Sayrob at 900 years."
+      },
+      "answer": {
+        "uz": "Ikkala manbada ham daraxt ekilgan aniq yil körsatilmagan. Bu ma’lumotlar çinorning yoşi mingdan oşganini tasdiqlamaydi.",
+        "uz_cyrl": "Иккала манбада ҳам дарахт экилган аниқ йил кўрсатилмаган. Бу маълумотлар чинорнинг ёши мингдан ошганини тасдиқламайди.",
+        "ru": "Ни один источник не называет точный год посадки. Эти оценки не подтверждают возраст свыше тысячи лет.",
+        "en": "Neither source gives a planting year. Neither estimate puts the tree over a thousand years old."
+      }
+    },
+    {
+      "slug": "teshiktosh",
+      "site": "teshiktosh-gori",
+      "status": "debated",
+      "refs": [
+        "burial",
+        "bone",
+        "museum"
+      ],
+      "question": {
+        "uz": "Teşiktoş bolasi maxsus marosim bilan dafn etilganmi?",
+        "uz_cyrl": "Тешиктош боласи махсус маросим билан дафн этилганми?",
+        "ru": "Сопровождалось ли погребение ребёнка из Тешик-Таша особым обрядом?",
+        "en": "Was the child at Teshik-Tash buried with a ceremony?"
+      },
+      "claim": {
+        "uz": "Arxeolog Aleksey Okladnikov bolaning suyaklari yonidagi toğ eçkisi şoxlarini kimdir aylana şaklida terib çiqqan deb hisoblagan.",
+        "uz_cyrl": "Археолог Алексей Окладников боланинг суяклари ёнидаги тоғ эчкиси шохларини кимдир айлана шаклида териб чиққан деб ҳисоблаган.",
+        "ru": "Археолог Алексей Окладников считал, что рога горных козлов намеренно выложили по кругу возле останков ребёнка.",
+        "en": "Archaeologist Alexei Okladnikov thought someone had arranged wild goat horns in a circle around the child’s remains."
+      },
+      "finding": {
+        "uz": "Peşona suyagini örgangan olimlar bola neandertal bölganini tasdiqlaşdi. Şoxlar nega şu yerda yotgani esa alohida savol.",
+        "uz_cyrl": "Пешона суягини ўрганган олимлар бола неандертал бўлганини тасдиқлашди. Шохлар нега шу ерда ётгани эса алоҳида савол.",
+        "ru": "Исследование лобной кости подтвердило, что ребёнок был неандертальцем. Как рядом с ним оказались рога — отдельный вопрос.",
+        "en": "A study of the frontal bone confirmed that the child was a Neanderthal. How the horns came to lie there is a separate question."
+      },
+      "answer": {
+        "uz": "Ayrim tadqiqotçilar şoxlarning joylaşuvini tabiiy sabablar bilan ham izohlaş mumkin deb hisoblaydi. Dafn marosimi ötkazilgani bahsli.",
+        "uz_cyrl": "Айрим тадқиқотчилар шохларнинг жойлашувини табиий сабаблар билан ҳам изоҳлаш мумкин деб ҳисоблайди. Дафн маросими ўтказилгани баҳсли.",
+        "ru": "Некоторые исследователи допускают, что рога могли оказаться в таком положении по естественным причинам. Вопрос об обряде остаётся открытым.",
+        "en": "Other researchers argue that natural processes could account for the arrangement. Whether a ceremony took place remains disputed."
+      }
+    }
+  ]
+}
