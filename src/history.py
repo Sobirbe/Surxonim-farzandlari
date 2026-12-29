@@ -185,6 +185,7 @@ class History:
 <a class="chron-local" href="{local_home}">{local_title} →</a>
 <a class="chron-local" href="{site.url(lang,site.toponyms.path)}">{site.toponyms.title(lang)} →</a>
 {reading_links}
+<a class="chron-local" href="{site.legends.url(lang)}">{site.legends.title(lang)} →</a>
 <a href="{site.url(lang,'davrlar/')}">{directory} →</a></header>
 <aside>{self.locator(lang,[],local_links,today)}<label hidden>{today}
 <select><option value="">{all_places}</option>{options}</select>

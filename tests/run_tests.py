@@ -217,6 +217,23 @@ check("single source caution", "one active reference" in site.sources_html("en",
 check("centuries", [site.century("en",c) for c in (11,12,13,21)] == ["11th century","12th century","13th century","21st century"])
 # Check every visible record, including historical entries originally written in English.
 from build import story_text, works_for
+# These answers live within the existing stories index, with links back from each place.
+from build import LANGS, UI
+legends = site.legends
+check("six questions with distinct anchors", len({q["slug"] for q in legends.questions}) == len(legends.questions) == 6)
+check("legends keep the existing stories menu", all(
+    site.nav(lang).count('href="' + site.url(lang, "hikoyalar/") + '"') == 1
+    and legends.url(lang) not in site.nav(lang) for lang in LANGS))
+check("questions link back from the relevant pages", all(
+    legends.url(lang,q) in legends.related(lang, field, q[field])
+    for q in legends.questions for field in ("site","story") if field in q for lang in LANGS))
+for lang in LANGS:
+    section = legends.render(lang, mname, story_text, UI["sources"][lang])
+    check(f"evidence and citations rendered in {lang}", all(
+        f'id="{q["slug"]}"' in section and len(set(q["refs"])) >= 2
+        and all(legends.sources[key]["url"] in section for key in q["refs"])
+        and all(q[field][lang] in section for field in ("question","answer","finding"))
+        for q in legends.questions))
 check("all achievement lists localized", all(
     "original-note" not in site.achievement_section(lang,p)
     for lang in ("uz","uz_cyrl","en","ru") for p in atlas+hist))

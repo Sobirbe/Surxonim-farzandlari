@@ -7,6 +7,28 @@
     Object.keys(repl).forEach(function (k) { s = s.split(k).join(repl[k]); });
     s=s.normalize("NFKD").replace(/[\u0300-\u036f]/g,""); return s.replace(/[^a-z0-9' ]/g, " ").trim();
   }
+  const legends = document.querySelector('.legends');
+  if (legends) {
+    const questions = [...legends.querySelectorAll('details')];
+    function share(hash) {
+      document.querySelectorAll('.langs a').forEach(link => { link.hash = hash; });
+    }
+    function revealQuestion() {
+      const target = document.getElementById(location.hash.slice(1));
+      if (questions.includes(target)) target.open = true;
+      share(target ? location.hash : '');
+    }
+    questions.forEach(item => item.addEventListener('toggle', () => {
+      const hash = '#' + item.id;
+      if (!item.open && location.hash !== hash) return;
+      const next = item.open ? hash : '';
+      history.replaceState(null, '', location.pathname + location.search + next);
+      share(next);
+    }));
+    window.addEventListener('hashchange', revealQuestion);
+    revealQuestion();
+    return;
+  }
   const album = document.querySelector('.ph-history');
   if (album) {
     const pair = album.querySelector('.ph-views');

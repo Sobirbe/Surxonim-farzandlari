@@ -215,3 +215,25 @@ main.wrap:has(.map-layout){max-width:1560px}
  .map-left .terr-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px}
  .dist-btn{font-size:14px;gap:3px;overflow-wrap:anywhere}
 }
+
+/* Evidence and local accounts share the existing stories index. */
+.legends{max-width:52rem;margin:1.6rem auto 2rem}
+.legends,.legends details,#stories{scroll-margin-top:6rem}
+.legend-head{display:flex;align-items:baseline;justify-content:space-between;gap:.6rem 1rem;flex-wrap:wrap;padding-bottom:.85rem}
+.legend-head h2{margin:0;font-size:1.45rem}
+.legend-head a{font-size:.95rem}
+.legends details{border-top:1px solid var(--rule)}
+.legends details:last-child{border-bottom:1px solid var(--rule)}
+.legends summary{font-size:1.06rem;font-weight:600;cursor:pointer;line-height:1.45;padding:.85rem .4rem;color:var(--accent);display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.legends summary::-webkit-details-marker{display:none}
+.legends summary::after{content:"+";font-size:1.3rem;line-height:1}
+.legends details[open] summary::after{content:"−"}
+.legends details[open]{background:var(--card);padding:0 .8rem}
+.legends .answer{max-width:44rem;padding:0 .4rem .2rem;overflow-wrap:anywhere}
+.legends .answer p{margin:0 0 .9rem}
+.legends .answer a{text-decoration:underline;text-underline-offset:3px}
+.legends strong{font-size:.89rem;display:inline-block;line-height:1.6;padding:0 .5rem;border-radius:.3rem;margin-right:.25rem}
+.legends .documented{background:#e1f2e6;color:#165031}
+.legends .tradition{background:#e6eefc;color:#234d7c}
+.legends .debated{background:#fce6d5;color:#823910}
+.legends .unconfirmed{background:#fff1cb;color:#6d4d08}

@@ -108,3 +108,8 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 - /tarix/kecha-va-bugun/ has 84 credited Commons images, 14 district albums and Termez city in all four editions. The 2021/2026 Jarqo‘rg‘on views use a CSS comparison with full-frame links. Other angles stay separate.
 - Keep unknown dates blank. The provisional 1907–1908 Denov dating comes from the file description, with no independent archival confirmation. Bandixon has one view so far.
 - 72 checks, 5,164 pages. Verified local links, all images, credits, keyboard and no-script fallback in Chromium. Tested at 320, 360, 768 and 1,280 px.
+
+## 2026-12-29 · Legends and evidence
+- Six expandable questions at /hikoyalar/#afsona-va-haqiqat in all four editions. Reused Culture → Surkhan Stories, kept all 37 stories, linked from History, six monuments and the Guloyim story. No new menu item or page.
+- Separate local tradition, documented evidence and disputed or unconfirmed conclusions. The Sayrob sources give approximate ages. The mausoleum date cannot identify a burial.
+- 79 checks, 5,164 pages. Tested question links, language switching, keyboard access, no-script reading and 320–1,280 px layouts.
