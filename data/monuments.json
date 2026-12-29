@@ -2066,6 +2066,10 @@
   "uncertainty_notes": "Area figures differ by definition (ca. 50 ha city+necropolis core vs 100+ ha whole complex); distance from Sherobod given as 5 km (en.wikipedia) and 15 km (ru.wikipedia). Phase dating of Sapalli culture stages is not settled.",
   "sources": [
    {
+    "title": "Kai Kaniuth · Die Bestattungen des Hügels 4 von Džarkutan · AMIT 46",
+    "url": "https://www.vorderas-archaeologie.uni-muenchen.de/personen/wiss_mitarbeiter/kaniuth/publikationen/kaniuth-2014_amit-46_dzarkutan.pdf"
+   },
+   {
     "title": "Djarkutan — Wikipedia (EN)",
     "url": "https://en.wikipedia.org/wiki/Djarkutan"
    },
@@ -2551,7 +2555,7 @@
   "era": "Buxoro amirligi davri",
   "centuries": "XIX asr",
   "type": "Maqbara majmuasi / ziyoratgoh",
-  "description_uz": "Qumqörğon tumanidagi üç gumbazli pişgan ğışt maqbara majmuasi bölib, davlat muhofazasidagi XIX asr me'moriy yodgorligi sifatida belgilangan. U 2021-yilgi ziyorat turizmi qarorida tumanning Kakaydi qişloğida joylaşgan obyekt sifatida röyxatga olingan.",
+  "description_uz": "Qumqörğondagi bu majmua nomida ikki kişining ismi bor. Inşootga qarasangiz, uç gumbaz körinadi. Pişiq ğiştdan qurilgan maqbarani yozma manbalardan izlaganda joy nomlariga ham e’tibor beriş kerak. 2021 yilgi hukumat qarorida Kakaydi qişloği, tuman hokimligi ma’lumotida esa Xöjaqişloq mahallasi tilga olinadi. Ikkala manbada ham Sayyid Jamoliddin va Sayyid Kamoliddin nomlari yonma-yon keladi.",
   "tradition_uz": "Mahalliy ma'lumotga köra majmuada din olimi va kulolçilik maktabi asosçisi Sayyid Kamoliddin hamda diniy ilmlar, astronomiya va tabiiy fanlar bilimdoni Sayyid Jamoliddin dafn etilgan; bu tarjimai hol tafsilotlari mustaqil manba bilan tasdiqlanmadi.",
   "lat": null,
   "lon": null,
@@ -2567,11 +2571,11 @@
     "url": "https://www.instagram.com/p/DbLR5lkDL_Z/"
    }
   ],
-  "fact_uz": "Mahalliy ma'lumotga köra Sayyid Kamoliddin kulolçilik maktabi asosçisi, Sayyid Jamoliddin esa diniy ilmlar bilan birga astronomiya va tabiiy fanlar bilimdoni bölgan. Bu tarjimai hol tafsilotlari mustaqil manba bilan tasdiqlanmagan.",
-  "fact_en": "According to local accounts, Sayyid Kamoliddin founded a pottery school, while Sayyid Jamoliddin was versed in astronomy and the natural sciences as well as religious learning. These biographical details have not been confirmed by an independent source.",
-  "description_en": "A three-domed baked-brick mausoleum complex in Qumqorghon district, designated a state-protected 19th-century architectural monument. In the 2021 pilgrimage-tourism resolution it was listed as a site in the district's Kakaydi village.",
-  "description_ru": "Комплекс трёхкупольного мавзолея из обожжённого кирпича в Кумкурганском районе, обозначенный как архитектурный памятник XIX века, находящийся под государственной охраной. В постановлении 2021 года о паломническом туризме он включён в список как объект, расположенный в селе Какайды этого района.",
-  "fact_ru": "По местным сведениям, Саййид Камолиддин был основателем школы гончарства, а Саййид Джамолиддин наряду с религиозными науками знал астрономию и естественные науки. Эти биографические подробности не подтверждены независимым источником.",
+  "fact_uz": "Davlat muhofazasidagi uşbu me’moriy obida XIX asrga mansub. Bu sana binoning yoşini bildiradi. Majmua nomidagi ikki şaxs qaçon yaşaganini aniqlaş uçun alohida dalil kerak.",
+  "fact_en": "The state-protected building dates to the nineteenth century. Dating the brickwork alone cannot tell us when the two men commemorated here lived.",
+  "description_en": "Two names identify this shrine in Qumqorghon, while three domes rise over its baked-brick structure. Readers tracing the complex in written records will encounter two different place names. A 2021 government resolution lists the village of Kakaydi. The district administration names the mahalla of Xo‘jaqishloq. Both accounts pair Sayyid Jamoliddin with Sayyid Kamoliddin. The protected building is listed as nineteenth-century architecture.",
+  "description_ru": "В названии комплекса в Кумкургане два имени, а над постройкой из обожжённого кирпича возвышаются три купола. При поиске памятника в документах стоит обратить внимание на местные названия. В постановлении правительства 2021 года указано село Какайды, в сообщении районного хокимията — махалля Хужакишлок. В обеих записях рядом стоят имена Саййида Джамолиддина и Саййида Камолиддина.",
+  "fact_ru": "Охраняемый государством памятник архитектуры датируют XIX веком. По возрасту здания нельзя определить, когда жили два человека, чьи имена носит комплекс.",
   "tradition_ru": "По местным сведениям, в комплексе похоронены религиозный учёный и основатель школы гончарства Саййид Камолиддин, а также знаток религиозных наук, астрономии и естественных наук Саййид Джамолиддин; эти биографические подробности не были подтверждены независимым источником.",
   "name_en": "Complex of Sayyid Jamoliddin and Sayyid Kamoliddin al-Tirmidhi",
   "era_ru": "Период Бухарского эмирата",
@@ -2580,7 +2584,9 @@
   "centuries_en": "19th century",
   "type_en": "Mausoleum complex and shrine",
   "type_ru": "Комплекс мавзолеев и место паломничества",
-  "tradition_en": "Local accounts identify the graves as those of Sayyid Kamoliddin, a scholar associated with a pottery school, and Sayyid Jamoliddin, a scholar of religion, astronomy and nature. Independent confirmation is lacking."
+  "tradition_en": "Local accounts identify the graves as those of Sayyid Kamoliddin, a scholar associated with a pottery school, and Sayyid Jamoliddin, a scholar of religion, astronomy and nature. Independent confirmation is lacking.",
+  "description_uz_cyrl": "Қумқўрғондаги бу мажмуа номида икки кишининг исми бор. Иншоотга қарасангиз, уч гумбаз кўринади. Пишиқ ғиштдан қурилган мақбарани ёзма манбалардан излаганда жой номларига ҳам эътибор бериш керак. 2021 йилги ҳукумат қарорида Какайди қишлоғи, туман ҳокимлиги маълумотида эса Хўжақишлоқ маҳалласи тилга олинади. Иккала манбада ҳам Саййид Жамолиддин ва Саййид Камолиддин номлари ёнма-ён келади.",
+  "fact_uz_cyrl": "Давлат муҳофазасидаги ушбу меъморий обида XIX асрга мансуб. Бу сана бинонинг ёшини билдиради. Мажмуа номидаги икки шахс қачон яшаганини аниқлаш учун алоҳида далил керак."
  },
  {
   "slug": "said-otaliq-madrasasi",
@@ -2740,7 +2746,7 @@
   "era": "Örta asrlar",
   "centuries": "XI asr",
   "type": "Maqbara",
-  "description_uz": "Şerobod tumanidagi bir xonali, kulohiy gumbazli va bezaksiz maqbara bölib, xom ğıştdan qurilgan. Uning umumiy tarhi 6,80x6,40 metr, içki xonasi 5,25x4,75 metr deb qayd etilgan.",
+  "description_uz": "Şeroboddagi Otoulla Said Vaqqos maqbarasining taşqi ölçami 6,80 ga 6,40 metr. Içkarida esa 5,25 ga 4,75 metrli bitta xona bor. Bu farqni köz oldingizga keltiriş uçun taşqi va içki tarhni bir qoğozga çizib köring. Har ikki yönalişda devorlarga jami bir yarim metrdan ortiq joy ketganini körasiz. Xom ğiştli bu imoratning bezaksiz devorlari ustida konussimon gumbaz kötarilgan.",
   "tradition_uz": "Maqbara laşkarboşi Otoulla eşon Mir Haydar nomi bilan boğlangan; bu nisbatning hujjatli asosi aniqlaştiŗilmadi.",
   "lat": null,
   "lon": null,
@@ -2756,11 +2762,11 @@
     "url": "https://tadqiqotlar.uz/new/article/download/3846/3660/7304"
    }
   ],
-  "fact_uz": "Maqbara laşkarboşi Otoulla eşon Mir Haydar nomi bilan boğlanadi, ammo bu nisbatning hujjatli asosi aniqlaştiŗilmagan. Şu bois u an'ana sifatida beriladi, isbotlangan fakt sifatida emas.",
-  "fact_en": "The mausoleum is linked with the name of the military commander Otoulla eshon Mir Haydar, but the documentary basis for this attribution has not been established. It is therefore given as tradition, not proven fact.",
-  "description_en": "A single-room, undecorated mausoleum with a conical dome in Sherobod district, built of mudbrick. Its overall plan is recorded as 6.80×6.40 metres and its inner chamber as 5.25×4.75 metres.",
-  "description_ru": "Однокамерный мавзолей без украшений, с кулохообразным куполом, в Шерабадском районе, построенный из сырцового кирпича. Его общий план зафиксирован как 6,80×6,40 метра, внутреннее помещение — 5,25×4,75 метра.",
-  "fact_ru": "Мавзолей связывают с именем военачальника Отоулла-ишана Мир Хайдара, однако документальная основа этого отождествления не выяснена. Поэтому оно приводится как предание, а не как доказанный факт.",
+  "fact_uz": "Içki xonaning maydoni taxminan 25 kvadrat metr. Maqbara taşqi devorlari böylab hisoblansa, 43,5 kvadrat metr joyni egallaydi.",
+  "fact_en": "The floor inside measures roughly 25 square metres. The building’s footprint measured along the outside walls is about 43.5 square metres.",
+  "description_en": "The outer walls of the Otoulla Said Vaqqos mausoleum in Sherobod form a rectangle measuring 6.80 by 6.40 metres. Inside is a single chamber just 5.25 by 4.75 metres. Sketch both rectangles on the same sheet and the difference becomes clear. Along either axis the two walls together take up more than a metre and a half. A conical dome rises above the plain mudbrick walls.",
+  "description_ru": "Мавзолей Отоуллы Саида Ваккоса в Шерабаде снаружи имеет размеры 6,80 на 6,40 метра. Внутри всего одна комната размером 5,25 на 4,75 метра. Попробуйте начертить оба прямоугольника на одном листе. По каждому направлению на две стены вместе приходится больше полутора метров. Над гладкими стенами из сырцового кирпича без декоративной отделки поднимается конический купол.",
+  "fact_ru": "Площадь помещения составляет около 25 квадратных метров. Площадь по внешнему контуру стен — около 43,5 квадратного метра.",
   "tradition_ru": "Мавзолей связывали с именем военачальника Отоулла-ишана Мир Хайдара; документальная основа этого отождествления не была выяснена.",
   "name_en": "Otoulla Said Vaqqos Mausoleum",
   "era_ru": "Средневековье",
@@ -2769,7 +2775,9 @@
   "centuries_en": "11th century",
   "type_en": "Mausoleum",
   "type_ru": "Мавзолей",
-  "tradition_en": "The mausoleum is associated with the commander Otoulla Eshon Mir Haydar. The documentary basis for that attribution remains unclear."
+  "tradition_en": "The mausoleum is associated with the commander Otoulla Eshon Mir Haydar. The documentary basis for that attribution remains unclear.",
+  "description_uz_cyrl": "Шерободдаги Отоулла Саид Ваққос мақбарасининг ташқи ўлчами 6,80 га 6,40 метр. Ичкарида эса 5,25 га 4,75 метрли битта хона бор. Бу фарқни кўз олдингизга келтириш учун ташқи ва ички тарҳни бир қоғозга чизиб кўринг. Ҳар икки йўналишда деворларга жами бир ярим метрдан ортиқ жой кетганини кўрасиз. Хом ғиштли бу иморатнинг безаксиз деворлари устида конуссимон гумбаз кўтарилган.",
+  "fact_uz_cyrl": "Ички хонанинг майдони тахминан 25 квадрат метр. Мақбара ташқи деворлари бўйлаб ҳисобланса, 43,5 квадрат метр жойни эгаллайди."
  },
  {
   "slug": "zulkifl-maqbarasi",
@@ -2923,9 +2931,9 @@
   "name_ru": "Термезский зоопарк",
   "district_id": "termiz-shahri",
   "era": "Sovet davrida asos solingan, zamonaviy muassasa",
-  "centuries": "XX asr (1938-yilda oçilgan)",
+  "centuries": "XX asr, 1930-yillar",
   "type": "Hayvonot boği (zamonaviy landmark)",
-  "description_uz": "Termiz şahridagi ilmiy-ma'rifiy muassasa bölib, Özbekistondagi ikkinçi hayvonot boği hisoblanadi va 1938-yil 1-sentabrda oçilgan. U uruş yillarida yopilib, 1947-yilda qayta iş boşlagan, 2001-yilda xalqaro talablar asosida qayta qurilgan.",
+  "description_uz": "Termiz hayvonot boği qaçon oçilgan? ÖzAning tarixiy taqvimida 1938 yil 1 sentabr boğ oçilgan kun deb körsatilgan. Şu agentlikning boşqa bir lavhasida esa boğ 1934 yilda taşkil etilgani aytiladi. Taşkil etiş bilan tomoşabinlarga eşik oçiş orasida tört yil ötganmi? Buni aniqlaş uçun öşa davr hujjatlari kerak. Boğ hayotining keyingi bir lavhasi aniqroq. 2021 yil yanvarda ÖzA muxbiri u yerda 127 turga mansub 815 ta jonivor parvarişlanayotganini yozgan.",
   "tradition_uz": null,
   "lat": 37.214966,
   "lon": 67.257343,
@@ -2941,6 +2949,10 @@
   "uncertainty_notes": "Animal/species counts in sources are dated (2003 encyclopedia vs undated registry claims) — do not publish current counts without a fresh official figure. Area figures also vary (35 ha at founding, 22/32 ha later).",
   "sources": [
    {
+    "title": "ÖzA · Termiz hayvonot boğida neça turdagi hayvon parvariş qilinadi? (27.01.2021)",
+    "url": "https://uza.uz/oz/posts/termiz-hayvonot-bogida-necha-turdagi-hayvon-parvarish-qilinishini-bilasizmi_237227"
+   },
+   {
     "title": "Termiz hayvonot boği — Wikipedia (UZ), milliy ensiklopediya asosida",
     "url": "https://uz.wikipedia.org/wiki/Termiz_hayvonot_bog%CA%BBi"
    },
@@ -2951,16 +2963,18 @@
   ],
   "fact_uz": "Uruş yillarida boğ 1942-yilda yopilib, hayvonlari Toşkent hayvonot boğiga köçirilgan. U 1947-yil 1-mayda qayta oçilgan.",
   "fact_en": "During the war years the zoo closed in 1942 and its animals were moved to Tashkent Zoo. It reopened on 1 May 1947.",
-  "description_en": "A scientific and educational institution in Termez, considered Uzbekistan's second zoo, opened on 1 September 1938. It closed during the war years, resumed work in 1947, and was rebuilt to international standards in 2001.",
-  "description_ru": "Научно-просветительское учреждение в городе Термезе, считающееся вторым зоопарком Узбекистана и открытое 1 сентября 1938 года. В годы войны он закрывался, в 1947 году возобновил работу, а в 2001 году был перестроен в соответствии с международными требованиями.",
+  "description_en": "When did Termez Zoo open? The UzA historical calendar gives 1 September 1938 as opening day. Another report from the same agency puts the founding in 1934. Did four years pass between setting up the institution and opening its gates to visitors? Contemporary records could settle that question. A later snapshot is clearer. In January 2021, UzA reported that keepers cared for 815 animals of 127 species.",
+  "description_ru": "Когда открылся Термезский зоопарк? Исторический календарь УзА называет днём открытия 1 сентября 1938 года. В другом репортаже того же агентства годом основания назван 1934-й. Прошло ли четыре года между основанием и открытием для публики? Ответ стоит искать в документах тех лет. О более позднем периоде известно, что в январе 2021 года, по данным УзА, в зоопарке содержали 815 животных 127 видов.",
   "fact_ru": "В годы войны зоопарк был закрыт в 1942 году, а его животных перевезли в Ташкентский зоопарк. Он вновь открылся 1 мая 1947 года.",
   "name_en": "Termez Zoo",
   "era_ru": "Основан в советский период, современное учреждение",
   "era_en": "Founded in the Soviet period, modern institution",
-  "centuries_ru": "XX в. (открыт в 1938 г.)",
-  "centuries_en": "20th century (opened in 1938)",
+  "centuries_ru": "1930-е годы",
+  "centuries_en": "1930s",
   "type_en": "Zoo",
-  "type_ru": "Зоопарк"
+  "type_ru": "Зоопарк",
+  "centuries_uz_cyrl": "XX аср, 1930-йиллар",
+  "description_uz_cyrl": "Термиз ҳайвонот боғи қачон очилган? ЎзАнинг тарихий тақвимида 1938 йил 1 сентябрь боғ очилган кун деб кўрсатилган. Шу агентликнинг бошқа бир лавҳасида эса боғ 1934 йилда ташкил этилгани айтилади. Ташкил этиш билан томошабинларга эшик очиш орасида тўрт йил ўтганми? Буни аниқлаш учун ўша давр ҳужжатлари керак. Боғ ҳаётининг кейинги бир лавҳаси аниқроқ. 2021 йил январда ЎзА мухбири у ерда 127 турга мансуб 815 та жонивор парваришланаётганини ёзган."
  },
  {
   "slug": "toda-gori",
@@ -2968,9 +2982,9 @@
   "name_ru": "Пещера Тода",
   "district_id": "boysun",
   "era": "Mezolit / ilk neolit",
-  "centuries": "Taxminan 9 200 yil avval (manba bahosi)",
+  "centuries": "Taxminan 9 000 yil avval",
   "type": "Ğor (arxeologik yodgorlik)",
-  "description_uz": "Boysun toğlaridagi Töda ğorida qazişmalar davomida taxminan 9 200 yillik mehnat qurollari va yovvoyi donni qayta işlaş izlari topilgan. Bu topilmalar mintaqada ilk dehqonçilikning paydo bölişiga oid muhim dalil hisoblanadi.",
+  "description_uz": "Boysundagi Töda-1 ğorining bir qatlamidan olimlar arpa doni, dukkakli ösimliklar qoldiqlari va toş qurollar topişdi. Eng qadimgi donlarning yoşini aniqlaş uçun ularning özini radiouglerod usulida tekşirişdi. Şu tariqa bu toğ etaklarida odamlar kamida töqqiz ming yil avval yovvoyi arpa tergani ma’lum böldi. Öroq tiğlaridagi yaltiroq izlar va don yançiladigan toşlar hosil qanday yiğilib, ovqatga tayyorlanganini körsatadi.",
   "tradition_uz": null,
   "lat": null,
   "lon": null,
@@ -2978,22 +2992,33 @@
   "uncertainty_notes": "Aniq koordinatalar va foto hali tekşirilmagan.",
   "sources": [
    {
+    "title": "PNAS · 9,000-year-old barley consumption in the foothills of central Asia (2025)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12435284/"
+   },
+   {
+    "title": "Chinese Academy of Sciences · Toda Cave 1 (2025)",
+    "url": "https://english.cas.cn/newsroom/research_news/life/202508/t20250829_1051663.shtml"
+   },
+   {
     "title": "Kun.uz, 2025-09-21",
     "url": "https://kun.uz/news/2025/09/21/boysun-toglarida-9200-yillik-mehnat-qurollari-topildi"
    }
   ],
-  "fact_uz": "Töda ğoridagi don qayta işlaş izlari dehqonçilik bu hududda juda qadimdan boşlanganini körsatadi.",
-  "fact_en": "Grain-processing traces at Toda Cave show farming began very early in this region.",
-  "description_en": "Excavations in Toda Cave in the Boysun mountains found tools and wild-grain processing traces about 9,200 years old, important evidence for early farming in the region.",
-  "description_ru": "При раскопках в пещере Тода в Байсунских горах найдены орудия труда возрастом около 9 200 лет и следы переработки дикого зерна. Эти находки считаются важным свидетельством появления раннего земледелия в регионе.",
-  "fact_ru": "Следы переработки зерна в пещере Тода показывают, что земледелие в этой местности началось очень давно.",
+  "fact_uz": "Donlarning qariyb yarmi pöstidan oson ajralgan. Bu xususiyatning özi arpa ekilganini isbotlamaydi.",
+  "fact_en": "Nearly half the grains shed their husks easily. That trait alone cannot tell us whether anyone planted the barley.",
+  "description_en": "In a single layer of Toda Cave 1 in the Boysun mountains, excavators found barley, pulses and stone tools. The researchers could radiocarbon date the grains themselves. The oldest show that people in these foothills gathered wild barley at least 9,000 years ago. Polished edges on sickle blades and traces on grinding stones tell us how they took the grain from standing stalk to food.",
+  "description_ru": "В пещере Тода-1 в горах Байсуна в одном слое нашли ячмень, остатки бобовых и каменные орудия. Для радиоуглеродного анализа взяли сами зёрна. Так удалось установить, что люди в этих предгорьях собирали дикий ячмень уже девять тысяч лет назад. Блеск каменных вкладышей серпа и следы на зернотёрках позволяют проследить путь зерна от срезанного колоса до приготовления пищи.",
+  "fact_ru": "Почти у половины зёрен оболочка легко отделялась. Одного этого признака мало, чтобы говорить о посеве ячменя.",
   "name_en": "Toda Cave",
   "era_ru": "Мезолит / ранний неолит",
   "era_en": "Mesolithic / early Neolithic",
-  "centuries_ru": "примерно 9 200 лет назад (оценка источника)",
-  "centuries_en": "about 9,200 years ago (source estimate)",
+  "centuries_ru": "Около 9 000 лет назад",
+  "centuries_en": "About 9,000 years ago",
   "type_en": "Archaeological cave site",
-  "type_ru": "Пещерный археологический памятник"
+  "type_ru": "Пещерный археологический памятник",
+  "centuries_uz_cyrl": "Тахминан 9 000 йил аввал",
+  "description_uz_cyrl": "Бойсундаги Тўда-1 ғорининг бир қатламидан олимлар арпа дони, дуккакли ўсимликлар қолдиқлари ва тош қуроллар топишди. Энг қадимги донларнинг ёшини аниқлаш учун уларнинг ўзини радиоуглерод усулида текширишди. Шу тариқа бу тоғ этакларида одамлар камида тўққиз минг йил аввал ёввойи арпа тергани маълум бўлди. Ўроқ тиғларидаги ялтироқ излар ва дон янчиладиган тошлар ҳосил қандай йиғилиб, овқатга тайёрланганини кўрсатади.",
+  "fact_uz_cyrl": "Донларнинг қарийб ярми пўстидан осон ажралган. Бу хусусиятнинг ўзи арпа экилганини исботламайди."
  },
  {
   "slug": "tavka-qorgon",
@@ -3001,16 +3026,16 @@
   "name_ru": "Тавка-курган",
   "name_en": "Tavka Kurgan",
   "district_id": "sherobod",
-  "era": "İlk örta asr",
-  "era_ru": "İlk örta asr",
-  "era_en": "İlk örta asr",
+  "era": "Ilk örta asrlar",
+  "era_ru": "Раннее Средневековье",
+  "era_en": "Early Middle Ages",
   "centuries": "V–VIII asrlar",
-  "centuries_ru": "V–VIII asrlar",
-  "centuries_en": "V–VIII asrlar",
+  "centuries_ru": "V–VIII века",
+  "centuries_en": "5th–8th centuries",
   "type": "Qörğon",
-  "description_uz": "Şerobod tumanidagi ilk örta asr qörğoni.",
-  "description_en": "Early medieval fortress in Sherobod district.",
-  "description_ru": "Раннесредневековая крепость в Шерабадском районе.",
+  "description_uz": "Şeroboddagi Tavka qörğonining qabul zalida devorlarni ikki marta bezaşgan. Restavrator M. Reutova rasmlarni tozalayotganda ohak tagidan eski naqş parçalarini topgan. Avvalgi bezakni oqlab, ustiga ov va ziyofat manzaralarini çizişgan. San’atşunoslardan biri bu ikki manzarani töy marosimining bosqiçlari deb talqin qilgan. Rasmlarda ov va bazmni köriş mumkin, ammo ziyofat nima munosabat bilan berilgani hali bahsli.",
+  "description_en": "The ceremonial hall at Tavka fortress in Sherobod was painted twice. While cleaning the walls, conservator M. Reutova identified pieces of an earlier ornamental design under a coat of lime. The next painters used the white surface for scenes of hunting and feasting. An art historian writing in San’at suggested the two episodes belonged to a wedding. The occasion for the feast remains open to interpretation.",
+  "description_ru": "Стены парадного зала крепости Тавка в Шерабаде расписывали дважды. При расчистке реставратор М. Реутова обнаружила под побелкой фрагменты раннего орнамента. Старую роспись покрыли известью, а поверх неё изобразили охоту и пир. Автор статьи в журнале «Санъат» предположил, что художник показал два эпизода свадьбы. Охоту и пир на фрагментах можно различить, но повод для праздника остаётся предметом спора.",
   "tradition_uz": null,
   "lat": 37.71694,
   "lon": 66.99639,
@@ -3018,15 +3043,23 @@
   "uncertainty_notes": null,
   "sources": [
    {
-    "title": "Manba",
+    "title": "San’at · Wall Painting at Tavka (2002)",
+    "url": "https://sanat.orexca.com/2002/2002-4/history_art3-10/"
+   },
+   {
+    "title": "Wikipedia · Tavka qörğon",
     "url": "https://en.wikipedia.org/wiki/Tavka_Kurgan"
    }
   ],
-  "fact_uz": "Şerobod tumanidagi ilk örta asr qörğoni.",
-  "fact_en": "Early medieval fortress in Sherobod district.",
-  "fact_ru": "Раннесредневековая крепость в Шерабадском районе.",
+  "fact_uz": "E. Rtveladze qörğonni 1987 yilda aniqlagan. Devoriy rasm parçalari Termiz arxeologiya muzeyida namoyiş etilgan.",
+  "fact_en": "E. Rtveladze discovered the site in 1987. Fragments of the paintings have been exhibited at the Termez Archaeological Museum.",
+  "fact_ru": "Э. Ртвеладзе обнаружил памятник в 1987 году. Фрагменты росписи экспонировались в Термезском археологическом музее.",
   "type_en": "Fort",
-  "type_ru": "Крепость"
+  "type_ru": "Крепость",
+  "era_uz_cyrl": "Илк ўрта асрлар",
+  "centuries_uz_cyrl": "V–VIII асрлар",
+  "description_uz_cyrl": "Шерободдаги Тавка қўрғонининг қабул залида деворларни икки марта безашган. Реставратор М. Реутова расмларни тозалаётганда оҳак тагидан эски нақш парчаларини топган. Аввалги безакни оқлаб, устига ов ва зиёфат манзараларини чизишган. Санъатшунослардан бири бу икки манзарани тўй маросимининг босқичлари деб талқин қилган. Расмларда ов ва базмни кўриш мумкин, аммо зиёфат нима муносабат билан берилгани ҳали баҳсли.",
+  "fact_uz_cyrl": "Э. Ртвеладзе қўрғонни 1987 йилда аниқлаган. Деворий расм парчалари Термиз археология музейида намойиш этилган."
  },
  {
   "slug": "xatak-gori",
@@ -3035,15 +3068,15 @@
   "name_en": "Khatak Cave",
   "district_id": "sherobod",
   "era": "Paleolit",
-  "era_ru": "Paleolit",
-  "era_en": "Paleolit",
-  "centuries": "Neandertal davri",
-  "centuries_ru": "Neandertal davri",
-  "centuries_en": "Neandertal davri",
+  "era_ru": "Палеолит",
+  "era_en": "Palaeolithic",
+  "centuries": "Taxminan 100–60 ming yil avval",
+  "centuries_ru": "Около 100–60 тысяч лет назад",
+  "centuries_en": "About 100,000–60,000 years ago",
   "type": "Ğor",
-  "description_uz": "Şerobodda neandertal odam yaşagan makon sifatida örganilgan ğor; sayyohlik obyekti emas.",
-  "description_en": "Cave studied as a Neanderthal habitation site; not a visitor site.",
-  "description_ru": "Пещера, изученная как место обитания неандертальца; не туристический объект.",
+  "description_uz": "2021 yilda Şerobod tumanida qoyatoş rasmlarini izlagan tadqiqotçi Xatak daryosining öng sohilida ğorga duç keldi. Oradan bir yil ötib, arxeologlar ğordagi atigi 15 santimetr qalinlikdagi qatlamni tekşirişdi. Unda toş qurollar, yovvoyi hayvonlarning singan suyaklari, doira şaklidagi öçoqda esa kul va çöğ qoldiqlari saqlangan ekan. Fanlar akademiyasi tadqiqotçilari bu yerni neandertallar yaşagan makon deb talqin qilişdi.",
+  "description_en": "In 2021 a researcher looking for rock carvings in Sherobod district spotted a cave on the right bank of the Khatak River. A year later archaeologists investigated a layer just 15 centimetres thick. It held stone tools, broken bones of wild animals and a circular hearth containing ash and embers. Researchers at Uzbekistan’s Academy of Sciences interpreted the site as a Neanderthal dwelling.",
+  "description_ru": "В 2021 году исследователь, искавший наскальные рисунки в Шерабадском районе, заметил пещеру на правом берегу Хатака. Через год археологи исследовали слой толщиной всего около 15 сантиметров. В нём сохранились каменные орудия, раздробленные кости диких животных и круглый очаг с золой и углями. По совокупности находок исследователи Академии наук Узбекистана предположили, что здесь жили неандертальцы.",
   "tradition_uz": null,
   "lat": null,
   "lon": null,
@@ -3051,15 +3084,23 @@
   "uncertainty_notes": null,
   "sources": [
    {
-    "title": "Manba",
+    "title": "Academy of Sciences of Uzbekistan · Khatak Cave (2022)",
+    "url": "https://www.academy.uz/en/news/janubiy-ozbekiston-neandertal-odam-yashagan-makon"
+   },
+   {
+    "title": "Özbekiston Fanlar akademiyasi · Xatak",
     "url": "https://www.academy.uz/uz/news/janubiy-ozbekiston-neandertal-odam-yashagan-makon"
    }
   ],
-  "fact_uz": "Şerobodda neandertal odam yaşagan makon sifatida örganilgan ğor; sayyohlik obyekti emas.",
-  "fact_en": "Cave studied as a Neanderthal habitation site; not a visitor site.",
-  "fact_ru": "Пещера, изученная как место обитания неандертальца; не туристический объект.",
+  "fact_uz": "Ğor oğzi tik qoyada, 15–20 metr balandlikda. Unga çiqiş juda qiyin bölgani uçun öçoq izlari deyarli buzilmagan.",
+  "fact_en": "The opening is 15–20 metres up a sheer cliff. Difficult access helped preserve the traces of the hearth. This is a research site, unsuitable for casual visits.",
+  "fact_ru": "Вход расположен на отвесной скале на высоте 15–20 метров. Труднодоступность пещеры помогла сохранить следы очага.",
   "type_en": "Cave",
-  "type_ru": "Пещера"
+  "type_ru": "Пещера",
+  "era_uz_cyrl": "Палеолит",
+  "centuries_uz_cyrl": "Тахминан 100–60 минг йил аввал",
+  "description_uz_cyrl": "2021 йилда Шеробод туманида қоятош расмларини излаган тадқиқотчи Хатак дарёсининг ўнг соҳилида ғорга дуч келди. Орадан бир йил ўтиб, археологлар ғордаги атиги 15 сантиметр қалинликдаги қатламни текширишди. Унда тош қуроллар, ёввойи ҳайвонларнинг синган суяклари, доира шаклидаги ўчоқда эса кул ва чўғ қолдиқлари сақланган экан. Фанлар академияси тадқиқотчилари бу ерни неандерталлар яшаган макон деб талқин қилишди.",
+  "fact_uz_cyrl": "Ғор оғзи тик қояда, 15–20 метр баландликда. Унга чиқиш жуда қийин бўлгани учун ўчоқ излари деярли бузилмаган."
  },
  {
   "slug": "boysun-madaniy-makoni",
@@ -3067,16 +3108,16 @@
   "name_ru": "Культурное пространство Байсуна",
   "name_en": "Boysun Cultural Space",
   "district_id": "boysun",
-  "era": "An'anaviy madaniyat",
-  "era_ru": "An'anaviy madaniyat",
-  "era_en": "An'anaviy madaniyat",
-  "centuries": "2008-yilda UNESCO royxatiga kiritilgan",
-  "centuries_ru": "2008-yilda UNESCO royxatiga kiritilgan",
-  "centuries_en": "2008-yilda UNESCO royxatiga kiritilgan",
+  "era": "An’anaviy madaniyat",
+  "era_ru": "Традиционная культура",
+  "era_en": "Traditional culture",
+  "centuries": "2008 yilda YuNESKO röyxatiga kiritilgan",
+  "centuries_ru": "В списке ЮНЕСКО с 2008 года",
+  "centuries_en": "Inscribed by UNESCO in 2008",
   "type": "Madaniy meros",
-  "description_uz": "Boysun tumani an'anaviy madaniyati 2008-yilda UNESCO Insoniyatning nomoddiy madaniy merosi royxatiga kiritilgan.",
-  "description_en": "Traditional culture of Boysun inscribed by UNESCO in 2008.",
-  "description_ru": "Традиционная культура Байсуна внесена ЮНЕСКО в 2008 году.",
+  "description_uz": "Boysun madaniy makonini xaritada bitta nuqta bilan körsatiş qiyin. Navröz arafasidagi uruğ sepiş marosimida taom tortiladi. Xatna töyida kuraş tuşiladi, ot poygasi ötkaziladi. YuNESKO tavsifida şu kabi urf-odatlar qatorida ularni kimlar saqlab kelayotgani ham aytiladi. «Şalola» ansambli a’zolari qöşiqlarni töplab, çolğu asboblari va an’anaviy liboslarni röyxatga olişgan, rivoyat va dostonlarni yozib qoldirişgan.",
+  "description_en": "It takes more than a pin on a map to locate Boysun’s cultural space. On the eve of Navruz a sowing ritual includes offerings of food. Families celebrate a boy’s circumcision with wrestling and horse races. UNESCO’s account also names the people keeping a record. Members of the Shalola ensemble collected songs, catalogued instruments and costumes, and documented local legends and epics.",
+  "description_ru": "Культурное пространство Байсуна трудно обозначить одной точкой на карте. В канун Навруза обряд сева сопровождается подношением еды. На празднике обрезания устраивают состязания борцов и скачки. В описании ЮНЕСКО есть и рассказ о тех, кто сохраняет эти обычаи. Участники ансамбля «Шалола» собирали песни, составляли перечни музыкальных инструментов и традиционных костюмов, записывали предания и эпические сказания.",
   "tradition_uz": null,
   "lat": null,
   "lon": null,
@@ -3084,15 +3125,23 @@
   "uncertainty_notes": null,
   "sources": [
    {
-    "title": "Manba",
+    "title": "UNESCO · Cultural space of Boysun District",
     "url": "https://ich.unesco.org/en/RL/cultural-space-of-boysun-district-00019"
+   },
+   {
+    "title": "UNESCO · Inventory of the Traditional Culture and Folklore of Boysun · 2003–2005",
+    "url": "https://ich.unesco.org/en/projects/establishment-of-inventory-and-preparation-of-a-ten-year-master-plan-for-safeguarding-the-traditional-culture-and-folklore-of-the-boysun-district-00003?projectID=00003"
    }
   ],
-  "fact_uz": "Boysun tumani an'anaviy madaniyati 2008-yilda UNESCO Insoniyatning nomoddiy madaniy merosi royxatiga kiritilgan.",
-  "fact_en": "Traditional culture of Boysun inscribed by UNESCO in 2008.",
-  "fact_ru": "Традиционная культура Байсуна внесена ЮНЕСКО в 2008 году.",
+  "fact_uz": "YuNESKO bu merosni 2001 yilda e’tirof etdi, 2008 yilda esa Insoniyat nomoddiy madaniy merosining reprezentativ röyxatiga kiritdi.",
+  "fact_en": "Two dates mark UNESCO’s recognition. The original proclamation came in 2001 and inscription on the Representative List of the Intangible Cultural Heritage of Humanity followed in 2008.",
+  "fact_ru": "ЮНЕСКО провозгласила это наследие в 2001 году и включила его в Репрезентативный список нематериального культурного наследия человечества в 2008 году.",
   "type_en": "Cultural heritage",
-  "type_ru": "Культурное наследие"
+  "type_ru": "Культурное наследие",
+  "era_uz_cyrl": "Анъанавий маданият",
+  "centuries_uz_cyrl": "2008 йилда ЮНЕСКО рўйхатига киритилган",
+  "description_uz_cyrl": "Бойсун маданий маконини харитада битта нуқта билан кўрсатиш қийин. Наврўз арафасидаги уруғ сепиш маросимида таом тортилади. Хатна тўйида кураш тушилади, от пойгаси ўтказилади. ЮНЕСКО тавсифида шу каби урф-одатлар қаторида уларни кимлар сақлаб келаётгани ҳам айтилади. «Шалола» ансамбли аъзолари қўшиқларни тўплаб, чолғу асбоблари ва анъанавий либосларни рўйхатга олишган, ривоят ва достонларни ёзиб қолдиришган.",
+  "fact_uz_cyrl": "ЮНЕСКО бу меросни 2001 йилда эътироф этди, 2008 йилда эса Инсоният номоддий маданий меросининг репрезентатив рўйхатига киритди."
  },
  {
   "slug": "yuqori-topalang-milliy-bogi",
@@ -3101,15 +3150,15 @@
   "name_en": "Yukori Topalang National Park",
   "district_id": "sariosiyo",
   "era": "Tabiat",
-  "era_ru": "Tabiat",
-  "era_en": "Tabiat",
-  "centuries": "2022-yilda taşkil etilgan",
-  "centuries_ru": "2022-yilda taşkil etilgan",
-  "centuries_en": "2022-yilda taşkil etilgan",
+  "era_ru": "Природа",
+  "era_en": "Natural heritage",
+  "centuries": "2022 yil",
+  "centuries_ru": "2022 год",
+  "centuries_en": "2022",
   "type": "Milliy boğ",
-  "description_uz": "Sariosiyo tumanidagi milliy boğ, maydoni 27 851 ga.",
-  "description_en": "National park in Sariosiyo district, 27,851 ha.",
-  "description_ru": "Национальный парк в Сариасийском районе, 27 851 га.",
+  "description_uz": "Sariosiyodagi Yuqori Töpalang milliy tabiat boğida qança ösimlik bor? Bu savolga javob beriş uçun botaniklar har bir daraxtni sanamaydi. Ular bu yerda qanday turlar ösişini qayd etadi. Ekologiya qömitasining 2026 yilgi ma’lumotiga köra, boğda 820 ga yaqin ösimlik turi uçraydi. Şulardan 145 tasi dorivor, qariyb 30 tasi esa Özbekiston Qizil kitobiga kiritilgan.",
+  "description_en": "How many plants grow in Sariosiyo’s Upper Topalang National Park? A botanist might start by listing the different species found there. In its 2026 account the national ecology committee counted about 820 plant species. It identified 145 with medicinal uses and around 30 listed in Uzbekistan’s Red Data Book. These groups can overlap, so adding the two figures would give a misleading total.",
+  "description_ru": "Сколько растений в национальном природном парке «Верхний Тупаланг» в Сариасии? Ботаники отвечают на этот вопрос, составляя список видов. В обзоре Комитета по экологии за 2026 год для парка указано около 820 видов растений. Из них 145 относятся к лекарственным, около 30 внесены в Красную книгу Узбекистана. Один вид может входить в обе группы.",
   "tradition_uz": null,
   "lat": null,
   "lon": null,
@@ -3117,15 +3166,23 @@
   "uncertainty_notes": null,
   "sources": [
    {
-    "title": "Manba",
+    "title": "Ekologiya qömitasi · Yuqori Töpalang (2026)",
+    "url": "https://www.digital.gov.uz/oz/eco/news/view/203241"
+   },
+   {
+    "title": "Wikipedia · Yuqori Töpalang milliy boği",
     "url": "https://en.wikipedia.org/wiki/Yukori_Topalang_National_Park"
    }
   ],
-  "fact_uz": "Sariosiyo tumanidagi milliy boğ, maydoni 27 851 ga.",
-  "fact_en": "National park in Sariosiyo district, 27,851 ha.",
-  "fact_ru": "Национальный парк в Сариасийском районе, 27 851 га.",
+  "fact_uz": "Boğ 2022 yil 4 martda taşkil etilgan. Uning 27 851 gektar maydoni qariyb 279 kvadrat kilometrga teng.",
+  "fact_en": "Established on 4 March 2022, the park covers 27,851 hectares, almost 279 square kilometres.",
+  "fact_ru": "Парк создан 4 марта 2022 года. Его площадь составляет 27 851 гектар, почти 279 квадратных километров.",
   "type_en": "National park",
-  "type_ru": "Национальный парк"
+  "type_ru": "Национальный парк",
+  "era_uz_cyrl": "Табиат",
+  "centuries_uz_cyrl": "2022 йил",
+  "description_uz_cyrl": "Сариосиёдаги Юқори Тўпаланг миллий табиат боғида қанча ўсимлик бор? Бу саволга жавоб бериш учун ботаниклар ҳар бир дарахтни санамайди. Улар бу ерда қандай турлар ўсишини қайд этади. Экология қўмитасининг 2026 йилги маълумотига кўра, боғда 820 га яқин ўсимлик тури учрайди. Шулардан 145 таси доривор, қарийб 30 таси эса Ўзбекистон Қизил китобига киритилган.",
+  "fact_uz_cyrl": "Боғ 2022 йил 4 мартда ташкил этилган. Унинг 27 851 гектар майдони қарийб 279 квадрат километрга тенг."
  },
  {
   "slug": "denov-dendrariysi",
@@ -3134,31 +3191,43 @@
   "name_en": "Denov Arboretum",
   "district_id": "denov",
   "era": "Yangi davr",
-  "era_ru": "Yangi davr",
-  "era_en": "Yangi davr",
-  "centuries": "1921-yildan",
-  "centuries_ru": "1921-yildan",
-  "centuries_en": "1921-yildan",
+  "era_ru": "Новое время",
+  "era_en": "Modern period",
+  "centuries": "XX asr",
+  "centuries_ru": "XX век",
+  "centuries_en": "20th century",
   "type": "Dendrariy",
-  "description_uz": "Denovda 1921-yilda taşkil etilgan dendrariy.",
-  "description_en": "Arboretum founded in Denov in 1921.",
-  "description_ru": "Дендрарий, основанный в Денау в 1921 году.",
+  "description_uz": "Denovda lola daraxtda ham oçiladimi? «Hurriyat» gazetasidagi sayohatnomada muallif şahar markazidagi dendrariyda lola daraxtini körib hayratga tuşganini yozadi. Şu yerda dafna ham ösadi. Dendrariyda dunyoning turli ölkalaridan keltirilgan daraxtlar bir joyda parvarişlanadi. Ularni yonma-yon kuzatib, bir xil iqlimda qaysi biri qanday ösişini soliştiriş mumkin.",
+  "description_en": "Can a tulip grow on a tree? In a travel essay for Hurriyat, a visitor recalls the surprise of seeing a tulip tree in the arboretum in central Denov. Laurel grows here too. Growing trees from distant regions side by side lets observers compare how they fare in the same climate.",
+  "description_ru": "Может ли тюльпан расцвести на дереве? Автор очерка в газете «Ҳуррият» вспоминает, как его удивило тюльпанное дерево в дендрарии в центре Денау. Здесь растёт и лавр. В дендрарии деревья из разных уголков мира выращивают рядом, поэтому можно сравнить, как они приживаются в одном климате.",
   "tradition_uz": null,
   "lat": null,
   "lon": null,
   "photo": null,
-  "uncertainty_notes": null,
+  "uncertainty_notes": "Founding year disputed (1921 and 1935). Confirm in the original garden records before specifying a year.",
   "sources": [
    {
-    "title": "Manba",
+    "title": "Qo‘qon davlat universiteti · Surxondaryo daraxt va butalaridagi unşudring zamburuğlari (PDF)",
+    "url": "https://kokandsu.uz/scientific_journals/journal_68a3f7cded5f2.pdf#page=339"
+   },
+   {
+    "title": "Hurriyat · Деновнинг маънавий қиёфаси",
+    "url": "https://uzhurriyat.uz/2021/09/22/denovning-manaviy-qiyofasi/?lang=lat"
+   },
+   {
+    "title": "Wikipedia · Denov dendrariysi",
     "url": "https://uz.wikipedia.org/wiki/Denov_dendrariysi"
    }
   ],
-  "fact_uz": "Denovda 1921-yilda taşkil etilgan dendrariy.",
-  "fact_en": "Arboretum founded in Denov in 1921.",
-  "fact_ru": "Дендрарий, основанный в Денау в 1921 году.",
+  "fact_uz": "2023 yilda bu yerda va Denov şahrida Erysiphe australiana nomli unşudring zamburuği aniqlandi. Olimlar uni Surxondaryoda ilk bor qayd etişdi.",
+  "fact_en": "In 2023 researchers found the powdery mildew fungus Erysiphe australiana here and elsewhere in Denov. It was the first record of this species in Surkhandarya.",
+  "fact_ru": "В 2023 году в дендрарии и в самом Денау нашли мучнисторосяной гриб Erysiphe australiana. Это первое документированное наблюдение вида в Сурхандарьинской области.",
   "type_en": "Arboretum",
-  "type_ru": "Дендрарий"
+  "type_ru": "Дендрарий",
+  "era_uz_cyrl": "Янги давр",
+  "centuries_uz_cyrl": "XX аср",
+  "description_uz_cyrl": "Деновда лола дарахтда ҳам очиладими? «Ҳуррият» газетасидаги саёҳатномада муаллиф шаҳар марказидаги дендрарийда лола дарахтини кўриб ҳайратга тушганини ёзади. Шу ерда дафна ҳам ўсади. Дендрарийда дунёнинг турли ўлкаларидан келтирилган дарахтлар бир жойда парваришланади. Уларни ёнма-ён кузатиб, бир хил иқлимда қайси бири қандай ўсишини солиштириш мумкин.",
+  "fact_uz_cyrl": "2023 йилда бу ерда ва Денов шаҳрида Erysiphe australiana номли уншудринг замбуруғи аниқланди. Олимлар уни Сурхондарёда илк бор қайд этишди."
  },
  {
   "slug": "bandixontepa",
@@ -3166,16 +3235,16 @@
   "name_ru": "Бандихантепа",
   "name_en": "Bandikhantepa",
   "district_id": "bandixon",
-  "era": "İlk temir davri",
-  "era_ru": "İlk temir davri",
-  "era_en": "İlk temir davri",
-  "centuries": "İlk temir davri",
-  "centuries_ru": "İlk temir davri",
-  "centuries_en": "İlk temir davri",
+  "era": "Qadimgi Baqtriya",
+  "era_ru": "Древняя Бактрия",
+  "era_en": "Ancient Bactria",
+  "centuries": "Ilk temir davri",
+  "centuries_ru": "Ранний железный век",
+  "centuries_en": "Early Iron Age",
   "type": "Tepe",
-  "description_uz": "Bandixondagi ilk temir davri tepaligi.",
-  "description_en": "Early Iron Age mound in Bandixon.",
-  "description_ru": "Холм раннего железного века в Бандихане.",
+  "description_uz": "Bandixonda qadimgi manzilgohlar bir-biriga şunçalik yaqinki, bir tepadan turib ikkinçisigaça bölgan masofani qadamlab ölçaş mumkin. Masalan, Maydatepadan şimoli-ğarbga 250 metr yursangiz, Bektepa joylaşgan. Arxeologlar ikki tepadan çiqqan idişlarni soliştirib körişgan. Şakllari öxşaş, biroq Bektepaning quyi qatlamidagi idişlarning deyarli hammasini çarxda yasaşgan. Qişloqda sopol buyum tayyorlaş usuli qanday özgarganini şu parçalardan biliş mumkin.",
+  "description_en": "In the Bandixon oasis the ancient settlements are close enough to measure the distance between them in paces. Bektepa lies just 250 metres northwest of Maydatepa. Archaeologists compared vessels from these neighbouring mounds. The shapes were familiar from Maydatepa, but almost all the pottery in the lowest layer at Bektepa had been turned on a wheel. Broken pots preserve a change in how local potters worked.",
+  "description_ru": "В Бандихане древние поселения стоят так близко, что расстояние между ними можно измерить шагами. Так, Бектепа находится всего в 250 метрах к северо-западу от Майдатепы. Археологи сравнили сосуды с двух соседних холмов. Формы знакомы по находкам на Майдатепе, но почти всю посуду из нижнего слоя Бектепы изготовили на гончарном круге. По черепкам удалось проследить перемены в работе местных мастеров.",
   "tradition_uz": null,
   "lat": null,
   "lon": null,
@@ -3183,14 +3252,26 @@
   "uncertainty_notes": null,
   "sources": [
    {
-    "title": "Manba",
+    "title": "Deutsches Archäologisches Institut · Bandichan, Surchandarja, Usbekistan",
+    "url": "https://publications.dainst.org/journals/index.php/efb/article/download/1678/4591#page=3"
+   },
+   {
+    "title": "ÖzMU xabarlari · Bandixon I, II, III",
+    "url": "https://journals.nuu.uz/index.php/actanuuz/article/download/8231/4377#page=2"
+   },
+   {
+    "title": "Wikipedia · Bandixontepa",
     "url": "https://uz.wikipedia.org/wiki/Bandixon_tumani"
    }
   ],
-  "fact_uz": "Bandixondagi ilk temir davri tepaligi.",
-  "fact_en": "Early Iron Age mound in Bandixon.",
-  "fact_ru": "Холм раннего железного века в Бандихане.",
+  "fact_uz": "Bandixon I, II va III alohida yodgorliklar. Masalan, mol suyaklari köp topilgan yarim yertöla Bektepada qazilgan.",
+  "fact_en": "Bandixon I, II and III are separate sites. The sunken dwelling containing numerous cattle bones, for instance, was excavated specifically at Bektepa.",
+  "fact_ru": "Бандихан I, II и III — отдельные памятники. Полуземлянку с многочисленными костями крупного рогатого скота раскопали именно на Бектепе.",
   "type_en": "Archaeological mound",
-  "type_ru": "Археологический холм"
+  "type_ru": "Археологический холм",
+  "era_uz_cyrl": "Қадимги Бақтрия",
+  "centuries_uz_cyrl": "Илк темир даври",
+  "description_uz_cyrl": "Бандихонда қадимги манзилгоҳлар бир-бирига шунчалик яқинки, бир тепадан туриб иккинчисигача бўлган масофани қадамлаб ўлчаш мумкин. Масалан, Майдатепадан шимоли-ғарбга 250 метр юрсангиз, Бектепа жойлашган. Археологлар икки тепадан чиққан идишларни солиштириб кўришган. Шакллари ўхшаш, бироқ Бектепанинг қуйи қатламидаги идишларнинг деярли ҳаммасини чархда ясашган. Қишлоқда сопол буюм тайёрлаш усули қандай ўзгарганини шу парчалардан билиш мумкин.",
+  "fact_uz_cyrl": "Бандихон I, II ва III алоҳида ёдгорликлар. Масалан, мол суяклари кўп топилган ярим ертўла Бектепада қазилган."
  }
 ]

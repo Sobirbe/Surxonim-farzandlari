@@ -721,12 +721,20 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
             "Yutuq manbasi": self.L(lang,"Yutuq manbasi","Ютуқлар ҳақидаги манба","Достижения","Achievements"),
             "Qöşimça manba": self.L(lang,"Qöşimça manba","Қўшимча манба","Дополнительный источник","Further reading"),
         }
+        scopes = {
+            "profile": self.L(lang,"Tarjimai hol","Таржимаи ҳол","Биографическая справка","Biographical reference"),
+            "publication": self.L(lang,"Naşr","Нашр","Публикация","Publication record"),
+            "sport": self.L(lang,"Sport faoliyati","Спорт фаолияти","Спортивная карьера","Sporting record"),
+            "role": self.L(lang,"Faoliyati yoki mukofoti","Фаолияти ёки мукофоти","Работа или награда","Role or award"),
+        }
         items = []
         for url, src in sources.items():
             domain = urlsplit(url).hostname or url
             title = src.get("title") or domain
             if title in labels:
                 title = labels[title] + " · " + domain
+            if src.get("scope") in scopes:
+                title = scopes[src["scope"]] + " · " + title
             note = esc(src.get("bibliography", ""))
             if note:
                 note = '<br><small>' + self.L(lang,"Manbada keltirilgan","Манбада келтирилган","В источнике упоминается","Cited by this source") + ": " + note + "</small>"
@@ -736,14 +744,18 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
             else:
                 items.append(f'<li><a href="{esc(url)}" rel="noopener">{esc(title)}</a>{note}</li>')
         caution = ""
-        if sum(not s.get("unavailable_on") for s in sources.values()) == 1:
+        active = [url for url, s in sources.items() if not s.get("unavailable_on")]
+        if active and all((urlsplit(url).hostname or "").endswith(".wikipedia.org") for url in active):
+            caution = self.L(lang,
+                "Hozirça faqat Vikipediyaga havola bor. Tafsilotlar mustaqil manba bilan hali tasdiqlanmagan.",
+                "Ҳозирча фақат Википедияга ҳавола бор. Тафсилотлар мустақил манба билан ҳали тасдиқланмаган.",
+                "Пока есть ссылки только на Википедию. Сведения ещё требуют независимого подтверждения.",
+                "Only Wikipedia is linked so far. The details still need independent confirmation.")
+        elif len(active) == 1:
             caution = self.L(lang,"Hozirça bitta manba keltirilgan. Ayrim tafsilotlar qöşimça tasdiq talab qilişi mumkin.",
                 "Ҳозирча битта манба келтирилган. Айрим тафсилотлар қўшимча тасдиқ талаб қилиши мумкин.",
                 "Пока указан один источник. Отдельные сведения могут требовать дополнительного подтверждения.",
                 "This entry has one active reference. Some details may need independent confirmation.")
-        elif all((urlsplit(url).hostname or "").endswith(".wikipedia.org") for url in sources):
-            caution = self.L(lang,"Manbalar faqat Vikipediyadan olingan.","Манбалар фақат Википедиядан олинган.",
-                             "Указаны только статьи Википедии.","All listed references are Wikipedia articles.")
         notice = f'<p class="source-note">{caution}</p>' if caution else ""
         return f'<h2 class="centre">{esc(UI["sources"][lang])}</h2>{notice}<ul class="sources">{"".join(items)}</ul>'
 

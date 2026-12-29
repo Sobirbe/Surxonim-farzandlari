@@ -127,3 +127,8 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 - /tarix/ayollar/ adds seven source-linked readings in four editions. Connected profiles, local histories, sites and regional statistics. Documented the two Izhor dates. Fixed the mobile menu position.
 - reports/content_audit.md and reports/content_inventory.csv cover 558 editorial units. Refresh with python src/content_audit.py. Start repairs with the two incomplete Culture stories and six duplicated monument facts.
 - 107 checks, 5,172 pages and 5,504 distinct static link targets. Verified menu, focus, anchors and backlinks at six widths and the no-script reading path.
+
+## 2026-12-29 · Evidence and short readings
+- Completed both Culture stories and expanded the ten shortest monument entries in four editions. Replaced the unsupported farming claim and explained the March 2022 coin subtotal.
+- 106 of 109 Wikipedia-only units now include additional sources. Fourteen biographies link to exact PDF pages in Б. Қодиров (1990). See reports/content_audit.md for the three print checks still needed.
+- 114 regression checks, 5,172 pages. Verified source rendering in four editions and tested both stories, Tavka and three profiles in Chromium at 320 and 1,280 px.
