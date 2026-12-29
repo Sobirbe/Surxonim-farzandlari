@@ -122,3 +122,8 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 - Four editions. Expanded 15 local histories, 5 chapters, all 5 traveller and 5 lost-city entries, 3 place names and 7 monuments. Qirqqiz separates legend, architecture and competing dates. Albums and century lists now lead into local readings.
 - /tarix/kundalik-hayot/#kasb-hunarlar covers soap, pottery and janda. /tarix/raqamlarda/ keeps historical evidence separate from SIAT series (1722, year columns 2010–25 plus 2026 population). The atlas biography counts remain separate.
 - 93 checks, 5,168 pages, 2,288 distinct internal targets verified. Compared all five series with SIAT CSVs. Tested 10 pages per edition at 320 and 1,280 px, including keyboard charts, photo loading and article anchors.
+
+## 2026-12-29 · Women in history and content audit
+- /tarix/ayollar/ adds seven source-linked readings in four editions. Connected profiles, local histories, sites and regional statistics. Documented the two Izhor dates. Fixed the mobile menu position.
+- reports/content_audit.md and reports/content_inventory.csv cover 558 editorial units. Refresh with python src/content_audit.py. Start repairs with the two incomplete Culture stories and six duplicated monument facts.
+- 107 checks, 5,172 pages and 5,504 distinct static link targets. Verified menu, focus, anchors and backlinks at six widths and the no-script reading path.

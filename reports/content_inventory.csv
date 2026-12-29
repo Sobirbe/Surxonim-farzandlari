@@ -1,0 +1,559 @@
+section,reading_url,opening_words_en,words_en,source_urls,source_hosts,review_flags
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/usmon-azim/,"A People's Poet of Uzbekistan (2000) from Boysun,",20,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/gulom-egamshukur/,A poet and writer from Denov. Known for,18,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/eldor-shomurodov/,"A footballer from Jarqo‘rg‘on, captain of the Uzbekistan",17,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/saidakbar-asqarov/,A researcher from Muzrabot. He studied at the,39,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/bahodir-jalolov/,"A boxer from Sariosiyo, two-time Olympic champion (Tokyo",11,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/jovli-xushboq/,"A writer and literary scholar from Sherobod, author",11,2,1,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/mirzo-kenjabek/,A poet and translator. He translated into Uzbek,52,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/norali-norboyev/,"A radiation biophysicist from Angor, Doctor of Biological",17,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sarvinoz-shaydullayeva/,"An aikido practitioner from Angor, a member of",21,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/qochqor-norqobil/,"A poet, writer and playwright from the village",16,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/gulandom-togayeva/,"A poet from Katta Vaxshivor (present-day Oltinsoy), Candidate",17,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/mahfuza-imomova/,A poet from Oltinsoy; she studied at Bangalore,11,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/eshqobil-shukur/,A poet from the village of Boymoqli in,25,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/boboravshan-goziddinov/,A writer from Qumqo‘rg‘on (he writes under the,12,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shavkat-rakhmonov/,"A mixed martial artist (UFC) born in Sho‘rchi,",20,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abdumomin-roziyev/,An economic geographer from the village of Sayrak,24,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/xolmat-zokirov/,"An agricultural scientist from Sho‘rchi, professor; he researched",18,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abduraxmon-rahmatov/,"A theatre actor born in Termiz district, People's",26,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/musulmon-namoz/,A writer and literary scholar from the village,12,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/olimjon-jumayev/,"An economist from the city of Termiz, Doctor",13,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/valery-khalilov/,A conductor and composer from the city of,25,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shamsiya-qodirova/,"An orientalist scholar from the city of Termiz,",20,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sharafuddin-lutfillaev/,A judoka from Surkhandarya and a member of,35,4,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/erkin-norsafar-erkin-mamadaliyev/,"A writer and playwright from Qiziriq, a member",24,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abdunazar-poyonov/,"An epic singer from Qiziriq, named People’s Bakhshi",12,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/rano-irkaeva/,An Uzbek-language writer and teacher from Boysun who,19,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shukur-xolmirzayev/,A People's Writer of Uzbekistan (1991) from Boysun,24,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/muzaffarbek-toraboyev/,"A judoka from Boysun, world champion (2022, Tashkent)",13,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/nasriddin-ismoilov/,A historian and writer from Denov; author of,24,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sanjar-tursunov/,"A boxer from Denov, World Championship bronze medallist",17,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/togay-murod/,A writer born in 1948 in the village,30,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/rano-uzoqova/,A poet from Jarqo‘rg‘on (1916–1947); her collection «Mardona,23,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abdusamat-polvon-zoda/,A lawyer who served as Minister of Justice,23,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/habib-abdunazar/,A poet and short-story writer from Muzrabot.,7,1,1,one URL / short summary
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sitora-shamsiddin/,"A poet and journalist from Sariosiyo, author of",12,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sirojiddin-sayyid/,A People's Poet of Uzbekistan (2006) from Sariosiyo,18,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/axtamquli/,A poet and writer from Sariosiyo.,6,1,1,one URL / short summary
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/umida-omonova/,"A chess player from Sherobod, FIDE Master (2019),",22,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/rozi-choriyev/,A People's Artist of Uzbekistan (1987) from Sherobod,21,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/nodir-normatov/,"A writer from Sherobod, holder of the «Mehnat",10,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/gayrat-abdullaxodjaev/,"A legal scholar from Uzun, Candidate of Legal",15,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/isaxon-bahramov/,"A farmer from Angor, Hero of Uzbekistan (2008).",24,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/ibodulla-kamolovich-mirzayev/,"A philologist and translator from Qumqo‘rg‘on, professor at",24,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abdumajid-azim/,"A poet from Qumqo‘rg‘on, author of eight poetry",9,1,1,one URL / short summary
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shodmonqul-salom/,"A poet and writer from Qumqo‘rg‘on, and a",13,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/hikmatilloh-toraev/,A judoka from Qumqo‘rg‘on and a participant in,11,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/xolmuhammad-karimiy/,"A writer from the Şerozi mahalla of Qumqo‘rg‘on,",15,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/eshmamat-buriev/,A mechanizer and farm manager born in the,18,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/tohir-shoymurodov/,"An artist from Termiz district, and a member",17,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abdurasul-jumaqul/,"A poet and publicist from Termiz district, holder",17,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/matluba-sahiyeva/,"A psychologist from Termiz district, PhD, laureate of",15,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abdushukur-xudoyqulovich-xamzayev/,"An agricultural scientist from Uzun, professor; author of",21,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sherqul-shergoziyevich-xakimov/,"A technical scientist from Uzun, Doctor of Technical",9,1,1,one URL / short summary
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/humoyunmirzo-iminov/,"A footballer from Uzun, Uzbekistan champion and Cup",14,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/gulhayo-qoshoqova/,"A poet from Qiziriq, laureate of the State",13,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/normamat-boytorayev/,"A physics teacher from Bandixon, named People’s Teacher",12,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/ahmad-narzullayev/,"A farmer from Denov, Hero of Uzbekistan (2003),",13,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/ibrohim-fayzullayev/,"An agronomist from Denov, Hero of Uzbekistan (1996).",8,1,1,one URL / short summary
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/yusup-ziyayev/,"A railway construction machine operator from Denov, Hero",24,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/ravilya-salimova-prokopenko/,"A basketball player from Sho‘rchi, two-time world champion",15,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sitora-hamidova/,A track and field athlete from the city,20,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/nazar-torayev/,"A physicist from the city of Denov, academician",24,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/akbar-hakimov/,"An art historian from the city of Termiz,",18,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/nurislom-toxliyev/,"An economist and encyclopedist from Jarqo‘rg‘on, academician (2023);",18,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/turob-jumayev/,A geographer from the village of Tupor in,24,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/dilorom-yoldosheva/,An entrepreneur and public activist born in Oltinsoy,36,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/mamlakat-begimkulova/,"A cotton-growing brigade leader born in Denov district,",15,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sayyora-qoziyeva/,"A singer from Boysun, Honored Artist of Uzbekistan",16,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/gulnoza-boboyeva/,A poet from Boysun.,4,1,1,one URL / short summary
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/hosila-rahimova/,"A singer and baxshi from Denov, Honored Artist",20,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/lola-ahmedova/,"A singer and actress from Denov, Honored Artist",11,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shahlo-ahmedova/,A pop singer from Denov.,5,1,1,one URL / short summary
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/jamila-ergasheva/,"Writer and journalist from Jarqo‘rg‘on, author of the",25,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/gulzebo-ibragimova-gulzebo/,"A poet and journalist from Oltinsoy, and a",13,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/madina-toxtayeva/,A theatre and television actress from the city,15,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shakhsenem-asfandiyarova/,A stage actress from Termiz who spent most,30,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/masis-xurramova/,"A cotton grower from Jarqo‘rg‘on, Hero of Socialist",10,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sayram-safarova/,"A cotton-growing brigade leader born in Jarqo‘rg‘on district,",13,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/jambul-yarmatova/,Born in 1906 in the village of Mehnat-Rahat,30,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/turdixon-abdullayeva/,"A cardiologist from the city of Termiz, Doctor",12,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/dilfuza-sodiqova/,"A biologist-ecologist from Uzun, PhD, associate professor.",7,1,1,one URL / short summary
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/marvarid-mamadjonova/,"A philosopher from Denov, PhD (2022); she defended",17,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/afruza-hamdamova/,"A chess player from Sariosiyo, girls' U14 (2023)",13,4,4,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/rinata-ilmatova/,A judoka from the city of Denov; holder,23,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sora-rakhmonova/,A martial artist born in Sho‘rchi; after her,20,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/guljanoy-naimova/,A para-taekwondo athlete from Surkhandarya and Tokyo-2020 Paralympic,30,3,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/toshtemir-muhammadiyev/,A kurash wrestler from Boysun and absolute world,20,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/muhsin-hisomiddinov/,"A kurash wrestler from Sariosiyo, multiple world champion",17,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abdisalan-nurmaxanov/,A boxer born in the village of Ko'ltapa,39,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/suhrob-tursunov/,A judoka from the city of Denov who,17,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/xojanazar-nortojiyev/,A boxer from Termiz district and World Championship,12,2,2,Wikipedia only
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/akmal-xasanov/,A boxer and coach from the city of,9,1,1,Wikipedia only / one URL / short summary
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abdulla-tangriyev/,A judoka from Boysun who won silver at,22,4,4,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shohruh-davlatov/,"A marathon runner from Sariosiyo, Parij-2024 Olympic Games",14,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/bobur-sattarov/,A chess player from Denov and International Master,9,2,2,short summary
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/rustam-durmonov/,A footballer from Termiz who represented Uzbekistan and,15,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/aleksandr-sayun/,A footballer from the city of Termiz and,14,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/aleksandr-tixonov/,"A footballer from the city of Termiz, member",18,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/dilshod-abdumurodov/,A boxer from the city of Termiz and,15,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/marat-kabaev/,A footballer from Uzun who played as a,11,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shoberdi-boltayev/,A bakhshi from the village of Munchoq in,43,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shodmon-xojamberdiyev/,A bakhshi from Boysun and People's Bakhshi of,28,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/qudrat-asrorov/,An artist-potter from the city of Sherobod and,29,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/xoliyor-tohirov/,A teacher from Termiz district and People's Teacher,10,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sayfulla-tursunov/,"A historian and local-history scholar from Sherobod, Doctor",26,2,1,Wikipedia only
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/mamanazar-jumayev/,A mathematics professor from the village of Poshxurt,20,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/mahtumquli-mahmudov/,A kurash wrestler from Angor and world champion,22,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/xurram-alimurodov/,A linguist born in the village of Angor,30,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abdurahmon-tashanov/,A journalist and human rights defender from Muzrabot,26,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/umarali-qodirov/,"A psychologist from Muzrabot, Doctor of Psychological Sciences",22,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shoymardon-qudratov/,A cotton grower from the village of Yangibozor,15,2,2,Wikipedia only
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/chori-olmatov/,A state and economic figure from the village,25,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/babamurat-turdimuratov/,A collective-farm chairman born in the territory of,33,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/uta/,A cotton-growing brigade leader from the village of,28,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/javmir-mamadiyev/,An agricultural brigade leader born in the territory,17,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/rustam-berdymuratov/,A karakul-breeding specialist born in the territory of,29,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/gulmirza-niyazov/,A cotton grower and collective-farm chairman born in,27,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/nasir-kasimov/,A machine operator born in the territory of,28,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/mamat/,A shepherd born in the village of Aqmachit,35,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/farrux-fattoyev/,A theoretical nuclear astrophysicist and professor from the,30,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abdusamad-boboxojayev/,An orientalist historian born in the Sherobod beklik,26,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abdurahmon-mamadaliyev/,A neurosurgeon and professor from the village of,21,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/eshboy-turdiqulov/,A scholar of pedagogy and physics education and,26,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abduqodir-toshqulov/,"An economist from Boysun, Doctor of Economic Sciences",19,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/omon-jamolov/,A scholar of cotton phytopathology from Jarqo‘rg‘on. He,21,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/olmas-rasulov/,"A ghijjak player, singer, composer and maqom scholar",20,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/ravshan-namozov/,A singer and composer from the city of,24,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/dostnazar-normurodov/,A history teacher from Sho‘rchi and an author,13,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/olloqul-xudoyberdiyev/,"A pharmaceutical scientist from Oltinsoy, Doctor of Pharmaceutical",10,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/manuchehr-mirzayev/,A mathematics and informatics teacher and methodologist from,9,1,1,one URL / short summary
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/erkin-azam/,"A writer and journalist from Boysun, People's Writer",16,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/olim-toshboyev/,"A journalist from Boysun, Honoured Journalist of Uzbekistan.",8,1,1,one URL / short summary
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/mahmud-nomozov/,"A singer and composer from Uzun, People's Artist",18,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/tolqin-fayziyev/,"A singer and musician from Muzrabot, one of",14,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/odiljon-karimov/,A singer and performer on folk instruments from,17,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shokir-xoliqov/,A film director and screenwriter from Sho‘rchi.,7,1,1,Wikipedia only / one URL / short summary
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shafoat-rahmatullayev/,A poet and music educator from the village,12,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/xojam-imomqulov/,"A cotton grower from Jarqo‘rg‘on, Hero of Socialist",15,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/quvondiq-roziyev/,"A footballer from Jarqo‘rg‘on, a player for the",11,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/alisher-qurbonov/,"A farmer from Muzrabot, holder of the «Shuhrat»",9,2,2,short summary
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shohimardon-hamroyev/,A Second World War veteran and teacher from,29,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/xol-xudoyqulov/,A scholar of pedagogy and professor from the,13,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/bahodir-xasanov/,"A sambo wrestler from the city of Termiz,",15,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/lola-zunnunova/,"A journalist, television presenter, film critic and producer",13,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/toshtemir-turdiyev/,A philologist and cultural figure from the village,12,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/rozimurod-choriyev/,A scholar of pedagogy and professor from Sherobod.,18,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/safar-jumayev/,An agricultural organiser born in the village of,21,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abdugani-sanginov/,"A hydraulic construction engineer from Sariosiyo, Honoured Builder",10,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/xurram-rayimov/,A poet and journalist from Denov.,6,1,1,Wikipedia only / one URL / short summary
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/chori-normurodov/,A mathematician and professor from Jarqo‘rg‘on.,6,1,1,Wikipedia only / one URL / short summary
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/eshniyoz-rustamov/,"An agricultural manager born in Sho‘rchi, Hero of",10,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/aziz-said/,A poet and translator from the city of,15,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/gulnora-ravshanova/,"A theatre actress from the city of Termiz,",12,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/mullo-irkayev/,A historian and educator from the village of,19,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/aleksandr-yudin/,"A cyclist from the city of Termiz, a",14,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/vladlen-gavrilchik/,"An artist, poet and prose writer from the",17,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/svetlana-kochkurkina/,"A historian and archaeologist born in Denov, a",14,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/yuri-sklyar/,"A military officer from the city of Termiz,",18,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sergey-isheev/,A security service officer from the city of,17,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/serhii-prokazin/,A Ukrainian military pilot stated in a source,27,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/diana-kan/,A Russian poet and editor from the city,10,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/saida-mamadalieva/,"An opera singer from Jarqo‘rg‘on, leading soloist of",17,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/bolta-yoriy/,"A poet, journalist and scholar from the village",12,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/saidvafo-boboyev/,"A writer, poet and translator from Boysun.",7,2,2,short summary
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/nasrullo-ergash/,A poet and editor from the village of,11,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shokir-mominov/,"A judoka from Denov, a member of the",11,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/bahriddin-vahobov/,"A footballer from Denov, a centre-forward; the second-highest",15,2,2,
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/abu-isa-al-tirmidhi/,"Compiler of al-Jami' (Sunan/Jami' al-Tirmidhi), one of the",38,6,6,
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/al-hakim-al-tirmidhi/,First Sufi author to present a broad synthesis,47,6,6,
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/abu-bakr-al-warraq/,Outstanding educator and spiritual guide; his teaching on,28,2,2,
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/munjik-tirmidhi/,Among the most skilled Persian poets of the,23,3,3,
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/daqiqi/,"Began the versified Shahnama; his c.1,000 verses on",16,1,1,Wikipedia only / one URL
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/farrukhi-sistani/,One of the most successful court poets in,37,1,1,one URL
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/adib-sabir-tirmidhi/,Panegyrist of Seljuk Sultan Sanjar and of Khwarazmshah,48,3,3,
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/majd-al-din-ali-ibn-jafar/,"Built an observatory in Termiz (construction c.530-541/1135-1146), attracted",35,3,3,
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/burhan-al-din-muhaqqiq-tirmidhi/,Disciple of Baha al-Din Walad and first spiritual,38,2,2,
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/khoja-samandar-tirmidhi/,"Author of Dastur al-Muluk ('Manual for Kings'), a",29,2,2,
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/abu-bakr-muhammad-muhtajid/,Established Muhtajid power; loyal to Nasr ibn Ahmad,15,2,2,
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/abu-ali-chaghani/,"Most prominent Muhtajid; Samanid governor of Khurasan, campaigned",22,2,2,
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/tahir-chagani/,Poet-prince; c.36 verses preserved in dictionaries/tadhkiras; patron of,10,1,1,one URL
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/abul-muzaffar-ahmad-chaghani/,Patron of Farrukhi Sistani; his dagh-gah (branding ground),18,2,2,
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/shaya-ibn-farighun/,Jawami' al-'ulum — pioneering diagrammed compendium/handbook for the,16,1,1,one URL
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/badi-balkhi/,Verses preserved in Awfi's Lubab al-albab; praised Tahir,12,1,1,one URL
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/shahid-balkhi/,Pioneer of New Persian poetry; opponent of al-Razi;,11,1,1,Wikipedia only / one URL
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/musa-ibn-abdallah-ibn-khazim/,An Arab commander from outside the region who,22,2,2,
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/sufi-olloyor/,Major Uzbek Sufi poet; Sabot ul-ojizin widely read,10,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/anvar-normamatov/,A lawyer who served in law enforcement and,22,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sherzod-rajabov/,An economist who headed Qiziriq district before becoming,20,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abdilhakim-jumaev/,A physical-education senior lecturer and volleyball coach from,19,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sharof-abdumalikov/,"A lawyer from Muzrabot district, first-class jurist; appointed",22,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sirojiddin-oralov/,A historian from Qumqo‘rg‘on district; appointed head of,24,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/roziboy-normaxmatov/,A Doctor of Technical Sciences and professor from,23,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/qudrat-bekqulov/,A PhD in pedagogy and associate professor of,18,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/bahodir-xolnazarov/,"A Doctor of Technical Sciences (DSc), professor and",36,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shokir-maxmudov/,A PhD in pedagogical sciences and associate professor,10,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shoxistaxon-axmedova/,A cardiologist from Termiz city; head of the,20,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/rustam-qoraqulov/,"A surgeon, candidate of medical sciences, professor and",20,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/hakim-berdiyev/,An engineer-mechaniser from Sherobod; chief engineer of the,15,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/lev-rovnin/,"A geological engineer, Doctor of Geological-Mineralogical Sciences and",32,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/alisher-amirov/,A ground-transport systems engineer from Boysun; chief engineer/deputy,18,2,1,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/bahodir-oroqov/,An irrigation and agricultural-mechanisation specialist from Jarqo‘rg‘on; deputy,21,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/zokir-ishpulatov/,A hydrotechnical engineer with a PhD in technical,21,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/alisher-xidirov/,A construction engineer from Termiz district; railway construction,18,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/asad-usmonov/,"A self-taught programmer and hackathon winner, lead engineer",32,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/asadbek-roziyev/,"A robotics/IT start-up founder from Termiz city (BESTARORG,",23,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/obid-hakimov/,"An economist from Termiz city (Vanderbilt, Middle Tennessee",25,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/yerkin-tukumov/,A Kazakh diplomat and political scientist born in,25,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/baxrom-maxmatraemov/,An economist with a PhD in economics from,22,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/jasurbek-choriyev/,"A state official from Denov, educated in international",19,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/zaynilobiddin-nizomiddinov/,An economist and state official from Sariosiyo; Head,18,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/irik-almeev/,A Doctor of Agricultural Sciences born in Termiz;,27,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/gennadiy-sklyar/,Engineer and statesman born in Termiz city; led,20,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/tilla-mengliyev/,Soviet and Uzbek party-state figure born in Surkhandarya,31,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/xolmomin-saparov/,Cotton-grower and mechaniser born in Surkhandarya region; led,28,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/karim-umarov/,Agronomist and Soviet economic manager born in Surkhandarya,30,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/yuri-dallakyan/,Design engineer born in Termiz; led the design,23,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abduvohid-jorayev/,Economist born in Jarqo‘rg‘on district; worked on the,22,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/jiyanqul-rustamov/,Cotton-grower and mechaniser born in Sherobod district; achieved,22,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/humoydin-sharafutdinov/,Soviet economic and party figure born in Duoba,24,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/ahmad-siddiqov/,Second World War participant born in Denov; commanded,20,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/ilhom-bekpulatov/,"Physicist; studied at Termiz and Samarkand universities, headed",23,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/oybek-abdimurotov/,Scholar of geography teaching methodology; head of department,21,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/anvar-absamatov/,"Economist; teacher, head of department, dean and vice-rector",23,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/ulugbek-turamuratov/,Pedagogy scholar; headed the Pedagogy department and in,29,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/otabek-abduganiyev/,Economist; dean of the Information Technologies faculty at,25,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shafoat-nomozov/,"Engineering-technology scholar, academician of the Academy of Sciences",11,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/xushboq-rahim/,Philosopher and pedagogue; associate professor at Tashkent Polytechnic,16,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/ilhom-choriyev/,Scholar of the theory of physical education and,17,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/ramazon-ashurov/,"Journalist and poet; television director, editor-in-chief of the",17,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abdukarim-mirzayev/,"Journalist, radio and television presenter and documentary film",19,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/asadullo-shukurov/,Tajik-language journalist and writer; deputy editor-in-chief of the,11,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/muxiddin-jabborov/,Journalist; rose from editor to deputy director at,21,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/mengziyo-safarov/,Journalist and literary organiser; worked at the regional,23,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/alimardon-boronov/,Journalist and writer; worked at the «Surxon tongi»,15,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/xojamurod-toshtemirov/,"Journalist and writer; correspondent, department head and editor-in-chief",13,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/rustam-eshmurodov/,"Journalist; editor at the Qiziriq, Bandixon and Angor",20,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/joraqul-tursunov/,Television journalist; director of Denov TV and special,26,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shuhrat-azizov/,Journalist and poet; worked twenty years at the,19,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/ilhom-boboqalanov/,Journalist; studied international journalism and since 2016 editor-in-chief,15,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/feruza-torayeva/,"Journalist; deputy editor of the «Chag'oniyon» newspaper and,",24,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/gavhar-jumayeva/,"Television journalist; worked at regional television, correspondent of",18,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/xayrulla-xoltorayev/,A poet who studied at the Faculty of,15,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/ravshan-bozorov/,Footballer and coach born in Termiz on 10,32,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/otkir-mengliyev/,Theatre and film actor born in Termiz city,33,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/mengniyor-jorayev/,A teacher born in Jarqo‘rg‘on district; named People's,28,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/tohir-rajabov/,A teacher born in Sho‘rchi district; named People's,28,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/nursaid-choriyev/,A teacher born in Sherobod district; named People's,28,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/iskandar-ziyaev/,A martial artist born in Termiz city in,29,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/aleksey-tokranov/,A hydrobiologist and ichthyologist born in Termiz city,56,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shoazim-shazamanov/,"A political scientist born in Zaraboğ village, Sherobod",44,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/rustam-inoyatov/,A state official born in Sherobod on 22,36,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/izzat-ahmedov/,"A journalist, author and translator born in Boysun",39,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/zarif-sultoniy/,"A poet (1972–2022) born in Sariosiyo district, who",32,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/aleksey-pervushin/,A Soviet military figure born in the city,31,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/gayrat-safarov/,An engineer and statesman born in Termiz district;,24,2,2,Wikipedia only
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/iskandar-shayqulov/,A footballer and defender born in Uzun district;,18,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/mahmud-gaipov/,"A boxer born in the city of Termiz,",19,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/mavjuda-xasanova/,A teacher and stateswoman born in Termiz district;,30,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/muhiddin-boboxojayev/,A literary scholar born in Sherobod district; he,27,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/normomin-choriyev/,A statesman born in Qumqorgon district; he was,23,2,2,Wikipedia only
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/otkir-qurbonov/,"A judoka born in Jarqorgon district, participant in",21,2,2,Wikipedia only
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/qahramon-nuraliyev/,"A sambist born in the city of Termiz,",23,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/rano-rajabova/,A historian born in the city of Termiz;,41,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/ramazon-abdullayev/,"A teacher born in Boysun district, People's Teacher",24,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sayyid-rahmatulloh-termiziy/,"A religious figure born in Muzrabot district, former",27,3,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sayyod-mirzomurodov/,A clarinettist born in the village of Ozgarish,29,2,2,Wikipedia only
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/vladimir-verxovtsev/,"A military figure born in Jarqorgon district, colonel",21,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/viacheslav-belyi/,A physicist born in the city of Termiz;,35,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/nasiba-abdullayeva/,A philosopher and writer born in Boysun district;,31,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/jorabek-ramazonov/,A poet born in the town of Boysun;,31,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/jorabek-jahon/,A poet born in Jarqorgon district; his collection,20,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/zokir-xudoyshukur/,A poet and journalist born in the village,29,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/yahyoxon-fayoz/,A poet born in Boysun district; author of,14,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/safar-kokilov/,A paediatrician and writer born in the village,28,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/batu-mulyukov/,A Tatar composer and teacher; he lived and,20,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sattor-tursun/,A Tajik writer and translator; known for the,28,4,4,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/gennadiy-kosarev/,A theatre and film actor; he worked at,26,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abdul-aziz-yusupov/,A footballer and forward; he played in the,17,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/irina-petelyayeva/,A Russian politician and mathematics teacher; she served,19,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/muhammadali-ikramov/,An administrator and active editor of the Uzbek,24,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shahnoza-qurbonova/,"Footballer, forward; played for the Uzbekistan women's national",17,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/andrey-vardamatskiy/,Belarusian sociologist and philosopher; founder of independent sociological,18,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/tursunali-qoziyev/,"Artist, metal engraver and master of photographic art;",22,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/saidali-gulov/,Biologist and horticulture specialist; professor at the Tajik,14,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sulaymon-aliyev/,"Psychologist and pedagogue; specialist in foreign-language teaching methodology,",15,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/vasiliy-nikitin/,Entrepreneur and politician; in 2014 became the first,24,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/venera-sharipova/,Opera singer (lyric coloratura soprano); leading soloist of,16,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/askarali-rajabzoda/,"Historian of musical culture, doctor of historical sciences",44,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/tatsyana-kozlova/,Belarusian architect; graduated from the Belarusian Polytechnic Institute,31,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/stanislav-mamchiy/,Soldier of the Armed Forces of Ukraine; raised,24,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abdusamat-dormonov/,"Midfielder and coach; played for Surkhon, Pakhtakor and",25,4,4,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/azizxon-isoqov/,Goalkeeper born in Termiz; played in the Uzbekistan,24,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/dmitriy-jukovskiy/,Defender and midfielder born in Termiz; played in,26,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/farid-alyukov/,"Soviet footballer born in Termiz, defender and midfielder;",26,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/lev-olexnovich/,"Chemist born in Termiz, doctor of chemical sciences;",19,2,2,Wikipedia only
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/muhammadali-abdurahmonov/,Forward born in Termiz; one of Surkhon's key,15,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/nina-maslova/,Shooting athlete and coach born in Termiz; Master,25,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/ravshan-durmonov/,"Forward born in Termiz, the youngest of the",25,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/rinat-aitov/,Defender and coach born in Uzun district; played,25,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sapar-murataliyev/,"Cotton grower born in the village of Mengli,",55,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/dilrabo-norxulova/,Poet born in the city of Denov; received,22,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/iroda-orozova/,Young poet born in Qiziriq district; twice won,27,2,1,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/orol-ahmedov/,"Chemist born in Surkhandarya region, candidate of chemical",37,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abdimumin-qurbonnazarov/,"Mathematician born in Boysun district, PhD in physical",27,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/zebiniso-xolmurodova/,Born in Sariosiyo; received the Zulfiya State Prize,25,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/manzura-xolmirzayeva/,Born in the city of Termiz; received the,28,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/aziza-shaymardanova/,Philologist born in the city of Termiz; received,29,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/feruza-qurbonova/,Born in Sariosiyo; received the Zulfiya State Prize,25,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shahnoza-tursunova/,Poet born in Denov; received the Zulfiya State,13,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/etiqod-otaqulova/,Born in the city of Termiz; received the,36,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/guliniso-saydaliyeva/,Born in Termiz; received the Zulfiya State Prize,31,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sevara-norboyeva/,Born in Jarqo‘rg‘on; received the Zulfiya State Prize,17,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/lutfiya-baratova/,Karateka born in Termiz district; received the Zulfiya,15,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/manzura-sayfiddinova/,Born in Sariosiyo; received the Zulfiya State Prize,24,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/komila-shoyimova/,Born in Sho‘rchi; received the Zulfiya State Prize,30,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shahribonu-temirova/,Born in Termiz district; received the Zulfiya State,25,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/dildora-aliqulova/,Karateka born in Denov; received the Zulfiya State,32,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/ruxshonabonu-abdurazzoqova/,Born in Termiz; received the Zulfiya State Prize,30,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sadriddin-saymatov/,WKF karate master born in Sherobod district and,34,4,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/javohir-qahramonov/,Professional footballer and midfielder born in Termiz. He,32,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sergey-norishev/,Sculptor and graphic artist born in Termiz; his,16,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/xoliq-xursandov/,"Singer, folklorist and playwright born in Katarguzar village,",21,4,4,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/hayrullo-nasriddinov/,"Tajik singer and actor born in Pusurxii village,",20,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/otabek-sattoriy/,Independent blogger and citizen journalist born in Termiz;,72,5,5,
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/labibi/,10th–11th-century Persian poet; he worked at the courts,20,1,1,one URL
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/al-shahrastani/,Historian of religions and philosopher; author of Kitab,18,1,1,one URL
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/hasan-abu-muhammad/,Founder of the 9th-century dynasty of Termiz sayyids;,18,1,1,one URL
+historical,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarixiy-siymolar/maseho-boysuniy/,Poet and calligrapher from Boysun; he studied at,17,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/tora-bobolov/,To'ra Abdiyevich Bobolov is an economist and statesman.,52,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/dilbar-suvonova/,Dilbar Nabiyevna Suvonova is a teacher and stateswoman,61,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/davron-tangirov/,Davron Xurramovich Tangirov was born in Boysun district,50,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sirojiddin-mirzayev/,Doctor of physical and mathematical sciences and professor;,43,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/orif-butayev/,Statesman and banking figure born in Surkhandarya Region.,38,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/otkir-qodirov/,Statesman born in Surkhandarya Region. He held senior,31,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/bahodir-turobov/,Statesman born in Surkhandarya Region. He held leadership,32,3,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/baxrom-sharipov/,Statesman born in Sherobod district. He chaired the,28,2,1,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/boxadir-shukurov/,"Statesman, physicist and lawyer born in Boysun district.",32,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/odiljon-ataullayev/,Statesman born in Denov district. He headed the,25,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/jonmurod-saidmurodov/,A biology teacher born in Termiz district; named,31,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/ubaydulla-mingboyev/,A lawyer born in Denov district; he chaired,24,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/ahmad-abdullayev/,A literary scholar born in Boysun district; Doctor,37,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/ibrohim-yoldoshev/,A teacher of Uzbek language and literature born,21,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/azamjon-xoliqov/,An education scholar born in Jarqo‘rg‘on district; Doctor,20,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/bobomurod-omonov/,A cotton grower and collective farm chairman born,28,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/salomat-boboxonov/,A teacher of Uzbek language and literature born,21,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sayriddin-gafforov/,A footballer born in Sariosiyo district; he played,20,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/karima-arabova/,A primary-school teacher born in Denov district; named,17,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/zulpin-julboyeva/,A primary-school teacher born in Sherobod district; named,17,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/qarshi-muhammadiyev/,A teacher of Uzbek language and literature born,21,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/muhabbat-nuraliyeva/,A mathematics teacher born in Sariosiyo district; named,17,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/behzod-shamsiyev/,A footballer born in Surkhandarya; he played for,14,1,1,Wikipedia only / one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/anatoliy-ryaxov/,A military figure born in the city of,33,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/viktor-pavlyukov/,A footballer and goalkeeper born in the city,29,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/xabibulla-bozorov/,A lawyer born in Angor district; he served,27,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/maftuna-shoturaeva/,A tax service official born in Angor district;,33,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/jamshidjon-choriyev/,A historian born in Angor district; he served,33,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/saydulla-abduraimov/,A public figure born in Angor district; he,36,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/shohjahon-abdullayev-oltinsoy/,An economist and statesman born in Oltinsoy district;,34,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/sherali-jorayev/,An applied mathematician and financier born in Oltinsoy,28,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/jasur-boriyev/,A financier born in Oltinsoy district; in 2020,24,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/fozil-farhod/,A writer and journalist born in the village,22,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/bobomurod-erali/,A poet and literary scholar born in the,26,3,3,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/abdumuxtor-ergashev/,A statesman born in Qumqo‘rg‘on district; he served,18,2,2,
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/tolqin-toraxonov/,A journalist and public figure born in Qumqo‘rg‘on,24,1,1,one URL
+atlas,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/shaxs/chori-quvvatov/,A financier and civil servant born in Qumqo‘rg‘on,25,1,1,one URL
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/fayoztepa/,A Buddhist temple and monastery complex north-west of,93,4,4,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/qoratepa/,A Buddhist complex on three hills at the,78,4,4,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/zurmala-stupasi/,The surviving core of a huge Buddhist stupa,81,4,4,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/sulton-saodat-majmuasi/,"The family burial ground of the Termez sayyids,",83,4,4,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/hakim-at-termiziy-majmuasi/,A complex at the edge of the ruins,89,4,4,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/qirq-qiz-qalasi/,"Outside the walls of medieval Termez, near Namuna",175,6,6,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/kampirtepa/,The ruins of an ancient fortified town on,91,6,6,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/termiz-arxeologiya-muzeyi/,"An archaeology museum in the city of Termez,",83,4,4,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/dalvarzintepa/,Dalvarzintepa is the ruin of an ancient town,123,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/xolchayon/,"Khalchayan is an archaeological site near Denov, in",117,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/bolaliktepa/,Balalyk Tepe is an archaeological site in Angor,69,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/abu-iso-at-termiziy-maqbarasi/,"The mausoleum of Abu Isa at-Termizi, near Yakhtiyol",64,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/zarautsoy-qoyatosh-rasmlari/,The Zarautsoy rock paintings survive in the Zaraut-kamar,67,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/kokildor-ota-xonaqohi/,"The Kokildor Ota khanqah is a portal-and-dome, five-room",47,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/xojaipok-ota-ziyoratgohi/,The Khojaipok Ota shrine in Oltinsoy district stands,61,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/sayrob-chinori/,The Sayrob plane trees are two huge oriental,73,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/teshiktosh-gori/,"Teshik-Tash is a cave-grotto in the Boysun mountains,",68,4,4,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/darband-darasi-temir-darvoza/,Darband is a narrow mountain gorge in Boysun,107,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/omonxona-bulogi/,"The Omonkhona spring is in Omonkhona village, about",84,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/jarqorgon-minorasi/,The Jarqörğon minaret is located in Minor village,94,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/sopollitepa/,Sopollitepa is a Bronze Age settlement in Muzrabot,70,2,2,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/zartepa/,Zartepa is an ancient city approximately 4 km,81,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/oqostona-bobo-maqbarasi/,"The Oqostona bobo mausoleum, located near Telpakchinor village,",65,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/sangardak-sharsharasi/,"The waterfall, located near Sangardak village in Sariosiyo",51,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/xojaikon-tuz-gori/,"The natural salt cave, located in Sherobod district",64,2,2,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/topalang-suv-ombori/,"The reservoir, located in Sariosiyo district on the",50,2,2,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/surxon-suv-ombori/,"The large reservoir, located in Qumqörğon district on",48,2,2,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/machay-gori/,"The small cave, located in Boysun district near",48,2,2,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/boybuloq-gori/,"Boybuloq, opening on the Surxontov range plateau near",40,2,2,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/qizil-kanon/,"The Qizil Canyon, located near Boysun, consists of",41,2,1,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/xoja-gur-gur-ota/,The Xöja Ğur-Ğur ota massif in the Boysun,40,2,2,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/surxon-davlat-qoriqxonasi/,"The reserve, located in Sherobod district on the",59,2,2,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/paygambar-oroli/,"Payğambar oroli, in the Amudaryo riverbed within Termiz",54,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/bobotog/,"Bobotoğ, stretching along the Uzbekistan–Tajikistan border in the",48,2,2,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/kattaqum/,"Kattaqum, in the Lower Surxon plain, is a",48,2,2,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/eski-termiz/,"The ruins of the ancient city, located approximately",118,3,2,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/ayritom/,"The ruins of the ancient city, covering an",65,4,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/jarqoton/,"The Bronze Age proto-city, located south-west of Sherobod",69,2,2,Wikipedia only
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/qiziltepa-shorchi/,"Ruins of an ancient city in Shorchi district,",53,2,2,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/hayitobodtepa/,An ancient walled settlement in the middle course,58,2,2,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/hayrabodtepa/,Ruins of an ancient Chaghaniyan city-fortress in Angor,44,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/kuchuktepa/,Ruins of a Late Bronze Age and Early,65,3,2,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/jondavlattepa/,Polygonal city ruins of about 8 hectares north-east,101,4,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/budrach/,"City ruins 6 km south-east of Denov, where",96,4,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/bandixontepa-2/,Early Iron Age city ruins in the Bandixon,40,2,2,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/uzundara/,A Hellenistic fortress of about 2 hectares on,48,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/molalitepa/,A Late Bronze Age settlement in the “Karsagen”,52,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/takiya-ota-ziyoratgohi/,"A five-domed mausoleum in Takiya mahalla, Qiziriq district,",43,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/sayyid-jamoliddin-kamoliddin-majmuasi/,"A three-domed baked-brick mausoleum complex in Qumqorghon district,",30,2,2,short passage
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/said-otaliq-madrasasi/,A two-storey madrasa on Mustaqillik Street in the,44,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/xoja-alouddin-attor-valiy-ziyoratgohi/,A shrine in the Sarmozorota cemetery in Namozgoh,48,3,2,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/sofi-olloyor-majmuasi/,A complex combining a mosque and mausoleum in,42,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/otoulla-said-vaqqos-maqbarasi/,"A single-room, undecorated mausoleum with a conical dome",29,2,2,short passage
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/zulkifl-maqbarasi/,A complex in the southern part of Paygambar,47,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/dostlik-koprigi-hayraton/,A steel truss bridge over the Amu Darya,45,2,2,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/alpomish-haykali-termiz/,A monumental statue in a park in the,43,3,3,
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/termiz-hayvonot-bogi/,"A scientific and educational institution in Termez, considered",34,2,2,short passage
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/toda-gori/,Excavations in Toda Cave in the Boysun mountains,26,1,1,one URL / short passage
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/tavka-qorgon/,Early medieval fortress in Sherobod district.,6,1,1,repeated fact / Wikipedia only / one URL / short passage
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/xatak-gori/,Cave studied as a Neanderthal habitation site; not,11,1,1,repeated fact / one URL / short passage
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/boysun-madaniy-makoni/,Traditional culture of Boysun inscribed by UNESCO in,9,1,1,repeated fact / one URL / short passage
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/yuqori-topalang-milliy-bogi/,"National park in Sariosiyo district, 27,851 ha.",7,1,1,repeated fact / Wikipedia only / one URL / short passage
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/denov-dendrariysi/,Arboretum founded in Denov in 1921.,6,1,1,repeated fact / Wikipedia only / one URL / short passage
+monument,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/yodgorliklar/bandixontepa/,Early Iron Age mound in Bandixon.,6,1,1,repeated fact / Wikipedia only / one URL / short passage
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/alpomish-dostoni-boysun/,“Alpomish” is one of the most famous heroic,334,4,3,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/sherobod-bekligi/,Two explanations circulate around the name Sherobod. Local,326,4,3,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/boysun-bahori/,Boysun is a mountain district hidden among the,279,3,3,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/qirqqiz-guloyim-kokildor/,"According to legend, in ancient times this land",281,7,7,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/hakim-termiziy-termiz-ota/,Among the people the complex is called “Termiz,228,4,4,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/xojaipok-sahoba-rivoyati/,"In Oltinsoy district, at the foot of Keragatog,",219,3,3,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/omonxona-sulton-valiy/,"About twenty kilometres from Boysun, amid limestone hills,",225,3,3,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/xoja-gur-gur-ota-bulogi/,The name Khoja Ghur-Ghur Ota means 'father of,254,4,4,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/kushan-budda-termiz/,"In 1968, in the sand hills near Termiz,",175,2,1,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/chaghaniyon-denov/,"South-east of today's Denov, beneath the ruins of",195,2,2,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/arab-fathi-termiz/,At the end of the 7th century the,176,2,1,Wikipedia only
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/temuriy-termiz-sayyidlar/,Tradition says the young Timur met Shaykh Sayyid,183,2,2,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/amu-daryo-chegara/,"Today, looking from Termiz, the far bank is",166,2,2,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/termiz-porti/,Termiz's port history began long before steamers. Medieval,172,2,2,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/sovet-sugorish-surxon/,"After the Second World War, large-scale irrigation construction",182,3,3,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/dostlik-koprigi/,On 25 December 1979 Soviet military engineers built,186,2,2,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/ingichka-tolali-paxtachilik/,In the Soviet period Surkhandarya became one of,81,2,2,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/sherobod-choli-ozlashtirilishi/,Development of the Sherobod steppe began with survey,77,4,3,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/denov-tajriba-stansiyasi/,The Southern Uzbekistan experimental station was established in,62,1,1,Wikipedia only / one URL
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/shargun-komir/,Construction of the Sharg'un coal mine began in,37,2,2,short passage
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/termiz-pedagogika-instituti/,The teachers' institute founded in 1954 produced 187,52,2,2,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/surxondaryo-teatri-1935/,The theatre opened in Termiz on 5 November,44,2,2,
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/bir-daqiqada-toda/,,0,0,0,missing body / missing source
+story,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/bir-daqiqada-xazina/,,0,0,0,missing body / missing source
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/teshiktosh/,"In 1938, archaeologist Alexei Okladnikov found the remains",134,3,3,
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/zarautsoy/,On the north wall of the Zarautkamar rock,95,1,1,one URL
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/jarqoton/,"On the left bank of the stream, archaeologists",99,1,1,one URL
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/baqtriya/,People spoke Bactrian on either side of the,80,3,3,
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/fayoztepa/,Carved leaves crown each column. Art historians call,80,2,2,
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/kechuv/,"In 676, Saʿid ibn Uthman, the governor of",71,1,1,one URL
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/termiziylar/,"Al-Tirmidhi is a nisba, a name indicating a",93,3,1,
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/bozor/,Their accounts describe a walled city with many,109,3,3,
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/chagoniyon/,The river we know as the Surkhandarya below,119,3,2,
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/eski-termiz/,"In 1220, the Mongol army under Chinggis Khan",137,5,5,
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/kulol/,At Old Termez researchers found workshops both in,179,2,1,
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/pattakesar/,The Shaybanids took control of Termez in the,74,2,2,
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/temir-yol/,"A year earlier, trains had begun running on",68,2,2,
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/viloyat/,"On 6 March 1941, the new Surkhandarya Region",115,2,2,
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/evakuatsiya/,"During the Second World War, children separated from",151,1,1,one URL
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/kochirish/,To expand cotton cultivation in the Surkhan and,185,1,1,one URL
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/manzil/,Start with the date on the document. Uzun,160,3,2,
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/hayraton/,Termez was an important Soviet military base during,152,5,4,
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/boysun/,Who sang it? On what occasion? Which instrument,134,2,2,
+chapter,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/darband/,Soviet railway lines linked republics in a single,138,3,3,
+local,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/hudud/angor/,Scholars date the paintings to the late fifth,120,3,3,
+local,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/hudud/bandixon/,"Maydatepa preserves traces of the Early Iron Age,",111,3,3,
+local,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/hudud/boysun/,"In 2004 fieldworkers in Boysun collected texts, photographs,",114,4,3,
+local,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/hudud/denov/,"In archaeologist Galina Pugachenkova’s reconstruction, groups of sculptures",110,2,1,
+local,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/hudud/jarqorgon/,Sixteen half-columns rise from an octagonal base. The,113,3,3,
+local,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/hudud/muzrabot/,Long narrow rooms ran beside mud-brick walls. Groups,113,2,2,
+local,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/hudud/oltinsoy/,"Archaeologists call this part the shoulder. At Molali,",104,2,2,
+local,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/hudud/qiziriq/,In 2023 Uzbekistan’s national news agency reported on,117,3,3,
+local,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/hudud/qumqorgon/,The Surkhandarya River runs north to south through,124,3,2,
+local,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/hudud/sariosiyo/,When the To‘palang hydroelectric plant began operating in,107,2,2,
+local,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/hudud/sherobod/,Archaeologists excavated rooms in this small Bronze Age,118,3,3,
+local,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/hudud/shorchi/,Leave the treasure for a moment and follow,129,1,1,one URL
+local,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/hudud/termiz-tumani/,Many dedications in Kharoshthi script answer three questions.,105,4,4,
+local,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/hudud/uzun/,The people who tended them can tell you,108,1,1,one URL
+local,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/hudud/termiz-shahri/,Pause at a display and look for the,118,4,4,
+event,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/#voqealar,Monks lived beside the Buddhist shrine. From here,24,1,1,one URL
+event,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/#voqealar,Saʿid ibn Uthman’s victory left control of the,25,1,1,one URL
+event,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/#voqealar,People still used parts of the old city,25,2,2,
+event,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/#voqealar,The Russian Empire built the post several kilometres,21,2,2,
+event,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/#voqealar,"On 6 March, the new region comprised Termez",25,1,1,one URL
+event,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/#voqealar,Local families took in children separated from their,24,1,1,one URL
+event,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/#voqealar,Soviet authorities moved 150 households from Darband to,23,1,1,one URL
+event,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/#voqealar,"On 23 November, parts of Sho‘rchi and Denov",27,1,1,one URL
+event,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/#voqealar,"On 15 February, General Boris Gromov walked back",26,2,2,
+event,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/#voqealar,Uzun had been part of Sariosiyo since 1959.,28,1,1,one URL
+event,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/#voqealar,The Tashguzar–Boysun–Qumqo‘rg‘on line opened to through traffic on,24,2,2,
+event,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/#voqealar,UNESCO first recognised Boysun’s cultural space in 2001.,31,1,1,one URL
+event,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/#voqealar,Resolutions on 30 November 2019 changed the boundaries,27,1,1,one URL
+event,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/#voqealar,The UN Refugee Agency opened a logistics hub,33,1,1,one URL
+sayyohlar,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/sayyohlar/#temir-darvoza,"The gates were wooden. Xuanzang, a Buddhist monk",151,4,3,
+sayyohlar,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/sayyohlar/#syuanszan,"Xuanzang describes Termez as a long, narrow city",122,1,1,one URL
+sayyohlar,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/sayyohlar/#ibn-battuta,The Moroccan traveller Ibn Battuta praises the grapes,132,1,1,one URL
+sayyohlar,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/sayyohlar/#klavixo,How big was Termez? Clavijo says the journey,141,1,1,one URL
+sayyohlar,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/sayyohlar/#forbes,The train to Bukhara was due to leave,154,1,1,one URL
+yoqolgan-shaharlar,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/yoqolgan-shaharlar/#kampirtepa,From Kampyrtepa the Amu Darya looks distant. Why,104,2,2,
+yoqolgan-shaharlar,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/yoqolgan-shaharlar/#jondavlattepa,At the site of an ancient town near,127,2,2,
+yoqolgan-shaharlar,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/yoqolgan-shaharlar/#dalvarzintepa,Under the Kushans the town walls nearly doubled,121,1,1,one URL
+yoqolgan-shaharlar,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/yoqolgan-shaharlar/#budrach,"Both. In the Middle Ages, Chaghaniyan was the",124,3,3,
+yoqolgan-shaharlar,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/yoqolgan-shaharlar/#eski-termiz,The Termez that Ibn Battuta visited in the,153,4,4,
+kundalik-hayot,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/kundalik-hayot/#dasturxon,"At Tilla Bulak near Sherobod, archaeologists took 30",69,2,2,
+kundalik-hayot,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/kundalik-hayot/#kiyim,The amulet from Kampyrtepa stands less than four,85,2,2,
+kundalik-hayot,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/kundalik-hayot/#ombor,Where would you look for flour in a,71,1,1,one URL
+kundalik-hayot,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/kundalik-hayot/#kulol,A neighbourhood of potters stood on the edge,82,2,2,
+kundalik-hayot,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/kundalik-hayot/#bozor,While excavating a residential quarter at Jondavlattepa near,83,2,2,
+kundalik-hayot,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/kundalik-hayot/#muhr,"On the floor of Room 16 at Kampyrtepa,",49,1,1,one URL
+kundalik-hayot,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/kundalik-hayot/#sovungar,What would you tell a stranger about your,87,2,2,
+kundalik-hayot,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/kundalik-hayot/#sir,Two bowls can look equally white. What lies,93,3,2,
+kundalik-hayot,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/kundalik-hayot/#janda,What does a fabric sound like? Work songs,89,2,2,
+ayollar,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/ayollar/#dalvarzin,"If you see a female figure from Dalverzintepa,",96,1,1,one URL
+ayollar,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/ayollar/#termiziy,"Partway through his account of his own life,",113,1,1,one URL
+ayollar,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/ayollar/#maktab,When did the girls take their seats? A,112,1,1,one URL
+ayollar,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/ayollar/#rano,A volume called Baxt qo‘shig‘i (Song of Happiness),98,1,1,one URL
+ayollar,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/ayollar/#jamila,"After the journal Yoshlik published her novella Zulfizar,",111,2,2,
+ayollar,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/ayollar/#afruza,Where is Afruza Hamdamova from? The newspaper Zarafshon,100,2,2,
+ayollar,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/ayollar/#feruza,Feruza Xoliqova was fifteen when her grandmothers and,90,1,1,one URL
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#angor,Field or canal? One local explanation points to,34,1,1,one URL
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#bandixon,Bandi khon can be read as “the khan’s,33,1,1,one URL
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#boysun,Tursunov’s entry on Boysun cites the medieval forms,39,2,2,
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#darband,Picture a road narrowing between two rock faces.,74,2,2,
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#denov,Why would an old town be called “new,43,2,2,
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#desurx,This village in Sariosiyo shares the element deh,38,1,1,one URL
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#dugoba,There is a Dug‘oba in both Boysun and,35,1,1,one URL
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#jarqorgon,"Jar means a ravine or steep bank, and",38,2,2,
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#jartepa,How do a ravine and a hill fit,40,1,1,one URL
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#muzrabot,"Does the opening sound refer to muz, the",42,1,1,one URL
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#oltinsoy,"The Oltinsoy flows through Qorluq, the district centre.",44,2,2,
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#oqtoshobod,How can a village name travel? Tursunov reports,38,1,1,one URL
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#qiziriq,"Could qizil ariq, “red irrigation ditch”, have shortened",46,1,1,one URL
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#qumqorgon,Jarqo‘rg‘on and Qumqo‘rg‘on share their ending. What about,33,2,2,
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#sariosiyo,"Does the ending refer to Asia? In Tajik,",36,1,1,one URL
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#surxon,The river gave the region its name when,46,2,2,
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#termiz,"Termez, Tirmiz and Tarmiz appear in different accounts",82,4,4,
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#uzun,Uzun means long. You might picture a long,45,1,1,one URL
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#sherobod,Is sher a lion or a person’s name?,49,2,2,
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#shorchi,What tasted salty? One explanation points to salt,32,2,2,
+name,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/joy-nomlari/#chagoniyon,In one account Chaghaniyan is a town. In,86,3,3,
+legend,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/#qirqqiz,The walls still stand near Termez. Scholars have,46,4,4,
+legend,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/#kampirtepa,"Archaeologist Edvard Rtveladze compared excavated objects, written accounts",22,2,2,
+legend,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/#zulkifl,The island has a mausoleum known by the,23,2,2,
+legend,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/#termiz,Archaeologists date the earliest layers in the citadel,20,2,2,
+legend,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/#sayrob,The national news agency UzA gives an age,25,2,2,
+legend,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/#teshiktosh,A study of the frontal bone confirmed that,24,3,3,
+statistic,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/raqamlarda/#hisob,"In the 1924/25 school year, 272 people attended",57,1,1,one URL
+statistic,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/raqamlarda/#hisob,"The census listed 244,000 urban and 1,010,000 rural",47,1,1,one URL
+statistic,https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/tarix/raqamlarda/#hisob,The MICS survey reports this literacy estimate for,51,1,1,one URL

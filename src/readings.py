@@ -17,7 +17,8 @@ class Readings:
             if not re.fullmatch('[a-z][a-z0-9-]*', slug) or slug in seen:
                 raise ValueError(f'Invalid reading: {slug}')
             seen.add(slug)
-            if not s['parts'] or not s['refs'] or not s['chapters'] or not s['areas']:
+            linked = s['chapters'] or s.get('people') or s.get('statistics_links')
+            if not s['parts'] or not s['refs'] or not linked or not s['areas']:
                 raise ValueError(f'Incomplete reading: {slug}')
             if set(s['chapters']) - self.chapters.keys() or set(s['areas']) - site.tmap.keys():
                 raise ValueError(f'Unknown history link: {slug}')

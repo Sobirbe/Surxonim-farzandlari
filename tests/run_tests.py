@@ -130,6 +130,27 @@ check("Qirqqiz keeps the credited local image and both chronologies",
       qirqqiz["photo"]["url"].startswith(site.photos.assets)
       and all("IX–XII" in qirqqiz["description_"+k] and "XIV–XV" in qirqqiz["description_"+k]
               for k in ("uz","uz_cyrl","ru")) and "Nekrasova" in qirqqiz["description_en"])
+women = {s['slug']: s for s in site.women.stories}
+check("women's history includes seven distinct sourced readings", all(
+    k in women and women[k]['refs'] and len(set(women[k]['parts'][0]['text'].values())) == 4
+    for k in ('dalvarzin','termiziy','maktab','rano','jamila','afruza','feruza')))
+check("both publication dates and references remain visible", len(women['jamila']['refs']) >= 2
+      and all('1990' in text and '1992' in text for text in women['jamila']['note'].values()))
+for lang in ('uz','uz_cyrl','ru','en'):
+    with patch.object(site, 'page') as page:
+        site.women.build(lang)
+        markup = page.call_args.args[3]
+        target = site.url(lang, site.women.path)
+        check("women's menu and anchors in "+lang, site.nav(lang).count('href="'+target+'"') == 1
+              and all(markup.count('id="'+k+'"') == 1 and 'href="#'+k+'"' in markup for k in women))
+        check("women's profile and regional connections in "+lang, all(
+            site.person_url(lang,site.women.profiles[slug]) in markup for row in women.values() for slug in row['people'])
+            and all(target+'#'+k in site.women.related(lang, field, value)
+                    for k,row in women.items() for field in ('people','areas','sites','chapters','statistics_links')
+                    for value in row.get(field, [])))
+        check("women's citations open with the text in "+lang,
+              markup.count('class="reading-sources" open') == len(women)
+              and all(site.women.sources[ref]['url'] in markup for row in women.values() for ref in row['refs']))
 chapters = site.history.chapters
 events = site.history.events
 check("turning points cover every current district and city",

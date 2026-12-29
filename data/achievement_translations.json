@@ -703,10 +703,6 @@
   "en": "Participated in Kazakhstan’s «Golos» project (2014)",
   "ru": "Участие в казахстанском проекте «Golos» (2014)"
  },
- "«Izhor» (1990), «Intiqom» (1993), «Tanazzul» (1996)": {
-  "en": "«Izhor» (1990), «Intiqom» (1993), «Tanazzul» (1996)",
-  "ru": "«Izhor» (1990), «Intiqom» (1993), «Tanazzul» (1996)"
- },
  "«Ayol jodusi» (2003), «Zulfizar» (2011)": {
   "en": "«Ayol jodusi» (2003), «Zulfizar» (2011)",
   "ru": "«Ayol jodusi» (2003), «Zulfizar» (2011)"
@@ -3550,5 +3546,10 @@
  "Held Termiz against Umayyad and Turkic forces; episode precedes Qutayba's campaigns.": {
   "uz": "Qutayba yurishlaridan oldin Termiz qal’asini Umaviylar va turkiy qo‘shinlardan himoya qilgan.",
   "ru": "До походов Кутайбы удерживал крепость Термеза в борьбе с Омейядами и тюркскими силами."
+ },
+ "«Izhor» (Ziyouz — 1990, Xurşid Davron kutubxonasi — 1992), «Intiqom» (1993), «Tanazzul» (1996)": {
+  "uz_cyrl": "«Изҳор» (Ziyouz — 1990, Хуршид Даврон кутубхонаси — 1992), «Интиқом» (1993), «Таназзул» (1996)",
+  "en": "Izhor (1990 according to Ziyouz, 1992 according to the Xurshid Davron library), Intiqom (1993), Tanazzul (1996)",
+  "ru": "«Изҳор» (1990 по данным Ziyouz, 1992 по данным библиотеки Хуршида Даврона), «Интиқом» (1993), «Таназзул» (1996)"
  }
 }

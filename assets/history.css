@@ -178,3 +178,12 @@
 .regional td:last-child{width:5.6rem;text-align:right}
 .regional td span{display:block;height:.7rem;background:var(--accent);border-radius:0 .2rem .2rem 0}
 .regional .annual a,.regional .stat-source{text-decoration:underline;text-underline-offset:.18em}
+
+/* Chronological links for the seven readings. */
+.travel.women{max-width:46rem}
+.travel.women nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:0 1.5rem}
+.travel.women nav a{display:block;border-top:1px solid var(--rule);padding:.65rem 0;line-height:1.4;text-decoration:none;font-weight:600}
+.travel.women nav small{display:block;margin-bottom:.15rem}
+.travel.women nav a:hover,.travel.women nav a:focus-visible{text-decoration:underline}
+.travel.women article{scroll-margin-top:8rem}
+.travel.women .travel-links a{display:inline-block;padding:.3rem 0}

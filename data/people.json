@@ -1329,6 +1329,10 @@
    {
     "title": "Tuğilgan joy manbasi",
     "url": "https://zenodo.org/records/10929688/files/ilm-fan%200908.pdf"
+   },
+   {
+    "title": "Toshtemir Turdiyev · Otashin shoira Ra’no Uzoqovaning xotirasi izsiz yo‘qolib ketaveradimi? · O‘zA",
+    "url": "https://www.uza.uz/oz/posts/otashin-shoira-rano-uzoqovaning-xotirasi-izsiz-yoqolib-ketaveradimi_829938"
    }
   ]
  },
@@ -2720,12 +2724,13 @@
   "death_year": 2018,
   "occupation_id": "adabiyot",
   "summary": {
-   "uz": "Jarqörğondan çiqqan yozuvçi.",
-   "en": "A writer from Jarqo‘rg‘on.",
-   "ru": "Писательница родом из Джаркургана."
+   "uz": "Jarqörğonlik yozuvçi va jurnalist Jamila Ergaşeva «Zulfizar» qissasi muallifi. U «Jarqörğon haqiqati» va «Surxon tongi» gazetalarida işlagan, keyin «Ayol va zamon» gazetasiga rahbarlik qilgan.",
+   "uz_cyrl": "Жарқўрғонлик ёзувчи ва журналист Жамила Эргашева «Зулфизар» қиссаси муаллифи. У «Жарқўрғон ҳақиқати» ва «Сурхон тонги» газеталарида ишлаган, кейин «Аёл ва замон» газетасига раҳбарлик қилган.",
+   "ru": "Писательница и журналистка из Джаркургана, автор повести «Зулфизар». Работала в газетах «Жарқўрғон ҳақиқати» и «Сурхон тонги», впоследствии возглавила газету «Аёл ва замон».",
+   "en": "Writer and journalist from Jarqo‘rg‘on, author of the novella Zulfizar. Ergasheva worked at Jarqo‘rg‘on haqiqati and Surxon tongi before leading the newspaper Ayol va zamon."
   },
   "achievements": [
-   "«Izhor» (1990), «Intiqom» (1993), «Tanazzul» (1996)",
+   "«Izhor» (Ziyouz — 1990, Xurşid Davron kutubxonasi — 1992), «Intiqom» (1993), «Tanazzul» (1996)",
    "«Ayol jodusi» (2003), «Zulfizar» (2011)"
   ],
   "works": [],
@@ -2734,6 +2739,10 @@
    {
     "title": "Tuğilgan joy manbasi",
     "url": "https://ziyouz.com/portal-haqida/xarita/uzbek-nasri/jamila-ergasheva-1956"
+   },
+   {
+    "title": "Jamila Ergasheva · «Rost tuyg‘ularni yoz…» · Xurshid Davron kutubxonasi",
+    "url": "https://kh-davron.uz/kutubxona/uzbek/memuarlar/taniqli-yozuvchi-jamila-ergasheva-vafot-etdi.html"
    }
   ]
  },
@@ -3070,6 +3079,14 @@
    {
     "title": "Yutuq manbasi",
     "url": "https://new.sports.uz/en/news/view/chess-in-brazil-our-compatriot-became-the-champion-09-11-2024"
+   },
+   {
+    "title": "Zarafshon · 06.03.2025 · 1 · Hamdamova Afro‘za Akbarovna",
+    "url": "https://press.natlib.uz/download.php?id=124531#page=1"
+   },
+   {
+    "title": "FIDE · Champions crowned at 36th FIDE World Youth Championship · Girls U16 · 2024",
+    "url": "https://www.fide.com/champions-crowned-at-36th-fide-world-youth-championship/"
    }
   ],
   "photo": {

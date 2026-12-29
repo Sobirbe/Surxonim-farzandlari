@@ -1,0 +1,313 @@
+{
+  "sources": {
+    "excavations": {
+      "title": "G. A. Pugachenkova · Dal’verzin Tepe · Encyclopaedia Iranica · Plates LVIII–LIX",
+      "url": "https://www.iranicaonline.org/articles/dalverzin-tepe/"
+    },
+    "dream": {
+      "title": "Al-Ḥakīm al-Tirmidhī · Interpreting the Self, ed. D. F. Reynolds · University of California Press, 2001 · pp. 123–124",
+      "url": "https://web.english.upenn.edu/~cavitch/pdf-library/Reynolds_Self_in_Arabic_Autobiography.pdf#:~:text=It%20was%20during%20this%20period%20that%20my%20wife"
+    },
+    "school": {
+      "title": "Н. Ҳасанова · Ўзбекистонда совет ҳукуматининг маданий-маънавий сиёсати ва унинг натижалари (Сурхон воҳаси ҳудуди мисолида, 1917–1941 йй.) · 2022 · PDF 69",
+      "url": "https://api.scienceweb.uz/storage/publication_files/1856/4063/637b43a788f83___%D0%A5%D0%90%D0%A1%D0%90%D0%9D%D0%9E%D0%92%D0%90%20%D0%9D%D0%9E%D0%94%D0%98%D0%A0%D0%90%20%285%29.pdf#page=69"
+    },
+    "poet": {
+      "title": "Toshtemir Turdiyev · Otashin shoira Ra’no Uzoqovaning xotirasi izsiz yo‘qolib ketaveradimi? · O‘zA",
+      "url": "https://www.uza.uz/oz/posts/otashin-shoira-rano-uzoqovaning-xotirasi-izsiz-yoqolib-ketaveradimi_829938"
+    },
+    "interview": {
+      "title": "Jamila Ergasheva · «Rost tuyg‘ularni yoz…» · Xurshid Davron kutubxonasi",
+      "url": "https://kh-davron.uz/kutubxona/uzbek/memuarlar/taniqli-yozuvchi-jamila-ergasheva-vafot-etdi.html"
+    },
+    "books": {
+      "title": "Jamila Ergasheva · Ziyouz",
+      "url": "https://ziyouz.com/portal-haqida/xarita/uzbek-nasri/jamila-ergasheva-1956"
+    },
+    "fide": {
+      "title": "FIDE · Champions crowned at 36th FIDE World Youth Championship · Girls U16 · 2024",
+      "url": "https://www.fide.com/champions-crowned-at-36th-fide-world-youth-championship/"
+    },
+    "regional": {
+      "title": "Zarafshon · 06.03.2025 · 1 · Hamdamova Afro‘za Akbarovna",
+      "url": "https://press.natlib.uz/download.php?id=124531#page=1"
+    },
+    "craft": {
+      "title": "Момомерос анъаналар давомчиси · ЎзА · 22.01.2025",
+      "url": "https://uza.uz/uz/posts/momomeros-ananalar-davomchisi_680331"
+    }
+  },
+  "stories": [
+    {
+      "slug": "dalvarzin",
+      "areas": [
+        "shorchi"
+      ],
+      "sites": [
+        "dalvarzintepa"
+      ],
+      "chapters": [
+        "fayoztepa"
+      ],
+      "people": [],
+      "title": {
+        "uz": "Loydan işlangan ayol siymolari",
+        "uz_cyrl": "Лойдан ишланган аёл сиймолари",
+        "ru": "Женские образы в глине",
+        "en": "Women modelled in clay"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "Kuşonlar davri · Dalvarzintepa, Şörçi",
+            "uz_cyrl": "Кушонлар даври · Далварзинтепа, Шўрчи",
+            "ru": "Кушанская эпоха · Дальверзинтепа, Шурчи",
+            "en": "Kushan period · Dalverzintepa, Sho‘rchi"
+          },
+          "text": {
+            "uz": "Dalvarzintepada topilgan ayol haykalini körsangiz, uning qayerda turganini sörab köring. Qazişmalarga rahbarlik qilgan Galina Pugaçenkova mahalliy ma’budaga bağişlangan ibodatxonalarda ma’budaning özidan taşqari, unga siğingan ayollar va bolalarning haykallari ham topilganini yozadi.\nPugaçenkova ma’budaning pişirilgan loydan yasalgan köplab kiçik haykalçalarini ham qayd etgan. Bir qaraşda bir-biriga öxşaş ikki ayol siymosi butunlay boşqa-boşqa ma’noni anglatişi mumkin. Biriga odamlar siğingan, ikkinçisi esa ibodatga kelgan ayolning tasviri. Bu ayollarning ismlari bizgaça yetib kelmagan.",
+            "uz_cyrl": "Далварзинтепада топилган аёл ҳайкалини кўрсангиз, унинг қаерда турганини сўраб кўринг. Қазишмаларга раҳбарлик қилган Галина Пугаченкова маҳаллий маъбудага бағишланган ибодатхоналарда маъбуданинг ўзидан ташқари, унга сиғинган аёллар ва болаларнинг ҳайкаллари ҳам топилганини ёзади.\nПугаченкова маъбуданинг пиширилган лойдан ясалган кўплаб кичик ҳайкалчаларини ҳам қайд этган. Бир қарашда бир-бирига ўхшаш икки аёл сиймоси бутунлай бошқа-бошқа маънони англатиши мумкин. Бирига одамлар сиғинган, иккинчиси эса ибодатга келган аёлнинг тасвири. Бу аёлларнинг исмлари бизгача етиб келмаган.",
+            "ru": "Если вам покажут женскую фигурку из Дальверзинтепа, спросите, где она стояла. Галина Пугаченкова, руководившая раскопками, описывает в храмах местной богини несколько разных образов. Там нашли и саму богиню, и скульптуры пришедших поклониться ей женщин, и фигуры детей.\nПугаченкова упоминает и множество небольших терракотовых статуэток богини. За двумя на первый взгляд похожими женскими образами могут стоять совсем разные роли. Одной поклонялись. Другая сама приходила в храм. Как звали этих женщин, из отчёта мы не узнаем.",
+            "en": "If you see a female figure from Dalverzintepa, ask where it stood. Galina Pugachenkova, who directed the excavations, describes several kinds of figures in the shrines of a local goddess. Alongside images of the goddess herself, the team found sculptures of women who worshipped her and figures of children.\nPugachenkova also records numerous small figures of the goddess in fired clay. Two seemingly similar figures can play very different roles. One represents the deity to whom people prayed. The other depicts someone who came to pray. The excavation account gives us no names for those worshippers."
+          }
+        }
+      ],
+      "refs": [
+        "excavations"
+      ],
+      "note": null
+    },
+    {
+      "slug": "termiziy",
+      "areas": [
+        "termiz-tumani"
+      ],
+      "sites": [
+        "hakim-at-termiziy-majmuasi"
+      ],
+      "chapters": [
+        "termiziylar"
+      ],
+      "people": [
+        "al-hakim-al-tirmidhi"
+      ],
+      "title": {
+        "uz": "Hakim Termiziyning rafiqasi aytgan tuş",
+        "uz_cyrl": "Ҳаким Термизийнинг рафиқаси айтган туш",
+        "ru": "Сон, рассказанный женой Хакима Термези",
+        "en": "A dream told by al-Hakim al-Tirmidhi’s wife"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "IX asr · Termiz",
+            "uz_cyrl": "IX аср · Термиз",
+            "ru": "IX век · Термез",
+            "en": "9th century · Termez"
+          },
+          "text": {
+            "uz": "Hakim Termiziy öz hayotini bayon qilar ekan, bir örinda hikoyani rafiqasining tilidan davom ettiradi. Ayol tuşida oq kiyimli, jingalak soçli bir yigitni köradi. Yigit undan erining qayerdaligini söraydi. Uydan çiqib ketganini eşitgaç, eriga adolat bilan iş tutiş haqidagi xabarni yetkazişni söraydi.\nKeyingi satrlarda eşik taqillaydi. Termiziyning yozişiça, ilgari uni tanqid qilgan kişilar endi undan muntazam dars berişni sörab kelişgan. Muallif rafiqasining tuşini aynan şu voqeadan oldin keltiradi. Tuşni ayol sözlab bergan, uni yozib olib, hayotining qaysi voqeasi bilan boğlaşni esa eri tanlagan.",
+            "uz_cyrl": "Ҳаким Термизий ўз ҳаётини баён қилар экан, бир ўринда ҳикояни рафиқасининг тилидан давом эттиради. Аёл тушида оқ кийимли, жингалак сочли бир йигитни кўради. Йигит ундан эрининг қаердалигини сўрайди. Уйдан чиқиб кетганини эшитгач, эрига адолат билан иш тутиш ҳақидаги хабарни етказишни сўрайди.\nКейинги сатрларда эшик тақиллайди. Термизийнинг ёзишича, илгари уни танқид қилган кишилар энди ундан мунтазам дарс беришни сўраб келишган. Муаллиф рафиқасининг тушини айнан шу воқеадан олдин келтиради. Тушни аёл сўзлаб берган, уни ёзиб олиб, ҳаётининг қайси воқеаси билан боғлашни эса эри танлаган.",
+            "ru": "В одном месте своего жизнеописания Хаким Термези передаёт слово жене. Во сне она увидела кудрявого юношу в белой одежде. Он спросил, где её муж. Узнав, что тот вышел, юноша попросил передать ему наставление поступать справедливо.\nВ следующих строках раздаётся стук в дверь. По словам Термези, люди, прежде порицавшие его, пришли просить, чтобы он регулярно проводил занятия. Именно перед этим эпизодом автор поместил рассказ жены. Сон рассказала она. Её муж выбрал, как записать его и рядом с каким событием своей жизни поместить.",
+            "en": "Partway through his account of his own life, al-Hakim al-Tirmidhi lets his wife tell a story. In a dream she sees a young man in white with curly hair. He asks where her husband is. When she replies that he has gone out, the visitor asks her to pass on a message about acting justly.\nIn the next lines there is a knock at the door. People who once criticised him have come to ask him to teach regularly, al-Tirmidhi writes. He places his wife’s dream just before this change in his fortunes. She told the dream. He chose how to record it and where it belonged in the story of his life."
+          }
+        }
+      ],
+      "refs": [
+        "dream"
+      ],
+      "note": null
+    },
+    {
+      "slug": "maktab",
+      "areas": [
+        "termiz-shahri"
+      ],
+      "sites": [],
+      "chapters": [],
+      "people": [],
+      "title": {
+        "uz": "Termizdagi maktabga kelgan 32 qiz",
+        "uz_cyrl": "Термиздаги мактабга келган 32 қиз",
+        "ru": "Тридцать две ученицы Термеза",
+        "en": "Thirty-two girls at school in Termez"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "1925–1927 · Termiz va Turkman qişloği",
+            "uz_cyrl": "1925–1927 · Термиз ва Туркман қишлоғи",
+            "ru": "1925–1927 · Термез и кишлак Туркман",
+            "en": "1925–1927 · Termez and Turkman village"
+          },
+          "text": {
+            "uz": "Qaror çiqqani bilan qizlar qaçon partaga ötirganini bilib bölmaydi. 1925 yil 21 noyabrda Termiz uyezdi xalq maorifi hay’ati şaharda özbek qizlari uçun maktab oçişga qaror qiladi. Tarixçi N. Hasanova keyingi yilga oid yana bir ma’lumotni keltiradi. 1926 yili Termizdagi birinçi bosqiç qizlar maktabiga 32 öquvçi jalb qilingan.\n1927 yili Turkman qişloğida taşkil etilgan qizlar maktabiga 14 öquvçi kelgan. Bu ikki son ikki joydagi maktabga tegişli. Ulardan Termizda öquvçilar soni kamaygan degan xulosa çiqmaydi. Qizlardan qançasi öqişni tamomlaganini biliş uçun esa bitiruvçilar röyxatini topiş kerak böladi.",
+            "uz_cyrl": "Қарор чиққани билан қизлар қачон партага ўтирганини билиб бўлмайди. 1925 йил 21 ноябрда Термиз уезди халқ маорифи ҳайъати шаҳарда ўзбек қизлари учун мактаб очишга қарор қилади. Тарихчи Н. Ҳасанова кейинги йилга оид яна бир маълумотни келтиради. 1926 йили Термиздаги биринчи босқич қизлар мактабига 32 ўқувчи жалб қилинган.\n1927 йили Туркман қишлоғида ташкил этилган қизлар мактабига 14 ўқувчи келган. Бу икки сон икки жойдаги мактабга тегишли. Улардан Термизда ўқувчилар сони камайган деган хулоса чиқмайди. Қизлардан қанчаси ўқишни тамомлаганини билиш учун эса битирувчилар рўйхатини топиш керак бўлади.",
+            "ru": "Когда девочки сели за парты? Само постановление даёт лишь первую дату. 21 ноября 1925 года коллегия народного просвещения Термезского уезда решила открыть в городе школу для узбекских девочек. Историк Н. Хасанова приводит и сведения за следующий год. В 1926 году в термезскую школу первой ступени для девочек приняли 32 ученицы.\nВ 1927 году в кишлаке Туркман открылась школа для девочек, куда пришли 14 учениц. Это другая школа в другом месте. Сравнивать эти числа как сокращение набора в Термезе было бы ошибкой. А чтобы узнать, сколько девочек окончили курс, понадобились бы списки выпускниц.",
+            "en": "When did the girls take their seats? A resolution gives us only the first date. On 21 November 1925 the Termez district education board decided to open a school in town for Uzbek girls. Historian N. Hasanova follows the decision with a figure for the next year. In 1926 a girls’ primary school in Termez enrolled 32 pupils.\nIn 1927 a girls’ school opened in Turkman village with 14 pupils. These are two schools in two places. The smaller number tells us nothing about a fall in enrolment in Termez. To find out how many of those girls finished school, we would need a different record, such as a list of graduates."
+          }
+        }
+      ],
+      "refs": [
+        "school"
+      ],
+      "note": null,
+      "statistics_links": ["hisob"]
+    },
+    {
+      "slug": "rano",
+      "areas": [
+        "jarqorgon"
+      ],
+      "sites": [],
+      "chapters": [],
+      "people": [
+        "rano-uzoqova"
+      ],
+      "title": {
+        "uz": "Ra’no Uzoqovaning sarğaygan qölyozmalari",
+        "uz_cyrl": "Раъно Узоқованинг сарғайган қўлёзмалари",
+        "ru": "Пожелтевшие рукописи Рано Узаковой",
+        "en": "The manuscripts Ra’no Uzoqova left behind"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "1916–2016 · Jarqörğon, Termiz va Samarqand",
+            "uz_cyrl": "1916–2016 · Жарқўрғон, Термиз ва Самарқанд",
+            "ru": "1916–2016 · Джаркурган, Термез и Самарканд",
+            "en": "1916–2016 · Jarqo‘rg‘on, Termez and Samarkand"
+          },
+          "text": {
+            "uz": "Jarqörğonda tuğilgan Ra’no Uzoqovaning yuz yilligida «Baxt qöşiği» kitobi çop etildi. Şoira esa atigi 31 yil yaşagan. Uning şe’rlari oradan şunça yil ötib kitobxonga qanday yetib keldi?\nToştemir Turdiyev ÖzAda e’lon qilingan xotirasida Termiz va Samarqandda qolgan sarğaygan qölyozmalarni eslaydi. 1992 yili uning mas’ulligida şu qölyozmalardan «Subhidam qaldirğoçi» töplami tayyorlangan. Yana 24 yil ötib, 2016 yili yozuvçi Baxtiyor Ollomurod mas’ul muharrirligida «Baxt qöşiği» naşr etilgan. Ikki kitob orasida şoiraning adabiy merosini asrab qolgan kişilarning ham tarixi bor.",
+            "uz_cyrl": "Жарқўрғонда туғилган Раъно Узоқованинг юз йиллигида «Бахт қўшиғи» китоби чоп этилди. Шоира эса атиги 31 йил яшаган. Унинг шеърлари орадан шунча йил ўтиб китобхонга қандай етиб келди?\nТоштемир Турдиев ЎзАда эълон қилинган хотирасида Термиз ва Самарқандда қолган сарғайган қўлёзмаларни эслайди. 1992 йили унинг масъуллигида шу қўлёзмалардан «Субҳидам қалдирғочи» тўплами тайёрланган. Яна 24 йил ўтиб, 2016 йили ёзувчи Бахтиёр Олломурод масъул муҳаррирлигида «Бахт қўшиғи» нашр этилган. Икки китоб орасида шоиранинг адабий меросини асраб қолган кишиларнинг ҳам тарихи бор.",
+            "ru": "К столетию поэтессы Рано Узаковой, родившейся в Джаркургане, вышел сборник «Бахт қўшиғи» («Песня счастья»). Сама она прожила всего 31 год. Как её стихи дошли до читателей через столько десятилетий?\nВ воспоминаниях, опубликованных УзА, Тоштемир Турдиев рассказывает о пожелтевших рукописях, оставшихся в Термезе и Самарканде. В 1992 году под его руководством из них составили сборник «Субҳидам қалдирғочи». Ещё через 24 года, в 2016 году, ответственным редактором «Бахт қўшиғи» стал писатель Бахтиёр Олломурод. Выходные данные двух книг сохранили имена тех, кто помог стихам вернуться к читателю.",
+            "en": "A volume called Baxt qo‘shig‘i (Song of Happiness) appeared on the centenary of the birth of Ra’no Uzoqova, a poet from Jarqo‘rg‘on. She had lived just 31 years. How did her work reach readers so many decades later?\nIn a memoir published by UzA, Toshtemir Turdiyev recalls yellowing manuscripts left in Termez and Samarkand. In 1992 he oversaw the work of gathering them into Subhidam qaldirg‘ochi (The Swallow at Dawn). Another 24 years passed before the writer Baxtiyor Ollomurod edited Baxt qo‘shig‘i in 2016. Behind the two titles are decades of work to keep the poems in print."
+          }
+        }
+      ],
+      "refs": [
+        "poet"
+      ],
+      "note": null
+    },
+    {
+      "slug": "jamila",
+      "areas": [
+        "jarqorgon"
+      ],
+      "sites": [],
+      "chapters": [],
+      "people": [
+        "jamila-ergasheva"
+      ],
+      "title": {
+        "uz": "Jamila Ergaşevaga bölgan qönğiroq",
+        "uz_cyrl": "Жамила Эргашевага бўлган қўнғироқ",
+        "ru": "Звонок Джамиле Эргашевой",
+        "en": "A phone call to Jamila Ergasheva"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "XX asr oxiri va XXI asr boşlari · Jarqörğon",
+            "uz_cyrl": "XX аср охири ва XXI аср бошлари · Жарқўрғон",
+            "ru": "Конец XX и начало XXI века · Джаркурган",
+            "en": "Late 20th and early 21st centuries · Jarqo‘rg‘on"
+          },
+          "text": {
+            "uz": "«Yoşlik» jurnalida «Zulfizar» qissasi bosilgaç, Jamila Ergaşevaga yozuvçi Erkin A’zam qönğiroq qiladi. Adibaning eslaşiça, u ham asar qahramonlari singari tuzumdan jabr körgan rahbar ayollarni uçratgan, ular bilan suhbatlaşgan. Lekin ular haqida Jamila Ergaşevadek yoza olmasligini aytibdi.\nErgaşeva bu voqeani Surxonda ijodkor ayollar nega kamligi haqida gapirayotib eslagan. Uning özi «Jarqörğon haqiqati» gazetasida iş boşlagan, «Surxon tongi»da işlagan, keyin «Ayol va zamon» gazetasiga rahbarlik qilgan. Tuman gazetasiga xabar yozgan qiz keyinçalik qaysi ayollarning hikoyasi gazeta sahifasiga çiqişini hal qiladigan muharrirga aylangan.",
+            "uz_cyrl": "«Ёшлик» журналида «Зулфизар» қиссаси босилгач, Жамила Эргашевага ёзувчи Эркин Аъзам қўнғироқ қилади. Адибанинг эслашича, у ҳам асар қаҳрамонлари сингари тузумдан жабр кўрган раҳбар аёлларни учратган, улар билан суҳбатлашган. Лекин улар ҳақида Жамила Эргашевадек ёза олмаслигини айтибди.\nЭргашева бу воқеани Сурхонда ижодкор аёллар нега камлиги ҳақида гапираётиб эслаган. Унинг ўзи «Жарқўрғон ҳақиқати» газетасида иш бошлаган, «Сурхон тонги»да ишлаган, кейин «Аёл ва замон» газетасига раҳбарлик қилган. Туман газетасига хабар ёзган қиз кейинчалик қайси аёлларнинг ҳикояси газета саҳифасига чиқишини ҳал қиладиган муҳаррирга айланган.",
+            "ru": "Когда журнал «Ёшлик» напечатал повесть «Зулфизар», Джамиле Эргашевой позвонил писатель Эркин Азам. Как вспоминала Эргашева, он тоже встречал женщин, которые занимали руководящие посты и пострадали от системы, подобно героиням повести. Он беседовал с ними, но, по его признанию, написать о них так, как она, не смог бы.\nЭргашева вспомнила об этом звонке в разговоре о том, как мало в Сурхандарье писательниц. Она начинала в газете «Жарқўрғон ҳақиқати», работала в «Сурхон тонги», а позже возглавила «Аёл ва замон». Девушка, начинавшая в районной газете, стала редактором и могла решать, чьи истории попадут на полосу.",
+            "en": "After the journal Yoshlik published her novella Zulfizar, Jamila Ergasheva received a call from the writer Erkin A’zam. As she recalled it, he too had met women like her characters, women who held positions of authority and suffered under the system. He had interviewed them. He told her he could never have written about them the way she did.\nErgasheva recalled the call while discussing how few women were writing in Surkhandarya. She began at the district newspaper Jarqo‘rg‘on haqiqati, worked for Surxon tongi and later ran Ayol va zamon. The young journalist who started out in a district newsroom became an editor who could decide whose stories reached the page."
+          }
+        }
+      ],
+      "refs": [
+        "interview",
+        "books"
+      ],
+      "note": {
+        "uz": "«Izhor» töplami qaçon çiqqan? Ziyouz 1990 yilni, Xurşid Davron kutubxonasidagi xotira maqolasi 1992 yilni körsatadi. Ilk naşrning özi bu sanani aniqlaşga yordam beradi.",
+        "uz_cyrl": "«Изҳор» тўплами қачон чиққан? Ziyouz 1990 йилни, Хуршид Даврон кутубхонасидаги хотира мақоласи 1992 йилни кўрсатади. Илк нашрнинг ўзи бу санани аниқлашга ёрдам беради.",
+        "ru": "Когда вышел сборник «Изҳор»? Ziyouz указывает 1990 год, а публикация в библиотеке Хуршида Даврона — 1992-й. Для уточнения даты нужно свериться с первым изданием.",
+        "en": "When did Izhor appear? Ziyouz gives 1990. The memorial in the Xurshid Davron library gives 1992. The first edition would help settle the date."
+      }
+    },
+    {
+      "slug": "afruza",
+      "areas": [
+        "sariosiyo"
+      ],
+      "sites": [],
+      "chapters": [],
+      "people": [
+        "afruza-hamdamova"
+      ],
+      "title": {
+        "uz": "Afruza Hamdamova boy bergan yarim oçko",
+        "uz_cyrl": "Афрўза Ҳамдамова бой берган ярим очко",
+        "ru": "Пол-очка, которое уступила Афруза Хамдамова",
+        "en": "The half-point Afruza Hamdamova conceded"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "2024 · Sariosiyo, Samarqand va Florianopolis",
+            "uz_cyrl": "2024 · Сариосиё, Самарқанд ва Флорианополис",
+            "ru": "2024 · Сариасия, Самарканд и Флорианополис",
+            "en": "2024 · Sariosiyo, Samarkand and Florianópolis"
+          },
+          "text": {
+            "uz": "Afruza Hamdamova qayerlik? «Zarafşon» gazetasi uni Samarqandda öqigan şaxmatçi sifatida taniştiradi. Öşa maqolaning özida tuğilgan joyi ham körsatilgan. U 2009 yili Surxondaryoning Sariosiyo tumanida tuğilgan. Şu bois şaxmatçining hayotiga oid xabarlarda har ikki viloyat nomi uçraydi.\n2024 yili Braziliyada ötgan jahon çempionatida Afruza 16 yoşgaça bölgan qizlar örtasida 11 imkoniyatdan 10,5 oçko töpladi. Yarim oçko qayerda qoldi? Uçinçi turda meksikalik Guadalupe Montano Visente bilan durang öynadi. Qolgan ön partiyaning barçasida ğolib çiqdi. FIDE xabariga köra, sönggi tur boşlanmasidanoq çempionlikni qölga kiritgan edi.",
+            "uz_cyrl": "Афрўза Ҳамдамова қаерлик? «Зарафшон» газетаси уни Самарқандда ўқиган шахматчи сифатида таништиради. Ўша мақоланинг ўзида туғилган жойи ҳам кўрсатилган. У 2009 йили Сурхондарёнинг Сариосиё туманида туғилган. Шу боис шахматчининг ҳаётига оид хабарларда ҳар икки вилоят номи учрайди.\n2024 йили Бразилияда ўтган жаҳон чемпионатида Афрўза 16 ёшгача бўлган қизлар ўртасида 11 имкониятдан 10,5 очко тўплади. Ярим очко қаерда қолди? Учинчи турда мексикалик Гуадалупе Монтано Висенте билан дуранг ўйнади. Қолган ўн партиянинг барчасида ғолиб чиқди. ФИДЕ хабарига кўра, сўнгги тур бошланмасиданоқ чемпионликни қўлга киритган эди.",
+            "ru": "Откуда родом Афруза Хамдамова? Газета «Зарафшон» представляет её как шахматистку, которая училась в Самарканде. В той же заметке указано, что она родилась в 2009 году в Сариасийском районе Сурхандарьи. Так в её спортивной биографии появляются две области.\nВ 2024 году в Бразилии Афруза набрала 10½ очка из 11 на первенстве мира среди девушек до 16 лет. Кому она уступила пол-очка? В третьем туре шахматистка из Мексики Гуадалупе Монтаньо Висенте сыграла с ней вничью. Остальные десять партий Афруза выиграла. По сообщению ФИДЕ, первое место она обеспечила себе за тур до конца.",
+            "en": "Where is Afruza Hamdamova from? The newspaper Zarafshon introduces a chess player who went to school in Samarkand. In the very same notice it gives her birthplace, Sariosiyo district in Surkhandarya, in 2009. Both regions have a place in her story.\nAt the 2024 world youth championship in Brazil she scored 10½ out of 11 in the girls’ under-16 event. Where did the half-point go? In round three, Guadalupe Montano Vicente of Mexico held her to a draw. Hamdamova won all ten of her other games. FIDE reports that she had secured the title before the final round even began."
+          }
+        }
+      ],
+      "refs": [
+        "regional",
+        "fide"
+      ],
+      "note": null
+    },
+    {
+      "slug": "feruza",
+      "areas": [
+        "boysun"
+      ],
+      "sites": [],
+      "chapters": [
+        "boysun"
+      ],
+      "people": [],
+      "title": {
+        "uz": "Feruza Xoliqova hunarni kimdan örgangan?",
+        "uz_cyrl": "Феруза Холиқова ҳунарни кимдан ўрганган?",
+        "ru": "Кто учил Ферузу Холикову?",
+        "en": "Who taught Feruza Xoliqova?"
+      },
+      "parts": [
+        {
+          "label": {
+            "uz": "2025 · Boysun, Gaza mahallasi",
+            "uz_cyrl": "2025 · Бойсун, Газа маҳалласи",
+            "ru": "2025 · Байсун, махалля Газа",
+            "en": "2025 · Gaza neighbourhood, Boysun"
+          },
+          "text": {
+            "uz": "Feruza Xoliqova ön beş yoşida momolari va onasidan hunar örgangan. ÖzAning 2025 yil 22 yanvardagi fotoreportajida uning kaşta va munçoq bilan işlagan buyumlarini köriş mumkin. Dastlabki uç suratda Feruzaning özi, keyingilarida esa u taşkil etişga boş-qoş bölgan öquv markazi tasvirlangan.\nGaza mahallasidagi bu markazda öşa paytda yigirmadan ortiq xotin-qiz hunar örganayotgan edi. Maqolada yana bir son bor. Feruzaning jami şogirdlari ellikdan oşgan. Bir oilada uç avlod davomida ötib kelgan mahoratni endi boşqa xonadonlardan kelgan qizlar ham örganişmoqda.",
+            "uz_cyrl": "Феруза Холиқова ўн беш ёшида момолари ва онасидан ҳунар ўрганган. ЎзАнинг 2025 йил 22 январдаги фоторепортажида унинг кашта ва мунчоқ билан ишлаган буюмларини кўриш мумкин. Дастлабки уч суратда Ферузанинг ўзи, кейингиларида эса у ташкил этишга бош-қош бўлган ўқув маркази тасвирланган.\nГаза маҳалласидаги бу марказда ўша пайтда йигирмадан ортиқ хотин-қиз ҳунар ўрганаётган эди. Мақолада яна бир сон бор. Ферузанинг жами шогирдлари элликдан ошган. Бир оилада уч авлод давомида ўтиб келган маҳоратни энди бошқа хонадонлардан келган қизлар ҳам ўрганишмоқда.",
+            "ru": "В пятнадцать лет Феруза Холикова училась рукоделию у бабушек и матери. В фоторепортаже УзА от 22 января 2025 года можно увидеть её вышивки и работы из бисера. На первых трёх снимках сама Феруза. Дальше фотограф показывает учебный центр, открытый по её инициативе.\nНа момент съёмки в центре в махалле Газа учились больше двадцати женщин и девушек. В репортаже есть и другое число. Всего у Ферузы было уже больше пятидесяти учениц. Мастерство, которое передавалось в одной семье три поколения, теперь осваивали и в других семьях Байсуна.",
+            "en": "Feruza Xoliqova was fifteen when her grandmothers and mother began teaching her their craft. A photo essay published by UzA on 22 January 2025 shows her embroidery and beadwork. The first three photographs introduce Xoliqova. The others take us inside the training centre she helped establish.\nAt the time, more than twenty women and girls were learning at the centre in Gaza. The report gives a second figure for Xoliqova’s apprentices overall, more than fifty. Skills passed down through three generations in one family were reaching other households in Boysun."
+          }
+        }
+      ],
+      "refs": [
+        "craft"
+      ],
+      "note": null
+    }
+  ]
+}

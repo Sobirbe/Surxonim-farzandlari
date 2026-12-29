@@ -11,6 +11,7 @@ from toponyms import Toponyms
 from travellers import Travellers
 from cities import LostCities
 from everyday import EverydayLife
+from women import WomenInHistory
 from region_stats import RegionStats
 from photos import PhotoHistory
 from legends import Legends
@@ -217,6 +218,7 @@ class Site:
         self.travellers = Travellers(self, load("travellers.json"), LANGS)
         self.cities = LostCities(self, load("lost_cities.json"), LANGS)
         self.everyday = EverydayLife(self, load("everyday.json"), LANGS)
+        self.women = WomenInHistory(self, load("women.json"), LANGS, name_of)
         self.stats = RegionStats(self, load("region_stats.json"))
         self.photos = PhotoHistory(self, load("photo_history.json"), BASE)
         # Use the credited local copy only when it is the same Commons photograph.
@@ -226,7 +228,7 @@ class Site:
             if photo.get("source_url") in self.album_sources:
                 photo["url"] = self.photos.assets + self.album_sources[photo["source_url"]]["file"]
         self.legends = Legends(self, load("legends.json"), LANGS)
-        self.readings = (self.travellers, self.cities, self.everyday)
+        self.readings = (self.travellers, self.cities, self.everyday, self.women)
         self.pages = []  # (relative path) for sitemap
 
     # ---------- helpers ----------
@@ -786,6 +788,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
  {ach}
  {f'<h2 class="centre">{esc(UI["life"][lang])}</h2><ul class="timeline">{tl}</ul>' if tl else ''}
  {f'<h2 class="centre">{esc(UI["works"][lang])}</h2><ul>{works}</ul>' if works else ''}
+ {self.women.related(lang, "people", p["slug"])}
  {self.sources_html(lang, p)}
  <p class="share"><a href="https://t.me/share/url?url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Telegram</a>
  <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href)">{self.L(lang,"Havolani nusxalaş","Ҳаволани нусхалаш","Скопировать ссылку","Copy link")}</button></p>
@@ -869,6 +872,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
  {ach}
  {f'<h2 class="centre">{esc(UI["works"][lang])}</h2><ul>{works}</ul>' if works else ''}
  {extras}
+ {self.women.related(lang, "people", p["slug"])}
  {self.sources_html(lang, p)}
  <p class="share"><a href="https://t.me/share/url?url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Telegram</a>
  <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href)">{self.L(lang,"Havolani nusxalaş","Ҳаволани нусхалаш","Скопировать ссылку","Copy link")}</button></p>
@@ -973,6 +977,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 {f'<h2 class="centre">{self.L(lang,"Muhim bosqiçlar","Муҳим босқичлар","Вехи жизни","Milestones")}</h2><ul class="timeline">{tl}</ul>' if tl else ""}
  {ach}
 <p class="centre"><a href="{self.person_url(lang, p)}">{esc(name_of(p, lang))} — {self.L(lang,"töliq tarjimai hol va manbalar","тўлиқ таржимаи ҳол ва манбалар","биография и источники","biography and sources")}</a></p>
+{self.women.related(lang, "people", p["slug"])}
 {self.sources_html(lang, p)}"""
         self.page(lang, f"hikoyalar/{st['slug']}/", story_text(st,"title",lang), body, current="hikoyalar/")
 
