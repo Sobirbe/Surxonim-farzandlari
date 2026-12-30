@@ -762,11 +762,16 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
             cards.append(f'<li><a href="{self.person_url(lang, person)}">'
                          f'<span class="p-meta">{item["year"]} · {esc(name_of(person, lang))}</span>'
                          f'<strong>{esc(item["question"][lang])}</strong></a></li>')
+        more = ""
+        if len(cards) > 8:
+            label = self.L(lang, "Boşqa tadqiqotlar", "Бошқа тадқиқотлар", "Другие исследования", "More research")
+            more = (f'<details class="more-research"><summary>{label} ({len(cards) - 8})</summary>'
+                    f'<ul class="cards research-cards">{"".join(cards[8:])}</ul></details>')
         all_label = self.L(lang, "Töliq röyxat", "Тўлиқ рўйхат", "Весь список", "Full list")
         return (f'<section id="tadqiqotlar" aria-labelledby="research-title">'
                 f'<h2 class="centre" id="research-title">{self.research_title(lang)}</h2>'
                 f'<p class="centre"><a href="#royxat">{all_label} ↓</a></p>'
-                f'<ul class="cards research-cards">{"".join(cards)}</ul></section>'
+                f'<ul class="cards research-cards">{"".join(cards[:8])}</ul>{more}</section>'
                 f'<h2 id="royxat" class="centre">{all_label}</h2>')
 
 
@@ -780,7 +785,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         body = f"""
 <h1 class="centre">{esc(o['name'][lang])}</h1>
 {f'<p class="centre">{self.scholars_link(lang)}</p>' if o["id"] == "fan" else ""}
-{self.research_section(lang, people)}
+{self.research_section(lang, self.atlas) if o["id"] == "fan" else ""}
 <p class="centre lede">{len(people)} / {len(self.people)}</p>
 <ul class="people">{rows or f'<li class="empty">{esc(UI["none_yet"][lang])}</li>'}</ul>
 <h2 class="centre">{esc(UI['territories'][lang])}</h2><ul class="plain centre">{dist}</ul>"""

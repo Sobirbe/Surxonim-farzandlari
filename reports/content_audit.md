@@ -7,7 +7,7 @@
 - [Toda Cave](https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/bir-daqiqada-toda/) follows the evidence from harvesting to grinding. Gathering wild barley leaves the question of sowing open. [Sariosiyo](https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/hikoyalar/bir-daqiqada-xazina/) reconstructs the reported subtotal of 1,136 coins while work was underway. The chess piece is counted separately. Both have a narrative and two sources in every edition.
 - All ten monument descriptions under 40 English words were expanded. No fact repeats its entire description. The two Bandixon records remain distinct. Termez Zoo has conflicting accounts of its early dates. Denov arboretum’s founding year remains open.
 - Of 109 Wikipedia-only records, 99 biographies, five sites and two other Culture stories gained non-Wikipedia sources. Source labels distinguish professional roles, publications and sports results from biography. A result or award confirms a specific activity. A person’s exact birthplace and the other details may still rest on the original reference. Encyclopedia reprints and articles drawing on the same record are not separate witnesses.
-- [Б. Қодиров, Сурхондарё олимлари (Меҳнат, 1990)](https://ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf) now supplies 35 profile references. [Review of the 1990 volume](scholars_review.md). [Contemporary catalogue, item 459](https://uzbekbibliography.library.illinois.edu/Content/PDFs/2.1991.pdf.ocr_letopispechati.pdf#page=42). The profile links give PDF page numbers, which can differ from printed pagination. The Tajik National Encyclopedia identifies the shepherd from Uzun under Shamar. The namesake from Kashkadarya was excluded.
+- [Б. Қодиров, Сурхондарё олимлари (Меҳнат, 1990)](https://ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf) now supplies 37 profile references. [Review of the 1990 volume](scholars_review.md). [Contemporary catalogue, item 459](https://uzbekbibliography.library.illinois.edu/Content/PDFs/2.1991.pdf.ocr_letopispechati.pdf#page=42). The profile links give PDF page numbers, which can differ from printed pagination. The Tajik National Encyclopedia identifies the shepherd from Uzun under Shamar. The namesake from Kashkadarya was excluded.
 
 ## Three unresolved biographies
 
@@ -29,11 +29,11 @@ Each profile still shows the Wikipedia-only warning. The following print leads c
 
 ## What the counts measure
 
-The snapshot includes the new women's readings. Each row in the CSV refers to one editorial unit. Languages, automatically generated lists and profile-based retellings are counted separately from those units. Across 573 units, 417 have multiple distinct reference URLs and 156 have one. All have a body and at least one source.
+The snapshot includes the new women's readings. Each row in the CSV refers to one editorial unit. Languages, automatically generated lists and profile-based retellings are counted separately from those units. Across 578 units, 422 have multiple distinct reference URLs and 156 have one. All have a body and at least one source.
 
 | Collection | Units | One URL | No URL | Median words in selected English field |
 |---|---:|---:|---:|---:|
-| Atlas biography summaries | 357 | 107 | 0 | 22 |
+| Atlas biography summaries | 362 | 107 | 0 | 22 |
 | Historical biography summaries | 23 | 7 | 0 | 20 |
 | Monument descriptions | 64 | 0 | 0 | 64 |
 | Standalone Culture stories | 24 | 0 | 0 | 179 |
@@ -63,4 +63,4 @@ The word count excludes headings, footers, citations and ancillary fields. It sc
 
 Run `python src/content_audit.py` from the repository root to regenerate the CSV. It counts distinct citation URLs after excluding references marked unavailable, strips no material from the published records and uses whitespace-separated English words. Event and historical statistics rows share their parent section link. The opening words distinguish them. The annual statistics, photo credits, map records, routes, navigation, contribution and methodology pages were checked separately from the inventory. Old coverage reports in this repository are dated snapshots.
 
-The site builds 1,309 pages per edition. Local checks cover the four language versions, source labels and warnings. Some external hosts restricted automated access. A reference count measures coverage only.
+The site builds 1,314 pages per edition. Local checks cover the four language versions, source labels and warnings. Some external hosts restricted automated access. A reference count measures coverage only.
