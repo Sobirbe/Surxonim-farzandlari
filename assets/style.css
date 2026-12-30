@@ -255,7 +255,14 @@ main.wrap:has(.map-layout){max-width:1560px}
 
 /* Research questions in the science directory */
 #tadqiqotlar,#royxat{scroll-margin-top:7rem}
-.research-cards a{display:block;height:100%;padding:14px 16px;border:1px solid var(--rule);border-radius:10px;background:var(--card);overflow-wrap:anywhere}
+.research-cards li{display:flex;flex-direction:column;align-items:flex-start;border:1px solid var(--rule);border-radius:10px;background:var(--card);overflow-wrap:anywhere}
 .research-cards strong{display:block;margin-top:6px;font:600 18px/1.35 Georgia,serif}
-.research-cards a:is(:hover,:focus-visible){border-color:var(--accent)}
+.research-cards li:is(:hover,:focus-within){border-color:var(--accent)}
+.research-cards li>a:first-child{width:100%;flex:1;padding:14px 16px 10px}
+.portrait-link{display:inline-flex;gap:6px;align-items:center;justify-content:center;min-height:44px;padding:7px 14px;font-size:14px;font-weight:600;color:var(--accent)}
+.portrait-link svg{flex:none}
+.research-cards .portrait-link{border-top:1px solid var(--rule);width:100%;justify-content:flex-start}
+.portrait-ref{border:1px solid var(--rule);padding:4px 10px 12px;border-radius:10px;background:var(--card);overflow-wrap:anywhere}
+.portrait-ref .small{font-size:13px}
+.portrait-full{display:inline-block;border-radius:50%}
 .more-research summary{cursor:pointer;padding:12px;text-align:center;color:var(--accent);font-weight:600;border-block:1px solid var(--rule)}

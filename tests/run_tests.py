@@ -379,5 +379,21 @@ check("medical research is discoverable without changing the physician’s field
 check("the research list displays eight questions before expansion", all(
     site.research_section(lang, site.atlas).split('<details')[0].count('<li>') == 8 for lang in LANGS))
 
+check("every research profile offers a portrait or a verified portrait link", all(
+    bool(p.get("photo")) != bool(p.get("portrait_link")) for p in featured))
+check("external portraits link to a credited source without embedding", all(
+    r["credit"] and r["url"].startswith("https://") and r["source_url"].startswith("https://")
+    and all('class="portrait-link"' in site.photo_link(lang, p) and '<img' not in site.photo_link(lang, p)
+            for lang in LANGS)
+    for p in featured if (r := p.get("portrait_link"))))
+check("local scholar portraits have assets and source-specific attribution", all(
+    (ROOT / "assets/photos" / ph["file"]).is_file()
+    and ph["author"] and ph["license_url"].startswith("https://creativecommons.org/")
+    and all(ph.get("source_name", "Wikimedia Commons") in site.photo_credit(p, lang) for lang in LANGS)
+    for p in featured if (ph := p.get("photo")) and not ph.get("url")))
+check("one portrait link per research card in all editions", all(
+    site.research_section(lang, site.atlas).count('class="portrait-link"') == len(featured)
+    for lang in LANGS))
+
 print(f"\n{len(failures)} failures")
 sys.exit(1 if failures else 0)

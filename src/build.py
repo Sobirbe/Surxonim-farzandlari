@@ -315,8 +315,11 @@ class Site:
         if not ph:
             return None
         src = ph.get("url") or (BASE + "/assets/photos/" + ph["file"])
-        return (f'<img class="{cls} photo" src="{esc(src)}" '
-                f'alt="{esc(name_of(p, "uz"))}" loading="lazy">')
+        image = (f'<img class="{cls} photo" src="{esc(src)}" '
+                 f'alt="{esc(name_of(p, "uz"))}" loading="lazy">')
+        if cls == "avatar big" and p.get("research_highlight"):
+            return f'<a href="{esc(src)}" class="portrait-full">{image}</a>'
+        return image
 
     def photo_credit(self, p, lang):
         ph = p.get("photo")
@@ -326,7 +329,7 @@ class Site:
                 if ph.get("kind") == "memorial" else self.L(lang,"Surat","Сурат","Фото","Photo"))
         return (f'<p class="small centre photo-credit">{kind}: {esc(ph.get("author",""))}, '
                 f'<a href="{esc(ph.get("license_url",""))}">{esc(ph.get("license",""))}</a>, '
-                f'<a href="{esc(ph.get("source_url",""))}">Wikimedia Commons</a></p>')
+                f'<a href="{esc(ph.get("source_url",""))}">{esc(ph.get("source_name", "Wikimedia Commons"))}</a></p>')
 
     def person_row(self, lang, p):
         occ = self.omap.get(p.get("occupation_id"), {})
@@ -761,7 +764,8 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
             item = person["research_highlight"]
             cards.append(f'<li><a href="{self.person_url(lang, person)}">'
                          f'<span class="p-meta">{item["year"]} · {esc(name_of(person, lang))}</span>'
-                         f'<strong>{esc(item["question"][lang])}</strong></a></li>')
+                         f'<strong>{esc(item["question"][lang])}</strong></a>'
+                         f'{self.portrait_link(lang, person, compact=True)}</li>')
         more = ""
         if len(cards) > 8:
             label = self.L(lang, "Boşqa tadqiqotlar", "Бошқа тадқиқотлар", "Другие исследования", "More research")
@@ -884,7 +888,32 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
             notice += f'<p class="source-note">{esc(p["evidence_note"][lang])}</p>'
         return f'<h2 class="centre">{esc(UI["sources"][lang])}</h2>{notice}<ul class="sources">{"".join(items)}</ul>'
 
+    def portrait_link(self, lang, p, compact=False):
+        external = p.get("portrait_link")
+        photo = p.get("photo")
+        if not external and not photo:
+            return ""
+        name = name_of(p, lang)
+        label = self.L(lang, "Suratni köriş", "Суратни кўриш", "Открыть фото", "View portrait")
+        url = external["url"] if external else photo.get("url") or BASE + "/assets/photos/" + photo["file"]
+        if ".pdf#page=" in url.lower():
+            label += " · PDF " + url.split("#page=")[1]
+        icon = ('<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" '
+                'stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="4"/>'
+                '<circle cx="12" cy="10" r="3"/><path d="M6 20a6 6 0 0 1 12 0"/></svg>')
+        link = (f'<a class="portrait-link" href="{esc(url)}" aria-label="{esc(label)} · {esc(name)}" '
+                f'target="_blank" rel="noopener noreferrer">{icon}{esc(label)} ↗</a>')
+        if compact:
+            return link
+        credit = esc(external["credit"])
+        if external["source_url"] != url:
+            credit = f'<a href="{esc(external["source_url"])}" rel="noopener">{credit}</a>'
+        return f'<div class="portrait-ref">{link}<div class="small">{credit}</div></div>'
+
+
     def photo_link(self, lang, p):
+        if p.get("portrait_link"):
+            return self.portrait_link(lang, p)
         if p.get("photo"):
             return ""
         src = next((x for x in p.get("sources", []) if x.get("url") and not x.get("unavailable_on")), None)
