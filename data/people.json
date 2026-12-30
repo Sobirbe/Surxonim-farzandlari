@@ -1778,7 +1778,8 @@
   "achievements": [
    "Filologiya fanlari doktori, professor",
    "19 monografiya, 8 darslik, 600 dan ortiq maqola",
-   "12 fan doktori va 22 nomzod/PhD tayyorlagan"
+   "12 fan doktori va 22 nomzod/PhD tayyorlagan",
+   "Frantsuz turmuşiga xos tuşunçalarni özbek tiliga qanday tarjima qiliş mumkinligini örgandi."
   ],
   "works": [],
   "international": [],
@@ -1786,6 +1787,11 @@
    {
     "title": "Tuğilgan joy manbasi",
     "url": "https://uza.uz/oz/posts/faollik-fazilati_923725"
+   },
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 154",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=154",
+    "scope": "profile"
    }
   ]
  },
@@ -2437,7 +2443,8 @@
   },
   "achievements": [
    "Akademik (2000)",
-   "Fizik elektronika ilmiy maktabi asosçisi"
+   "Fizik elektronika ilmiy maktabi asosçisi",
+   "Ilk tadqiqotida ionlar qattiq jism sirti bilan qanday özaro ta’sir qilişini örgandi."
   ],
   "works": [],
   "international": [],
@@ -2445,6 +2452,11 @@
    {
     "title": "Tuğilgan joy manbasi",
     "url": "https://president.uz/oz/lists/view/6723"
+   },
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 25",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=25",
+    "scope": "profile"
    }
   ]
  },
@@ -2511,7 +2523,8 @@
   },
   "achievements": [
    "Fanlar akademiyasi haqiqiy a'zosi (2023)",
-   "40 dan ortiq monografiya va darslik"
+   "40 dan ortiq monografiya va darslik",
+   "Iqtisodiyotga doir tadqiqotida jamoa xöjaliklaridagi işlab çiqariş munosabatlarini örgandi."
   ],
   "works": [],
   "international": [],
@@ -2519,6 +2532,16 @@
    {
     "title": "Tuğilgan joy manbasi",
     "url": "https://www.tarix.uz/site/report?id=443"
+   },
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 27",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=27",
+    "scope": "profile"
+   },
+   {
+    "title": "International Islamic Academy of Uzbekistan · Nurislom Tuxliyev",
+    "url": "https://iiau.uz/index.php/oz/news/1329",
+    "scope": "profile"
    }
   ],
   "photo": {
@@ -2529,6 +2552,12 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0",
    "source_url": "https://commons.wikimedia.org/wiki/File:N.To%27xliyev_1.jpg",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/N.To%27xliyev%201.jpg?width=800"
+  },
+  "evidence_note": {
+   "uz": "Tuğilgan sana manbalarda turliça. Özbekiston xalqaro islom akademiyasi 1947-yil 6-mayni, B. Qodirov esa 1948-yil iyunini körsatadi. Bu sahifada akademiya bergan sana olindi.",
+   "uz_cyrl": "Туғилган сана манбаларда турлича. Ўзбекистон халқаро ислом академияси 1947 йил 6 майни, Б. Қодиров эса 1948 йил июнини кўрсатади. Бу саҳифада академия берган сана олинди.",
+   "ru": "Международная исламская академия Узбекистана указывает 6 мая 1947 года, а Б. Кодиров — июнь 1948 года. Здесь принята дата академии.",
+   "en": "The International Islamic Academy of Uzbekistan gives 6 May 1947. Qodirov gives June 1948. This profile follows the academy."
   }
  },
  {
@@ -2552,7 +2581,8 @@
   },
   "achievements": [
    "Geografiya fanlari doktori (2004)",
-   "130 dan ortiq iş, 2 monografiya"
+   "130 dan ortiq iş, 2 monografiya",
+   "1971-yilda Surxondaryo qişloq xöjaligining rivojlanişi va hududlar böyiça joylaşişiga oid dissertatsiyasini himoya qildi."
   ],
   "works": [],
   "international": [],
@@ -2560,6 +2590,11 @@
    {
     "title": "Tuğilgan joy manbasi",
     "url": "https://www.cageojournal.uz/en/journal-articles/download/97"
+   },
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 99",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=99",
+    "scope": "profile"
    }
   ]
  },
@@ -6030,7 +6065,8 @@
   "achievements": [
    "Tarix fanlari doktori (1964), professor (1963)",
    "SSSR Pedagogika fanlari akademiyasi haqiqiy a'zosi (1967)",
-   "30 dan ortiq monografiya va risola, 60 dan ortiq maqola"
+   "30 dan ortiq monografiya va risola, 60 dan ortiq maqola",
+   "Tojikistondagi fuqarolar uruşi tarixiga bağişlangan kitob yozdi. B. Qodirov uning familiyasini Erkayev deb yozgan."
   ],
   "works": [],
   "international": [],
@@ -6042,6 +6078,11 @@
    {
     "title": "Yutuq manbasi",
     "url": "https://www.azattyqasia.org/a/karateginskie-topolya-v-krasnyh-kosynkah-pamyati-pervyh-sovetskih-uchiteljnits-tadzhikistana-chastj-ii/33036520.html"
+   },
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 34",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=34",
+    "scope": "profile"
    }
   ]
  },
@@ -6374,7 +6415,8 @@
   "achievements": [
    "«Bobotoğ qöşiqlari» (1979) va keyingi şe'riy/nasriy kitoblar",
    "Filologiya fanlari nomzodi (1979), dotsent (1994)",
-   "Yozuvçilar uyuşmasi a'zosi (1981-yildan)"
+   "Yozuvçilar uyuşmasi a'zosi (1981-yildan)",
+   "Maqsud Şayxzoda şe’rlarida söz tanlaş va gap qurilişini örgandi. B. Qodirov kitobida Bolta Yoriyev nomi bilan berilgan."
   ],
   "works": [],
   "international": [],
@@ -6382,6 +6424,11 @@
    {
     "title": "Tuğilgan joy manbasi",
     "url": "https://ojs.renaissance.com.uz/index.php/nrj/article/download/619/582/1195"
+   },
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 90",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=90",
+    "scope": "profile"
    }
   ]
  },
@@ -8087,7 +8134,8 @@
   "achievements": [
    "Texnika fanlari doktori, professor",
    "Darslik va monografiyalar muallifi",
-   "Ikki ixtiro patenti xabar qilingan"
+   "Ikki ixtiro patenti xabar qilingan",
+   "1978-yilgi tadqiqotida mevalarni saqlaş uçun havo tarkibini özgartiriş usulini örgandi."
   ],
   "works": [],
   "international": [],
@@ -8099,6 +8147,11 @@
    {
     "title": "OAK himoya e'loni",
     "url": "https://oak.uz/himoya-elonlari/1002835"
+   },
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 166",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=166",
+    "scope": "profile"
    }
   ],
   "photo": {
@@ -11483,7 +11536,8 @@
   "achievements": [
    "Pedagogika fanlari doktori (2009), professor (2010)",
    "Psixologiya fanlari nomzodi (1974)",
-   "Dissertatsiyalarga ilmiy rahbarlik qilgan"
+   "Dissertatsiyalarga ilmiy rahbarlik qilgan",
+   "1974-yilda himoya qilgan tadqiqotida kiçik yoşdagi öquvçilar tojik tili imlosiga oid masalalarni qanday yeçişini örgandi."
   ],
   "sources": [
    {
@@ -11493,6 +11547,11 @@
    {
     "title": "TGPU dissertatsiya avtoreferati (ilmiy rahbar)",
     "url": "https://www.tgpu.tj/images/stories/6D.KOA-001 ZA/HalimovaZR_/avto.pdf"
+   },
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 54",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=54",
+    "scope": "profile"
    }
   ],
   "status": "approved"
@@ -14289,6 +14348,474 @@
    {
     "title": "Surxondaryoda sog‘liqni saqlash, xalq ta’limi va transport boshqarmasi rahbarlari o‘zgardi — Daryo.uz",
     "url": "https://daryo.uz/2020/12/22/surxondaryoda-sogliqni-saqlash-xalq-talimi-va-transport-boshqarmalari-rahbarlari-ozgardi/"
+   }
+  ]
+ },
+ {
+  "id": "faina-arslonova",
+  "slug": "faina-arslonova",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Faina Arslonova",
+   "uz_cyrl": "Фаина Арслонова",
+   "ru": "Фаина Арслонова",
+   "en": "Faina Arslonova"
+  },
+  "aliases": [
+   "Фаина Арслонова",
+   "Faina Arslonova"
+  ],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "1938-yilda Termiz şahrida tuğilgan.",
+  "birth_year": 1938,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Ikki tilda bir fikrni aytiş uçun gap bölaklarini qanday boğlaymiz? Termizlik Faina Arslonova rus va özbek tillarida ergaş gaplarni qiyoslab, bir tildagi ifoda ikkinçisida qanday berilişini örgandi.",
+   "uz_cyrl": "Икки тилда бир фикрни айтиш учун гап бўлакларини қандай боғлаймиз? Термизлик Фаина Арслонова рус ва ўзбек тилларида эргаш гапларни қиёслаб, бир тилдаги ифода иккинчисида қандай берилишини ўрганди.",
+   "ru": "Как связать части предложения, чтобы передать одну мысль на двух языках? Фаина Арслонова из Термеза сравнивала придаточные предложения в русском и узбекском языках и искала соответствия между ними.",
+   "en": "How do speakers connect clauses to express the same idea in two languages? Termez linguist Faina Arslonova compared complex sentences in Russian and Uzbek, looking for the different ways each language conveys the same relationship."
+  },
+  "achievements": [
+   "Boğlovçilar va boğlovçi sözlarning vazifalari haqida maqolalar yozdi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 64",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=64",
+    "scope": "profile"
+   }
+  ]
+ },
+ {
+  "id": "svetlana-krivonos",
+  "slug": "svetlana-krivonos",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Svetlana Krivonos",
+   "uz_cyrl": "Светлана Кривонос",
+   "ru": "Светлана Кривонос",
+   "en": "Svetlana Krivonos"
+  },
+  "aliases": [
+   "Светлана Кривонос",
+   "Svetlana Krivonos"
+  ],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "1946-yilda Termiz şahrida tuğilgan.",
+  "birth_year": 1946,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Svetlana Krivonos Samarqandda çet tillarini örganib, 1969-yilda ona şahri Termizga nemis tili öqituvçisi bölib qaytdi. Keyin Moskvada nemis tili uslubiyati böyiça tadqiqot olib bordi.",
+   "uz_cyrl": "Светлана Кривонос Самарқандда чет тилларини ўрганиб, 1969 йилда она шаҳри Термизга немис тили ўқитувчиси бўлиб қайтди. Кейин Москвада немис тили услубияти бўйича тадқиқот олиб борди.",
+   "ru": "После учёбы в Самарканде Светлана Кривонос в 1969 году вернулась в родной Термез преподавать немецкий язык. Позднее в Москве занялась немецкой стилистикой.",
+   "en": "After studying foreign languages in Samarkand, Svetlana Krivonos returned to her native Termez in 1969 to teach German. Her subsequent research in Moscow took her from the language classroom into the study of German style."
+  },
+  "achievements": [
+   "Dissertatsiyasida sözlovçi öz bahosini til vositalari orqali qanday bildirişini örgandi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 129",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=129",
+    "scope": "profile"
+   }
+  ]
+ },
+ {
+  "id": "tojixon-xojaqulova",
+  "slug": "tojixon-xojaqulova",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Tojixon Xöjaqulova",
+   "uz_cyrl": "Тожихон Хўжақулова",
+   "ru": "Тожихон Ходжакулова",
+   "en": "Tojixon Xo‘jaqulova"
+  },
+  "aliases": [
+   "Тожихон Хўжақулова",
+   "Tojixon Xo‘jaqulova"
+  ],
+  "territory_id": "termiz-shahri",
+  "birthplace_wording": "1941-yil 13-yanvarda Termiz şahrida tuğilgan.",
+  "birth_year": 1941,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Termizlik Tojixon Xöjaqulova dastlab rus tili va adabiyotini örgandi. Keyin huquqşunoslikka yuzlanib, ijtimoiy va madaniy hayotga doir qarorlarni mahalliy kengaşlar qanday amalga oşirişini tadqiq etdi.",
+   "uz_cyrl": "Термизлик Тожихон Хўжақулова дастлаб рус тили ва адабиётини ўрганди. Кейин ҳуқуқшуносликка юзланиб, ижтимоий ва маданий ҳаётга доир қарорларни маҳаллий кенгашлар қандай амалга оширишини тадқиқ этди.",
+   "ru": "Тожихон Ходжакулова из Термеза сначала изучала русский язык и литературу. Позже обратилась к праву и исследовала, как местные советы руководили работой в социальной и культурной сферах.",
+   "en": "Tojixon Xo‘jaqulova began by studying Russian language and literature in Termez. She later turned to law, investigating how local councils directed social and cultural work in their communities."
+  },
+  "achievements": [
+   "Mahalliy kengaşlar haqidagi tadqiqoti uçun yuridik fanlar nomzodi ilmiy darajasini oldi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 254",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=254",
+    "scope": "profile"
+   }
+  ]
+ },
+ {
+  "id": "nadejda-tsukanova",
+  "slug": "nadejda-tsukanova",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Nadejda Tsukanova",
+   "uz_cyrl": "Надежда Цуканова",
+   "ru": "Надежда Цуканова",
+   "en": "Nadezhda Tsukanova"
+  },
+  "aliases": [
+   "Надежда Цуканова",
+   "Nadezhda Tsukanova"
+  ],
+  "territory_id": "termiz-tumani",
+  "birthplace_wording": "1945-yil 16-sentabrda Termiz tumani Paxtaobod qişloğida tuğilgan.",
+  "birth_year": 1945,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Paxtaobodda tuğilgan Nadejda Tsukanova rus tilida «qayerda?» va «qaçon?» savollariga javob beradigan sözlarni örgandi. Termizda dars bergan olima Saratov universitetida ham ilmiy izlaniş olib bordi.",
+   "uz_cyrl": "Пахтаободда туғилган Надежда Цуканова рус тилида «қаерда?» ва «қачон?» саволларига жавоб берадиган сўзларни ўрганди. Термизда дарс берган олима Саратов университетида ҳам илмий изланиш олиб борди.",
+   "ru": "Уроженка Пахтаабада Надежда Цуканова изучала русские слова, отвечающие на вопросы «где?» и «когда?». Преподавание в Термезе она сочетала с исследованиями в Саратовском университете.",
+   "en": "Born in Paxtaobod, Nadezhda Tsukanova studied the Russian words that answer two everyday questions, “where?” and “when?” Her career connected teaching in Termez with research at Saratov University."
+  },
+  "achievements": [
+   "1981-yil dekabrida rus tilidagi örin va payt ravişlari haqidagi dissertatsiyasini himoya qildi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 255",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=255",
+    "scope": "profile"
+   }
+  ]
+ },
+ {
+  "id": "adolat-eshonqulova",
+  "slug": "adolat-eshonqulova",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Adolat Eşonqulova",
+   "uz_cyrl": "Адолат Эшонқулова",
+   "ru": "Адолат Эшонкулова",
+   "en": "Adolat Eshonqulova"
+  },
+  "aliases": [
+   "Адолат Эшонқулова",
+   "Adolat Eshonqulova"
+  ],
+  "territory_id": "sherobod",
+  "birthplace_wording": "1947-yil 10-yanvarda Şerobod tumanida tuğilgan.",
+  "birth_year": 1947,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Şerobodlik Adolat Eşonqulova rus tili ta’sirida özbek tilining söz boyligi qanday özgarganini tadqiq etdi. Ikki til örtasidagi munosabatni örganiş uçun u söz yasalişiga alohida e’tibor berdi.",
+   "uz_cyrl": "Шерободлик Адолат Эшонқулова рус тили таъсирида ўзбек тилининг сўз бойлиги қандай ўзгарганини тадқиқ этди. Икки тил ўртасидаги муносабатни ўрганиш учун у сўз ясалишига алоҳида эътибор берди.",
+   "ru": "Адолат Эшонкулова из Шерабада изучала, как менялась узбекская лексика под влиянием русского языка. Особое внимание она уделяла тому, как в языке образуются новые слова.",
+   "en": "Adolat Eshonqulova from Sherobod studied how contact with Russian changed Uzbek vocabulary. One way she traced that exchange was to look closely at how speakers formed new words."
+  },
+  "achievements": [
+   "1981-yilda dissertatsiyasini himoya qildi. 1986-yilda millatlararo muloqotda rus tilining örni haqida risola yozdi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 277",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=277",
+    "scope": "profile"
+   }
+  ]
+ },
+ {
+  "id": "nizomiddin-mirzayev",
+  "slug": "nizomiddin-mirzayev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Nizomiddin Mirzayev",
+   "uz_cyrl": "Низомиддин Мирзаев",
+   "ru": "Низомиддин Мирзаев",
+   "en": "Nizomiddin Mirzayev"
+  },
+  "aliases": [
+   "Низомиддин Мирзаев",
+   "Nizomiddin Mirzayev"
+  ],
+  "territory_id": "sherobod",
+  "birthplace_wording": "1938-yil 14-fevralda Şerobod tumanida tuğilgan.",
+  "birth_year": 1938,
+  "death_year": null,
+  "occupation_id": "tibbiyot",
+  "summary": {
+   "uz": "Şerobodlik Nizomiddin Mirzayev Xorazm aholisining qon bosimini örgandi. Uning tadqiqotida ikki savol yonma-yon turardi. Aholida qon bosimining odatiy körsatkiçlari qanday? Gipertoniya kasalligi qanday keçadi?",
+   "uz_cyrl": "Шерободлик Низомиддин Мирзаев Хоразм аҳолисининг қон босимини ўрганди. Унинг тадқиқотида икки савол ёнма-ён турарди. Аҳолида қон босимининг одатий кўрсаткичлари қандай? Гипертония касаллиги қандай кечади?",
+   "ru": "Низомиддин Мирзаев родился в Шерабадском районе. Изучая артериальное давление жителей Хорезма, он поставил два вопроса. Какие показатели типичны для населения? Как протекает гипертоническая болезнь?",
+   "en": "Born in Sherobod district, Nizomiddin Mirzayev studied blood pressure in Khorezm. His research paired two questions. What readings were typical among local residents? How did hypertension progress in patients there?"
+  },
+  "achievements": [
+   "1966-yilda Xorazmdagi tadqiqotini himoya qildi. Keyin ösmirlarda gipertoniyaning oldini oliş masalasini örgandi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 16",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=16",
+    "scope": "profile"
+   }
+  ]
+ },
+ {
+  "id": "qulmurod-shodmonov",
+  "slug": "qulmurod-shodmonov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Qulmurod Şodmonov",
+   "uz_cyrl": "Қулмурод Шодмонов",
+   "ru": "Кулмурод Шодмонов",
+   "en": "Qulmurod Shodmonov"
+  },
+  "aliases": [
+   "Қулмурод Шодмонов",
+   "Qulmurod Shodmonov"
+  ],
+  "territory_id": "sherobod",
+  "birthplace_wording": "Şerobod tumani Ğurjak qişloğida tuğilgan.",
+  "birth_year": 1908,
+  "death_year": 1972,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Şerobodlik Qulmurod Şodmonov 1927–1928-yillarda Termiz va Farğonadagi pedagogika kurslarida öqidi. Samarqandda öqişni davom ettirib, organik kimyo bilan şuğullandi. Keyin Buxoroda bölajak öqituvçilarga kimyodan ta’lim berdi.",
+   "uz_cyrl": "Шерободлик Қулмурод Шодмонов 1927–1928 йилларда Термиз ва Фарғонадаги педагогика курсларида ўқиди. Самарқандда ўқишни давом эттириб, органик кимё билан шуғулланди. Кейин Бухорода бўлажак ўқитувчиларга кимёдан таълим берди.",
+   "ru": "Кулмурод Шодмонов из Шерабада в 1927–1928 годах учился на педагогических курсах в Термезе и Фергане. Продолжив образование в Самарканде, занялся органической химией. В Бухаре преподавал химию будущим учителям.",
+   "en": "Qulmurod Shodmonov left Sherobod for teacher training in Termez and Fergana in 1927–28. Further study in Samarkand took him into organic chemistry. In Bukhara he brought the two strands of his education together by teaching chemistry to future teachers."
+  },
+  "achievements": [
+   "1937-yilda Samarqandda dissertatsiyasini himoya qildi. Buxoro pedagogika institutida kimyo kafedrasini boşqardi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 33",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=33",
+    "scope": "profile"
+   }
+  ]
+ },
+ {
+  "id": "rashid-qulmatov",
+  "slug": "rashid-qulmatov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Raşid Qulmatov",
+   "uz_cyrl": "Рашид Қулматов",
+   "ru": "Рашид Кулматов",
+   "en": "Rashid Qulmatov"
+  },
+  "aliases": [
+   "Рашид Қулматов",
+   "Rashid Qulmatov"
+  ],
+  "territory_id": "denov",
+  "birthplace_wording": "1946-yil 1-iyulda Denov tumanida tuğilgan.",
+  "birth_year": 1946,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Denovlik kimyogar Raşid Qulmatov tabiatda zararli elementlar qayerda töplanişi va qanday köçişini örgandi. Uning tadqiqotlari Amudaryo va Sirdaryodan tortib, Çirçiq va Orol dengizigaça bölgan suv havzalarini qamrab oldi.",
+   "uz_cyrl": "Деновлик кимёгар Рашид Қулматов табиатда зарарли элементлар қаерда тўпланиши ва қандай кўчишини ўрганди. Унинг тадқиқотлари Амударё ва Сирдарёдан тортиб, Чирчиқ ва Орол денгизигача бўлган сув ҳавзаларини қамраб олди.",
+   "ru": "Химик Рашид Кулматов из Денау исследовал, где накапливаются и как перемещаются в природе токсичные элементы. Он изучал Амударью, Сырдарью, Чирчик и Аральское море.",
+   "en": "Denov chemist Rashid Qulmatov investigated where toxic elements accumulate and how they move through the environment. His research took in the Amu Darya, the Syr Darya, the Chirchiq and the Aral Sea."
+  },
+  "achievements": [
+   "Suv havzalarining ekologik holatini örganişda yadro fizikasi usullarini qölladi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 36",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=36",
+    "scope": "profile"
+   }
+  ]
+ },
+ {
+  "id": "muzaffar-aramov",
+  "slug": "muzaffar-aramov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Muzaffar Aramov",
+   "uz_cyrl": "Музаффар Арамов",
+   "ru": "Музаффар Арамов",
+   "en": "Muzaffar Aramov"
+  },
+  "aliases": [
+   "Музаффар Арамов",
+   "Muzaffar Aramov"
+  ],
+  "territory_id": "termiz-tumani",
+  "birthplace_wording": "1953-yilda Termiz tumanining Pattakesar qişloq soveti hududida tuğilgan.",
+  "birth_year": 1953,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Pomidorni bir yöla maşinada teriş uçun qaysi navlar mos keladi? Termiz tumanida tuğilgan Muzaffar Aramov biologiya va kimyodan dars berganidan söng selektsiya bilan şuğullanib, şu savolga javob izladi.",
+   "uz_cyrl": "Помидорни бир йўла машинада териш учун қайси навлар мос келади? Термиз туманида туғилган Музаффар Арамов биология ва кимёдан дарс берганидан сўнг селекция билан шуғулланиб, шу саволга жавоб излади.",
+   "ru": "Какие сорта томатов подходят для однократной уборки комбайном? Уроженец Термезского района Музаффар Арамов занялся этим вопросом, перейдя от преподавания биологии и химии к селекции овощных культур.",
+   "en": "Which tomatoes could a machine harvest in a single pass? Muzaffar Aramov, born in Termez district, pursued that question when he moved from teaching biology and chemistry to breeding vegetable varieties."
+  },
+  "achievements": [
+   "1977–1979-yillarda u qatnaşgan tajribalarda mahalliy va çetdan keltirilgan yuzdan ortiq nav sinaldi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 65",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=65",
+    "scope": "profile"
+   }
+  ]
+ },
+ {
+  "id": "chori-jumayev-tarixchi",
+  "slug": "chori-jumayev-tarixchi",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Çori Jumayev",
+   "uz_cyrl": "Чори Жумаев",
+   "ru": "Чори Жумаев",
+   "en": "Chori Jumayev"
+  },
+  "aliases": [
+   "Чори Жумаев",
+   "Chori Jumayev"
+  ],
+  "territory_id": "muzrabot",
+  "birthplace_wording": "1938-yil 28-martda Muzrobod qişloğida tuğilgan. Kitobda Gagarin rayoni deb berilgan.",
+  "birth_year": 1938,
+  "death_year": 1980,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Muzrobod qişloğida tuğilgan tarixçi Çori Jumayev 1961-yilda Samarqand davlat universitetini bitirdi. U sovet davrida Özbekiston yoşlari va komsomol taşkilotlarining jamiyat hayotidagi iştirokini örgandi.",
+   "uz_cyrl": "Музробод қишлоғида туғилган тарихчи Чори Жумаев 1961 йилда Самарқанд давлат университетини битирди. У совет даврида Ўзбекистон ёшлари ва комсомол ташкилотларининг жамият ҳаётидаги иштирокини ўрганди.",
+   "ru": "Историк Чори Жумаев из кишлака Музрабад в 1961 году окончил Самаркандский государственный университет. Изучал участие молодёжи Узбекистана и комсомольских организаций в жизни советского общества.",
+   "en": "Historian Chori Jumayev, born in the village of Muzrobod, graduated from Samarkand State University in 1961. He studied the participation of young people and Soviet youth organisations in public life in Uzbekistan."
+  },
+  "achievements": [
+   "1967-yilda dissertatsiyasini himoya qildi. Keyin Termiz pedagogika institutida SSSR tarixi va umumiy tarix kafedrasini boşqardi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 103",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=103",
+    "scope": "profile"
+   }
+  ]
+ },
+ {
+  "id": "chori-jumayev-iqtisodchi",
+  "slug": "chori-jumayev-iqtisodchi",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Çori Jumayev",
+   "uz_cyrl": "Чори Жумаев",
+   "ru": "Чори Жумаев",
+   "en": "Chori Jumayev"
+  },
+  "aliases": [
+   "Чори Жумаев",
+   "Chori Jumayev"
+  ],
+  "territory_id": "sherobod",
+  "birthplace_wording": "1938-yilda Şerobod tumani Töğiz qişloğida tuğilgan.",
+  "birth_year": 1938,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Şerobodlik iqtisodçi Çori Jumayev mehnat faoliyatini paxta tozalaş zavodida boşladi. Samarqandda savdo iqtisodi va buxgalteriya hisobini örgandi. Keyin davlat xöjaliklarida moddiy rağbatlantiriş mehnat unumdorligiga qanday ta’sir qilişini tadqiq etdi.",
+   "uz_cyrl": "Шерободлик иқтисодчи Чори Жумаев меҳнат фаолиятини пахта тозалаш заводида бошлади. Самарқандда савдо иқтисоди ва бухгалтерия ҳисобини ўрганди. Кейин давлат хўжаликларида моддий рағбатлантириш меҳнат унумдорлигига қандай таъсир қилишини тадқиқ этди.",
+   "ru": "Экономист Чори Жумаев из Шерабада начинал на хлопкоочистительном заводе. В Самарканде изучал экономику торговли и бухгалтерский учёт. Позже исследовал влияние материального поощрения на производительность труда в совхозах.",
+   "en": "Economist Chori Jumayev from Sherobod started work at a cotton gin. In Samarkand he studied trade and accounting. He went on to examine how financial incentives affected productivity on state farms."
+  },
+  "achievements": [
+   "1972-yilda uning rahbarligida viloyatda qişloq xöjaligi mahsulotlarini xarid qiliş uçun narxnoma tuzildi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 104",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=104",
+    "scope": "profile"
+   }
+  ]
+ },
+ {
+  "id": "temir-jorayev",
+  "slug": "temir-jorayev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Temir Jörayev",
+   "uz_cyrl": "Темир Жўраев",
+   "ru": "Темир Жураев",
+   "en": "Temir Jo‘rayev"
+  },
+  "aliases": [
+   "Темир Жўраев",
+   "Temir Jo‘rayev"
+  ],
+  "territory_id": "sherobod",
+  "birthplace_wording": "1938-yil 19-avgustda Şerobod tumanida tuğilgan.",
+  "birth_year": 1938,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Şerobodlik Temir Jörayev Toşkent davlat universitetining tarix fakultetida öqidi. Uning ilmiy qiziqişlari Afrikadagi siyosiy özgarişlarga qaratilgan edi. U bu jarayonlarni sovet davridagi siyosiy nazariya nuqtai nazaridan tahlil qildi.",
+   "uz_cyrl": "Шерободлик Темир Жўраев Тошкент давлат университетининг тарих факультетида ўқиди. Унинг илмий қизиқишлари Африкадаги сиёсий ўзгаришларга қаратилган эди. У бу жараёнларни совет давридаги сиёсий назария нуқтаи назаридан таҳлил қилди.",
+   "ru": "Уроженец Шерабада Темир Жураев учился на историческом факультете Ташкентского государственного университета. В центре его исследований были политические перемены в Африке, которые он рассматривал с позиций советской политической теории.",
+   "en": "Temir Jo‘rayev grew up in Sherobod district and studied history at Tashkent State University. His research focused on political change in Africa and the way Soviet political theory interpreted revolutionary movements there."
+  },
+  "achievements": [
+   "Afrikadagi inqilobiy harakatlar va leninizm haqida monografiya yozdi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 12",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=12",
+    "scope": "profile"
    }
   ]
  }
