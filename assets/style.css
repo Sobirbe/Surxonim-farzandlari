@@ -238,3 +238,17 @@ main.wrap:has(.map-layout){max-width:1560px}
 .legends .tradition{background:#e6eefc;color:#234d7c}
 .legends .debated{background:#fce6d5;color:#823910}
 .legends .unconfirmed{background:#fff1cb;color:#6d4d08}
+
+/* 1990 biographical index */
+.book-intro{max-width:44rem;margin:1.4rem auto;padding:0 1.1rem;border-inline-start:3px solid var(--accent2)}
+.book-intro .lede{margin-bottom:.45rem}
+.book-intro a{white-space:nowrap}
+.book-intro .small{margin:0}
+.book-entries{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,25rem),1fr));column-gap:2rem}
+.book-entries .person{align-items:center;justify-content:space-between;scroll-margin-top:8rem}
+.book-entries .person:target{background:#f3e8d4;outline:2px solid var(--accent2)}
+.book-entries .p-main{overflow-wrap:anywhere}
+.book-entries .p-main>a,.book-entries strong{font:600 18px/1.4 Georgia,serif}
+.book-entries .p-main>a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.book-detail{font-size:14px;color:var(--accent2)}
+.book-page{padding:.65rem .2rem;font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}

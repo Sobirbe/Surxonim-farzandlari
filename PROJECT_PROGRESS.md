@@ -132,3 +132,7 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 - Completed both Culture stories and expanded the ten shortest monument entries in four editions. Replaced the unsupported farming claim and explained the March 2022 coin subtotal.
 - 106 of 109 Wikipedia-only units now include additional sources. Fourteen biographies link to exact PDF pages in Б. Қодиров (1990). See reports/content_audit.md for the three print checks still needed.
 - 114 regression checks, 5,172 pages. Verified source rendering in four editions and tested both stories, Tavka and three profiles in Chromium at 320 and 1,280 px.
+
+## 2026-12-30 · Surxondaryo olimlari
+- Indexed 219 entries in the available 1990 scan under the directory and science section. Matched 22 existing profiles, enriched eight and added twelve. See [review and unresolved records](reports/scholars_review.md).
+- 119 checks passed. Built 5,224 pages. Verified PDF links and profile backlinks across four editions, plus search, filters and name collisions at 320 and 1,280 px in Chromium.

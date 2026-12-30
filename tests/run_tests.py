@@ -334,5 +334,27 @@ for slug in ("bir-daqiqada-toda", "bir-daqiqada-xazina"):
                   and all(story_text(item,key,lang) for key in ("place","legend_note","documented_note"))
                   for lang in LANGS))
 
+# A scan entry may have no approved profile. Two headings can start on one page.
+book = site.book["entries"]
+linked = [e for e in book if e.get("profile")]
+approved = {p["slug"]: p for p in site.atlas}
+check("219 distinct headings in PDF order", len(book) == 219
+      and len({(e["page"], e["name"]) for e in book}) == len(book)
+      and [e["page"] for e in book] == sorted(e["page"] for e in book)
+      and all(1 <= e["page"] <= 303 and e["latin"] and 1800 < e["year"] <= 1990 for e in book))
+check("book backlinks have unique targets and approved profiles",
+      len(linked) == len(site.scholar_pages) == len(set(site.scholar_pages.values())) >= 34
+      and all(e["profile"] in approved for e in linked))
+check("each linked biography cites its own scan page", all(
+    site.book["source"] + "#page=" + str(e["page"]) in {s["url"] for s in approved[e["profile"]]["sources"]}
+    for e in linked))
+check("the two Chori Jumayevs stay separate",
+      {e["page"]: e.get("profile") for e in book if e["name"]=="Чори Жумаев" and e["year"]==1938}
+      == {103:"chori-jumayev-tarixchi", 104:"chori-jumayev-iqtisodchi"})
+check("differences in birth year are disclosed in every language", all(
+    approved[e["profile"]]["birth_year"] == e["year"]
+    or all(approved[e["profile"]].get("evidence_note", {}).get(lang) for lang in LANGS)
+    for e in linked))
+
 print(f"\n{len(failures)} failures")
 sys.exit(1 if failures else 0)

@@ -210,6 +210,8 @@ class Site:
             raise SystemExit("VALIDATION FAILED:\n- " + "\n- ".join(errors))
         self.people = [p for p in all_people if p.get("status") == "approved"]
         self.atlas = [p for p in self.people if p.get("collection", "atlas") == "atlas"]
+        self.book = load("scholars.json")
+        self.scholar_pages = {r["profile"]: r["page"] for r in self.book["entries"] if "profile" in r}
         self.historical = [p for p in self.people if p.get("collection") == "historical"]
         self.tmap = {t["id"]: t for t in self.territories}
         self.omap = {o["id"]: o for o in self.occupations}
@@ -378,7 +380,7 @@ class Site:
             self.home(lang); self.map_page(lang); self.territories_index(lang)
             for m in self.mahallas: self.mahalla_page(lang, m)
             for t in self.territories: self.territory_page(lang, t)
-            self.directory(lang); self.occupations_index(lang)
+            self.directory(lang); self.occupations_index(lang); self.scholars(lang)
             for o in self.occupations: self.occupation_page(lang, o)
             for p in self.atlas: self.person_page(lang, p)
             self.historical_index(lang)
@@ -634,6 +636,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
             f'<a href="{self.url(lang, "hudud/" + t["id"] + "/")}">{esc(t["name"][lang])}</a></span></li>' for t in self.territories)
         body = f"""
 <h1 class="centre">{esc(UI['directory'][lang])}</h1>
+{self.scholars_link(lang)}
 <form class="filters" id="directory-filters">
 <label>{esc(UI['search'][lang])}<input type="search" id="q" autocomplete="off"></label>
 <label>{esc(UI['territories'][lang])}<select id="f-territory"><option value="">{esc(UI['all_territories'][lang])}</option>{terr_opts}</select></label>
@@ -645,6 +648,93 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 <ul class="people" id="directory-list">{rows}</ul>
 <p class="empty centre" id="no-results" hidden>{esc(UI['none_yet'][lang])}</p>"""
         self.page(lang, "katalog/", UI["directory"][lang], body)
+
+    scholars_path = "soha/fan/surxondaryo-olimlari/"
+
+    def scholars_title(self, lang):
+        return self.L(lang, "Surxondaryo olimlari", "Сурхондарё олимлари",
+                      "Учёные Сурхандарьи", "Scholars of Surkhandarya")
+
+    def scholars_link(self, lang, slug=None):
+        anchor = ""
+        if slug:
+            if slug not in self.scholar_pages:
+                return ""
+            anchor = "#pdf-" + str(self.scholar_pages[slug])
+        url = self.url(lang, self.scholars_path) + anchor
+        return f'<p class="centre"><a class="chip" href="{url}">{self.scholars_title(lang)} · 1990 →</a></p>'
+
+    def scholars(self, lang):
+        def L(*args):
+            return self.L(lang, *args)
+
+        title = self.scholars_title(lang)
+        pdf = esc(self.book["source"])
+        profiles = {p["slug"]: p for p in self.atlas}
+        context = {
+            27: L("Manbalarda sana farq qiladi", "Манбаларда сана фарқ қилади",
+                  "Источники расходятся в дате", "Sources disagree on the date"),
+            103: L("Tarix · Muzrobod", "Тарих · Музробод", "История · Музробод", "History · Muzrobod"),
+            104: L("Iqtisodiyot · Şerobod", "Иқтисодиёт · Шеробод", "Экономика · Шерабад", "Economics · Sherobod"),
+        }
+        rows = []
+        for entry in self.book["entries"]:
+            page = entry["page"]
+            name, alt = entry["name"], entry["latin"]
+            if lang in ("uz", "en"):
+                name, alt = alt, name
+            year = entry["year"]
+            person = profiles.get(entry.get("profile"))
+            search = [name, alt, entry["latin"].replace("yev", "ev"), str(year), str(page)]
+            if person:
+                search.extend(person["name"].values())
+                search.extend(person.get("aliases", []))
+                if lang in ("en", "ru"):
+                    name = name_of(person, lang)
+                heading = f'<a href="{self.person_url(lang, person)}">{esc(name)} →</a>'
+                target = f' id="pdf-{page}"'
+            else:
+                heading = f'<strong>{esc(name)}</strong>'
+                target = ""
+            detail = context.get(page, "")
+            if detail:
+                search.append(detail)
+                detail = f'<span class="book-detail">{esc(detail)}</span>'
+            rows.append(f'<li{target} class="person" data-search="{esc(" ".join(search))}" '
+                        f'data-occupation="{"linked" if person else "scan"}">'
+                        f'<span class="p-main">{heading}<span class="p-meta">{esc(alt)} · {year}</span>{detail}</span>'
+                        f'<a class="book-page" aria-label="{esc(name)} · PDF {page}" href="{pdf}#page={page}">PDF {page} ↗</a></li>')
+        intro = L(
+            "1938-yilda tuğilgan ikki Çori Jumayevdan biri yoşlar tarixini, ikkinçisi qişloq xöjaligi mahsulotlarining xarid narxlarini örgangan.",
+            "1938 йилда туғилган икки Чори Жумаевдан бири ёшлар тарихини, иккинчиси қишлоқ хўжалиги маҳсулотларининг харид нархларини ўрганган.",
+            "В книге два Чори Жумаева, оба родились в 1938 году. Один изучал историю молодёжи, другой исследовал закупочные цены на сельхозпродукцию.",
+            "Two scholars named Chori Jumayev were born in 1938. One studied the history of youth movements. The other studied the prices paid to farmers.")
+        note = L(
+            "Tuğilgan yillar kitobdan olindi. Ayrim olimlar boşqa yurtda tuğilib, vohada işlagan. Skan nusxada ba’zi betlar tuşib qolgan. Havolalar PDF sahifalariga olib boradi.",
+            "Туғилган йиллар китобдан олинди. Айрим олимлар бошқа юртда туғилиб, воҳада ишлаган. Скан нусхада баъзи бетлар тушиб қолган. Ҳаволалар PDF саҳифаларига олиб боради.",
+            "Годы рождения приведены по книге. Некоторые учёные родились в других краях и работали в области. В скане есть пропуски. Номера в ссылках относятся к страницам PDF.",
+            "Birth years follow the book. Some scholars worked in the region and were born elsewhere. There are gaps in the scan. Links use PDF page numbers.")
+        query = L("Ism, familiya yoki yil", "Исм, фамилия ёки йил", "Имя, фамилия или год", "Name or year")
+        linked = L("Tarjimai holi bor", "Таржимаи ҳоли бор", "С биографией на сайте", "With site profiles")
+        scan = L("Faqat kitobda", "Фақат китобда", "Только в книге", "Book only")
+        total = L("Barça qaydlar", "Барча қайдлар", "Все записи", "All entries")
+        count = len(self.scholar_pages)
+        body = f"""
+<h1 class="centre">{title}</h1>
+<p class="centre small"><a href="{pdf}#page=1">Б. Қодиров · Сурхондарё олимлари · Тошкент · Меҳнат · 1990 ↗</a></p>
+<div class="book-intro"><p class="lede">{intro} <a href="?q=Chori+Jumayev+1938">PDF 103–104 →</a></p>
+<p class="small">{note}</p></div>
+<div class="filters">
+<label>{query}<input id="q" type="search" autocomplete="off"></label>
+<label>{L("Körsatiş", "Кўрсатиш", "Показать", "Show")}<select id="f-occupation">
+<option value="">{total} ({len(rows)})</option>
+<option value="linked">{linked} ({count})</option>
+<option value="scan">{scan} ({len(rows)-count})</option></select></label>
+<button type="button" id="f-clear">{esc(UI['clear'][lang])}</button></div>
+<p class="centre" id="result-count" aria-live="polite"></p>
+<ol class="people book-entries" id="directory-list">{"".join(rows)}</ol>
+<p class="empty centre" id="no-results" hidden>{esc(UI['none_yet'][lang])}</p>"""
+        self.page(lang, self.scholars_path, title, body, current="sohalar/", description=intro)
 
     def occupations_index(self, lang):
         counts = Counter(p.get("occupation_id") for p in self.people)
@@ -663,6 +753,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         rows = "".join(self.person_row(lang, p) for p in sorted(people, key=lambda p: name_of(p, lang)))
         body = f"""
 <h1 class="centre">{esc(o['name'][lang])}</h1>
+{self.scholars_link(lang) if o["id"] == "fan" else ""}
 <p class="centre lede">{len(people)} / {len(self.people)}</p>
 <ul class="people">{rows or f'<li class="empty">{esc(UI["none_yet"][lang])}</li>'}</ul>
 <h2 class="centre">{esc(UI['territories'][lang])}</h2><ul class="plain centre">{dist}</ul>"""
@@ -757,13 +848,15 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
                 "Пока указан один источник. Отдельные сведения могут требовать дополнительного подтверждения.",
                 "This entry has one active reference. Some details may need independent confirmation.")
         notice = f'<p class="source-note">{caution}</p>' if caution else ""
+        if p.get("evidence_note"):
+            notice += f'<p class="source-note">{esc(p["evidence_note"][lang])}</p>'
         return f'<h2 class="centre">{esc(UI["sources"][lang])}</h2>{notice}<ul class="sources">{"".join(items)}</ul>'
 
     def photo_link(self, lang, p):
         if p.get("photo"):
             return ""
         src = next((x for x in p.get("sources", []) if x.get("url") and not x.get("unavailable_on")), None)
-        if not src:
+        if not src or src["url"].startswith(self.book["source"]):
             return ""
         label = self.L(lang, "Suratini manbada köriş", "Суръатини манбада кўриш",
                        "Смотреть фото в источнике", "View photo at source")
@@ -802,6 +895,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
  {f'<h2 class="centre">{esc(UI["works"][lang])}</h2><ul>{works}</ul>' if works else ''}
  {self.women.related(lang, "people", p["slug"])}
  {self.sources_html(lang, p)}
+ {self.scholars_link(lang, p["slug"])}
  <p class="share"><a href="https://t.me/share/url?url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Telegram</a>
  <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href)">{self.L(lang,"Havolani nusxalaş","Ҳаволани нусхалаш","Скопировать ссылку","Copy link")}</button></p>
  </section>
