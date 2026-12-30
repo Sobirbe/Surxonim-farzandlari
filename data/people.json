@@ -2041,20 +2041,29 @@
   "collection": "atlas",
   "status": "approved",
   "name": {
-   "uz": "Matluba Sahiyeva"
+   "uz": "Matluba Sahiyeva",
+   "uz_cyrl": "Матлуба Саҳиева",
+   "ru": "Матлуба Сахиева",
+   "en": "Matluba Sahiyeva"
   },
-  "aliases": [],
+  "aliases": [
+   "Matluba Sahiyeva",
+   "Матлуба Саҳиева",
+   "Матлуба Сахиева"
+  ],
   "territory_id": "termiz-tumani",
   "birthplace_wording": "Қаҳрамонимиз 1991 йилда Термиз туманида туғилган.",
   "birth_year": 1991,
   "death_year": null,
   "occupation_id": "fan",
   "summary": {
-   "uz": "Termiz tumanidan çiqqan psixolog, PhD, Zulfiya nomidagi Davlat mukofoti laureati (2018).",
-   "en": "A psychologist from Termiz district, PhD, laureate of the State Prize named after Zulfiya (2018).",
-   "ru": "Психолог родом из Термезского района, PhD, лауреат Государственной премии имени Зульфии (2018)."
+   "uz": "Termiz tumanida tuğilgan psixolog Matluba Sahiyeva «Kamolot» yoşlar ijtimoiy harakatida va Özbekiston yoşlar ittifoqida işlagan. U tadqiqotida yoşlarning jamiyat va siyosatda faol iştirok etişiga qanday psixologik omillar ta’sir qilişini örgandi.",
+   "uz_cyrl": "Термиз туманида туғилган психолог Матлуба Саҳиева «Камолот» ёшлар ижтимоий ҳаракатида ва Ўзбекистон ёшлар иттифоқида ишлаган. У тадқиқотида ёшларнинг жамият ва сиёсатда фаол иштирок этишига қандай психологик омиллар таъсир қилишини ўрганди.",
+   "ru": "Психолог Матлуба Сахиева из Термезского района работала в молодёжном движении «Камолот» и Союзе молодёжи Узбекистана. В своём исследовании она обратилась к психологическим факторам, которые влияют на участие молодых людей в общественной и политической жизни.",
+   "en": "Psychologist Matluba Sahiyeva, born in Termez district, worked with the Kamolot youth movement and the Youth Union of Uzbekistan. Her research asks what psychological factors shape young people’s participation in civic and political life."
   },
   "achievements": [
+   "Dissertatsiya ustida Yoşlar muammolarini örganiş va istiqbolli kadrlarni tayyorlaş institutida işladi. Himoya e’loni 2025-yilda çop etildi.",
    "Zulfiya nomidagi Davlat mukofoti (2018)",
    "Psixologiya böyiça PhD, 60 dan ortiq maqola va monografiya"
   ],
@@ -2064,8 +2073,27 @@
    {
     "title": "Tuğilgan joy manbasi",
     "url": "https://uza.uz/uz/posts/yoshlar-tarbiyasiga-munosib-hissa-qoshayotgan-mutaxassis_820306"
+   },
+   {
+    "title": "Oliy attestatsiya komissiyasi · 22294 · 19.00.05",
+    "url": "https://www.oak.uz/pages/22294",
+    "scope": "publication"
+   },
+   {
+    "title": "O‘zA · Саҳиева Матлуба Тошпулат қизи · 2025",
+    "url": "https://uza.uz/uz/posts/sahieva-matluba-toshpulat-qizining-psixologiya-fanlari-boyicha-falsafa-doktori-phd-dissertaciya-ishi-himoyasi-togrisida_717207",
+    "scope": "publication"
    }
-  ]
+  ],
+  "research_highlight": {
+   "year": 2025,
+   "question": {
+    "uz": "Yoşlar jamoat hayotiga qanday qöşiladi?",
+    "uz_cyrl": "Ёшлар жамоат ҳаётига қандай қўшилади?",
+    "ru": "Как молодёжь включается в общественную жизнь?",
+    "en": "What did a youth organiser study in psychology?"
+   }
+  }
  },
  {
   "id": "abdushukur-xudoyqulovich-xamzayev",
@@ -3126,20 +3154,29 @@
   "collection": "atlas",
   "status": "approved",
   "name": {
-   "uz": "Dilfuza Sodiqova"
+   "uz": "Dilfuza Sodiqova",
+   "uz_cyrl": "Дилфуза Содиқова",
+   "ru": "Дилфуза Содикова",
+   "en": "Dilfuza Sodiqova"
   },
-  "aliases": [],
+  "aliases": [
+   "Dilfuza Sodiqova",
+   "Дилфуза Содиқова",
+   "Дилфуза Содикова"
+  ],
   "territory_id": "uzun",
   "birthplace_wording": "Sodiqova Dilfuza Ğafforovna 1975 yil 17-noyabrda Surxondaryo viloyati Uzun tumanida tuğilgan.",
   "birth_year": 1975,
   "death_year": null,
   "occupation_id": "fan",
   "summary": {
-   "uz": "Uzundan çiqqan biolog-ekolog, PhD, dotsent.",
-   "en": "A biologist-ecologist from Uzun, PhD, associate professor.",
-   "ru": "Биолог-эколог родом из Узуна, PhD, доцент."
+   "uz": "Denov dendrariysiga kirgan kişi avvalo daraxtlarni köradi. Uzunlik biolog Dilfuza Sodiqova esa ösimliklarning yer ustki qismlarida uçraydigan mikroskopik zamburuğlarni örgandi. U dalada zararlangan ösimliklardan namunalar yiğib, laboratoriyada ulardagi zamburuğlarning turini aniqladi.",
+   "uz_cyrl": "Денов дендрарийсига кирган киши аввало дарахтларни кўради. Узунлик биолог Дилфуза Содиқова эса ўсимликларнинг ер устки қисмларида учрайдиган микроскопик замбуруғларни ўрганди. У далада зарарланган ўсимликлардан намуналар йиғиб, лабораторияда улардаги замбуруғларнинг турини аниқлади.",
+   "ru": "Посетитель дендрария Денау прежде всего замечает деревья. Биолога Дилфузу Содикову из Узуна интересовали микроскопические грибы на надземных частях растений. Она собирала образцы поражённых растений в дендрарии, а затем определяла виды грибов в лаборатории.",
+   "en": "Visitors to Denov’s arboretum usually look at the trees. Biologist Dilfuza Sodiqova from Uzun looked closer, at the microscopic fungi living on the parts of plants above ground. She collected samples from affected plants and identified the fungi in the laboratory."
   },
   "achievements": [
+   "2024-yilgi dissertatsiya avtoreferatida dendrariyda qayd etilgan mikromitsetlarning 143 turi va 4 şakli keltirilgan. Ularning tasnifini birinçi jadvalda köriş mumkin.",
    "Biologiya fanlari böyiça PhD",
    "50 dan ortiq iş, monografiya, 5 Scopus maqola"
   ],
@@ -3149,8 +3186,27 @@
    {
     "title": "Tuğilgan joy manbasi",
     "url": "https://kpi.dtpi.uz/staff/profile/3482012046"
+   },
+   {
+    "title": "D. Sodiqova · Surxon vohasi Denov dendrariysi yuksak o‘simliklar mikromitsetlari (2024) · PDF 9",
+    "url": "https://api.ziyonet.uz/uploads/books/10000014/Ee69COIFx1VGTXD.pdf#page=9",
+    "scope": "publication"
+   },
+   {
+    "title": "Ilmga sadoqat · Denov (2025) · PDF 253–255",
+    "url": "https://dtpi.uz/wp-content/uploads/2026/03/DTPI-ILMGA-SADOQAT-KITOB.pdf#page=253",
+    "scope": "profile"
    }
-  ]
+  ],
+  "research_highlight": {
+   "year": 2024,
+   "question": {
+    "uz": "Denov dendrariysida qança tur zamburuğ bor?",
+    "uz_cyrl": "Денов дендрарийсида қанча тур замбуруғ бор?",
+    "ru": "Сколько видов грибов нашли в дендрарии Денау?",
+    "en": "How many fungal species were recorded in Denov’s arboretum?"
+   }
+  }
  },
  {
   "id": "marvarid-mamadjonova",
@@ -4699,10 +4755,16 @@
   "collection": "atlas",
   "status": "approved",
   "name": {
-   "uz": "Farrux Fattoyev"
+   "uz": "Farrux Fattoyev",
+   "uz_cyrl": "Фаррух Фаттоев",
+   "ru": "Фаррух Фаттоев",
+   "en": "Farrukh Fattoyev"
   },
   "aliases": [
-   "Farrukh J. Fattoyev"
+   "Farrukh J. Fattoyev",
+   "Farrux Fattoyev",
+   "Фаррух Фаттоев",
+   "Farrukh Fattoyev"
   ],
   "territory_id": "sariosiyo",
   "birthplace_wording": "Мен Сурхондарё вилояти, Сариосиё тумани, Янгиҳаёт қишлоғида (ҳозир Янгиҳаёт шаҳарчаси) туғилиб ўсганман.",
@@ -4710,11 +4772,13 @@
   "death_year": null,
   "occupation_id": "fan",
   "summary": {
-   "uz": "Sariosiyodagi Yangihayot qişloğidan (hozirgi Yangihayot şaharçasi) çiqqan nazariy yadro astrofizigi, professor. Neytron yulduzlar xossalari va holat tenglamasini tadqiq qiladi.",
-   "en": "A theoretical nuclear astrophysicist and professor from the village of Yangihayot in Sariosiyo (now the town of Yangihayot). He researches the properties of neutron stars and the equation of state.",
-   "ru": "Теоретик ядерной астрофизики родом из села Янгихаёт в Сарыасии (ныне посёлок Янгихаёт), профессор. Исследует свойства нейтронных звёзд и уравнение состояния."
+   "uz": "Sariosiyoning Yangihayot şaharçasida ulğaygan fizik Farrux Fattoyev neytron yulduzlar içida öta ziç modda qanday holatda bölişini örganadi. Ikki şunday yulduz bir-biriga yaqinlaşganda özaro tortişiş ta’sirida ularning şakli özgaradi. Bu özgariş gravitatsion tölqinlarda iz qoldiradi.",
+   "uz_cyrl": "Сариосиёнинг Янгиҳаёт шаҳарчасида улғайган физик Фаррух Фаттоев нейтрон юлдузлар ичида ўта зич модда қандай ҳолатда бўлишини ўрганади. Икки шундай юлдуз бир-бирига яқинлашганда ўзаро тортишиш таъсирида уларнинг шакли ўзгаради. Бу ўзгариш гравитацион тўлқинларда из қолдиради.",
+   "ru": "Физик Фаррух Фаттоев вырос в Янгихаёте Сариасийского района. Он исследует сверхплотное вещество внутри нейтронных звёзд. Когда две такие звезды сближаются, притяжение каждой меняет форму другой. Следы этой деформации можно искать в сигнале гравитационных волн.",
+   "en": "Farrukh Fattoyev grew up in Yangihayot in Sariosiyo district. He studies matter under the extreme pressures inside neutron stars. As two neutron stars spiral closer, each star’s gravity distorts the other. Those changes in shape leave a trace in the gravitational waves they emit."
   },
   "achievements": [
+   "2018-yilda Fattoyev va hammualliflari gravitatsion tölqinlardan olingan ma’lumotlarni öz modellari bilan soliştirdilar. Ularning hisobiga köra, massasi Quyoşnikidan 1,4 baravar katta yulduzning radiusi 13,76 km dan kiçik bölişi kerak edi. Bu modellarga asoslangan baho.",
    "PhD, Florida davlat universiteti (2011) — neytron yulduzlar xossalari böyiça",
    "Manhattan universiteti fizika professori (2018-yildan)",
    "Physical Review Letters'da neytron qobiği/simmetriya energiyasi va MXB 1659-29 da tez neytrino sovişi böyiça maqolalar (muharrir tavsiyasi / APS Physics Viewpoint)"
@@ -4729,8 +4793,22 @@
    {
     "title": "Yutuq manbasi",
     "url": "https://manhattan.edu/directory/farrukh.fattoyev"
+   },
+   {
+    "title": "F. J. Fattoyev, J. Piekarewicz & C. J. Horowitz · Physical Review Letters 120, 172702 (2018) · arXiv:1711.06615",
+    "url": "https://arxiv.org/abs/1711.06615",
+    "scope": "publication"
    }
-  ]
+  ],
+  "research_highlight": {
+   "year": 2018,
+   "question": {
+    "uz": "Neytron yulduzning radiusini qanday baholaş mumkin?",
+    "uz_cyrl": "Нейтрон юлдузнинг радиусини қандай баҳолаш мумкин?",
+    "ru": "Как оценить радиус нейтронной звезды?",
+    "en": "How can we estimate the radius of a neutron star?"
+   }
+  }
  },
  {
   "id": "abdusamad-boboxojayev",
@@ -14633,11 +14711,14 @@
    "uz": "Raşid Qulmatov",
    "uz_cyrl": "Рашид Қулматов",
    "ru": "Рашид Кулматов",
-   "en": "Rashid Qulmatov"
+   "en": "Rashid Kulmatov"
   },
   "aliases": [
    "Рашид Қулматов",
-   "Rashid Qulmatov"
+   "Rashid Qulmatov",
+   "Raşid Qulmatov",
+   "Рашид Кулматов",
+   "Rashid Kulmatov"
   ],
   "territory_id": "denov",
   "birthplace_wording": "1946-yil 1-iyulda Denov tumanida tuğilgan.",
@@ -14645,12 +14726,13 @@
   "death_year": null,
   "occupation_id": "fan",
   "summary": {
-   "uz": "Denovlik kimyogar Raşid Qulmatov tabiatda zararli elementlar qayerda töplanişi va qanday köçişini örgandi. Uning tadqiqotlari Amudaryo va Sirdaryodan tortib, Çirçiq va Orol dengizigaça bölgan suv havzalarini qamrab oldi.",
-   "uz_cyrl": "Деновлик кимёгар Рашид Қулматов табиатда зарарли элементлар қаерда тўпланиши ва қандай кўчишини ўрганди. Унинг тадқиқотлари Амударё ва Сирдарёдан тортиб, Чирчиқ ва Орол денгизигача бўлган сув ҳавзаларини қамраб олди.",
-   "ru": "Химик Рашид Кулматов из Денау исследовал, где накапливаются и как перемещаются в природе токсичные элементы. Он изучал Амударью, Сырдарью, Чирчик и Аральское море.",
-   "en": "Denov chemist Rashid Qulmatov investigated where toxic elements accumulate and how they move through the environment. His research took in the Amu Darya, the Syr Darya, the Chirchiq and the Aral Sea."
+   "uz": "Denovlik kimyogar Raşid Qulmatov Amudaryo, Sirdaryo, Çirçiq va Orol dengizida zaharli elementlar qanday tarqalişini örgangan. Keyinçalik u hamkasblari bilan Jizzax viloyatidagi suğoriladigan yerlarni tadqiq qildi. Ular tuproqdagi tuz miqdorini yer osti suvining sathi va tarkibi haqidagi ma’lumotlar bilan soliştirdilar.",
+   "uz_cyrl": "Деновлик кимёгар Рашид Қулматов Амударё, Сирдарё, Чирчиқ ва Орол денгизида заҳарли элементлар қандай тарқалишини ўрганган. Кейинчалик у ҳамкасблари билан Жиззах вилоятидаги суғориладиган ерларни тадқиқ қилди. Улар тупроқдаги туз миқдорини ер ости сувининг сатҳи ва таркиби ҳақидаги маълумотлар билан солиштирдилар.",
+   "ru": "Химик Рашид Кулматов из Денау изучал распространение токсичных элементов в Амударье, Сырдарье, Чирчике и Аральском море. Позднее вместе с коллегами он исследовал орошаемые земли Джизакской области. Учёные сопоставили данные о засолении почвы с уровнем и минерализацией грунтовых вод.",
+   "en": "Denov chemist Rashid Kulmatov studied how toxic elements spread through the Amu Darya, Syr Darya, Chirchiq and Aral Sea. Later, he and his colleagues turned to irrigated farmland in Jizzakh. They compared the salt content of the soil with measurements of groundwater depth and mineral content."
   },
   "achievements": [
+   "2020-yilda çop etilgan tadqiqotga köra, 1995–2016-yillarda örganilgan yerlarda şörlaniş biroz oşgan. Maydonning 51,3 foizi kuçsiz, 29 foizi örtaça şörlangan deb baholangan.",
    "Suv havzalarining ekologik holatini örganişda yadro fizikasi usullarini qölladi."
   ],
   "works": [],
@@ -14660,8 +14742,22 @@
     "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 36",
     "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=36",
     "scope": "profile"
+   },
+   {
+    "title": "R. Kulmatov et al. · Journal of Arid Land (2020) · doi.org/10.1007/s40333-020-0092-8",
+    "url": "https://doi.org/10.1007/s40333-020-0092-8",
+    "scope": "publication"
    }
-  ]
+  ],
+  "research_highlight": {
+   "year": 2020,
+   "question": {
+    "uz": "Jizzax dalalarida şörlaniş qanday özgardi?",
+    "uz_cyrl": "Жиззах далаларида шўрланиш қандай ўзгарди?",
+    "ru": "Как менялось засоление полей Джизакской области?",
+    "en": "How did soil salinity change in Jizzakh?"
+   }
+  }
  },
  {
   "id": "muzaffar-aramov",
@@ -14684,12 +14780,13 @@
   "death_year": null,
   "occupation_id": "fan",
   "summary": {
-   "uz": "Pomidorni bir yöla maşinada teriş uçun qaysi navlar mos keladi? Termiz tumanida tuğilgan Muzaffar Aramov biologiya va kimyodan dars berganidan söng selektsiya bilan şuğullanib, şu savolga javob izladi.",
-   "uz_cyrl": "Помидорни бир йўла машинада териш учун қайси навлар мос келади? Термиз туманида туғилган Музаффар Арамов биология ва кимёдан дарс берганидан сўнг селекция билан шуғулланиб, шу саволга жавоб излади.",
-   "ru": "Какие сорта томатов подходят для однократной уборки комбайном? Уроженец Термезского района Музаффар Арамов занялся этим вопросом, перейдя от преподавания биологии и химии к селекции овощных культур.",
-   "en": "Which tomatoes could a machine harvest in a single pass? Muzaffar Aramov, born in Termez district, pursued that question when he moved from teaching biology and chemistry to breeding vegetable varieties."
+   "uz": "Pomidorni bir yöla maşinada teriş uçun qaysi navlar mos keladi? Termiz tumanida tuğilgan Muzaffar Aramov dastlab şu savolga javob izladi. Oradan qirq yildan ortiq vaqt ötib, u Özbekiston janubida puşti pomidorning yangi navlarini yaratiş uçun qaysi ösimliklarni tanlaş kerakligini örgandi.",
+   "uz_cyrl": "Помидорни бир йўла машинада териш учун қайси навлар мос келади? Термиз туманида туғилган Музаффар Арамов дастлаб шу саволга жавоб излади. Орадан қирқ йилдан ортиқ вақт ўтиб, у Ўзбекистон жанубида пушти помидорнинг янги навларини яратиш учун қайси ўсимликларни танлаш кераклигини ўрганди.",
+   "ru": "Какие томаты можно собрать комбайном за один проход? С этого вопроса начинал селекционер Музаффар Арамов из Термезского района. Более сорока лет спустя он исследовал, какие растения подойдут для выведения новых сортов розовых томатов на юге Узбекистана.",
+   "en": "Which tomatoes can a machine harvest in one pass? That was an early question for Muzaffar Aramov, a plant breeder from Termez district. More than four decades later, he was choosing plants for a different purpose, breeding pink tomatoes for southern Uzbekistan."
   },
   "achievements": [
+   "2023-yilda B. Almatov bilan e’lon qilgan maqolasida navlarni vegetatsiya davri, meva vazni, tup balandligi va hosildorligi böyiça taqqosladi.",
    "1977–1979-yillarda u qatnaşgan tajribalarda mahalliy va çetdan keltirilgan yuzdan ortiq nav sinaldi."
   ],
   "works": [],
@@ -14699,8 +14796,22 @@
     "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 65",
     "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=65",
     "scope": "profile"
+   },
+   {
+    "title": "B. Almatov & M. Aramov · Agroinnovatsiya 1(1), 23–26 (2023)",
+    "url": "https://agroinnovatsiya.uz/index.php/ag/article/view/4",
+    "scope": "publication"
    }
-  ]
+  ],
+  "research_highlight": {
+   "year": 2023,
+   "question": {
+    "uz": "Puşti pomidorni tanlaşda rangdan taşqari nima muhim?",
+    "uz_cyrl": "Пушти помидорни танлашда рангдан ташқари нима муҳим?",
+    "ru": "Что важно при отборе розовых томатов помимо цвета?",
+    "en": "What matters beyond colour in a pink tomato?"
+   }
+  }
  },
  {
   "id": "chori-jumayev-tarixchi",
@@ -14818,5 +14929,181 @@
     "scope": "profile"
    }
   ]
+ },
+ {
+  "id": "shapulat-shaydullayev",
+  "slug": "shapulat-shaydullayev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Şapulat Şaydullayev",
+   "uz_cyrl": "Шапулат Шайдуллаев",
+   "ru": "Шапулат Шайдуллаев",
+   "en": "Shapulat Shaydullayev"
+  },
+  "aliases": [
+   "Shapulat Bazarovich Shaydullayev",
+   "Шапулат Базарович Шайдуллаев",
+   "Shapulat Shaidullaev",
+   "Shapo‘lat Shaydullayev",
+   "Шапўлат Шайдуллаев"
+  ],
+  "territory_id": "jarqorgon",
+  "birthplace_wording": "1960-yil 12-avgustda Jarqörğon tumanining Yangiyer qişloğida tuğilgan. Manbada öşa davrdagi tuman nomi berilgan.",
+  "birth_year": 1960,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Devorning bir bölagiga qarab uyning tarhini biliş qiyin. Köhitang etaklaridagi Burgutqörğonda ham dastlabki qazişmalardan söng şu savol oçiq qoldi. Yangiyerda tuğilgan arxeolog Şapulat Şaydullayev va hamkasblari ilk temir davriga oid bu manzilgohda xonalar bir-biriga qanday tutaşganini örgandilar.",
+   "uz_cyrl": "Деворнинг бир бўлагига қараб уйнинг тарҳини билиш қийин. Кўҳитанг этакларидаги Бургутқўрғонда ҳам дастлабки қазишмалардан сўнг шу савол очиқ қолди. Янгийерда туғилган археолог Шапулат Шайдуллаев ва ҳамкасблари илк темир даврига оид бу манзилгоҳда хоналар бир-бирига қандай туташганини ўргандилар.",
+   "ru": "По фрагменту стены трудно восстановить план дома. После первых раскопок Бургуткургана в предгорьях Кугитанга этот вопрос оставался открытым. Археолог Шапулат Шайдуллаев из Янгиера и его коллеги исследовали, как соединялись помещения на этом поселении раннего железного века.",
+   "en": "A stretch of wall tells you little about the layout of a house. After the first season at Burgut Kurgan in the Kugitang foothills, the floor plan was still a puzzle. Archaeologist Shapulat Shaydullayev, born in Yangiyer, and his colleagues set out to trace how the rooms of this Early Iron Age settlement fitted together."
+  },
+  "achievements": [
+   "2016-yilda özbek va çex arxeologlari BK06 qazişmasida bir inşootga mansub uç xonani oçdilar. Jamoa 2017-yilgi hisobotida bu xonalarni Kuçuktepadagi topilma bilan qiyosladi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Ш. Б. Абдуллоев и др. · Археология евразийских степей 4 (2025), 319–329 · PDF 2",
+    "url": "https://www.evrazstep.ru/index.php/aes/article/download/1660/1422/3985#page=2",
+    "scope": "profile"
+   },
+   {
+    "title": "J. Kysela, L. Stančo, S. Shaydullayev & G. Palmeri · Studia Hercynia 21(1), 89–103 (2017)",
+    "url": "https://sites.ff.cuni.cz/studiahercynia/wp-content/uploads/sites/79/2017/10/Jan_Kysela%E2%80%93Ladislav_Stan%C4%8Do%E2%80%93Shapulat_Shaydullayev%E2%80%93Ginevra_Palmeri_89-103.pdf#page=1",
+    "scope": "publication"
+   }
+  ],
+  "research_highlight": {
+   "year": 2017,
+   "question": {
+    "uz": "Burgutqörğonda arxeologlar nimani topdilar?",
+    "uz_cyrl": "Бургутқўрғонда археологлар нимани топдилар?",
+    "ru": "Что обнаружили археологи в Бургуткургане?",
+    "en": "What did the team uncover at Burgut Kurgan?"
+   }
+  }
+ },
+ {
+  "id": "nodira-xasanova",
+  "slug": "nodira-xasanova",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Nodira Xasanova",
+   "uz_cyrl": "Нодира Хасанова",
+   "ru": "Нодира Хасанова",
+   "en": "Nodira Xasanova"
+  },
+  "aliases": [
+   "Nodira Ibragimovna Xasanova",
+   "Хасанова Нодира Ибрагимовна",
+   "Nodira Khasanova",
+   "Nodira Hasanova"
+  ],
+  "territory_id": "denov",
+  "birthplace_wording": "1974-yil 28-mayda Denov tumanida tuğilgan.",
+  "birth_year": 1974,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Denovlik tarixçi Nodira Xasanova 1917–1941-yillarda sovet hukumatining madaniy siyosati Surxon vohasida qanday amalga oşirilganini örgandi. 2021-yil dekabrida Termiz davlat universitetida şu mavzuda dissertatsiya himoya qildi. Uning keyingi maqolalaridan biri vohada ilmiy izlanişlar qanday keçganiga bağişlangan.",
+   "uz_cyrl": "Деновлик тарихчи Нодира Хасанова 1917–1941 йилларда совет ҳукуматининг маданий сиёсати Сурхон воҳасида қандай амалга оширилганини ўрганди. 2021 йил декабрида Термиз давлат университетида шу мавзуда диссертация ҳимоя қилди. Унинг кейинги мақолаларидан бири воҳада илмий изланишлар қандай кечганига бағишланган.",
+   "ru": "Историк Нодира Хасанова из Денау изучала, как советская власть проводила культурную политику в Сурханском оазисе в 1917–1941 годах. В декабре 2021 года она защитила диссертацию в Термезском государственном университете. Одну из следующих работ она посвятила истории научных исследований в регионе.",
+   "en": "Historian Nodira Xasanova of Denov examined how Soviet cultural policy took shape in the Surkhan oasis between 1917 and 1941. She defended her dissertation at Termez State University in December 2021. One of her next questions concerned the people who studied the valley itself."
+  },
+  "achievements": [
+   "2022-yilgi maqolasida muhandislar Surxon va Şerobod daryolarining suvidan suğorişda foydalaniş imkoniyatlarini qanday örganganini yoritdi. Denovdan Şörçi tomon suv olib borgan kanal tarixini ham bayon qildi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Ilmga sadoqat · Denov (2025) · PDF 169–172",
+    "url": "https://dtpi.uz/wp-content/uploads/2026/03/DTPI-ILMGA-SADOQAT-KITOB.pdf#page=169",
+    "scope": "profile"
+   },
+   {
+    "title": "Oliy attestatsiya komissiyasi · 7826 · 1917–1941",
+    "url": "https://oak.uz/index.php/pages/7826",
+    "scope": "publication"
+   },
+   {
+    "title": "N. Xasanova · Scientific research conducted in the Surxon Valley from 1917 to 1941 and their importance (2022)",
+    "url": "https://zienjournals.com/index.php/tjm/article/download/1107/901/1147#page=1",
+    "scope": "publication"
+   }
+  ],
+  "research_highlight": {
+   "year": 2022,
+   "question": {
+    "uz": "Denovdan suv qayerga oqqan?",
+    "uz_cyrl": "Деновдан сув қаерга оққан?",
+    "ru": "Куда шла вода из Денау по каналу?",
+    "en": "Where did the canal from Denov carry water?"
+   }
+  }
+ },
+ {
+  "id": "toshtemir-ostonaqulov",
+  "slug": "toshtemir-ostonaqulov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Toştemir Ostonaqulov",
+   "uz_cyrl": "Тоштемир Остонақулов",
+   "ru": "Тоштемир Остонакулов",
+   "en": "Toshtemir Ostonaqulov"
+  },
+  "aliases": [
+   "Toshtemir Ostonaqulov",
+   "Тоштемир Остонақулов",
+   "Таштемир Останакулов",
+   "Toshtemir Ostonakulov"
+  ],
+  "territory_id": "jarqorgon",
+  "birthplace_wording": "1954-yil 10-mayda Jarqörğon tumanida tuğilgan.",
+  "birth_year": 1954,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Jarqörğonlik agronom Toştemir Ostonaqulov Samarqandda tahsil oldi. 1991-yilda doktorlik dissertatsiyasini himoya qildi. Uning seleksiyaga oid işlarida nav tanlaş bilan birga yana bir amaliy savol ham bor. Tanlangan navni qaçon va qanday ekkan ma’qul?",
+   "uz_cyrl": "Жарқўрғонлик агроном Тоштемир Остонақулов Самарқандда таҳсил олди. 1991 йилда докторлик диссертациясини ҳимоя қилди. Унинг селекцияга оид ишларида нав танлаш билан бирга яна бир амалий савол ҳам бор. Танланган навни қачон ва қандай эккан маъқул?",
+   "ru": "Агроном Тоштемир Остонакулов из Джаркургана учился в Самарканде и в 1991 году защитил докторскую диссертацию. За выбором перспективного сорта в его исследованиях следует ещё один практический вопрос. Когда и как его лучше сажать?",
+   "en": "Agronomist Toshtemir Ostonaqulov grew up in Jarqo‘rg‘on and studied in Samarkand. He defended his doctoral dissertation in 1991. His field experiments go one step beyond choosing a promising potato variety. When should a grower plant it, and how should the soil be covered?"
+  },
+  "achievements": [
+   "2025-yilda hammualliflari bilan e’lon qilgan tadqiqotida 29 navdan Evolution, Sylvana va Saviola tanlab olindi. Bu uç navning hosildorligi turli ekiş muddatlarida va tuproq yuzasini turliça qoplab sinab körildi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "V. Zuyev & M. Adilov · O‘zbekiston qishloq va suv xo‘jaligi 4 (2024), 61 · PDF 63",
+    "url": "https://arm.ssuv.uz/journal/pdf_69745041612f1.pdf#page=63",
+    "scope": "profile"
+   },
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (1990) · PDF 177",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=177",
+    "scope": "profile"
+   },
+   {
+    "title": "T. Ostonaqulov, S. Toshpulatova & A. Ismayilov · Yashil iqtisodiyot va taraqqiyot (2025)",
+    "url": "https://yashil-iqtisodiyot-taraqqiyot.uz/journal/index.php/GED/article/view/5321",
+    "scope": "publication"
+   }
+  ],
+  "research_highlight": {
+   "year": 2025,
+   "question": {
+    "uz": "Kartoşkaning 29 navidan qaysi uçtasi tanlandi?",
+    "uz_cyrl": "Картошканинг 29 навидан қайси учтаси танланди?",
+    "ru": "Какие три сорта картофеля отобрали из 29?",
+    "en": "Which three potato varieties stood out among 29?"
+   }
+  }
  }
 ]

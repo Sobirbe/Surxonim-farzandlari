@@ -136,3 +136,7 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 ## 2026-12-30 · Surxondaryo olimlari
 - Indexed 219 entries in the available 1990 scan under the directory and science section. Matched 22 existing profiles, enriched eight and added twelve. See [review and unresolved records](reports/scholars_review.md).
 - 119 checks passed. Built 5,224 pages. Verified PDF links and profile backlinks across four editions, plus search, filters and name collisions at 320 and 1,280 px in Chromium.
+
+## 2026-12-30 · Research since independence
+- Added three biographies and expanded five with original papers or dissertation records. The science page features eight research questions, with links from the directory and profiles. PDF 177 now links to Toshtemir Ostonaqulov, bringing the 1990 scan to 35 linked entries and 184 unlinked.
+- 122 regression checks, 5,236 pages. Tested the eight profiles, the research section and the book index in Chromium across four editions at 320 and 1,280 px.

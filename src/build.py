@@ -636,7 +636,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
             f'<a href="{self.url(lang, "hudud/" + t["id"] + "/")}">{esc(t["name"][lang])}</a></span></li>' for t in self.territories)
         body = f"""
 <h1 class="centre">{esc(UI['directory'][lang])}</h1>
-{self.scholars_link(lang)}
+<div class="chips">{self.scholars_link(lang)}{self.research_link(lang)}</div>
 <form class="filters" id="directory-filters">
 <label>{esc(UI['search'][lang])}<input type="search" id="q" autocomplete="off"></label>
 <label>{esc(UI['territories'][lang])}<select id="f-territory"><option value="">{esc(UI['all_territories'][lang])}</option>{terr_opts}</select></label>
@@ -662,7 +662,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
                 return ""
             anchor = "#pdf-" + str(self.scholar_pages[slug])
         url = self.url(lang, self.scholars_path) + anchor
-        return f'<p class="centre"><a class="chip" href="{url}">{self.scholars_title(lang)} · 1990 →</a></p>'
+        return f'<a class="chip" href="{url}">{self.scholars_title(lang)} · 1990 →</a>'
 
     def scholars(self, lang):
         def L(*args):
@@ -744,6 +744,32 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         self.page(lang, "sohalar/", UI["occupations"][lang],
                   f'<h1 class="centre">{esc(UI["occupations"][lang])}</h1><ul class="cards">{cards}</ul>')
 
+    def research_title(self, lang):
+        return self.L(lang, "Mustaqillik davridagi tadqiqotlar", "Мустақиллик давридаги тадқиқотлар",
+                      "Исследования в годы независимости", "Research since independence")
+
+    def research_link(self, lang):
+        return (f'<a class="chip" href="{self.url(lang, "soha/fan/")}#tadqiqotlar">'
+                f'{self.research_title(lang)} →</a>')
+
+    def research_section(self, lang, people):
+        featured = [p for p in people if p.get("research_highlight")]
+        if not featured:
+            return ""
+        cards = []
+        for person in sorted(featured, key=lambda p: -p["research_highlight"]["year"]):
+            item = person["research_highlight"]
+            cards.append(f'<li><a href="{self.person_url(lang, person)}">'
+                         f'<span class="p-meta">{item["year"]} · {esc(name_of(person, lang))}</span>'
+                         f'<strong>{esc(item["question"][lang])}</strong></a></li>')
+        all_label = self.L(lang, "Töliq röyxat", "Тўлиқ рўйхат", "Весь список", "Full list")
+        return (f'<section id="tadqiqotlar" aria-labelledby="research-title">'
+                f'<h2 class="centre" id="research-title">{self.research_title(lang)}</h2>'
+                f'<p class="centre"><a href="#royxat">{all_label} ↓</a></p>'
+                f'<ul class="cards research-cards">{"".join(cards)}</ul></section>'
+                f'<h2 id="royxat" class="centre">{all_label}</h2>')
+
+
     def occupation_page(self, lang, o):
         people = [p for p in self.people if p.get("occupation_id") == o["id"]]
         by_terr = Counter(p.get("territory_id") for p in people if p.get("territory_id"))
@@ -753,7 +779,8 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         rows = "".join(self.person_row(lang, p) for p in sorted(people, key=lambda p: name_of(p, lang)))
         body = f"""
 <h1 class="centre">{esc(o['name'][lang])}</h1>
-{self.scholars_link(lang) if o["id"] == "fan" else ""}
+{f'<p class="centre">{self.scholars_link(lang)}</p>' if o["id"] == "fan" else ""}
+{self.research_section(lang, people)}
 <p class="centre lede">{len(people)} / {len(self.people)}</p>
 <ul class="people">{rows or f'<li class="empty">{esc(UI["none_yet"][lang])}</li>'}</ul>
 <h2 class="centre">{esc(UI['territories'][lang])}</h2><ul class="plain centre">{dist}</ul>"""
@@ -864,6 +891,11 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
                 f'target="_blank">{label} ↗</a></p>')
 
     def person_page(self, lang, p):
+        related_research = self.scholars_link(lang, p["slug"])
+        if p.get("research_highlight"):
+            related_research += self.research_link(lang)
+        if related_research:
+            related_research = f'<div class="chips">{related_research}</div>'
         occ = self.omap.get(p.get("occupation_id"), {})
         terr = self.tmap.get(p.get("territory_id"), {})
         summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz_cyrl" else (p.get("summary") or {}).get("uz", ""))
@@ -895,7 +927,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
  {f'<h2 class="centre">{esc(UI["works"][lang])}</h2><ul>{works}</ul>' if works else ''}
  {self.women.related(lang, "people", p["slug"])}
  {self.sources_html(lang, p)}
- {self.scholars_link(lang, p["slug"])}
+ {related_research}
  <p class="share"><a href="https://t.me/share/url?url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Telegram</a>
  <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href)">{self.L(lang,"Havolani nusxalaş","Ҳаволани нусхалаш","Скопировать ссылку","Copy link")}</button></p>
  </section>

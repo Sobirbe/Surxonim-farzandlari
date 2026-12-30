@@ -252,3 +252,9 @@ main.wrap:has(.map-layout){max-width:1560px}
 .book-entries .p-main>a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 .book-detail{font-size:14px;color:var(--accent2)}
 .book-page{padding:.65rem .2rem;font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* Research questions in the science directory */
+#tadqiqotlar,#royxat{scroll-margin-top:7rem}
+.research-cards a{display:block;height:100%;padding:14px 16px;border:1px solid var(--rule);border-radius:10px;background:var(--card);overflow-wrap:anywhere}
+.research-cards strong{display:block;margin-top:6px;font:600 18px/1.35 Georgia,serif}
+.research-cards a:is(:hover,:focus-visible){border-color:var(--accent)}

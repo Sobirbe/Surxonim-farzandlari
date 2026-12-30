@@ -356,5 +356,20 @@ check("differences in birth year are disclosed in every language", all(
     or all(approved[e["profile"]].get("evidence_note", {}).get(lang) for lang in LANGS)
     for e in linked))
 
+featured = [p for p in site.atlas if p.get("research_highlight")]
+check("research questions have a date, evidence and four translations", len(featured) >= 8 and all(
+    p["occupation_id"] == "fan" and p["research_highlight"]["year"] >= 1991
+    and all(p["research_highlight"]["question"].get(lang) and p["summary"].get(lang) for lang in LANGS)
+    and len({s["url"] for s in p["sources"]}) >= 2
+    and any(s.get("scope") == "publication" and not s.get("unavailable_on") for s in p["sources"])
+    for p in featured))
+check("research index links each question to its profile", all(
+    all(site.person_url(lang, p) in section and p["research_highlight"]["question"][lang] in section
+        for p in featured)
+    for lang in LANGS for section in [site.research_section(lang, site.atlas)]))
+check("the 1990 volume and modern publications share Ostonaqulov’s profile",
+      site.scholar_pages.get("toshtemir-ostonaqulov") == 177
+      and sum(p["slug"] == "toshtemir-ostonaqulov" for p in featured) == 1)
+
 print(f"\n{len(failures)} failures")
 sys.exit(1 if failures else 0)
