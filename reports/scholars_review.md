@@ -14,11 +14,11 @@ Names and aliases were compared across scripts against the site at da60bf9. Birt
 |---|---:|
 | Existing profiles already citing Qodirov | 14 |
 | Further matches with new research details and page references | 8 |
-| Newly written profiles, including five women | 13 |
-| Indexed for reading in the scan, no confirmed profile link | 184 |
+| Newly written profiles, including five women | 15 |
+| Indexed for reading in the scan, no confirmed profile link | 182 |
 | Total | 219 |
 
-The 184 unlinked entries remain candidates for individual review. Some researchers worked in the region but were born elsewhere, including Mikhail Istomin (PDF 124) and Olga Chumakova (261). The index does not add them to birthplace statistics. Ten of the thirteen newly matched biographies currently rely on this single book. For subsequent revisions, check an independent institutional biography or publication record and avoid inferring present employment from a description written in 1990.
+The 182 unlinked entries remain candidates for individual review. Some researchers worked in the region but were born elsewhere, including Mikhail Istomin (PDF 124) and Olga Chumakova (261). The index does not add them to birthplace statistics. Ten of the fifteen newly matched biographies currently rely on this single book. For subsequent revisions, check an independent institutional biography or publication record and avoid inferring present employment from a description written in 1990.
 
 ## Decisions readers can verify
 
@@ -29,8 +29,11 @@ The 184 unlinked entries remain candidates for individual review. Some researche
 
 ## Research since independence
 
-[Explore eight research questions](https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/soha/fan/#tadqiqotlar). The year on a card identifies the publication, dissertation or defence notice discussed. This selection is editorial. No ranking is implied.
+[Explore sixteen research questions](https://sobirbe.github.io/Surxonim-farzandlari/uz-cyrl/soha/fan/#tadqiqotlar). The year on a card identifies the publication, dissertation or defence notice discussed. This selection is editorial. No ranking is implied.
 
 - PDF 177 matches Toshtemir Ostonaqulov. A 2024 retrospective by Vladimir Zuyev and Maqsud Adilov confirms both birth date and district. His 2025 potato study names three authors. Muzaffar Aramov (65) and Rashid Kulmatov (36) also have later co-authored papers.
-- Two additional biographies come from outside the 1990 index. The 2025 biographical study of Shapulat Shaydullayev gives the district at birth. The excavation report credits the Czech–Uzbek team. Denov’s institutional volume gives Nodira Xasanova’s birthplace and dissertation history. Her 2022 article documents her research on irrigation.
+- Five additional biographies come from outside the 1990 index. The 2025 biographical study of Shapulat Shaydullayev gives the district at birth. The excavation report credits the Czech–Uzbek team. Denov’s institutional volume gives Nodira Xasanova’s birthplace and dissertation history. Her 2022 article documents her research on irrigation.
 - Dilfuza Sodiqova’s count refers to the Denov arboretum. Matluba Sahiyeva’s defence notice establishes the subject of her research. Farrukh Fattoyev’s radius estimate is specific to the 2018 models. Each profile links the underlying work or notice.
+- Three further profiles from Ilmga sadoqat (Denov, 2025) cover Dilaram Yakubova (PDF 70), Xurshida Kulbasheva (228) and Pardaxol Normamatova (282). Their own publications document cotton history, materials research and regional trade.
+- Additional matches in the 1990 volume include Hasan Bo‘riyev (87), whose later university biography confirms his studies in Termez and Moscow, and Zokirjon Zunnunov (114), a physician whose Termez research also appears in the science selection. Emergency care figures count requests, not distinct patients.
+- Sayfulla Tursunov’s account of Tobatosh is attributed to the authors of the 2014 book (PDF 91). The entries for Sirojiddin Mirzaev and Chori Normurodov describe co-authored work on acoustics and numerical analysis.

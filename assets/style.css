@@ -258,3 +258,4 @@ main.wrap:has(.map-layout){max-width:1560px}
 .research-cards a{display:block;height:100%;padding:14px 16px;border:1px solid var(--rule);border-radius:10px;background:var(--card);overflow-wrap:anywhere}
 .research-cards strong{display:block;margin-top:6px;font:600 18px/1.35 Georgia,serif}
 .research-cards a:is(:hover,:focus-visible){border-color:var(--accent)}
+.more-research summary{cursor:pointer;padding:12px;text-align:center;color:var(--accent);font-weight:600;border-block:1px solid var(--rule)}

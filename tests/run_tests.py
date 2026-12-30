@@ -357,8 +357,8 @@ check("differences in birth year are disclosed in every language", all(
     for e in linked))
 
 featured = [p for p in site.atlas if p.get("research_highlight")]
-check("research questions have a date, evidence and four translations", len(featured) >= 8 and all(
-    p["occupation_id"] == "fan" and p["research_highlight"]["year"] >= 1991
+check("research questions have a date, evidence and four translations", len(featured) >= 16 and all(
+    p["occupation_id"] in {"fan", "tibbiyot"} and p["research_highlight"]["year"] >= 1991
     and all(p["research_highlight"]["question"].get(lang) and p["summary"].get(lang) for lang in LANGS)
     and len({s["url"] for s in p["sources"]}) >= 2
     and any(s.get("scope") == "publication" and not s.get("unavailable_on") for s in p["sources"])
@@ -370,6 +370,14 @@ check("research index links each question to its profile", all(
 check("the 1990 volume and modern publications share Ostonaqulov’s profile",
       site.scholar_pages.get("toshtemir-ostonaqulov") == 177
       and sum(p["slug"] == "toshtemir-ostonaqulov" for p in featured) == 1)
+
+check("both new book matches point to their own pages",
+      site.scholar_pages.get("hasan-boriyev") == 87 and site.scholar_pages.get("zokirjon-zunnunov") == 114)
+check("medical research is discoverable without changing the physician’s field",
+      approved["zokirjon-zunnunov"]["occupation_id"] == "tibbiyot" and
+      all("zokirjon-zunnunov" in site.research_section(lang, site.atlas) for lang in LANGS))
+check("the research list displays eight questions before expansion", all(
+    site.research_section(lang, site.atlas).split('<details')[0].count('<li>') == 8 for lang in LANGS))
 
 print(f"\n{len(failures)} failures")
 sys.exit(1 if failures else 0)

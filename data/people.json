@@ -4146,10 +4146,15 @@
   "collection": "atlas",
   "status": "approved",
   "name": {
-   "uz": "Sayfulla Tursunov"
+   "uz": "Sayfulla Tursunov",
+   "uz_cyrl": "Сайфулла Турсунов",
+   "ru": "Сайфулла Турсунов",
+   "en": "Sayfulla Tursunov"
   },
   "aliases": [
-   "Saypulla Narzullayeviç Tursunov"
+   "Saypulla Narzullayeviç Tursunov",
+   "Sayfulla Tursunov",
+   "Сайфулла Турсунов"
   ],
   "territory_id": "sherobod",
   "birthplace_wording": "Professor Sayfulla Tursunov 1956-yil 10-may kuni Özbekiston SSR tarkibidagi Surxondaryo viloyatining Şerobod tumanida tuğilgan.",
@@ -4157,11 +4162,13 @@
   "death_year": null,
   "occupation_id": "fan",
   "summary": {
-   "uz": "Şeroboddan çiqqan tarixçi va ölkaşunos, tarix fanlari doktori, professor. Surxon tarixi va etnografiyasiga oid kitoblar, jumladan tumanlar tarixi muallifi.",
-   "en": "A historian and local-history scholar from Sherobod, Doctor of Historical Sciences and professor. Author of books on the history and ethnography of Surxon, including district histories.",
-   "ru": "Историк и краевед родом из Шерабада, доктор исторических наук, профессор. Автор книг по истории и этнографии Сурхана, в том числе по истории районов."
+   "uz": "Şerobodlik tarixçi Sayfulla Tursunov va hammualliflari tuman tarixini yozişda joy nomlariga ham e’tibor berdilar. Masalan, Tobatoş adirining nomi nimani anglatadi? Mualliflar bu nomni çorvadorlar öçoq va tandir qurişda işlatgan yupqa, silliq toş bilan boğlaydilar.",
+   "uz_cyrl": "Шерободлик тарихчи Сайфулла Турсунов ва ҳаммуаллифлари туман тарихини ёзишда жой номларига ҳам эътибор бердилар. Масалан, Тобатош адирининг номи нимани англатади? Муаллифлар бу номни чорвадорлар ўчоқ ва тандир қуришда ишлатган юпқа, силлиқ тош билан боғлайдилар.",
+   "ru": "Историк Сайфулла Турсунов и его соавторы включили в историю родного Шерабадского района рассказы о местных названиях. Почему одну из возвышенностей называют Тобатош? Авторы связывают это название с тонким гладким камнем, из которого скотоводы складывали очаги и тандыры.",
+   "en": "When Sayfulla Tursunov and his co-authors wrote about his native Sherobod, they paid close attention to place names. Why is one hill called Tobatosh? The authors link the name to a thin, smooth stone that herders used to build hearths and clay ovens."
   },
   "achievements": [
+   "2014-yilgi kitobning 91-sahifasida Tobatoş bilan bir qatorda Toqçiguzar nomi ham izohlangan. Mualliflar bu nomni şu yerda yaşagan toqçi uruği bilan boğlaydilar.",
    "Tarix fanlari doktori, professor",
    "Termiz davlat universiteti Arxeologiya-etnografiya markazi direktori",
    "«Şerobod tarixi», «Surxondaryo tarixi», «Surxondaryo etnografiyasi» kitoblari",
@@ -4187,8 +4194,22 @@
     "title": "Б. Қодиров · Сурхондарё олимлари (Меҳнат, 1990) · PDF 223",
     "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=223",
     "scope": "profile"
+   },
+   {
+    "title": "С. Турсунов, А. Турсунов, М. Тоғаева · Yangi nashr (2014) · ISBN 978-9943-22-145-1 · PDF 91",
+    "url": "https://api.ziyonet.uz/uploads/books/715672/54dfa55213368.pdf#page=91",
+    "scope": "publication"
    }
-  ]
+  ],
+  "research_highlight": {
+   "year": 2014,
+   "question": {
+    "uz": "Tobatoş degan nom qayerdan kelgan?",
+    "uz_cyrl": "Тобатош деган ном қаердан келган?",
+    "ru": "Откуда взялось название Тобатош?",
+    "en": "How did Tobatosh get its name?"
+   }
+  }
  },
  {
   "id": "mamanazar-jumayev",
@@ -5951,21 +5972,29 @@
   "collection": "atlas",
   "status": "approved",
   "name": {
-   "uz": "Çori Normurodov"
+   "uz": "Çori Normurodov",
+   "uz_cyrl": "Чори Нормуродов",
+   "ru": "Чори Нормуродов",
+   "en": "Chori Normurodov"
   },
-  "aliases": [],
+  "aliases": [
+   "Çori Normurodov",
+   "Чори Нормуродов",
+   "Chori Normurodov"
+  ],
   "territory_id": "jarqorgon",
   "birthplace_wording": "Çori Normurodov 1953-yil 4-yanvarda Jarqörğon tumanida işçi oilasida tuğilgan",
   "birth_year": 1953,
   "death_year": null,
   "occupation_id": "fan",
   "summary": {
-   "uz": "Jarqörğonlik professor Çori Normurodov hisoblaş matematikasi bilan şuğullanadi. 2026 yilda u Termiz davlat universitetidagi hamkasblari bilan birga modda bir vaqtning özida ham tarqalib, ham reaktsiyaga kirişganda uning miqdori qanday özgarişini hisoblaş usulini taklif qildi.",
-   "en": "Professor Chori Normurodov, from Jarqo‘rg‘on, works in computational mathematics. In 2026 he and two colleagues at Termez State University proposed a way to calculate how the concentration of a substance changes as it spreads and reacts with its surroundings.",
-   "ru": "Профессор Чори Нормуродов из Джаркургана занимается вычислительной математикой. В 2026 году он с коллегами из Термезского государственного университета предложил метод расчёта того, как меняется концентрация вещества, которое одновременно распространяется в среде и вступает в реакцию.",
-   "uz_cyrl": "Жарқўрғонлик профессор Чори Нормуродов ҳисоблаш математикаси билан шуғулланади. 2026 йилда у Термиз давлат университетидаги ҳамкасблари билан бирга модда бир вақтнинг ўзида ҳам тарқалиб, ҳам реакцияга киришганда унинг миқдори қандай ўзгаришини ҳисоблаш усулини таклиф қилди."
+   "uz": "Jarqörğonlik matematik Çori Normurodov va Termiz davlat universitetidagi hamkasblari sonli hisoblaşda uçraydigan bir qiyinçilikni örgandilar. Funktsiya qiymati oraliqning katta qismida sekin, çegaraga yaqin joyda esa keskin özgarişi mumkin. Hisoblaş nuqtalari bir-biridan uzoq bölsa, ana şu özgariş közdan qoçadi.",
+   "uz_cyrl": "Жарқўрғонлик математик Чори Нормуродов ва Термиз давлат университетидаги ҳамкасблари сонли ҳисоблашда учрайдиган бир қийинчиликни ўргандилар. Функция қиймати оралиқнинг катта қисмида секин, чегарага яқин жойда эса кескин ўзгариши мумкин. Ҳисоблаш нуқталари бир-биридан узоқ бўлса, ана шу ўзгариш кўздан қочади.",
+   "ru": "Математик Чори Нормуродов из Джаркургана и его коллеги из Термезского государственного университета исследовали одну трудность численных расчётов. На большей части интервала функция может меняться медленно, а у самого края резко. Если точки расчёта расположены слишком далеко друг от друга, этот перепад легко пропустить.",
+   "en": "Jarqo‘rg‘on mathematician Chori Normurodov and colleagues at Termez State University studied a problem that arises in computer calculations. A quantity can vary slowly over most of an interval and then change sharply near the edge. If the points used for the calculation are too far apart, the computer can miss that change."
   },
   "achievements": [
+   "2026-yilgi maqolada mualliflar reaksiya va diffuziyani ifodalovçi tenglama uçun çegara yaqinida hisoblaş törini ziçlaştirdilar. Ular taqribiy yeçimning hamda uning birinçi va ikkinçi hosilalarining aniqligini tekşirdilar.",
    "Fizika-matematika fanlari doktori (2008), professor (2021)",
    "Hisoblaş matematikasi va modellaştiriş böyiça 250 dan ortiq iş"
   ],
@@ -5995,6 +6024,15 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
    "source_url": "https://commons.wikimedia.org/wiki/File%3AChori_Normurodov.jpg",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chori%20Normurodov.jpg?width=800"
+  },
+  "research_highlight": {
+   "year": 2026,
+   "question": {
+    "uz": "Hisobda mayda özgarişlarni qanday ilğaş mumkin?",
+    "uz_cyrl": "Ҳисобда майда ўзгаришларни қандай илғаш мумкин?",
+    "ru": "Как в расчёте не пропустить резкий перепад?",
+    "en": "How can a calculation catch a sudden change?"
+   }
   }
  },
  {
@@ -13227,7 +13265,10 @@
   "id": "sirojiddin-mirzayev",
   "slug": "sirojiddin-mirzayev",
   "name": {
-   "uz": "Sirojiddin Zayniyeviç Mirzayev"
+   "uz": "Sirojiddin Zayniyeviç Mirzayev",
+   "uz_cyrl": "Сирожиддин Зайниевич Мирзаев",
+   "ru": "Сирожиддин Зайниевич Мирзаев",
+   "en": "Sirojiddin Z. Mirzaev"
   },
   "birth_year": 1968,
   "death_year": null,
@@ -13235,11 +13276,13 @@
   "occupation_id": "fan",
   "birthplace_wording": "1968-yil 25-oktyabrda Surxandaryo viloyati Termiz tumanida tavallud topgan (Özbekiston Fanlar akademiyasi sahifasi).",
   "summary": {
-   "uz": "Fizika-matematika fanlari doktori, professor; 2017-yildan Özbekiston Respublikasi Fanlar akademiyasining fizika-matematika va texnika fanlari böyiça vitse-prezidenti. Suyuqliklar molekulyar akustikasi, köp komponentli eritmalarda kritik hodisalar va nanosuyuqliklar issiqlik-fizik xossalari böyiça tadqiqot olib boradi.",
-   "en": "Doctor of physical and mathematical sciences and professor; since 2017, vice-president of the Academy of Sciences of the Republic of Uzbekistan for physical-mathematical and technical sciences. He researches molecular acoustics of liquids, critical phenomena in multicomponent solutions and the thermophysical properties of nanofluids.",
-   "ru": "Доктор физико-математических наук, профессор; с 2017 года — вице-президент Академии наук Республики Узбекистан по физико-математическим и техническим наукам. Исследует молекулярную акустику жидкостей, критические явления в многокомпонентных растворах и теплофизические свойства наножидкостей."
+   "uz": "Termiz tumanida tuğilgan fizik Sirojiddin Mirzayev suyuqliklarni tovuş yordamida örganadi. Ikki suyuqlikning bir jinsli aralaşmasi harorat özgarganda qatlamlarga ajralişi mumkin. Ajraliş arafasida aralaşmaning turli nuqtalarida tarkib qanday özgarişini tovuşning susayişi orqali kuzatiş mumkin.",
+   "uz_cyrl": "Термиз туманида туғилган физик Сирожиддин Мирзаев суюқликларни товуш ёрдамида ўрганади. Икки суюқликнинг бир жинсли аралашмаси ҳарорат ўзгарганда қатламларга ажралиши мумкин. Ажралиш арафасида аралашманинг турли нуқталарида таркиб қандай ўзгаришини товушнинг сусайиши орқали кузатиш мумкин.",
+   "ru": "Физик Сирожиддин Мирзаев родился в Термезском районе. Он исследует жидкости с помощью звука. При изменении температуры однородная смесь двух жидкостей может расслоиться. По затуханию звука можно судить о местных колебаниях состава смеси вблизи точки расслоения.",
+   "en": "Physicist Sirojiddin Mirzaev, born in Termez district, uses sound to study liquids. A uniform mixture of two liquids can separate into layers as the temperature changes. Just before that happens, tiny regions of the mixture fluctuate in composition. One way to detect those fluctuations is to measure how quickly sound fades."
   },
   "achievements": [
+   "2010-yilda Jayanta Bhattaçarji va Udo Kaattse bilan yozgan şarhida turli çastotalardagi tovuş ölçovlarini yoruğlik soçilişi, qovuşqoqlik va issiqlik siğimiga doir natijalar bilan soliştirdi.",
    "Özbekiston Fanlar akademiyasi vitse-prezidenti (2017-yildan)",
    "280 dan ortiq ilmiy iş, 3 monografiya va 8 patent muallifi",
    "Rahbarligida 4 fan doktori va 4 falsafa doktori tayyorlangan",
@@ -13258,9 +13301,28 @@
    {
     "title": "IPLT — Mirzaev Sirojiddin Zaynievich",
     "url": "https://iplt.uz/en/lab7/mirzaev-sirojiddin-zaynievich/"
+   },
+   {
+    "title": "J. K. Bhattacharjee, U. Kaatze & S. Z. Mirzaev · Reports on Progress in Physics 73, 066601 (2010)",
+    "url": "https://iopscience.iop.org/article/10.1088/0034-4885/73/6/066601",
+    "scope": "publication"
    }
   ],
-  "status": "approved"
+  "status": "approved",
+  "research_highlight": {
+   "year": 2010,
+   "question": {
+    "uz": "Suyuqlik qatlamlarga ajralayotganda tovuş qanday özgaradi?",
+    "uz_cyrl": "Суюқлик қатламларга ажралаётганда товуш қандай ўзгаради?",
+    "ru": "Как меняется звук при расслоении жидкости?",
+    "en": "How does sound change as a liquid separates?"
+   }
+  },
+  "aliases": [
+   "Sirojiddin Zayniyeviç Mirzayev",
+   "Сирожиддин Зайниевич Мирзаев",
+   "Sirojiddin Z. Mirzaev"
+  ]
  },
  {
   "id": "orif-butayev",
@@ -15103,6 +15165,289 @@
     "uz_cyrl": "Картошканинг 29 навидан қайси учтаси танланди?",
     "ru": "Какие три сорта картофеля отобрали из 29?",
     "en": "Which three potato varieties stood out among 29?"
+   }
+  }
+ },
+ {
+  "id": "dilaram-yakubova",
+  "slug": "dilaram-yakubova",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Dilaram Yakubova",
+   "uz_cyrl": "Диларам Якубова",
+   "ru": "Диларам Якубова",
+   "en": "Dilaram Yakubova"
+  },
+  "aliases": [
+   "Dilaram Tadjiyevna Yakubova",
+   "Dilorom Yoqubova",
+   "Диларам Яқубова",
+   "Дилором Ёқубова"
+  ],
+  "territory_id": "denov",
+  "birthplace_wording": "1961-yil 15-sentabrda Denov tumanida tuğilgan.",
+  "birth_year": 1961,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Denovlik tarixçi Dilaram Yakubova 1930–1990-yillarda Surxon vohasida paxta yakkahokimligi qanday qaror topganini örgandi. Uning işlarida bir dalaning öziga ikki xil savol bilan qaraş mumkin. Bu yerda qaysi nav yaxşi hosil beradi? Nega aynan paxtaga şunça yer ajratilgan?",
+   "uz_cyrl": "Деновлик тарихчи Диларам Якубова 1930–1990 йилларда Сурхон воҳасида пахта яккаҳокимлиги қандай қарор топганини ўрганди. Унинг ишларида бир даланинг ўзига икки хил савол билан қараш мумкин. Бу ерда қайси нав яхши ҳосил беради? Нега айнан пахтага шунча ер ажратилган?",
+   "ru": "Историк из Денау Диларам Якубова исследовала, как в 1930–1990 годах хлопок стал преобладать в сельском хозяйстве Сурханского оазиса. Её работы позволяют задать два вопроса об одном поле. Какой сорт даст здесь хороший урожай? И почему столько земли отвели именно под хлопок?",
+   "en": "Denov historian Dilaram Yakubova studied how cotton came to dominate farming in the Surkhan oasis between 1930 and 1990. Her work invites two questions about the same field. Which variety would grow well here? And why was so much land set aside for cotton in the first place?"
+  },
+  "achievements": [
+   "2025-yilgi maqolasida M. S. Istominning mahalliy şaroitga mos, serhosil ingiçka tolali ğöza navlarini yaratiş borasidagi izlanişlariga oid manbalarni tahlil qildi. Boşqa maqolasida paxta yakkahokimligining iqtisodiy oqibatlarini körib çiqdi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Ilmga sadoqat · Denov (2025) · PDF 70",
+    "url": "https://dtpi.uz/wp-content/uploads/2026/03/DTPI-ILMGA-SADOQAT-KITOB.pdf#page=70",
+    "scope": "profile"
+   },
+   {
+    "title": "D. Yakubova · Pedagogik akmeologiya 7(24), 2025",
+    "url": "https://paresearchjournal.uz/index.php/journal/article/view/688",
+    "scope": "publication"
+   },
+   {
+    "title": "D. Yakubova · Pedagogik akmeologiya 9(26), 2025",
+    "url": "https://paresearchjournal.uz/index.php/journal/article/view/439",
+    "scope": "publication"
+   }
+  ],
+  "research_highlight": {
+   "year": 2025,
+   "question": {
+    "uz": "Ingiçka tolali paxta Surxonga qanday kirib keldi?",
+    "uz_cyrl": "Ингичка толали пахта Сурхонга қандай кириб келди?",
+    "ru": "Как в Сурхандарье появился тонковолокнистый хлопок?",
+    "en": "How did fine-fibre cotton reach Surkhandarya?"
+   }
+  }
+ },
+ {
+  "id": "pardaxol-normamatova",
+  "slug": "pardaxol-normamatova",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Pardaxol Normamatova",
+   "uz_cyrl": "Пардахол Нормаматова",
+   "ru": "Пардахол Нормаматова",
+   "en": "Pardaxol Normamatova"
+  },
+  "aliases": [
+   "Pardaxol Ochildiyevna Normamatova",
+   "Pardakhol Normamatova",
+   "Нормаматова Пардахол Очилдиевна"
+  ],
+  "territory_id": "boysun",
+  "birthplace_wording": "1974-yil 8-martda Boysun tumanining Obi mahallasida tuğilgan.",
+  "birth_year": 1974,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Boysunning Obi mahallasida tuğilgan tarixçi Pardaxol Normamatova Özbekistonning taşqi aloqalariga Surxondaryodan turib nazar taşladi. U 1991–2020-yillarda viloyatning qöşni mamlakatlar bilan aloqalarini örganişda statistik ma’lumotlarni oğzaki tarix materiallari bilan birga tahlil qildi.",
+   "uz_cyrl": "Бойсуннинг Оби маҳалласида туғилган тарихчи Пардахол Нормаматова Ўзбекистоннинг ташқи алоқаларига Сурхондарёдан туриб назар ташлади. У 1991–2020 йилларда вилоятнинг қўшни мамлакатлар билан алоқаларини ўрганишда статистик маълумотларни оғзаки тарих материаллари билан бирга таҳлил қилди.",
+   "ru": "Историк Пардахол Нормаматова родилась в махалле Оби Байсунского района. Она исследовала внешние связи Узбекистана с точки зрения одной области. Чтобы проследить отношения Сурхандарьи с соседними странами в 1991–2020 годах, она сопоставила статистику с материалами устной истории.",
+   "en": "Pardaxol Normamatova grew up in the Obi neighbourhood of Boysun district. She approached Uzbekistan’s foreign relations through the history of a single border region. To trace Surkhandarya’s ties with neighbouring countries between 1991 and 2020, she brought oral history and statistics together."
+  },
+  "achievements": [
+   "Normamatova 2025-yilgi dissertatsiyasida Döstlik köprigining qayta oçilişi va Termiz daryo portiga e’tibor kuçayişini viloyatning mintaqaviy aloqalardagi roli ortişi bilan boğlaydi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Ilmga sadoqat · Denov (2025) · PDF 282",
+    "url": "https://dtpi.uz/wp-content/uploads/2026/03/DTPI-ILMGA-SADOQAT-KITOB.pdf#page=282",
+    "scope": "profile"
+   },
+   {
+    "title": "P. Normamatova · Buxoro davlat universiteti (2025) · PDF 8",
+    "url": "https://api.ziyonet.uz/uploads/books/10001253/hzNnPEU4Dhef9Ay.pdf#page=8",
+    "scope": "publication"
+   }
+  ],
+  "research_highlight": {
+   "year": 2025,
+   "question": {
+    "uz": "Termiz porti va Döstlik köprigi nimani özgartirdi?",
+    "uz_cyrl": "Термиз порти ва Дўстлик кўприги нимани ўзгартирди?",
+    "ru": "Что изменили Термезский порт и мост Дружбы?",
+    "en": "What changed with the port and the Friendship Bridge?"
+   }
+  }
+ },
+ {
+  "id": "xurshida-kulbasheva",
+  "slug": "xurshida-kulbasheva",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Xurşida Kulbaşeva",
+   "uz_cyrl": "Хуршида Кулбашева",
+   "ru": "Хуршида Кулбашева",
+   "en": "Xurshida Kulbasheva"
+  },
+  "aliases": [
+   "Xurshida Xasanovna Kulbasheva",
+   "Khurshida Kulbasheva",
+   "Хуршида Хасановна Кулбашева"
+  ],
+  "territory_id": "denov",
+  "birthplace_wording": "1984-yil 19-mayda Denov tumanida tuğilgan.",
+  "birth_year": 1984,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Denovlik tadqiqotçi Xurşida Kulbaşeva kungaboqar, kunjut va ziğir moylaridan polivinilxloridni egiluvçan qiladigan qöşimçalar olişni örgandi. U moylarning kimyoviy tuzilişini özgartirib, ularni asosiy yumşatuvçi modda bilan birga sinab kördi.",
+   "uz_cyrl": "Деновлик тадқиқотчи Хуршида Кулбашева кунгабоқар, кунжут ва зиғир мойларидан поливинилхлоридни эгилувчан қиладиган қўшимчалар олишни ўрганди. У мойларнинг кимёвий тузилишини ўзгартириб, уларни асосий юмшатувчи модда билан бирга синаб кўрди.",
+   "ru": "Исследовательница из Денау Хуршида Кулбашева изучала, как из подсолнечного, кунжутного и льняного масел получить добавки, придающие поливинилхлориду гибкость. Она изменила химическую структуру масел и испытала их в сочетании с основным пластификатором.",
+   "en": "Denov researcher Xurshida Kulbasheva investigated whether sunflower, sesame and linseed oils could help make PVC more flexible. She modified the chemical structure of the oils and tested them alongside the main softening agent in the plastic."
+  },
+  "achievements": [
+   "2024-yilgi dissertatsiyasida özgartirilgan kungaboqar moyining tarkibi va tuzilişini bir neça usulda, jumladan infraqizil va Raman spektroskopiyasi yordamida tekşirdi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Ilmga sadoqat · Denov (2025) · PDF 228",
+    "url": "https://dtpi.uz/wp-content/uploads/2026/03/DTPI-ILMGA-SADOQAT-KITOB.pdf#page=228",
+    "scope": "profile"
+   },
+   {
+    "title": "X. Kulbasheva · Termiz davlat universiteti (2024) · PDF 19",
+    "url": "https://api.ziyonet.uz/uploads/books/10000014/eznXzlwr1hJJl7b.pdf#page=19",
+    "scope": "publication"
+   }
+  ],
+  "research_highlight": {
+   "year": 2024,
+   "question": {
+    "uz": "Kungaboqar moyi plastmassaga nima uçun qöşiladi?",
+    "uz_cyrl": "Кунгабоқар мойи пластмассага нима учун қўшилади?",
+    "ru": "Зачем пластику подсолнечное масло?",
+    "en": "What can sunflower oil do for plastic?"
+   }
+  }
+ },
+ {
+  "id": "hasan-boriyev",
+  "slug": "hasan-boriyev",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Hasan Böriyev",
+   "uz_cyrl": "Ҳасан Бўриев",
+   "ru": "Хасан Буриев",
+   "en": "Hasan Bo‘riyev"
+  },
+  "aliases": [
+   "Hasan Bo‘riyev",
+   "Hasan Chutbayevich Buriyev",
+   "Хасан Чутбаевич Буриев",
+   "Ҳасан Бўриев",
+   "Hasan Buriev"
+  ],
+  "territory_id": "jarqorgon",
+  "birthplace_wording": "1948-yil 17-sentabrda Jarqörğon tumanidagi «Surxon» sovxozida tuğilgan.",
+  "birth_year": 1948,
+  "death_year": null,
+  "occupation_id": "fan",
+  "summary": {
+   "uz": "Jarqörğonlik biolog Hasan Böriyev Termizda kimyo va biologiyani öqidi. Moskvadagi ilmiy izlanişlarida poliz ekinlarining uruği yetilayotganda uning xususiyatlari qanday özgarişini örgandi. Keyinçalik uni yana bir masala qiziqtirdi. Ösimliklarning xilma-xilligini kelgusi avlodlarga qanday yetkazamiz?",
+   "uz_cyrl": "Жарқўрғонлик биолог Ҳасан Бўриев Термизда кимё ва биологияни ўқиди. Москвадаги илмий изланишларида полиз экинларининг уруғи етилаётганда унинг хусусиятлари қандай ўзгаришини ўрганди. Кейинчалик уни яна бир масала қизиқтирди. Ўсимликларнинг хилма-хиллигини келгуси авлодларга қандай етказамиз?",
+   "ru": "Биолог Хасан Буриев из Джаркургана учился химии и биологии в Термезе. В Москве он исследовал, как меняются свойства семян бахчевых культур по мере созревания. Позднее он обратился к более широкому вопросу о сохранении разнообразия растений для следующих поколений.",
+   "en": "Hasan Bo‘riyev, a biologist from Jarqo‘rg‘on, studied chemistry and biology in Termez. His early research in Moscow followed changes in the seeds of melon crops as they matured. Later he turned to a wider question. How can we keep different kinds of plants available to future generations?"
+  },
+  "achievements": [
+   "2022-yilda hammualliflari bilan yozgan maqolasida Özbekistondagi botanika boğlari, tirik ösimliklar kolleksiyalari va gen banklarining ösimliklarni öz tabiiy muhitidan taşqarida saqlaşdagi örnini yoritdi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Ташкентский государственный аграрный университет · Хасан Буриев",
+    "url": "https://tdau.uz/ru/employees/buriev-hasan-chutbaevich-2/",
+    "scope": "profile"
+   },
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (1990) · PDF 87",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=87",
+    "scope": "profile"
+   },
+   {
+    "title": "Х. Буриев и др. · Academic Research in Educational Sciences 3(7), 2022",
+    "url": "https://www.ares.uz/uz/maqola-sahifasi/sohranenie-i-racionalnoe-ispolzovanie-resursov-bioraznoobraziya-uzbekistana",
+    "scope": "publication"
+   }
+  ],
+  "research_highlight": {
+   "year": 2022,
+   "question": {
+    "uz": "Ösimlik navlarini qayerda saqlaş mumkin?",
+    "uz_cyrl": "Ўсимлик навларини қаерда сақлаш мумкин?",
+    "ru": "Где сохраняют разнообразие растений?",
+    "en": "Where can we preserve plant diversity?"
+   }
+  }
+ },
+ {
+  "id": "zokirjon-zunnunov",
+  "slug": "zokirjon-zunnunov",
+  "collection": "atlas",
+  "status": "approved",
+  "name": {
+   "uz": "Zokirjon Zunnunov",
+   "uz_cyrl": "Зокиржон Зуннунов",
+   "ru": "Зокиржон Зуннунов",
+   "en": "Zokirjon Zunnunov"
+  },
+  "aliases": [
+   "Зокиржон Рузиевич Зуннунов",
+   "Z. R. Zunnunov",
+   "Zokirjon Ro‘ziyevich Zunnunov"
+  ],
+  "territory_id": "jarqorgon",
+  "birthplace_wording": "1947-yil 26-dekabrda Jarqörğon tumanidagi «Surxon» sovxozida tuğilgan.",
+  "birth_year": 1947,
+  "death_year": null,
+  "occupation_id": "tibbiyot",
+  "summary": {
+   "uz": "Jarqörğonda tuğilgan Zokirjon Zunnunov Toşkentda tibbiyotni örganib, 1977-yilda Surxondaryoga qaytdi. Termizda u qiş va bahorda afğon şamoli esgan kunlar hamda yozning jazirama kunlarida tez yordamga murojaatlar soni qanday özgarişini tekşirdi.",
+   "uz_cyrl": "Жарқўрғонда туғилган Зокиржон Зуннунов Тошкентда тиббиётни ўрганиб, 1977 йилда Сурхондарёга қайтди. Термизда у қиш ва баҳорда афғон шамоли эсган кунлар ҳамда ёзнинг жазирама кунларида тез ёрдамга мурожаатлар сони қандай ўзгаришини текширди.",
+   "ru": "Уроженец Джаркурганского района Зокиржон Зуннунов учился медицине в Ташкенте и в 1977 году вернулся в Сурхандарью. В Термезе он изучал, как менялось число обращений за скорой помощью в дни зимнего и весеннего «афганца» и во время летнего зноя.",
+   "en": "Born in Jarqo‘rg‘on district, Zokirjon Zunnunov studied medicine in Tashkent and returned to Surkhandarya in 1977. In Termez he asked how demand for emergency care varied on days when the Afghan wind blew in winter and spring, and on days of intense summer heat."
+  },
+  "achievements": [
+   "2013-yilgi maqolasida 2006–2008-yillarda yurak-qon tomir kasalliklari zörayişi sababli tez yordamga qilingan 32 339 ta murojaatni ob-havo kuzatuvlari bilan soliştirdi."
+  ],
+  "works": [],
+  "international": [],
+  "sources": [
+   {
+    "title": "Б. Қодиров · Сурхондарё олимлари (1990) · PDF 114",
+    "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=114",
+    "scope": "profile"
+   },
+   {
+    "title": "З. Р. Зуннунов · Терапевтический архив 85(9), 11–17 (2013)",
+    "url": "https://journals.rcsi.science/0040-3660/article/view/31301",
+    "scope": "publication"
+   }
+  ],
+  "research_highlight": {
+   "year": 2013,
+   "question": {
+    "uz": "Afğon şamoli esgan kunlarni şifokor qanday örgandi?",
+    "uz_cyrl": "Афғон шамоли эсган кунларни шифокор қандай ўрганди?",
+    "ru": "Как врач исследовал дни с ветром «афганцем»?",
+    "en": "How did a doctor study the Afghan wind?"
    }
   }
  }

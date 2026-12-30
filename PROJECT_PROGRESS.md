@@ -140,3 +140,7 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 ## 2026-12-30 · Research since independence
 - Added three biographies and expanded five with original papers or dissertation records. The science page features eight research questions, with links from the directory and profiles. PDF 177 now links to Toshtemir Ostonaqulov, bringing the 1990 scan to 35 linked entries and 184 unlinked.
 - 122 regression checks, 5,236 pages. Tested the eight profiles, the research section and the book index in Chromium across four editions at 320 and 1,280 px.
+
+## 2026-12-30 · Research selection expanded
+- Added five scholars and expanded three profiles. The science section now features 16 studies, with eight more available on expansion. The book index links 37 of 219 entries and leaves 182 for later review.
+- 125 checks passed, 5,256 pages built. Verified both indexes, keyboard expansion, all 16 profiles and their source links in four editions on 320 and 1,280 px screens.
