@@ -28,6 +28,7 @@
     },
     {
       "file": "angor-55-e547b.jpg",
+      "preview_size": [960, 704],
       "year": "2006",
       "author": "ALFGRN",
       "source": "https://commons.wikimedia.org/wiki/File:Balalyk_Tepe_painting,_1st_half_of_7th_century_CE.jpg",
@@ -42,6 +43,7 @@
     },
     {
       "file": "angor-24-ca9c3.jpg",
+      "preview_size": [960, 720],
       "year": "2025",
       "author": "Alexander A. Fomichev",
       "source": "https://commons.wikimedia.org/wiki/File:Varanus_griseus_caspius_Kattakum.jpg",
@@ -58,6 +60,7 @@
   "bandixon": [
     {
       "file": "bandixon-96-baf8e.jpg",
+      "preview_size": [960, 588],
       "year": "2023",
       "author": "Şaxzod Mirzayev",
       "source": "https://commons.wikimedia.org/wiki/File:Bandixon_qishloqlari.jpg",
@@ -73,6 +76,7 @@
   "boysun": [
     {
       "file": "boysun-8d-abf06.jpg",
+      "preview_size": [960, 640],
       "year": "2026",
       "author": "Iaa2023",
       "source": "https://commons.wikimedia.org/wiki/File:Darband_darasi_manzarasi_24.jpg",
@@ -81,6 +85,7 @@
     },
     {
       "file": "boysun-33-fe217.jpg",
+      "preview_size": [960, 638],
       "year": "2026",
       "author": "Iaa2023",
       "source": "https://commons.wikimedia.org/wiki/File:Sayrob_chinorining_ichki_ko%CA%BBrinishi._Chinor_ichidagi_xona.jpg",
@@ -95,6 +100,7 @@
     },
     {
       "file": "boysun-c6-cf05e.jpg",
+      "preview_size": [960, 729],
       "year": "2017",
       "author": "Julija Ustinova",
       "source": "https://commons.wikimedia.org/wiki/File:Boybuloq_Cave_Entrance_with_Elena_Ljubavina.jpg",
@@ -117,6 +123,7 @@
     },
     {
       "file": "boysun-53-117c0.jpg",
+      "preview_size": [960, 640],
       "year": "2023",
       "author": "Relisa Granovskaya",
       "source": "https://commons.wikimedia.org/wiki/File:2023.06.08_Kashkadarya%26Surhandarya_080.jpg",
@@ -193,6 +200,7 @@
     },
     {
       "file": "denov-2c-1cc84.jpg",
+      "preview_size": [960, 720],
       "year": "2009",
       "author": "Betta27",
       "source": "https://commons.wikimedia.org/wiki/File:Denov_madrasa_Sayid_Atalik.JPG",
@@ -221,6 +229,7 @@
     },
     {
       "file": "denov-2e-fb528.jpg",
+      "preview_size": [960, 640],
       "year": "2021",
       "author": "Jonibek Qo'zimurodov",
       "source": "https://commons.wikimedia.org/wiki/File:Xoja_Alouddin_Attor_ziyoratgohi_1.jpg",
@@ -305,6 +314,7 @@
     },
     {
       "file": "jarqorgon-85-63a89.jpg",
+      "preview_size": [960, 640],
       "year": "2026",
       "author": "Iaa2023",
       "source": "https://commons.wikimedia.org/wiki/File:Jarqo%CA%BBrg%CA%BBon_minorasi_12.jpg",
@@ -370,6 +380,7 @@
   "muzrabot": [
     {
       "file": "muzrabot-01-bf2ad.jpg",
+      "preview_size": [960, 640],
       "year": "2018",
       "author": "Bruce Allardice",
       "source": "https://commons.wikimedia.org/wiki/File:Termez_Kampyr_Tepe_(Alexandria_Oxiana)_end_4th_cent_BCE-1st_cent_CE_Hellenistic_Port_Citadel.jpg",
@@ -454,6 +465,7 @@
     },
     {
       "file": "oltinsoy-0e-30bbd.jpg",
+      "preview_size": [960, 640],
       "year": "2024",
       "author": "Jonibek Qo'zimurodov",
       "source": "https://commons.wikimedia.org/wiki/File:So%27fi_Olloyor_ziyoratgohi_(1).jpg",
@@ -477,6 +489,7 @@
     },
     {
       "file": "qiziriq-36-5cbee.jpg",
+      "preview_size": [960, 720],
       "year": "2025",
       "author": "Bekipediya",
       "source": "https://commons.wikimedia.org/wiki/File:Qiziriq_tumanidagi_monument.jpg",
@@ -505,6 +518,7 @@
   "qumqorgon": [
     {
       "file": "qumqorgon-92-f9b4b.jpg",
+      "preview_size": [960, 616],
       "year": "2018",
       "author": "Jonibek Qo'zimurodov",
       "source": "https://commons.wikimedia.org/wiki/File:Iskandar_ko%CA%BBprigi_-_6.jpg",
@@ -546,6 +560,7 @@
   "sariosiyo": [
     {
       "file": "sariosiyo-8b-8bc34.jpg",
+      "preview_size": [960, 640],
       "year": "2020",
       "author": "Jonibek Qo'zimurodov",
       "source": "https://commons.wikimedia.org/wiki/File:Sangardak_sharsharasi_-_17.jpg",
@@ -590,6 +605,7 @@
   "sherobod": [
     {
       "file": "sherobod-be-7b06d.jpg",
+      "preview_size": [960, 640],
       "year": "2019",
       "author": "Jonibek Qo'zimurodov",
       "source": "https://commons.wikimedia.org/wiki/File:Surxon_davlat_qo%E2%80%98riqxonasi_(10).jpg",
@@ -598,6 +614,7 @@
     },
     {
       "file": "sherobod-13-a34f3.jpg",
+      "preview_size": [960, 640],
       "year": "2018",
       "author": "Jonibek Qo'zimurodov",
       "source": "https://commons.wikimedia.org/wiki/File:Zarautsoy_rasmlari_-_6.jpg",
@@ -606,6 +623,7 @@
     },
     {
       "file": "sherobod-d2-e7f7e.jpg",
+      "preview_size": [960, 640],
       "year": "2022",
       "author": "Jonibek Qo'zimurodov",
       "source": "https://commons.wikimedia.org/wiki/File:Iso_At-Termiziy_ziyoratgohi_-_26.jpg",
@@ -624,6 +642,7 @@
   "shorchi": [
     {
       "file": "shorchi-64-51641.jpg",
+      "preview_size": [960, 720],
       "year": null,
       "author": "Betta27",
       "source": "https://commons.wikimedia.org/wiki/File:Dalverzine_Tepe_-_Denau_-_Surkhandarya.JPG",
@@ -703,6 +722,7 @@
     },
     {
       "file": "termiz-tumani-dc-dd16e.jpg",
+      "preview_size": [960, 639],
       "year": "2010",
       "author": "Bradley Lail / U.S. Air Force via ISAF",
       "source": "https://commons.wikimedia.org/wiki/File:The_friendship_bridge_connects_Mangusar,_Uzbekistan_and_Hariatan,_Afghanistan.jpg",
@@ -731,6 +751,7 @@
     },
     {
       "file": "termiz-tumani-4a-5867f.jpg",
+      "preview_size": [960, 640],
       "year": "2009",
       "author": "TwoWings",
       "source": "https://commons.wikimedia.org/wiki/File:Kirk-Kiz_fortress_-_Interior-6.jpg",
@@ -753,6 +774,7 @@
     },
     {
       "file": "termiz-tumani-7b-0c960.jpg",
+      "preview_size": [960, 640],
       "year": "2025",
       "author": "Farkhod Sayd",
       "source": "https://commons.wikimedia.org/wiki/File:Sulton_Saodat_Komplex.jpg",
@@ -767,6 +789,7 @@
     },
     {
       "file": "termiz-tumani-dd-8ebac.jpg",
+      "preview_size": [960, 640],
       "year": "2008",
       "author": "Arian Zwegers",
       "source": "https://commons.wikimedia.org/wiki/File:Termiz,_Fayoz-Tepe_(6240998331).jpg",
@@ -795,6 +818,7 @@
     },
     {
       "file": "termiz-tumani-eb-e7ee9.jpg",
+      "preview_size": [960, 640],
       "year": "2023",
       "author": "Marat Nadjibaev",
       "source": "https://commons.wikimedia.org/wiki/File:Qoratepa-11.jpg",
@@ -803,6 +827,7 @@
     },
     {
       "file": "termiz-tumani-5d-399a2.jpg",
+      "preview_size": [960, 633],
       "year": "2022",
       "author": "Muso",
       "source": "https://commons.wikimedia.org/wiki/File:Zurmala_Stupa.jpg",
@@ -811,6 +836,7 @@
     },
     {
       "file": "termiz-tumani-c7-db22c.jpg",
+      "preview_size": [960, 713],
       "year": null,
       "author": "Lechhansl",
       "source": "https://commons.wikimedia.org/wiki/File:Khakim-at-Termezi-Komplex_Gesamt.jpg",
@@ -819,6 +845,7 @@
     },
     {
       "file": "termiz-tumani-b3-ca0ab.jpg",
+      "preview_size": [960, 640],
       "year": "2022",
       "author": "Jonibek Qo'zimurodov",
       "source": "https://commons.wikimedia.org/wiki/File:Kokildor_ota_2.jpg",
@@ -827,6 +854,7 @@
     },
     {
       "file": "termiz-tumani-db-80063.jpg",
+      "preview_size": [960, 649],
       "year": "2020",
       "author": "Jonibek Qo'zimurodov",
       "source": "https://commons.wikimedia.org/wiki/File:Payg%27ambar_oroli_01.jpg",
@@ -835,6 +863,7 @@
     },
     {
       "file": "termiz-tumani-ec-d94d5.jpg",
+      "preview_size": [960, 596],
       "year": "2020",
       "author": "Jonibek Qo'zimurodov",
       "source": "https://commons.wikimedia.org/wiki/File:Zulkifl_maqbarasi16.jpg",
@@ -843,6 +872,7 @@
     },
     {
       "file": "termiz-tumani-cb-8b38e.jpg",
+      "preview_size": [960, 640],
       "year": "2018",
       "author": "Bruce Allardice",
       "source": "https://commons.wikimedia.org/wiki/File:Old_Termez_Walls.jpg",
@@ -851,6 +881,7 @@
     },
     {
       "file": "termiz-tumani-4c-266e5.jpg",
+      "preview_size": [960, 478],
       "year": "2022",
       "author": "Netelo",
       "source": "https://commons.wikimedia.org/wiki/File:Hermitage_hall_053_-_02.jpg",
@@ -916,6 +947,7 @@
     },
     {
       "file": "uzun-1a-81318.jpg",
+      "preview_size": [960, 432],
       "year": "2023",
       "author": "Davlat ekologiya qo‘mitasi Matbuot xizmati",
       "source": "https://commons.wikimedia.org/wiki/File:Bobotog%27.jpg",
@@ -986,6 +1018,7 @@
     },
     {
       "file": "termiz-shahri-9e-04773.jpg",
+      "preview_size": [960, 540],
       "year": "2022",
       "author": "Yormatov Javohir",
       "source": "https://commons.wikimedia.org/wiki/File:Termiz_hayvonot_bog%27i.jpg",
@@ -994,6 +1027,7 @@
     },
     {
       "file": "termiz-shahri-b5-7fcd7.jpg",
+      "preview_size": [960, 517],
       "year": "2018",
       "author": "Sue Fleckney",
       "source": "https://commons.wikimedia.org/wiki/File:Termez_Archaeological_Museum,_Termez,_Uzbekistan.jpg",

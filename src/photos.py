@@ -10,6 +10,38 @@ class PhotoHistory:
         self.albums = albums
         self.assets = base + "/assets/album/"
 
+        # Each album's first selected landscape also represents its district.
+        self.previews = {}
+        for area, photos in albums.items():
+            for photo in photos:
+                if 'preview_size' not in photo:
+                    continue
+                for section in ('hudud/', 'tarix/hudud/', self.path):
+                    self.previews.setdefault(section + area + '/', photo)
+                if 'site' in photo:
+                    self.previews['yodgorliklar/' + photo['site'] + '/'] = photo
+        for story in site.stories:
+            source = (story.get('photo') or {}).get('source_url')
+            match = next((p for p in self.previews.values() if p['source'] == source), None)
+            if match:
+                self.previews['hikoyalar/' + story['slug'] + '/'] = match
+        self.default_preview = self.previews['yodgorliklar/darband-darasi-temir-darvoza/']
+
+    def sharing_tags(self, lang, path, origin):
+        photo = self.previews.get(path, self.default_preview)
+        url = escape(origin + self.assets + photo['file'])
+        width, height = photo['preview_size']
+        credit = escape(' · '.join(filter(None, (photo['author'], photo['license']))))
+        alt = self.caption(lang, photo) + ' · ' + credit
+        return f"""<meta property="og:image" content="{url}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="{width}">
+<meta property="og:image:height" content="{height}">
+<meta property="og:image:alt" content="{alt}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{url}">
+<meta name="twitter:image:alt" content="{alt}">"""
+
     def title(self, lang):
         return self.site.L(lang, 'Surxon keça va bugun', 'Сурхон кеча ва бугун',
                            'Сурхан вчера и сегодня', 'Surkhandarya then and now')

@@ -268,4 +268,42 @@ document.querySelectorAll('[data-storycat]').forEach(b=>b.onclick=()=>{document.
 var rs=document.getElementById('random-story');if(rs)rs.onclick=()=>{var l=[...document.querySelectorAll('.story-card a')];location.href=l[Math.floor(Math.random()*l.length)].href};
 
 window.zoomMap=function(btn,f){var svg=btn.parentElement.nextElementSibling,g=svg.querySelector('.map-g');var z=parseFloat(g.dataset.z||1)*f;z=Math.max(.6,Math.min(4,z));g.dataset.z=z;g.setAttribute('transform','translate('+(400-400*z)+' '+(310-310*z)+') scale('+z+')');};
-document.querySelectorAll('details.nav-group').forEach(function(d){d.addEventListener('toggle',function(){if(d.open)document.querySelectorAll('details.nav-group').forEach(function(o){if(o!==d)o.open=false;});});});
+// Without JavaScript the navigation stays visible and native disclosures still work.
+(function () {
+  const header = document.querySelector(".top");
+  const toggle = header && header.querySelector(".nav-toggle");
+  if (!toggle) return;
+  const groups = header.querySelectorAll("details.nav-group");
+  const mobile = matchMedia("(max-width:1080px)");
+  function closeGroups(except) {
+    groups.forEach(group => { if (group !== except) group.open = false; });
+  }
+  function closeMenu() {
+    closeGroups();
+    toggle.setAttribute("aria-expanded", "false");
+  }
+  toggle.hidden = false;
+  toggle.addEventListener("click", () => {
+    if (toggle.getAttribute("aria-expanded") === "true") closeMenu();
+    else toggle.setAttribute("aria-expanded", "true");
+  });
+  groups.forEach(group => group.addEventListener("toggle", () => {
+    if (group.open) closeGroups(group);
+  }));
+  document.addEventListener("click", event => {
+    if (!header.contains(event.target)) closeMenu();
+  });
+  header.addEventListener("keydown", event => {
+    if (event.key !== "Escape") return;
+    const active = header.querySelector("details[open]");
+    if (active) {
+      active.open = false;
+      active.querySelector("summary").focus();
+    } else if (mobile.matches) {
+      closeMenu();
+      toggle.focus();
+    }
+  });
+  mobile.addEventListener("change", closeMenu);
+  window.addEventListener("pageshow", closeMenu);
+})();
