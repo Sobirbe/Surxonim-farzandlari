@@ -144,3 +144,7 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 ## 2026-12-30 · Research selection expanded
 - Added five scholars and expanded three profiles. The science section now features 16 studies, with eight more available on expansion. The book index links 37 of 219 entries and leaves 182 for later review.
 - 125 checks passed, 5,256 pages built. Verified both indexes, keyboard expansion, all 16 profiles and their source links in four editions on 320 and 1,280 px screens.
+
+## 2026-12-30 · Scholar portraits
+- All 16 featured profiles and research cards have portrait access. Stored Chori Normurodov’s existing Commons image and Shapulat Shaydullayev’s figure locally with attribution. Fourteen photos remain at the source. No generated likenesses.
+- Checked 129 tests and a 5,256-page build. Verified 16 portrait destinations, keyboard expansion, source credits and image decoding in each edition at 320 and 1,280 px.

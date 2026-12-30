@@ -2093,6 +2093,11 @@
     "ru": "Как молодёжь включается в общественную жизнь?",
     "en": "What did a youth organiser study in psychology?"
    }
+  },
+  "portrait_link": {
+   "url": "https://cdn.uza.uz/2026/02/17/11/06/Ecn3pRT3kCAjl4o1MN6P5JH6er80MQe1_normal.jpg",
+   "source_url": "https://uza.uz/uz/posts/yoshlar-tarbiyasiga-munosib-hissa-qoshayotgan-mutaxassis_820306",
+   "credit": "Jonibek Qo‘zimurodov · O‘zA"
   }
  },
  {
@@ -3206,6 +3211,11 @@
     "ru": "Сколько видов грибов нашли в дендрарии Денау?",
     "en": "How many fungal species were recorded in Denov’s arboretum?"
    }
+  },
+  "portrait_link": {
+   "url": "https://kpi.dtpi.uz/storage/users/image/1781842085_Sodiqova%20D.jpg",
+   "source_url": "https://kpi.dtpi.uz/staff/profile/3482012046",
+   "credit": "Denov tadbirkorlik va pedagogika instituti"
   }
  },
  {
@@ -4209,6 +4219,11 @@
     "ru": "Откуда взялось название Тобатош?",
     "en": "How did Tobatosh get its name?"
    }
+  },
+  "portrait_link": {
+   "url": "https://upload.wikimedia.org/wikipedia/uz/5/58/Saypulla_Tursunov.JPG",
+   "source_url": "https://uz.wikipedia.org/wiki/Fayl:Saypulla_Tursunov.JPG",
+   "credit": "MaxammadRah · uz.wikipedia.org"
   }
  },
  {
@@ -4829,6 +4844,11 @@
     "ru": "Как оценить радиус нейтронной звезды?",
     "en": "How can we estimate the radius of a neutron star?"
    }
+  },
+  "portrait_link": {
+   "url": "https://manhattan.edu/sites/default/files/styles/square_400/public/profile-pictures/456729.jpg?h=ab622562&itok=6SNWSPpd",
+   "source_url": "https://manhattan.edu/directory/farrukh.fattoyev",
+   "credit": "Manhattan University"
   }
  },
  {
@@ -6022,8 +6042,7 @@
    "author": "SIisj",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3AChori_Normurodov.jpg",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chori%20Normurodov.jpg?width=800"
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chori_Normurodov.jpg"
   },
   "research_highlight": {
    "year": 2026,
@@ -13322,7 +13341,12 @@
    "Sirojiddin Zayniyeviç Mirzayev",
    "Сирожиддин Зайниевич Мирзаев",
    "Sirojiddin Z. Mirzaev"
-  ]
+  ],
+  "portrait_link": {
+   "url": "https://tersu.uz/uploads/alumni/66/l_06f577b069370728763789b9cef0b055.jpeg",
+   "source_url": "https://tersu.uz/alumni/view/66",
+   "credit": "Termiz davlat universiteti"
+  }
  },
  {
   "id": "orif-butayev",
@@ -14819,6 +14843,11 @@
     "ru": "Как менялось засоление полей Джизакской области?",
     "en": "How did soil salinity change in Jizzakh?"
    }
+  },
+  "portrait_link": {
+   "url": "https://nuu.uz/wp-content/uploads/2025/04/ASCyplYQkY3zdfOsfcx5FIMHvlqxZJWBRrFh8CZB.png",
+   "source_url": "https://nuu.uz/teacher/kulmatov-rashid-anarovich/",
+   "credit": "O‘zbekiston Milliy universiteti"
   }
  },
  {
@@ -14873,6 +14902,11 @@
     "ru": "Что важно при отборе розовых томатов помимо цвета?",
     "en": "What matters beyond colour in a pink tomato?"
    }
+  },
+  "portrait_link": {
+   "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=65",
+   "source_url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=65",
+   "credit": "Б. Қодиров · Сурхондарё олимлари · 1990 · PDF 65"
   }
  },
  {
@@ -15046,6 +15080,15 @@
     "ru": "Что обнаружили археологи в Бургуткургане?",
     "en": "What did the team uncover at Burgut Kurgan?"
    }
+  },
+  "photo": {
+   "file": "shapulat-shaydullayev.png",
+   "kind": "portrait",
+   "author": "Ш. Б. Абдуллоев, А. Г. Ситдиков, А. М. Курбонов, Е. Е. Воробьева",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.evrazstep.ru/index.php/aes/article/view/1660",
+   "source_name": "Археология евразийских степей · 2025 · 4 · Fig. 1"
   }
  },
  {
@@ -15106,6 +15149,11 @@
     "ru": "Куда шла вода из Денау по каналу?",
     "en": "Where did the canal from Denov carry water?"
    }
+  },
+  "portrait_link": {
+   "url": "https://hemis.dtpi.uz/static/crop/4/0/320__90_4042250777.jpg",
+   "source_url": "https://kpi.dtpi.uz/staff/profile/3482012066",
+   "credit": "Denov tadbirkorlik va pedagogika instituti"
   }
  },
  {
@@ -15166,6 +15214,11 @@
     "ru": "Какие три сорта картофеля отобрали из 29?",
     "en": "Which three potato varieties stood out among 29?"
    }
+  },
+  "portrait_link": {
+   "url": "https://arm.ssuv.uz/journal/pdf_69745041612f1.pdf#page=63",
+   "source_url": "https://arm.ssuv.uz/journal/pdf_69745041612f1.pdf#page=63",
+   "credit": "O‘zbekiston qishloq va suv xo‘jaligi · 2024 · 4 · PDF 63"
   }
  },
  {
@@ -15226,6 +15279,11 @@
     "ru": "Как в Сурхандарье появился тонковолокнистый хлопок?",
     "en": "How did fine-fibre cotton reach Surkhandarya?"
    }
+  },
+  "portrait_link": {
+   "url": "https://hemis.dtpi.uz/static/crop/3/3/320__90_3355560776.jpg",
+   "source_url": "https://kpi.dtpi.uz/staff/profile/3482012065",
+   "credit": "Denov tadbirkorlik va pedagogika instituti"
   }
  },
  {
@@ -15280,6 +15338,11 @@
     "ru": "Что изменили Термезский порт и мост Дружбы?",
     "en": "What changed with the port and the Friendship Bridge?"
    }
+  },
+  "portrait_link": {
+   "url": "https://dtpi.uz/wp-content/uploads/2026/03/DTPI-ILMGA-SADOQAT-KITOB.pdf#page=282",
+   "source_url": "https://dtpi.uz/wp-content/uploads/2026/03/DTPI-ILMGA-SADOQAT-KITOB.pdf#page=282",
+   "credit": "Ilmga sadoqat · Denov · PDF 282"
   }
  },
  {
@@ -15334,6 +15397,11 @@
     "ru": "Зачем пластику подсолнечное масло?",
     "en": "What can sunflower oil do for plastic?"
    }
+  },
+  "portrait_link": {
+   "url": "https://hemis.dtpi.uz/static/crop/2/3/320__90_2378752449.jpg",
+   "source_url": "https://kpi.dtpi.uz/staff/profile/3402112118",
+   "credit": "Denov tadbirkorlik va pedagogika instituti"
   }
  },
  {
@@ -15395,6 +15463,11 @@
     "ru": "Где сохраняют разнообразие растений?",
     "en": "Where can we preserve plant diversity?"
    }
+  },
+  "portrait_link": {
+   "url": "https://tdau.uz/wp-content/uploads/2025/05/photo_2025-05-05_19-39-26-5.jpg",
+   "source_url": "https://tdau.uz/ru/employees/buriev-hasan-chutbaevich-2/",
+   "credit": "Toshkent davlat agrar universiteti"
   }
  },
  {
@@ -15449,6 +15522,11 @@
     "ru": "Как врач исследовал дни с ветром «афганцем»?",
     "en": "How did a doctor study the Afghan wind?"
    }
+  },
+  "portrait_link": {
+   "url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=114",
+   "source_url": "https://www.ziyouz.com/books/tarixiy/Surxondaryolik%20olimlar%20%28B.Qodirov%29.pdf#page=114",
+   "credit": "Б. Қодиров · Сурхондарё олимлари · 1990 · PDF 114"
   }
  }
 ]
