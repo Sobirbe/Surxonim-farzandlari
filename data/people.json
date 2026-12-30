@@ -170,7 +170,12 @@
     "country": "AQŞ",
     "kind": "Doktorantura",
     "period": "2023–2026",
-    "note": "Sirakuza universiteti Maxwell maktabi; himoya 2026-yil 6-may"
+    "note": "Sirakuza universiteti Maxwell maktabi; himoya 2026-yil 6-may",
+    "translations": {
+     "uz_cyrl": {"country": "АҚШ", "kind": "Докторантура", "note": "Сиракуза университетининг Максвелл мактабида 2026 йил 6 май куни диссертациясини ҳимоя қилган."},
+     "ru": {"country": "США", "kind": "Докторантура", "note": "6 мая 2026 года защитил диссертацию в Школе Максвелла Сиракузского университета."},
+     "en": {"country": "United States", "kind": "Doctoral studies", "note": "He defended his dissertation at Syracuse University’s Maxwell School on 6 May 2026."}
+    }
    }
   ],
   "sources": [
@@ -952,7 +957,12 @@
     "country": "Hindiston, Angliya, Afğoniston, Efiopiya",
     "kind": "Öqituvçilik",
     "period": "",
-    "note": "Manbalarda sanalar aniq berilmagan"
+    "note": "Manbalarda sanalar aniq berilmagan",
+    "translations": {
+     "uz_cyrl": {"country": "Ҳиндистон, Англия, Афғонистон ва Эфиопия", "kind": "Ўқитувчилик", "note": "Манбаларда аниқ саналар кўрсатилмаган."},
+     "ru": {"country": "Индия, Англия, Афганистан и Эфиопия", "kind": "Преподавание", "note": "В источниках не указаны точные даты."},
+     "en": {"country": "India, England, Afghanistan and Ethiopia", "kind": "Teaching", "note": "The sources do not give exact dates."}
+    }
    }
   ],
   "sources": [

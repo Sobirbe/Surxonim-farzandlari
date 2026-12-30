@@ -395,5 +395,51 @@ check("one portrait link per research card in all editions", all(
     site.research_section(lang, site.atlas).count('class="portrait-link"') == len(featured)
     for lang in LANGS))
 
+# Regressions for the shared navigation, language-specific labels and previews.
+from unittest.mock import patch
+from build import BASE, SITE_ORIGIN, esc, mfield
+
+check("one mobile control and native submenus in every edition", all(
+    nav.count('aria-controls="site-menu"') == nav.count('id="site-menu"') == 1
+    and nav.count('<details class="nav-group') == 4
+    and nav.count('class="nav-group cur"') == 1
+    and all(site.url(target, 'tarix/') in nav for target in LANGS)
+    for lang in LANGS for nav in [site.nav(lang, "tarix/", "tarix/")]))
+check("international profiles have translations for each edition", all(
+    entry["translations"][lang].get(field)
+    for p in site.atlas for entry in p.get("international", [])
+    for lang in LANGS if lang != "uz" for field in ("country", "kind", "note")))
+madrasa = site.history.sites["said-otaliq-madrasasi"]
+check("Said Otaliq public domain credit links directly to the photograph", all(
+    'href="None"' not in credit and 'href=""' not in credit
+    and 'href="https://commons.wikimedia.org/wiki/File:Denov_madrasa_Sayid_Atalik.JPG"' in credit
+    and "Betta27" in credit for lang in LANGS for credit in [site.photo_credit(madrasa, lang)]))
+with patch.object(site, "page") as render:
+    for lang in ("en","ru"):
+        site.world(lang)
+        content = render.call_args.args[3]
+        check("international study and teaching translated in " + lang,
+              "Doktorantura" not in content and "Manbalarda" not in content
+              and ("Doctoral studies" if lang == "en" else "Докторантура") in content)
+        site.directory(lang)
+        directory = render.call_args.args[3]
+        check("localized monument periods and map labels in " + lang,
+              all(f'<span class="p-meta">{esc(mfield(m,"era",lang))}</span>' in directory
+                  for m in site.monuments if mfield(m,"era",lang))
+              and " mahallasi" not in site.mahalla_title(lang, "B"))
+check("all district previews come from the matching album", all(
+    site.photos.previews['hudud/' + area + '/'] in album for area,album in albums.items()))
+check("every preview has a local JPEG, dimensions and accessible social metadata", all(
+    (ROOT / "assets/album" / ph["file"]).is_file() and ph["file"].endswith(".jpg")
+    and ph["preview_size"][0] >= 600 and ph["preview_size"][1] >= 315
+    and tags.count(SITE_ORIGIN + BASE + "/assets/album/" + ph["file"]) == 2
+    and all(key in tags for key in ("og:image:alt","twitter:image:alt","og:image:width","og:image:height"))
+    for path,ph in site.photos.previews.items() for lang in LANGS
+    for tags in [site.photos.sharing_tags(lang,path,SITE_ORIGIN)]))
+check("fallback preview uses Darband Gorge in all languages", all(
+    site.photos.sharing_tags(lang, "", SITE_ORIGIN) ==
+    site.photos.sharing_tags(lang, "yodgorliklar/darband-darasi-temir-darvoza/", SITE_ORIGIN)
+    for lang in LANGS))
+
 print(f"\n{len(failures)} failures")
 sys.exit(1 if failures else 0)

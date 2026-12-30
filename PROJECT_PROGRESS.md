@@ -148,3 +148,8 @@ Repo Sobirbe/Surxonim-farzandlari pushed 2026-12-27 (37 atlas + 13 historical, E
 ## 2026-12-30 · Scholar portraits
 - All 16 featured profiles and research cards have portrait access. Stored Chori Normurodov’s existing Commons image and Shapulat Shaydullayev’s figure locally with attribution. Fourteen photos remain at the source. No generated likenesses.
 - Checked 129 tests and a 5,256-page build. Verified 16 portrait destinations, keyboard expansion, source credits and image decoding in each edition at 320 and 1,280 px.
+
+## 2026-12-30 · Navigation, translations and link previews
+- Replaced the clipped mobile header with an expandable menu and wrapping shortcuts. Localized international entries, catalogue periods, map labels and image alternatives. Corrected the Said Otaliq credit to Betta27’s original file.
+- Selected 34 credited album photos for sharing. Pages without a selected photo use Darband Gorge.
+- 139 checks passed. Verified 5,256 canonical URLs and preview images, zero missing internal targets or fragments, and History navigation in four languages at 320, 360, 390, 768, 1,081 and 1,280 px.
