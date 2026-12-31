@@ -326,3 +326,17 @@ window.zoomMap=function(btn,f){var svg=btn.parentElement.nextElementSibling,g=sv
   p.appendChild(b);
   title.insertAdjacentElement("afterend", p);
 })();
+
+// District pages: frame the small map around the whole outline so nothing is cut off.
+(function () {
+  if (!/\/hudud\/[a-z-]+\/(?:index\.html)?$/.test(location.pathname)) return;
+  var svg = document.querySelector("main .place-grid svg");
+  if (!svg || !svg.getBBox) return;
+  var box = svg.getBBox();
+  if (!box.width || !box.height) return;
+  var pad = Math.max(box.width, box.height) * 0.06;
+  svg.setAttribute("viewBox", [box.x - pad, box.y - pad, box.width + 2 * pad, box.height + 2 * pad].join(" "));
+  svg.removeAttribute("height");
+  svg.style.height = "auto";
+  svg.style.maxHeight = "320px";
+})();
