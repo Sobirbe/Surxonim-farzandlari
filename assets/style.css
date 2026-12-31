@@ -283,3 +283,6 @@ main.wrap:has(.map-layout){max-width:1560px}
 .portrait-ref .small{font-size:13px}
 .portrait-full{display:inline-block;border-radius:50%}
 .more-research summary{cursor:pointer;padding:12px;text-align:center;color:var(--accent);font-weight:600;border-block:1px solid var(--rule)}
+
+/* Full-width layout on larger screens */
+@media(min-width:761px){.wrap,main.wrap:has(.map-layout){max-width:none;padding-inline:clamp(20px,4vw,72px)}}
