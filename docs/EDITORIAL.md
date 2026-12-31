@@ -22,7 +22,7 @@ from all public output (verified by tests on the allowlist).
   file only; nothing is sent or collected until an approved private backend
   exists. Submissions must never go to public issues.
 - On a substantiated correction: fix the record, keep provenance, rebuild,
-  note the change in PROJECT_PROGRESS.md. On withdrawal: set
+  note the change in the commit message. On withdrawal: set
   `status:"withdrawn"`, rebuild, confirm absence from HTML, data.json and
   sitemap.
 - No telephone numbers, guessed emails, personal addresses or minors' contact

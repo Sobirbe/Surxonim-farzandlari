@@ -31,7 +31,7 @@ No dependencies beyond Python 3. Output is plain static HTML/CSS/JS.
   spellings and Cyrillic), Uzbek Cyrillic, Russian, English UI.
 
 ## Deployment
-Not yet authorised. Static `dist/` can go to GitHub Pages / any static host;
-see PROJECT_PROGRESS.md for state and the pending deployment decision.
+A push to `main` tests, builds and publishes the site to GitHub Pages
+(`.github/workflows/pages.yml`).
 Rollback = redeploy previous `dist/` build; data refresh failures keep the
 last valid dataset because generation is local and validated before writing.
