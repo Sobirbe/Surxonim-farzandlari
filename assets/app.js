@@ -128,7 +128,14 @@
                  (!fo || !fo.value || li.dataset.occupation === fo.value);
         li.hidden = !ok; if (ok) shown++;
       });
-      if (count) count.textContent = shown + " / " + items.length;
+      if (count) {
+        var isPerson = function (li) { return !!li.querySelector('a[href*="/shaxs/"]'); };
+        var people = items.filter(isPerson);
+        var found = people.filter(function (li) { return !li.hidden; }).length;
+        var lang = (location.pathname.match(/\/(uz-cyrl|ru|en)\//) || [])[1];
+        var word = {"uz-cyrl": ["шахс", "жой"], ru: ["личности", "места"], en: ["people", "places"]}[lang] || ["şaxs", "joy"];
+        count.textContent = word[0] + ": " + found + " / " + people.length + " · " + word[1] + ": " + (shown - found);
+      }
       if (none) none.hidden = shown !== 0;
       if (push) {
         var p = new URLSearchParams();
