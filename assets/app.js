@@ -307,3 +307,22 @@ window.zoomMap=function(btn,f){var svg=btn.parentElement.nextElementSibling,g=sv
   mobile.addEventListener("change", closeMenu);
   window.addEventListener("pageshow", closeMenu);
 })();
+
+// Link each district page to its district story.
+(function () {
+  var m = location.pathname.match(/\/(?:(uz-cyrl|ru|en)\/)?hudud\/([a-z-]+)\/(?:index\.html)?$/);
+  var title = document.querySelector("main h1");
+  if (!m || !title) return;
+  var labels = {"uz-cyrl": "Туман ҳикоясини ўқинг →", ru: "Читать рассказ о районе →", en: "Read the district’s story →"};
+  var p = document.createElement("p");
+  p.className = "centre";
+  var a = document.createElement("a");
+  a.href = location.pathname.replace(/hudud\/[a-z-]+\/(?:index\.html)?$/, "hikoyalar/tuman-" + m[2] + "/");
+  var city = m[2] === "termiz-shahri";
+  if (city) labels = {"uz-cyrl": "Шаҳар ҳикоясини ўқинг →", ru: "Читать рассказ о городе →", en: "Read the city’s story →"};
+  a.textContent = labels[m[1]] || (city ? "Şahar hikoyasini öqing →" : "Tuman hikoyasini öqing →");
+  var b = document.createElement("strong");
+  b.appendChild(a);
+  p.appendChild(b);
+  title.insertAdjacentElement("afterend", p);
+})();
