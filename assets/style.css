@@ -291,3 +291,6 @@ main.wrap:has(.map-layout){max-width:1560px}
 .place-grid>*,.map-layout>*{min-width:0}
 div:has(>.occ-bar),nav:has(>.occ-bar),p:has(>.occ-bar){display:flex;flex-wrap:wrap;white-space:normal}
 @media(min-width:761px){.place-grid{grid-template-columns:minmax(200px,260px) minmax(0,1fr)}}
+
+/* District page map: keep the border thin whatever the zoom */
+.place-grid svg path,.place-grid svg polygon{vector-effect:non-scaling-stroke;stroke-width:2px!important}
