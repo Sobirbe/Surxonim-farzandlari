@@ -286,3 +286,8 @@ main.wrap:has(.map-layout){max-width:1560px}
 
 /* Full-width layout on larger screens */
 @media(min-width:761px){.wrap,main.wrap:has(.map-layout){max-width:none;padding-inline:clamp(20px,4vw,72px)}}
+
+/* District pages: keep the category bars and lists inside the screen */
+.place-grid>*,.map-layout>*{min-width:0}
+div:has(>.occ-bar),nav:has(>.occ-bar),p:has(>.occ-bar){display:flex;flex-wrap:wrap;white-space:normal}
+@media(min-width:761px){.place-grid{grid-template-columns:minmax(200px,260px) minmax(0,1fr)}}
