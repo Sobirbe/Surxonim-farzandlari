@@ -129,7 +129,7 @@
         li.hidden = !ok; if (ok) shown++;
       });
       if (count) {
-        var isPerson = function (li) { return !!li.querySelector('a[href*="/shaxs/"]'); };
+        var isPerson = function (li) { return !li.querySelector('a[href*="/hudud/"], a[href*="/yodgorliklar/"]'); };
         var people = items.filter(isPerson);
         var found = people.filter(function (li) { return !li.hidden; }).length;
         var lang = (location.pathname.match(/\/(uz-cyrl|ru|en)\//) || [])[1];
