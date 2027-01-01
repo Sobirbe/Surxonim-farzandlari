@@ -217,7 +217,7 @@ class History:
         all_chapters = L('Barça boblar', 'Барча боблар', 'Все главы', 'All chapters')
         topics = L('Mavzular va hududlar', 'Мавзулар ва ҳудудлар', 'Темы и районы', 'Topics and places')
         html = f"""<div class="chronicle chron-index chron-main" id="voqealar">
-<header id="boblar"><h1>{title}</h1><p class="chron-lead">{intro}</p>
+<header id="boblar"><h2>{all_chapters}</h2><p class="chron-lead">{intro}</p>
 <nav class="chron-switch" aria-label="{title}">
 <a href="#boblar">{all_chapters} ({total})</a>
 <a href="#voqealar">{self.event_title(lang)} ({len(self.events)})</a></nav>
@@ -235,4 +235,4 @@ class History:
 <ol class="chron-chapters" aria-label="{all_chapters}">{''.join(entries)}</ol>
 <ol class="chron-events" aria-label="{self.event_title(lang)}">{self.event_list(lang)}</ol>
 </div></div>"""
-        site.page(lang, 'tarix/', title, html, description=intro)
+        site.page(lang, 'tarix/', title, site.showcase.era_list(lang) + html, description=intro)

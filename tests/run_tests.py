@@ -441,5 +441,30 @@ check("fallback preview uses Darband Gorge in all languages", all(
     site.photos.sharing_tags(lang, "yodgorliklar/darband-darasi-temir-darvoza/", SITE_ORIGIN)
     for lang in LANGS))
 
+# Front page, eras, stories and district pages.
+from collections import Counter as _Counter
+show = site.showcase
+check("every chapter sits in exactly one era", sorted(k for e in show.eras for k in e["chapters"])
+      == sorted(c["slug"] for c in chapters))
+check("story types cover all stories", sum(_Counter(map(show.story_kind, show.stories)).values()) == len(site.stories))
+for lang in LANGS:
+    front, eras = show.home(lang), show.era_list(lang)
+    check("front page leads to history, stories, places, people and every district in " + lang, all(
+        'href="' + site.url(lang, path) + '"' in front for path in
+        ["tarix/", "hikoyalar/", "sayyohlik/", "katalog/", *("hudud/" + k + "/" for k in site.tmap)]))
+    check("eras link every chapter with credited photographs in " + lang, all(
+        site.history.url(lang, c) in eras for c in chapters) and eras.count("<figure>") == eras.count('class="ph-credit"'))
+    check("each district page keeps its people, places, readings and mahallas in " + lang, all(
+        all(site.person_url(lang, p) in page for p in site.atlas if p.get("territory_id") == key)
+        and all("yodgorliklar/" + m["slug"] + "/" in page for m in site.monuments if m["district_id"] == key)
+        and all("mahalla/" + m["id"] + "/" in page for m in site.mahallas if m["district_id"] == key)
+        and site.history.local_url(lang, key) in page and site.photos.url(lang, key) in page
+        for key, t in site.tmap.items() for page in [show.district(lang, t, "", "")]))
+    menu, foot = site.nav(lang), site.footer(lang)
+    check("no section is lost from the menu or footer in " + lang, all(
+        'href="' + site.url(lang, path) + '"' in foot and 'href="' + site.url(lang, path) + '"' in menu
+        for _name, items in site.sections(lang) for path, _text in items)
+        and all('href="' + site.url(lang, path) + '"' in foot for path in ("hikoyalar/", "xarita/", "raqamlarda/", "hissa/", "metodologiya/")))
+
 print(f"\n{len(failures)} failures")
 sys.exit(1 if failures else 0)

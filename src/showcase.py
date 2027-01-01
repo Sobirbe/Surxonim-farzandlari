@@ -1,0 +1,305 @@
+"""Photo-led front page, era timeline, stories index and district pages.
+
+Everything here is a new way into pages that already exist: each of the history
+chapters, stories and district links stays reachable, and every photograph comes
+from the credited local album or from a record that carries its own licence.
+"""
+from collections import Counter
+from html import escape
+
+
+class Showcase:
+    hero_photo = "termiz-tumani-7b-0c960.jpg"
+    stories_photo = "termiz-tumani-4a-5867f.jpg"
+    journey = ("tosh-davri", "qoyatosh", "kushon", "buddaviy-termiz", "termiziylar", "chagoniyon")
+    people = ("usmon-azim", "bahodir-jalolov", "guljanoy-naimova", "eldor-shomurodov")
+    lead_story = "qirqqiz-guloyim-kokildor"
+    picks = ("bir-daqiqada-xazina", "chaghaniyon-denov", "hosila-rahimova", "termiz-porti", "bir-daqiqada-toda")
+    places = (("sangardak-sharsharasi", "sariosiyo-8b-8bc34.jpg"),
+              ("surxon-davlat-qoriqxonasi", "sherobod-be-7b06d.jpg"),
+              ("kampirtepa", "muzrabot-01-bf2ad.jpg"))
+    small = {"uzun-d0-8590e.jpg"}  # 226 px wide: fine in the album, too soft at card size
+    culture_photo = "termiz-shahri-1c-3b8ef.jpg"
+    heritage = {"alpomish-dostoni-boysun", "boysun-bahori", "qirqqiz-guloyim-kokildor", "hakim-termiziy-termiz-ota",
+                "xojaipok-sahoba-rivoyati", "omonxona-sulton-valiy", "xoja-gur-gur-ota-bulogi"}
+
+    def __init__(self, site, eras, locales, name_of, mname, story_text, works_for, to_cyrl):
+        self.site = site
+        self.eras = eras
+        self.name_of, self.mname = name_of, mname
+        self.story_text, self.works_for = story_text, works_for
+        self.to_cyrl = to_cyrl
+        self.photos = {p["file"]: p for album in site.photos.albums.values() for p in album}
+        self.stories = {s["slug"]: s for s in site.stories}
+        self.atlas = {p["slug"]: p for p in site.atlas}
+        history = site.history
+        listed = [slug for era in eras for slug in era["chapters"]]
+        if sorted(listed) != sorted(c["slug"] for c in history.chapters):
+            raise ValueError("Every history chapter must appear in exactly one era")
+        for era in eras:
+            for field in ("short", "period", "title", "text"):
+                if any(not era[field].get(lang, "").strip() for lang in locales):
+                    raise ValueError(f"Incomplete era {era['id']}.{field}")
+            if not era["photos"] or set(era["photos"]) - self.photos.keys():
+                raise ValueError(f"Era {era['id']} needs credited local photographs")
+            if set(era["sites"]) - history.sites.keys():
+                raise ValueError(f"Unknown site in era {era['id']}")
+        needed = {self.hero_photo, self.stories_photo, self.culture_photo, *(f for _, f in self.places)}
+        if needed - self.photos.keys():
+            raise ValueError("Missing front-page photograph")
+        if {self.lead_story, *self.picks, *self.heritage} - self.stories.keys():
+            raise ValueError("Unknown front-page story")
+
+    # ---------- small pieces ----------
+    def img(self, lang, file, cls=""):
+        alt = self.site.photos.caption(lang, self.photos[file])
+        return f'<img class="{cls}" src="{self.site.photos.assets}{file}" alt="{alt}" loading="lazy">'
+
+    def credits(self, lang, files):
+        label = self.site.L(lang, "Suratlar manbalari", "Суратлар манбалари", "Источники фотографий", "Photo credits")
+        rows = "".join(f'<li>{self.site.photos.caption(lang, self.photos[f])}{self.site.photos.credit(lang, self.photos[f])}</li>'
+                       for f in dict.fromkeys(files))
+        return f'<details class="sc-credits"><summary>{label}</summary><ul>{rows}</ul></details>'
+
+    def story_url(self, lang, slug):
+        return self.site.url(lang, f"hikoyalar/{slug}/")
+
+    def story_kind(self, slug):
+        if slug.startswith("tuman-"): return "tumanlar"
+        if slug in self.heritage: return "rivoyat"
+        if slug in self.atlas: return "odamlar"
+        return "tarix"
+
+    def stories_title(self, lang):
+        return self.site.L(lang, "Surxon hikoyalari", "Сурхон ҳикоялари", "Истории Сурхана", "Surkhan Stories")
+
+    def face(self, lang, p):
+        """Portrait card. Without a licensed portrait the initials stay, as elsewhere on the site."""
+        site = self.site
+        image = site.photo_img(p, "sc-face", lang)
+        if not image:
+            initials = "".join(w[0] for w in self.name_of(p, "uz").split()[:2]).upper()
+            image = f'<span class="sc-face sc-initials" aria-hidden="true">{escape(initials)}</span>'
+        texts = p.get("summary") or {}
+        summary = texts.get(lang) or texts.get("uz", "")
+        if lang == "uz_cyrl" and not texts.get(lang):
+            summary = self.to_cyrl(summary)
+        works = self.works_for(p, lang)[:2]
+        titles = [w if isinstance(w, str) else w.get("title", "") for w in works]
+        work = f'<span class="sc-works">{escape(" · ".join(filter(None, titles)))}</span>' if titles else ""
+        return (f'<li>{image}<a href="{site.person_url(lang, p)}">{escape(self.name_of(p, lang))}</a>'
+                f'<span>{escape(summary)}</span>{work}{site.photo_credit(p, lang)}</li>')
+
+    # ---------- front page ----------
+    def home(self, lang):
+        site = self.site
+        L = lambda *words: site.L(lang, *words)
+        eras = {e["id"]: e for e in self.eras}
+        history = site.url(lang, "tarix/")
+        cards = "".join(
+            f'<a href="{history}#{e["id"]}">{self.img(lang, e["photos"][0])}<strong>{escape(e["title"][lang])}</strong>'
+            f'<span>{escape(e["short"][lang])} · {escape(e["period"][lang])}</span></a>'
+            for e in (eras[k] for k in self.journey))
+        lead = self.stories[self.lead_story]
+        rows = "".join(
+            f'<a href="{self.story_url(lang, k)}"><strong>{escape(self.story_text(self.stories[k], "title", lang))}</strong>'
+            f'<span>{escape(self.story_text(self.stories[k], "dek", lang))}</span></a>' for k in self.picks)
+        sites = site.history.sites
+        places = "".join(
+            f'<a href="{site.url(lang, "yodgorliklar/" + slug + "/")}">{self.img(lang, file)}'
+            f'<strong>{escape(self.mname(sites[slug], lang))}</strong>'
+            f'<span>{escape(site.tmap[sites[slug]["district_id"]]["name"][lang])}</span></a>'
+            for slug, file in self.places)
+        faces = "".join(self.face(lang, self.atlas[k]) for k in self.people if k in self.atlas)
+        districts = "".join(f'<a href="{site.url(lang, "hudud/" + t["id"] + "/")}">{escape(t["name"][lang])}</a>'
+                            for t in site.territories)
+        region = L("Surxondaryo", "Сурхондарё", "Сурхандарья", "Surkhandarya")
+        files = [self.hero_photo, *(eras[k]["photos"][0] for k in self.journey), self.stories_photo,
+                 *(f for _, f in self.places), self.culture_photo]
+        total = len(site.atlas) + len(site.historical)
+        boysun = site.history.link(lang, site.history.by_slug["boysun"])
+        return f"""<div class="showcase">
+<section class="sc-hero sc-teal"><div>
+<h1>{region}</h1>
+<p>{L("Teşiktoş ğoridagi neandertal boladan ikki karra Olimpiya çempionigaça. Bu zaminning tarixi, maskanlari va odamlari bir joyda.",
+      "Тешиктош ғоридаги неандертал боладан икки карра Олимпия чемпионигача. Бу заминнинг тарихи, масканлари ва одамлари бир жойда.",
+      "От неандертальского ребёнка из пещеры Тешик-Таш до двукратного олимпийского чемпиона. История, места и люди этой земли.",
+      "From the Neanderthal child of Teshik-Tash cave to a two-time Olympic champion. The history, places and people of this land.")}</p>
+<p class="sc-actions"><a class="sc-button" href="{history}">{L("Tarix bölab sayohat", "Тарих бўйлаб саёҳат", "Путешествие по истории", "Travel through history")}</a>
+<a class="sc-button ghost" href="#hududlar">{L("Tumanimni topiş", "Туманимни топиш", "Найти свой район", "Find my district")}</a></p>
+<form class="sc-search" action="{site.url(lang, 'katalog/')}" method="get">
+<input type="search" name="q" placeholder="{L("Ism, tuman yoki kasb", "Исм, туман ёки касб", "Имя, район или профессия", "Name, district or profession")}" aria-label="{L("Qidiriş", "Қидириш", "Поиск", "Search")}">
+<button type="submit">{L("Qidiriş", "Қидириш", "Найти", "Search")}</button></form>
+</div>{self.img(lang, self.hero_photo)}</section>
+
+<section class="sc-band"><header><h2>{L("Ğordan boşlangan tarix", "Ғордан бошланган тарих", "История, начавшаяся в пещере", "A history that began in a cave")}</h2></header>
+<div class="sc-cards three">{cards}</div>
+<p><a class="sc-more" href="{history}">{L(f"Barça {len(self.eras)} davr", f"Барча {len(self.eras)} давр", f"Все {len(self.eras)} эпох", f"All {len(self.eras)} eras")}</a></p></section>
+
+<section class="sc-band sc-teal"><header><h2>{self.stories_title(lang)}</h2>
+<p>{L("Çempionlar va baxşilar, xazinalar va unutilgan şaharlar, rivoyatlar va ularning haqiqati.",
+      "Чемпионлар ва бахшилар, хазиналар ва унутилган шаҳарлар, ривоятлар ва уларнинг ҳақиқати.",
+      "Чемпионы и бахши, клады и забытые города, предания и то, что за ними стоит.",
+      "Champions and bards, hoards and forgotten cities, legends and the truth behind them.")}</p></header>
+<div class="sc-stories"><a class="sc-lead" href="{self.story_url(lang, self.lead_story)}">{self.img(lang, self.stories_photo)}
+<strong>{escape(self.story_text(lead, "title", lang))}</strong><span>{escape(self.story_text(lead, "dek", lang))}</span></a>
+<div class="sc-rows">{rows}</div></div>
+<p><a class="sc-more" href="{site.url(lang, 'hikoyalar/')}">{L(f"Barça {len(self.stories)} hikoya", f"Барча {len(self.stories)} ҳикоя", f"Все истории: {len(self.stories)}", f"All {len(self.stories)} stories")}</a></p></section>
+
+<section class="sc-band sc-red"><header><h2>{L("Öz közingiz bilan köring", "Ўз кўзингиз билан кўринг", "Увидеть своими глазами", "See it for yourself")}</h2>
+<p>{L(f"{len(site.monuments)} ta maskan: yodgorliklar, ziyoratgohlar, şarşaralar, ğorlar va daralar.",
+      f"{len(site.monuments)} та маскан: ёдгорликлар, зиёратгоҳлар, шаршаралар, ғорлар ва даралар.",
+      f"Мест в каталоге: {len(site.monuments)}. Памятники, святыни, водопады, пещеры и ущелья.",
+      f"{len(site.monuments)} places: monuments, shrines, waterfalls, caves and gorges.")}</p></header>
+<div class="sc-cards three tall">{places}</div>
+<p><a class="sc-more" href="{site.url(lang, 'sayyohlik/')}">{L("Barça maskanlar xaritada", "Барча масканлар харитада", "Все места на карте", "All places on the map")}</a></p></section>
+
+<section class="sc-band"><header><h2>{L("Surxon farzandlari", "Сурхон фарзандлари", "Дети Сурхана", "Children of Surkhan")}</h2>
+<p>{L(f"{total} ta tarjimai hol: alloma va şoirlar, olim va sportçilar, qöşiqçi va çöponlar.",
+      f"{total} та таржимаи ҳол: аллома ва шоирлар, олим ва спортчилар, қўшиқчи ва чўпонлар.",
+      f"Биографий: {total}. Мыслители и поэты, учёные и спортсмены, певцы и чабаны.",
+      f"{total} biographies: scholars and poets, scientists and athletes, singers and shepherds.")}</p></header>
+<ul class="sc-people">{faces}</ul>
+<p><a class="sc-more" href="{site.url(lang, 'katalog/')}">{L("Barça şaxslar", "Барча шахслар", "Все личности", "Everyone")}</a>
+<a class="sc-more" href="{site.url(lang, 'tarixiy-siymolar/')}">{L("Buyuk tarixiy siymolar", "Буюк тарихий сиймолар", "Великие исторические личности", "Great historical figures")}</a></p></section>
+
+<section class="sc-hero sc-gold">{self.img(lang, self.culture_photo, "sc-top")}<div>
+<h2>{L("Alpomiş yurti, Boysun qöşiği", "Алпомиш юрти, Бойсун қўшиғи", "Земля Алпамыша, песни Байсуна", "Land of Alpomish, songs of Boysun")}</h2>
+<p>{L("Doston baxşilar tilida yaşaydi. Boysunda «Şalola» ansambli xalq qöşiqlarini, sozlar va kiyim-keçaklarni avlodlar uçun yiğib keladi.",
+      "Достон бахшилар тилида яшайди. Бойсунда «Шалола» ансамбли халқ қўшиқларини, созлар ва кийим-кечакларни авлодлар учун йиғиб келади.",
+      "Эпос живёт в голосах бахши. В Байсуне ансамбль «Шалола» собирает для потомков народные песни, инструменты и костюмы.",
+      "The epic lives on in the voices of the bakhshi. In Boysun, the Shalola ensemble gathers folk songs, instruments and costume for the next generations.")}</p>
+<p class="sc-links">{boysun}<a href="{self.story_url(lang, 'alpomish-dostoni-boysun')}">{escape(self.story_text(self.stories['alpomish-dostoni-boysun'], 'title', lang))}</a>
+<a href="{site.url(lang, 'adabiy-meros/')}">{L("Adabiy meros", "Адабий мерос", "Литературное наследие", "Literary heritage")}</a></p></div></section>
+
+<section class="sc-band" id="hududlar"><header><h2>{L("Siz qaysi tumandansiz?", "Сиз қайси тумандансиз?", "Из какого вы района?", "Which district are you from?")}</h2></header>
+<div class="sc-map">{site.bw_map(lang, mahallas=False)}<nav class="sc-districts" aria-label="{L("Hududlar", "Ҳудудлар", "Территории", "Places")}">{districts}</nav></div>
+{self.credits(lang, files)}</section></div>"""
+
+    # ---------- history ----------
+    def era_list(self, lang):
+        site, history = self.site, self.site.history
+        title = history.title(lang)
+        nav = "".join(f'<a href="#{e["id"]}">{escape(e["short"][lang])}</a>' for e in self.eras)
+        sections = []
+        for e in self.eras:
+            figures = "".join(f'<figure>{self.img(lang, f)}<figcaption>{site.photos.caption(lang, self.photos[f])}'
+                              f'{site.photos.credit(lang, self.photos[f])}</figcaption></figure>' for f in e["photos"])
+            links = "".join(history.link(lang, history.by_slug[k]) for k in e["chapters"])
+            sites = " · ".join(f'<a href="{site.url(lang, "yodgorliklar/" + k + "/")}">{escape(self.mname(history.sites[k], lang))}</a>'
+                               for k in e["sites"])
+            sections.append(f"""<section class="sc-era" id="{e['id']}"><div class="sc-figures">{figures}</div>
+<div><p class="sc-period">{escape(e['period'][lang])}</p><h2>{escape(e['title'][lang])}</h2>
+<p>{escape(e['text'][lang])}</p><div class="sc-chapters">{links}</div><p class="sc-sites">{sites}</p></div></section>""")
+        lead = site.L(lang, "Ğordagi boladan boşlab bugungi kungaça. Har davr ostida unga oid boblar va yodgorliklar turadi.",
+                      "Ғордаги боладан бошлаб бугунги кунгача. Ҳар давр остида унга оид боблар ва ёдгорликлар туради.",
+                      "От ребёнка из пещеры до наших дней. У каждой эпохи свои главы и памятники.",
+                      "From the child in the cave to the present day. Each era opens onto its own chapters and monuments.")
+        return f"""<div class="showcase">
+<section class="sc-hero sc-red"><div><h1>{title}</h1><p>{lead}</p></div>{self.img(lang, 'sherobod-13-a34f3.jpg')}</section>
+<nav class="sc-band sc-gold sc-jump" aria-label="{title}">{nav}</nav>
+<div class="sc-eras">{''.join(sections)}</div></div>"""
+
+    # ---------- stories ----------
+    def stories_index(self, lang, cards, legends):
+        L = lambda *words: self.site.L(lang, *words)
+        labels = (("all", L("Barçasi", "Барчаси", "Все", "All")),
+                  ("odamlar", L("Odamlar", "Одамлар", "Люди", "People")),
+                  ("rivoyat", L("Rivoyat va meros", "Ривоят ва мерос", "Предания и наследие", "Legends and heritage")),
+                  ("tarix", L("Tarix", "Тарих", "История", "History")),
+                  ("tumanlar", L("Tumanlar", "Туманлар", "Районы", "Districts")))
+        counts = Counter(self.story_kind(k) for k in self.stories)
+        counts["all"] = len(self.stories)
+        buttons = "".join(f'<button type="button" data-storycat="{k}" aria-pressed="{"true" if k == "all" else "false"}">{label} {counts[k]}</button>'
+                          for k, label in labels)
+        lead = L("Çempion qanday yetişgan, xazina qayerdan topilgan, qal’ada rostdan ham qirq qiz yaşaganmi?",
+                 "Чемпион қандай етишган, хазина қаердан топилган, қалъада ростдан ҳам қирқ қиз яшаганми?",
+                 "Как вырастает чемпион, где нашли клад и правда ли в крепости жили сорок девушек?",
+                 "How is a champion made, where was the hoard found, and did forty girls really live in the fortress?")
+        group = L("Hikoya turi", "Ҳикоя тури", "Тема истории", "Story type")
+        return f"""<div class="showcase">
+<section class="sc-hero sc-teal">{self.img(lang, self.stories_photo)}<div><h1>{self.stories_title(lang)}</h1><p>{lead}</p></div></section>
+<div class="sc-band sc-gold">{legends}</div>
+<div class="sc-band" id="stories"><div class="sc-filter" role="group" aria-label="{group}">{buttons}</div>
+<div class="story-grid">{cards}</div>{self.credits(lang, [self.stories_photo])}</div></div>"""
+
+    # ---------- districts ----------
+    def featured(self, people, lang):
+        """Editorial order for the top cards: portrait, documented works, research, then name."""
+        ranked = sorted(people, key=lambda p: (not p.get("photo"), not p.get("works"), not p.get("research_highlight"),
+                                               self.name_of(p, lang)))
+        return ranked[:4]
+
+    def district(self, lang, t, born_here, none_yet):
+        site, history = self.site, self.site.history
+        L = lambda *words: site.L(lang, *words)
+        key, name = t["id"], t["name"][lang]
+        people = [p for p in site.atlas if p.get("territory_id") == key]
+        top = self.featured(people, lang)
+        rest = sorted((p for p in people if p not in top), key=lambda p: self.name_of(p, lang))
+        story = self.stories.get("tuman-" + key)
+        cover = site.photos.previews[f"hudud/{key}/"]["file"]
+        album = [p["file"] for p in site.photos.albums[key] if p["file"] not in {cover, *self.small}][:3]
+        population = (site.territory_info.get(key, {}).get("socio", {}).get("population") or {})
+        number = lambda n: f"{n:,.0f}".replace(",", " ")
+        mahallas = sorted((m for m in site.mahallas if m["district_id"] == key), key=lambda m: m["name"])
+        facts = []
+        if population:
+            facts.append((number(population["value"]), L("aholi", "аҳоли", "жителей", "people") + f', {population.get("year", "")}'))
+        if t.get("area_km2"):
+            facts.append((number(t["area_km2"]) + " km²", L("hudud", "ҳудуд", "площадь", "area")))
+        if mahallas:
+            facts.append((str(len(mahallas)), L("mahalla", "маҳалла", "махаллей", "mahallas")))
+        fact_html = "".join(f"<span><strong>{a}</strong>{escape(b)}</span>" for a, b in facts)
+        local = history.places[key]
+        dek = self.story_text(story, "dek", lang) if story else local["lead"][lang]
+        tale = ""
+        if story:
+            first = self.story_text(story, "narrative", lang).split("\n\n")[0]
+            tale = (f'<h2>{escape(self.story_text(story, "title", lang))}</h2><p>{escape(first)}</p>'
+                    f'<p><a class="sc-more" href="{self.story_url(lang, story["slug"])}">{L("Hikoyani öqiş", "Ҳикояни ўқиш", "Читать историю", "Read the story")}</a></p>')
+        else:
+            tale = f'<h2>{escape(local["title"][lang])}</h2><p>{escape(local["lead"][lang])}</p>'
+        places, more = [], []
+        for m in site.monuments:
+            if m["district_id"] != key: continue
+            href = site.url(lang, "yodgorliklar/" + m["slug"] + "/")
+            label = escape(self.mname(m, lang))
+            url = (m.get("photo") or {}).get("url")
+            if url:
+                places.append(f'<a href="{href}"><img src="{escape(url)}" alt="{label}" loading="lazy"><strong>{label}</strong></a>')
+            else:
+                more.append(f'<a href="{href}">{label}</a>')
+        sites = ""
+        if places or more:
+            sites = (f'<section class="sc-band sc-red"><header><h2>{L("Maskanlar", "Масканлар", "Места", "Places to see")}</h2></header>'
+                     + (f'<div class="sc-cards three">{"".join(places)}</div>' if places else "")
+                     + (f'<p class="sc-links">{"".join(more)}</p>' if more else "") + "</section>")
+        fields = Counter(p.get("occupation_id") for p in rest if p.get("occupation_id") in site.omap)
+        filters = ""
+        if len(fields) > 1:
+            everyone = L("Barçasi", "Барчаси", "Все", "All")
+            filters = (f'<div class="sc-filter" role="group" aria-label="{L("Soha", "Соҳа", "Область", "Field")}">'
+                       f'<button type="button" data-field="" aria-pressed="true">{everyone} {len(rest)}</button>'
+                       + "".join(f'<button type="button" data-field="{k}" aria-pressed="false">{escape(site.omap[k]["name"][lang])} {n}</button>'
+                                 for k, n in fields.most_common()) + "</div>")
+        rows = "".join(site.person_row(lang, p) for p in rest)
+        others = (f'<section class="sc-band"><header><h2>{born_here}</h2></header>{filters}<ul class="people sc-list">{rows}</ul></section>'
+                  if rest else "")
+        faces = "".join(self.face(lang, p) for p in top) or f'<li class="empty">{none_yet}</li>'
+        gallery = "".join(f"<figure>{self.img(lang, f)}<figcaption>{site.photos.caption(lang, self.photos[f])}</figcaption></figure>"
+                          for f in album)
+        names = "".join(f'<li><a href="{site.url(lang, "mahalla/" + m["id"] + "/")}">{escape(m["name"])}</a></li>' for m in mahallas)
+        proud = L("Şu yerdan çiqqan odamlar", "Шу ердан чиққан одамлар", "Люди этой земли", "People of this place")
+        return f"""<div class="showcase sc-district">
+<section class="sc-hero sc-red">{self.img(lang, cover)}<div>
+<p class="crumb"><a href="{site.url(lang, 'hududlar/')}">{L("Hududlar", "Ҳудудлар", "Территории", "Places")}</a> / {escape(name)}</p>
+<h1>{escape(name)}</h1><p>{escape(dek)}</p><p class="sc-facts">{fact_html}</p></div></section>
+<section class="sc-band sc-split"><div>{tale}
+<div class="sc-reading"><p class="centre">{history.local_link(lang, key)}</p>{site.toponyms.link(lang, key)}{history.related(lang, "districts", key)}</div></div>
+<div class="place-grid">{site.bw_map(lang, highlight=key, mahallas=False, link=False, labels=False)}</div></section>
+<section class="sc-band sc-teal"><header><h2>{proud}</h2></header><ul class="sc-people">{faces}</ul></section>
+{others}{sites}
+<section class="sc-band sc-gold"><header><h2>{L("Suratlar", "Суратлар", "Фотографии", "Photographs")}</h2></header>
+<div class="sc-cards three sc-album">{gallery}</div>{site.photos.link(lang, key)}{self.credits(lang, [cover, *album])}</section>
+<details class="sc-mahallas"><summary>{L("Mahallalar", "Маҳаллалар", "Махалли", "Mahallas")} ({len(mahallas)})</summary><ul class="mahalla-list">{names}</ul></details></div>"""
