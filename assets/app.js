@@ -271,7 +271,19 @@
  pre.src=pick.url;
 })();
 
-document.querySelectorAll('[data-storycat]').forEach(b=>b.onclick=()=>{document.querySelectorAll('.story-card').forEach(c=>c.style.display=(b.dataset.storycat=='all'||c.dataset.cat==b.dataset.storycat)?'':'none')});
+// Stories by type, and people by field on district pages.
+(function () {
+  function choose(buttons, attribute, items, matches) {
+    buttons.forEach(button => button.addEventListener("click", () => {
+      buttons.forEach(b => b.setAttribute("aria-pressed", String(b === button)));
+      items.forEach(item => { item.hidden = !matches(item, button.dataset[attribute]); });
+    }));
+  }
+  choose(document.querySelectorAll("[data-storycat]"), "storycat", document.querySelectorAll("#stories .story-card"),
+    (card, kind) => kind === "all" || card.dataset.cat === kind);
+  choose(document.querySelectorAll("[data-field]"), "field", document.querySelectorAll(".sc-list .person"),
+    (person, field) => !field || person.dataset.occupation === field);
+})();
 var rs=document.getElementById('random-story');if(rs)rs.onclick=()=>{var l=[...document.querySelectorAll('.story-card a')];location.href=l[Math.floor(Math.random()*l.length)].href};
 
 window.zoomMap=function(btn,f){var svg=btn.parentElement.nextElementSibling,g=svg.querySelector('.map-g');var z=parseFloat(g.dataset.z||1)*f;z=Math.max(.6,Math.min(4,z));g.dataset.z=z;g.setAttribute('transform','translate('+(400-400*z)+' '+(310-310*z)+') scale('+z+')');};
@@ -313,25 +325,6 @@ window.zoomMap=function(btn,f){var svg=btn.parentElement.nextElementSibling,g=sv
   });
   mobile.addEventListener("change", closeMenu);
   window.addEventListener("pageshow", closeMenu);
-})();
-
-// Link each district page to its district story.
-(function () {
-  var m = location.pathname.match(/\/(?:(uz-cyrl|ru|en)\/)?hudud\/([a-z-]+)\/(?:index\.html)?$/);
-  var title = document.querySelector("main h1");
-  if (!m || !title) return;
-  var labels = {"uz-cyrl": "Туман ҳикоясини ўқинг →", ru: "Читать рассказ о районе →", en: "Read the district’s story →"};
-  var p = document.createElement("p");
-  p.className = "centre";
-  var a = document.createElement("a");
-  a.href = location.pathname.replace(/hudud\/[a-z-]+\/(?:index\.html)?$/, "hikoyalar/tuman-" + m[2] + "/");
-  var city = m[2] === "termiz-shahri";
-  if (city) labels = {"uz-cyrl": "Шаҳар ҳикоясини ўқинг →", ru: "Читать рассказ о городе →", en: "Read the city’s story →"};
-  a.textContent = labels[m[1]] || (city ? "Şahar hikoyasini öqing →" : "Tuman hikoyasini öqing →");
-  var b = document.createElement("strong");
-  b.appendChild(a);
-  p.appendChild(b);
-  title.insertAdjacentElement("afterend", p);
 })();
 
 // District pages: frame the small map around the whole outline so nothing is cut off.
