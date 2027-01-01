@@ -2062,7 +2062,14 @@
   "tradition_uz": "Ba'zi tadqiqotçilar Jarqötonni zarduştiylikning ilk şakllari bilan boğlaydi; bu ilmiy gipoteza bölib, isbotlangan fakt sifatida berilmasligi kerak.",
   "lat": 37.62889,
   "lon": 66.95917,
-  "photo": null,
+  "photo": {
+   "author": "Toro parcona",
+   "commons_title": "File:09 IMG 4164.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:09_IMG_4164.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/09%20IMG%204164.jpg?width=800"
+  },
   "uncertainty_notes": "Area figures differ by definition (ca. 50 ha city+necropolis core vs 100+ ha whole complex); distance from Sherobod given as 5 km (en.wikipedia) and 15 km (ru.wikipedia). Phase dating of Sapalli culture stages is not settled.",
   "sources": [
    {
@@ -3039,7 +3046,14 @@
   "tradition_uz": null,
   "lat": 37.71694,
   "lon": 66.99639,
-  "photo": null,
+  "photo": {
+   "author": "Bruce Allardice",
+   "commons_title": "File:Termez Shirabad Tavka Kurgan (Fortress) 5th-6th cent CE.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Termez_Shirabad_Tavka_Kurgan_%28Fortress%29_5th-6th_cent_CE.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Termez%20Shirabad%20Tavka%20Kurgan%20%28Fortress%29%205th-6th%20cent%20CE.jpg?width=800"
+  },
   "uncertainty_notes": null,
   "sources": [
    {
@@ -3121,7 +3135,14 @@
   "tradition_uz": null,
   "lat": null,
   "lon": null,
-  "photo": null,
+  "photo": {
+   "author": "Iaa2023",
+   "commons_title": "File:Boysun bahori festivalida olingan rasm 11.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Boysun_bahori_festivalida_olingan_rasm_11.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boysun%20bahori%20festivalida%20olingan%20rasm%2011.jpg?width=800"
+  },
   "uncertainty_notes": null,
   "sources": [
    {
@@ -3162,7 +3183,14 @@
   "tradition_uz": null,
   "lat": null,
   "lon": null,
-  "photo": null,
+  "photo": {
+   "author": "Boboxonovna",
+   "commons_title": "File:“Yuqori To‘palang” milliy tabiat bog‘i.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%E2%80%9CYuqori_To%E2%80%98palang%E2%80%9D_milliy_tabiat_bog%E2%80%98i.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E2%80%9CYuqori%20To%E2%80%98palang%E2%80%9D%20milliy%20tabiat%20bog%E2%80%98i.jpg?width=800"
+  },
   "uncertainty_notes": null,
   "sources": [
    {
