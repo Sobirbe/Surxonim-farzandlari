@@ -143,6 +143,14 @@
         "ru": "Череп ребёнка из Тешик-Таша. Государственный музей истории Узбекистана",
         "en": "Skull of the Neanderthal child from Teshik-Tash, State Museum of History of Uzbekistan"
       }
+    },
+    {
+      "file": "boysun-7c-ea4a1.jpg",
+      "year": "2026",
+      "author": "Iaa2023",
+      "source": "https://commons.wikimedia.org/wiki/File:Boysun_bahori_festivalida_olingan_rasm_11.jpg",
+      "license": "CC BY 4.0",
+      "site": "boysun-madaniy-makoni"
     }
   ],
   "denov": [
@@ -600,6 +608,14 @@
         "ru": "На въезде в Сариасию",
         "en": "Entering Sariosiyo"
       }
+    },
+    {
+      "file": "sariosiyo-ce-c576c.jpg",
+      "year": "2024",
+      "author": "Boboxonovna",
+      "source": "https://commons.wikimedia.org/wiki/File:%E2%80%9CYuqori_To%E2%80%98palang%E2%80%9D_milliy_tabiat_bog%E2%80%98i.jpg",
+      "license": "CC BY-SA 4.0",
+      "site": "yuqori-topalang-milliy-bogi"
     }
   ],
   "sherobod": [
@@ -637,6 +653,22 @@
       "source": "https://commons.wikimedia.org/wiki/File:HLPH0p16583012623690_b.jpg",
       "license": "CC BY-SA 4.0",
       "site": "xojaikon-tuz-gori"
+    },
+    {
+      "file": "sherobod-42-17c75.jpg",
+      "year": "2008",
+      "author": "Toro parcona",
+      "source": "https://commons.wikimedia.org/wiki/File:09_IMG_4164.jpg",
+      "license": "CC BY-SA 4.0",
+      "site": "jarqoton"
+    },
+    {
+      "file": "sherobod-1e-37845.jpg",
+      "year": "2018",
+      "author": "Bruce Allardice",
+      "source": "https://commons.wikimedia.org/wiki/File:Termez_Shirabad_Tavka_Kurgan_%28Fortress%29_5th-6th_cent_CE.jpg",
+      "license": "CC BY-SA 2.0",
+      "site": "tavka-qorgon"
     }
   ],
   "shorchi": [
