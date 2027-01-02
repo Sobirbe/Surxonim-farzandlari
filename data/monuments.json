@@ -514,7 +514,7 @@
   "era": "Yunon-Baqtriya – Kuşon – ilk örta asrlar",
   "centuries": "miloddan avvalgi III asr – milodiy VII asr (gullagan davri I–III asrlar)",
   "type": "arxeologik şahar xarobasi",
-  "description_uz": "Dalvarzintepa Şörçi tumanida, Şörçidan taxminan 10 km şimoli-şarqda joylaşgan, maydoni 47 gektarga yaqin qadimgi şahar xarobasidir. Yunon-Baqtriya davrida kiçik mustahkam manzil sifatida başlanib, Kuşon davrida (I–III asrlar) yirik şaharga aylangan; bu yerda buddaviy ibodatxonalar topilgan. 1972-yilda topilgan, umumiy oğirligi taxminan 36 kg bölgan I asrga oid oltin xazina Markaziy Osiyodagi eng yirik oltin xazinalardan biri hisoblanadi.\n\nŞahar uylariga suv yer ostidagi quvurlardan kelgan. Katta uylarda ustunli ayvondan dahlizga, undan markaziy zalga ötilgan. Zalni yölak örab turgan. Uyda ibodat uçun ham joy ajratilgan. Şahar çetida esa kulollar mahallasi, ustaxonalar va xumdonlar topilgan.",
+  "description_uz": "Dalvarzintepa Şörçi tumanida, Şörçidan taxminan 10 km şimoli-şarqda joylaşgan, maydoni 47 gektarga yaqin qadimgi şahar xarobasidir. Yunon-Baqtriya davrida kiçik mustahkam manzil sifatida başlanib, Kuşon davrida (I–III asrlar) yirik şaharga aylangan; bu yerda buddaviy ibodatxonalar topilgan. 1972-yilda topilgan, umumiy oğirligi taxminan 36 kg bölgan I asrga oid oltin xazina Markaziy Osiyodagi eng yirik oltin xazinalardan biri hisoblanadi.\n\nŞahar uylariga suv yer ostidagi quvurlardan kelgan. Katta uylarda ustunli ayvondan dahlizga, undan markaziy zalga ötilgan. Zalni yölak örab turgan. Uyda ibodat uçun ham joy ajratilgan. Şahar çetida esa kulollar mahallasi, ustaxonalar va xumdonlar topilgan.\n\nDalvarzintepadan taxminan 6 km janubi-şarqda bundan ham qadimgi Ozod qabristoni bor. U 2023-yilda topilgan. 2026-yil sentabrdagi xabarga köra, bu yerda 100 ga yaqin qabr aniqlangan, öndan ortiğida özbek va xitoy arxeologlari qazişma olib borgan. Dastlabki ma’lumotga köra, qabrlar miloddan avvalgi 1700–1500-yillarga oid va Sopolli madaniyatiga mansub.",
   "tradition_uz": "Mahalliy rivoyatda bu yerda bir vaqtlar gullab-yaşnagan şahar bölgani, qon tökilgani sababli odamlar bu yerga qayta joylaşişga jur'at etmagani va şahar tepaga aylangani aytiladi (TRIDM yozib olgan rivoyat).",
   "lat": 38.10111,
   "lon": 67.86056,
@@ -542,12 +542,20 @@
     "title": "Dalverzin Tepe — Wikipedia (with citations)",
     "url": "https://en.wikipedia.org/wiki/Dalverzin_Tepe",
     "type": "reference"
+   },
+   {
+    "title": "Gazeta.uz · Ozod yodgorligi · 10.09.2026",
+    "url": "https://www.gazeta.uz/oz/2026/09/10/arxeologik-topilma/"
+   },
+   {
+    "title": "UzDaily · Озод · 10.09.2026",
+    "url": "https://www.uzdaily.uz/ru/v-surkhandare-obnaruzhili-okolo-100-drevnikh-zakhoronenii/"
    }
   ],
   "uncertainty_notes": "District is Shorchi (TRIDM/maskanlar), not Denov, although often described as 'near Denau'. Pugachenkova's hypothesis that it was the first Kushan/Yuezhi capital is a hypothesis, not settled fact. Wikipedia infobox coordinates (38°06′04″N 67°51′38″E); approximate site centre. | G. Pugachenkova Dalvarzintepani Kushonlarning dastlabki poytaxti deb hisoblagan — bu ilmiy faraz, isbotlangan fakt emas. Koordinata en.wikipedia dagi 38°06′04″N 67°51′38″E dan olindi.",
   "fact_uz": "Bir uydan marjon, bilaguzuk, sirğa va quyma oltin topilgan. Ayrim quymalarga vazni kxaroştxi yozuvida tuşirilgan.",
   "fact_en": "In one house gold ingots were found alongside necklaces, bracelets and earrings. Some carried their weight engraved in Kharoshthi script.",
-  "description_en": "Dalvarzintepa is the ruin of an ancient town of nearly 47 hectares in Shorchi district, about 10 km north-east of Shorchi. It began as a small fortified settlement in the Greco-Bactrian period and became a large town in the Kushan period (1st–3rd centuries CE); Buddhist temples have been found here. The 1st-century gold hoard found in 1972, weighing about 36 kg in total, is considered one of the largest gold hoards in Central Asia.\n\nUnderground conduits carried water to the houses. In a large home a porch with columns led into a vestibule, then a hall ringed by a corridor. There was space for a household shrine too. At the edge of town excavators uncovered a whole quarter of potters’ workshops and kilns.",
+  "description_en": "Dalvarzintepa is the ruin of an ancient town of nearly 47 hectares in Shorchi district, about 10 km north-east of Shorchi. It began as a small fortified settlement in the Greco-Bactrian period and became a large town in the Kushan period (1st–3rd centuries CE); Buddhist temples have been found here. The 1st-century gold hoard found in 1972, weighing about 36 kg in total, is considered one of the largest gold hoards in Central Asia.\n\nUnderground conduits carried water to the houses. In a large home a porch with columns led into a vestibule, then a hall ringed by a corridor. There was space for a household shrine too. At the edge of town excavators uncovered a whole quarter of potters’ workshops and kilns.\n\nAbout 6 km south-east of Dalvarzintepa lies an even older burial ground, Ozod, found in 2023. According to a report of September 2026, about 100 graves have been identified there, and Uzbek and Chinese archaeologists were excavating more than ten of them. Preliminary results date the graves to 1700–1500 BCE and link them to the Sapalli culture.",
   "museum_exhibits": [
    {
     "name_uz": "Kuşan oltin tangasi (Kanişka tasviri)",
@@ -586,7 +594,7 @@
     "period_ru": "Кушанский период"
    }
   ],
-  "description_ru": "Дальверзинтепа — руины древнего города площадью около 47 гектаров в Шурчинском районе, примерно в 10 км к северо-востоку от Шурчи. Начавшись в греко-бактрийский период как небольшое укреплённое поселение, в кушанский период (I–III века) он превратился в крупный город; здесь найдены буддийские храмы. Обнаруженный в 1972 году золотой клад I века общим весом около 36 кг считается одним из крупнейших золотых кладов Центральной Азии.\n\nВ дома вода поступала по подземным водоводам. В большой усадьбе за айваном с колоннами находилась прихожая, дальше — зал, опоясанный коридором. В доме было и своё святилище. За пределами жилых кварталов, на окраине, археологи нашли мастерские и печи гончаров.",
+  "description_ru": "Дальверзинтепа — руины древнего города площадью около 47 гектаров в Шурчинском районе, примерно в 10 км к северо-востоку от Шурчи. Начавшись в греко-бактрийский период как небольшое укреплённое поселение, в кушанский период (I–III века) он превратился в крупный город; здесь найдены буддийские храмы. Обнаруженный в 1972 году золотой клад I века общим весом около 36 кг считается одним из крупнейших золотых кладов Центральной Азии.\n\nВ дома вода поступала по подземным водоводам. В большой усадьбе за айваном с колоннами находилась прихожая, дальше — зал, опоясанный коридором. В доме было и своё святилище. За пределами жилых кварталов, на окраине, археологи нашли мастерские и печи гончаров.\n\nПримерно в 6 км к юго-востоку от Дальверзинтепа лежит ещё более древний могильник Озод. Его обнаружили в 2023 году. По сообщению от сентября 2026 года, здесь выявлено около 100 погребений, более десяти из них раскапывали узбекские и китайские археологи. По предварительным данным, могильник относится к 1700–1500 годам до н. э. и к сапаллинской культуре.",
   "fact_ru": "В одном доме вместе с ожерельями, браслетами и серьгами нашли золотые слитки. На некоторых письмом кхароштхи обозначен вес.",
   "tradition_ru": "В местном предании говорится, что здесь когда-то был процветающий город, но из-за пролитой крови люди не решались селиться здесь вновь, и город превратился в холм (предание, записанное TRIDM).",
   "name_en": "Dalverzin-tepe",
@@ -597,7 +605,7 @@
   "type_en": "Ancient city ruins",
   "type_ru": "Руины древнего города",
   "tradition_en": "A local story tells of a prosperous town abandoned after bloodshed. People feared returning, and a mound gradually covered the ruins.",
-  "description_uz_cyrl": "Далварзинтепа Шўрчи туманида, Шўрчидан тахминан 10 км шимоли-шарқда жойлашган, майдони 47 гектарга яқин қадимги шаҳар харобасидир. Юнон-Бақтрия даврида кичик мустаҳкам манзил сифатида бошланиб, Кушон даврида (I–III асрлар) йирик шаҳарга айланган; бу ерда буддавий ибодатхоналар топилган. 1972-йилда топилган, умумий оғирлиги тахминан 36 кг бўлган I асрга оид олтин хазина Марказий Осиёдаги энг йирик олтин хазиналардан бири ҳисобланади.\n\nШаҳар уйларига сув ер остидаги қувурлардан келган. Катта уйларда устунли айвондан даҳлизга, ундан марказий залга ўтилган. Зални йўлак ўраб турган. Уйда ибодат учун ҳам жой ажратилган. Шаҳар четида эса кулоллар маҳалласи, устахоналар ва хумдонлар топилган.",
+  "description_uz_cyrl": "Далварзинтепа Шўрчи туманида, Шўрчидан тахминан 10 км шимоли-шарқда жойлашган, майдони 47 гектарга яқин қадимги шаҳар харобасидир. Юнон-Бақтрия даврида кичик мустаҳкам манзил сифатида бошланиб, Кушон даврида (I–III асрлар) йирик шаҳарга айланган; бу ерда буддавий ибодатхоналар топилган. 1972-йилда топилган, умумий оғирлиги тахминан 36 кг бўлган I асрга оид олтин хазина Марказий Осиёдаги энг йирик олтин хазиналардан бири ҳисобланади.\n\nШаҳар уйларига сув ер остидаги қувурлардан келган. Катта уйларда устунли айвондан даҳлизга, ундан марказий залга ўтилган. Зални йўлак ўраб турган. Уйда ибодат учун ҳам жой ажратилган. Шаҳар четида эса кулоллар маҳалласи, устахоналар ва хумдонлар топилган.\n\nДалварзинтепадан тахминан 6 км жануби-шарқда бундан ҳам қадимги Озод қабристони бор. У 2023-йилда топилган. 2026-йил сентябрдаги хабарга кўра, бу ерда 100 га яқин қабр аниқланган, ўндан ортиғида ўзбек ва хитой археологлари қазишма олиб борган. Дастлабки маълумотга кўра, қабрлар милоддан аввалги 1700–1500-йилларга оид ва Сополли маданиятига мансуб.",
   "fact_uz_cyrl": "Бир уйдан маржон, билагузук, сирға ва қуйма олтин топилган. Айрим қуймаларга вазни кхароштхи ёзувида туширилган."
  },
  {
@@ -1919,7 +1927,7 @@
   "era": "Ellinistik – Kuşon – örta asrlar",
   "centuries": "miloddan avvalgi IV–III asrlarda vujudga kelgan; 1220-yilda moğullar vayron qilgan, XVI–XVII asrlarda qisman qayta jonlangan",
   "type": "Qadimgi şahar xarobalari (arxeologik yodgorlik)",
-  "description_uz": "Hozirgi Termizdan taxminan 5 km şimoli-ğarbda, Amudaryo böyida joylaşgan, umumiy maydoni taxminan 500 gektar bölgan qadimgi şahar xarobalari bölib, ark (qal'a), ikki şahriston va raboddan iborat. Kuşon davrida Şimoliy Baqtriyaning yirik ma'muriy va mafkuraviy markazi bölgan şahar 1220-yilda moğullar tomonidan vayron qilingan va keyinçalik faqat qisman qayta jonlangan.\n\nBu yerda kosa siniği ham uzoq savdo aloqalaridan darak bera oladi. Olimlar TA6 deb belgilagan namunaning tarkibi Iroqdagi Samarro va Basra sopoliga yaqin çiqqan. Uning sirtini qalayli sir qoplagan. Mahalliy kulollar ham oq idiş yasagan. Ular yupqa oq loy ustidan şaffof sir yurgizgan.",
+  "description_uz": "Hozirgi Termizdan taxminan 5 km şimoli-ğarbda, Amudaryo böyida joylaşgan, umumiy maydoni taxminan 500 gektar bölgan qadimgi şahar xarobalari bölib, ark (qal'a), ikki şahriston va raboddan iborat. Kuşon davrida Şimoliy Baqtriyaning yirik ma'muriy va mafkuraviy markazi bölgan şahar 1220-yilda moğullar tomonidan vayron qilingan va keyinçalik faqat qisman qayta jonlangan.\n\nBu yerda kosa siniği ham uzoq savdo aloqalaridan darak bera oladi. Olimlar TA6 deb belgilagan namunaning tarkibi Iroqdagi Samarro va Basra sopoliga yaqin çiqqan. Uning sirtini qalayli sir qoplagan. Mahalliy kulollar ham oq idiş yasagan. Ular yupqa oq loy ustidan şaffof sir yurgizgan.\n\nEski Termizdan topilgan, miloddan avvalgi II–I asrlarga oid lagan parçasi 2026-yil 11-dekabrdan 2027-yil 5-mayga qadar Gonkong saroy muzeyidagi Ipak yöli va buddaviylik san’atiga bağişlangan körgazmada namoyiş etiladi. U Özbekiston tarixi davlat muzeyi töplamidan olingan.",
   "tradition_uz": "UNESCO hujjatida şaharning ellinistik davrda Demetriya, Kuşon davrida Tarmit deb atalgani aytiladi; bu identifikatsiyalar ilmiy taxmin sifatida qaralişi kerak, aniq isbotlangan nom emas.",
   "lat": 37.263889,
   "lon": 67.193056,
@@ -1945,11 +1953,15 @@
    {
     "title": "UNESCO — Silk Roads Sites in Uzbekistan (Ancient Termiz component)",
     "url": "https://whc.unesco.org/en/tentativelists/5500"
+   },
+   {
+    "title": "Gazeta.uz · Gonkongdagi körgazma · 17.12.2026",
+    "url": "https://www.gazeta.uz/oz/2026/12/17/exhibit/"
    }
   ],
   "fact_uz": "Eski Termiz arkidagi madaniy qatlamlar qalinligi 2 metrdan 19 metrgaça yetadi. Bu şahar hayotining ming yilliklar davomida bir joyning özida qatlam-qatlam bölib saqlanganini körsatadi.",
   "fact_en": "The cultural layers on the citadel of Old Termiz are between 2 and 19 metres thick. This shows that the city's life was preserved layer upon layer in the same place over millennia.",
-  "description_en": "The ruins of the ancient city, located approximately 5 km north-west of present-day Termiz on the bank of the Amudaryo and covering a total area of approximately 500 hectares, consist of a citadel (ark), two shahristans and a rabad. The city, which in the Kushan period was a major administrative and ideological centre of Northern Bactria, was destroyed by the Mongols in 1220 and later revived only partially.\n\nEven a broken bowl can hint at the reach of trade. The clay in sample TA6 resembles pottery from Samarra and Basra in Iraq. An opaque tin glaze covers it. Potters in and around Termez also made white vessels, applying a transparent glaze over a thin coat of white clay.",
+  "description_en": "The ruins of the ancient city, located approximately 5 km north-west of present-day Termiz on the bank of the Amudaryo and covering a total area of approximately 500 hectares, consist of a citadel (ark), two shahristans and a rabad. The city, which in the Kushan period was a major administrative and ideological centre of Northern Bactria, was destroyed by the Mongols in 1220 and later revived only partially.\n\nEven a broken bowl can hint at the reach of trade. The clay in sample TA6 resembles pottery from Samarra and Basra in Iraq. An opaque tin glaze covers it. Potters in and around Termez also made white vessels, applying a transparent glaze over a thin coat of white clay.\n\nA fragment of a dish from Old Termiz, dated to the 2nd–1st centuries BCE, is on show at the Hong Kong Palace Museum from 11 December 2026 to 5 May 2027, in an exhibition on the Silk Road and Buddhist art. It comes from the collection of the State Museum of History of Uzbekistan.",
   "museum_exhibits": [
    {
     "name_uz": "Fil tasvirlangan me'moriy bezak",
@@ -1988,7 +2000,7 @@
     "period_ru": "Раннее Средневековье"
    }
   ],
-  "description_ru": "Руины древнего города общей площадью около 500 гектаров, расположенные примерно в 5 км к северо-западу от современного Термеза, на берегу Амударьи, состоят из арка (цитадели), двух шахристанов и рабада. Город, в кушанский период бывший крупным административным и идеологическим центром Северной Бактрии, был разрушен монголами в 1220 году и впоследствии лишь частично возродился.\n\nО дальних связях города рассказывает даже черепок. Образец TA6 по составу близок керамике из Самарры и Басры в Ираке. Сверху лежит непрозрачная оловянная глазурь. Термезские мастера тоже делали светлую посуду, нанося прозрачную глазурь поверх тонкого слоя белой глины.",
+  "description_ru": "Руины древнего города общей площадью около 500 гектаров, расположенные примерно в 5 км к северо-западу от современного Термеза, на берегу Амударьи, состоят из арка (цитадели), двух шахристанов и рабада. Город, в кушанский период бывший крупным административным и идеологическим центром Северной Бактрии, был разрушен монголами в 1220 году и впоследствии лишь частично возродился.\n\nО дальних связях города рассказывает даже черепок. Образец TA6 по составу близок керамике из Самарры и Басры в Ираке. Сверху лежит непрозрачная оловянная глазурь. Термезские мастера тоже делали светлую посуду, нанося прозрачную глазурь поверх тонкого слоя белой глины.\n\nФрагмент блюда II–I веков до н. э. из Старого Термеза показывают с 11 декабря 2026 года по 5 мая 2027 года в Гонконгском дворцовом музее на выставке о Шёлковом пути и буддийском искусстве. Он происходит из собрания Государственного музея истории Узбекистана.",
   "fact_ru": "Толщина культурных слоёв в арке Старого Термеза достигает от 2 до 19 метров. Это показывает, что жизнь города тысячелетиями сохранялась слой за слоем на одном и том же месте.",
   "tradition_ru": "В документе ЮНЕСКО говорится, что в эллинистический период город назывался Деметрией, а в кушанский — Тармитом; эти идентификации следует рассматривать как научные предположения, а не как точно доказанные названия.",
   "name_en": "Old Termez Ruins",
@@ -1999,7 +2011,7 @@
   "type_en": "Ancient city ruins",
   "type_ru": "Руины древнего города",
   "tradition_en": "A UNESCO description associates the settlement with Hellenistic Demetria and Kushan Tarmit. Both identifications remain hypotheses.",
-  "description_uz_cyrl": "Ҳозирги Термиздан тахминан 5 км шимоли-ғарбда, Амударё бўйида жойлашган, умумий майдони тахминан 500 гектар бўлган қадимги шаҳар харобалари бўлиб, арк (қалъа), икки шаҳристон ва рабоддан иборат. Кушон даврида Шимолий Бақтриянинг йирик маъмурий ва мафкуравий маркази бўлган шаҳар 1220-йилда моғуллар томонидан вайрон қилинган ва кейинчалик фақат қисман қайта жонланган.\n\nБу ерда коса синиғи ҳам узоқ савдо алоқаларидан дарак бера олади. Олимлар ТА6 деб белгилаган намунанинг таркиби Ироқдаги Самарро ва Басра сополига яқин чиққан. Унинг сиртини қалайли сир қоплаган. Маҳаллий кулоллар ҳам оқ идиш ясаган. Улар юпқа оқ лой устидан шаффоф сир юргизган."
+  "description_uz_cyrl": "Ҳозирги Термиздан тахминан 5 км шимоли-ғарбда, Амударё бўйида жойлашган, умумий майдони тахминан 500 гектар бўлган қадимги шаҳар харобалари бўлиб, арк (қалъа), икки шаҳристон ва рабоддан иборат. Кушон даврида Шимолий Бақтриянинг йирик маъмурий ва мафкуравий маркази бўлган шаҳар 1220-йилда моғуллар томонидан вайрон қилинган ва кейинчалик фақат қисман қайта жонланган.\n\nБу ерда коса синиғи ҳам узоқ савдо алоқаларидан дарак бера олади. Олимлар ТА6 деб белгилаган намунанинг таркиби Ироқдаги Самарро ва Басра сополига яқин чиққан. Унинг сиртини қалайли сир қоплаган. Маҳаллий кулоллар ҳам оқ идиш ясаган. Улар юпқа оқ лой устидан шаффоф сир юргизган.\n\nЭски Термиздан топилган, милоддан аввалги II–I асрларга оид лаган парчаси 2026-йил 11-декабрдан 2027-йил 5-майга қадар Гонконг сарой музейидаги Ипак йўли ва буддавийлик санъатига бағишланган кўргазмада намойиш этилади. У Ўзбекистон тарихи давлат музейи тўпламидан олинган."
  },
  {
   "slug": "ayritom",
@@ -2072,7 +2084,7 @@
   "era": "Bronza davri (Sopolli madaniyati, Oks sivilizatsiyasi)",
   "centuries": "miloddan avvalgi II mingyillik (asosiy bosqiçlar taxminan XVIII–X asrlar; aniq xronologiya bahsli)",
   "type": "Protoşahar manzilgohi va nekropol (arxeologik yodgorlik)",
-  "description_uz": "Şeroboddan janubi-ğarbda, Böstansoy eski özanida joylaşgan, maydoni 100 gektardan oşadigan bronza davri protoşahari bölib, ark, saroy va ibodatxona majmuasi, kulollar mahallasi hamda katta nekropoldan iborat. 1973-yilda Pidayev va Pilipko tomonidan topilgan yodgorlikda 2000 dan ortiq bronza davri qabrlari örganilgan va u Sopolli madaniyatining eng yirik markazlaridan biri hisoblanadi.",
+  "description_uz": "Şeroboddan janubi-ğarbda, Böstansoy eski özanida joylaşgan, maydoni 100 gektardan oşadigan bronza davri protoşahari bölib, ark, saroy va ibodatxona majmuasi, kulollar mahallasi hamda katta nekropoldan iborat. 1973-yilda Pidayev va Pilipko tomonidan topilgan yodgorlikda 2000 dan ortiq bronza davri qabrlari örganilgan va u Sopolli madaniyatining eng yirik markazlaridan biri hisoblanadi.\n\n2026-yil bahorida özbek-italyan ekspeditsiyasi beş yoşlar atrofida vafot etgan bolaning boş suyagida trepanatsiya, ya’ni suyakni jarrohlik yöli bilan teşiş izlarini aniqladi. Topilma miloddan avvalgi III mingyillik oxiriga oid deb baholangan. Uni örgangan olimlar bu Markaziy Osiyoda ma’lum bölgan eng qadimgi jarrohlik izi ekanini aytadi. Amaliyot nima uçun qilingani hali noma’lum. Şu yil oktabrda yodgorlikdan xom ğişt inşootlar, diametri 70 sm öçoq, yana bir bola qabri va törtta butun sopol idiş çiqdi.",
   "tradition_uz": "Ba'zi tadqiqotçilar Jarqötonni zarduştiylikning ilk şakllari bilan boğlaydi; bu ilmiy gipoteza bölib, isbotlangan fakt sifatida berilmasligi kerak.",
   "lat": 37.62889,
   "lon": 66.95917,
@@ -2097,11 +2109,27 @@
    {
     "title": "Джаркутан — ru.wikipedia",
     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%B0%D1%80%D0%BA%D1%83%D1%82%D0%B0%D0%BD"
+   },
+   {
+    "title": "Italiya Taşqi işlar vazirligi · Djarkutan · 22.05.2026",
+    "url": "https://www.esteri.it/en/sala_stampa/archivionotizie/diplomazia-culturale/2026/05/djarkutan-importante-scoperta-degli-archeologi-delluniversita-del-salento/"
+   },
+   {
+    "title": "Live Science · Bronze Age 5-year-old's skull found in Uzbekistan",
+    "url": "https://livescience.com/archaeology/bronze-age-5-year-olds-skull-found-in-uzbekistan-is-the-oldest-known-evidence-of-surgery-in-central-asia"
+   },
+   {
+    "title": "Gazeta.uz · Jarqo‘tonda bronza davriga oid inshootlar · 13.10.2026",
+    "url": "https://www.gazeta.uz/oz/2026/10/13/topilma/"
+   },
+   {
+    "title": "Podrobno.uz · Джаркутан · 15.10.2026",
+    "url": "https://podrobno.uz/cat/calche/arkheologi-nashli-novye-svidetelstva-zhizni-lyudey-bronzovogo-veka-v-uzbekistane/"
    }
   ],
   "fact_uz": "Jarqöton qatlamlaridan topilgan temir parçinlar va halqa Markaziy Osiyoda ma'lum bölgan eng qadimgi temir namunalar hisoblanadi. Bu bronza davri şahri aholisining metallga işlov berişda ilgor bölganini körsatadi.",
   "fact_en": "The iron rivets and ring found in the layers of Jarqöton are the earliest iron specimens known in Central Asia. This shows that the inhabitants of this Bronze Age city were advanced in metalworking.",
-  "description_en": "The Bronze Age proto-city, located south-west of Sherobod in the old bed of the Böstansoy and covering more than 100 hectares, consists of a citadel, a palace and temple complex, a potters' quarter and a large necropolis. More than 2,000 Bronze Age burials have been studied at the site, discovered in 1973 by Pidayev and Pilipko, and it is considered one of the largest centres of the Sopolli culture.",
+  "description_en": "The Bronze Age proto-city, located south-west of Sherobod in the old bed of the Böstansoy and covering more than 100 hectares, consists of a citadel, a palace and temple complex, a potters' quarter and a large necropolis. More than 2,000 Bronze Age burials have been studied at the site, discovered in 1973 by Pidayev and Pilipko, and it is considered one of the largest centres of the Sopolli culture.\n\nIn spring 2026 an Uzbek–Italian expedition identified signs of trepanation, the surgical opening of the skull, on a child who died at about the age of five. The find is dated to the end of the 3rd millennium BCE. The researchers describe it as the oldest known evidence of surgery in Central Asia. Why the operation was done is not yet known. In October of the same year the site also yielded mud-brick structures, a hearth 70 cm across, another child’s grave and four intact pottery vessels.",
   "museum_exhibits": [
    {
     "name_uz": "Sopol idiş",
@@ -2113,7 +2141,7 @@
     "period_ru": "II тысячелетие до н. э."
    }
   ],
-  "description_ru": "Протогород бронзового века площадью более 100 гектаров, расположенный к юго-западу от Шерабада, в старом русле Бустансая, состоит из арка, дворцово-храмового комплекса, квартала гончаров и большого некрополя. На памятнике, открытом в 1973 году Пидаевым и Пилипко, изучено более 2000 погребений бронзового века, и он считается одним из крупнейших центров Сапаллинской культуры.",
+  "description_ru": "Протогород бронзового века площадью более 100 гектаров, расположенный к юго-западу от Шерабада, в старом русле Бустансая, состоит из арка, дворцово-храмового комплекса, квартала гончаров и большого некрополя. На памятнике, открытом в 1973 году Пидаевым и Пилипко, изучено более 2000 погребений бронзового века, и он считается одним из крупнейших центров Сапаллинской культуры.\n\nВесной 2026 года узбекско-итальянская экспедиция обнаружила на черепе ребёнка, умершего примерно в пять лет, следы трепанации — хирургического вскрытия кости. Находку относят к концу III тысячелетия до н. э. По словам исследователей, это древнейшее известное в Центральной Азии свидетельство хирургии. Зачем делали операцию, пока неизвестно. В октябре того же года на памятнике нашли постройки из сырцового кирпича, очаг диаметром 70 см, ещё одно детское погребение и четыре целых керамических сосуда.",
   "fact_ru": "Железные заклёпки и кольцо, найденные в слоях Джаркутана, считаются древнейшими известными образцами железа в Центральной Азии. Это показывает, что жители этого города бронзового века были передовыми в обработке металла.",
   "tradition_ru": "Некоторые исследователи связывают Джаркутан с ранними формами зороастризма; это научная гипотеза, и её не следует подавать как доказанный факт.",
   "name_en": "Jarkutan",
@@ -2123,7 +2151,8 @@
   "centuries_en": "2nd millennium BCE (main phases about the 18th–10th centuries; exact chronology disputed)",
   "type_en": "Early urban settlement and necropolis",
   "type_ru": "Протогородское поселение и некрополь",
-  "tradition_en": "Some researchers suggest a link between Jarqo‘ton and early Zoroastrian practices. The interpretation remains tentative."
+  "tradition_en": "Some researchers suggest a link between Jarqo‘ton and early Zoroastrian practices. The interpretation remains tentative.",
+  "description_uz_cyrl": "Шерободдан жануби-ғарбда, Бўстонсой эски ўзанида жойлашган, майдони 100 гектардан ошадиган бронза даври протошаҳари бўлиб, арк, сарой ва ибодатхона мажмуаси, кулоллар маҳалласи ҳамда катта некрополдан иборат. 1973-йилда Пидаев ва Пилипко томонидан топилган ёдгорликда 2000 дан ортиқ бронза даври қабрлари ўрганилган ва у Сополли маданиятининг энг йирик марказларидан бири ҳисобланади.\n\n2026-йил баҳорида ўзбек-итальян экспедицияси беш ёшлар атрофида вафот этган боланинг бош суягида трепанация, яъни суякни жарроҳлик йўли билан тешиш изларини аниқлади. Топилма милоддан аввалги III мингйиллик охирига оид деб баҳоланган. Уни ўрганган олимлар бу Марказий Осиёда маълум бўлган энг қадимги жарроҳлик изи эканини айтади. Амалиёт нима учун қилингани ҳали номаълум. Шу йил октябрда ёдгорликдан хом ғишт иншоотлар, диаметри 70 см ўчоқ, яна бир бола қабри ва тўртта бутун сопол идиш чиқди."
  },
  {
   "slug": "qiziltepa-shorchi",

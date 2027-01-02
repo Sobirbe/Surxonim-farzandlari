@@ -129,7 +129,10 @@
   },
   "achievements": [
    "Özbekiston milliy terma jamoasi sardori",
-   "Terma jamoa tarixidagi eng köp gol muallifi"
+   "Terma jamoa tarixidagi eng köp gol muallifi",
+   "Terma jamoada 98 öyinda 47 gol (2026-yil oxiri holatiga köra)",
+   "Turkiya Superligasining eng yaxşi töpurari: «Istanbul Başakşehir», 2025/26, 22 gol",
+   "Jahon çempionatida gol: Kongo DR darvozasiga, 2026-yil 27-iyun"
   ],
   "works": [],
   "international": [],
@@ -141,6 +144,14 @@
    {
     "title": "Yutuq manbasi",
     "url": "https://app.uzbekistan.travel/en/o/1-eldor-shomurodov-surkhandarya-region/"
+   },
+   {
+    "title": "Kursiv · Eldor Shomurodov · 29.12.2026",
+    "url": "https://uz.kursiv.media/en/2026-12-29/eldor-shomurodov-best-goal-guardian/"
+   },
+   {
+    "title": "Zamin.uz · Terma jamoaning 2026-yildagi töpurari",
+    "url": "https://zamin.uz/en/sport/231012-shomurodov-named-uzbekistan-national-teams-top-scorer-in-2026.html"
    }
   ],
   "photo": {
@@ -230,7 +241,8 @@
   "achievements": [
    "Olimpiya oltin medali: Tokio 2020 va Parij 2024 (öta oğir vazn)",
    "Jahon çempioni (havaskorlar): 2019, 2023",
-   "Osiyo çempioni: 2017, 2019, 2021"
+   "Osiyo çempioni: 2017, 2019, 2021",
+   "Professional ringda 18 jangda 18 ğalaba, 15 tasi nokaut bilan (2026-yil 17-oktabr holatiga köra)"
   ],
   "works": [],
   "international": [],
@@ -242,6 +254,10 @@
    {
     "title": "Yutuq manbasi",
     "url": "https://www.maxboxing.com/fighters/bakhodir-jalolov-record-fights-and-profile"
+   },
+   {
+    "title": "BoxingScene · Jalolov – Dacres, London · 17.10.2026",
+    "url": "https://www.boxingscene.com/articles/bakhodir-jalolov-drops-solomon-dacres-but-settles-for-points-victory-in-london"
    }
   ],
   "photo": {
@@ -1230,13 +1246,16 @@
   "death_year": null,
   "occupation_id": "sport",
   "summary": {
-   "uz": "Boysundan çiqqan dzyudoçi, jahon çempioni (2022, Toşkent), Parij-2024 Olimpiya bronza medali sohibi.",
-   "en": "A judoka from Boysun, world champion (2022, Tashkent) and Paris-2024 Olympic bronze medallist.",
-   "ru": "Дзюдоист родом из Байсуна, чемпион мира (2022, Ташкент), бронзовый призёр Олимпиады в Париже-2024."
+   "uz": "Boysundan çiqqan dzyudoçi, jahon çempioni (2022, Toşkent), ikki karra Osiyo öyinlari çempioni (2023, 2026), Parij-2024 Olimpiya bronza medali sohibi.",
+   "en": "A judoka from Boysun, world champion (2022, Tashkent), two-time Asian Games champion (2023, 2026) and Paris-2024 Olympic bronze medallist.",
+   "ru": "Дзюдоист родом из Байсуна, чемпион мира (2022, Ташкент), двукратный чемпион Азиатских игр (2023, 2026), бронзовый призёр Олимпиады в Париже-2024.",
+   "uz_cyrl": "Бойсундан чиққан дзюдочи, жаҳон чемпиони (2022, Тошкент), икки карра Осиё ўйинлари чемпиони (2023, 2026), Париж-2024 Олимпия бронза медали соҳиби."
   },
   "achievements": [
    "Jahon çempioni, -100 kg (2022)",
-   "Olimpiya bronza medali, Parij 2024"
+   "Olimpiya bronza medali, Parij 2024",
+   "Osiyo öyinlari çempioni: 2023 (-100 kg) va 2026 (+100 kg)",
+   "«World Masters» ğolibi: 2023 (-100 kg) va Duşanbe, 2026-yil 20-dekabr (+100 kg)"
   ],
   "works": [],
   "international": [],
@@ -1248,6 +1267,22 @@
    {
     "title": "Yutuq manbasi",
     "url": "https://ijf.org/judoka/38880"
+   },
+   {
+    "title": "JudoInside · World Masters, Duşanbe · 20.12.2026",
+    "url": "https://judoinside.com/news/muzaffarbek-turoboyev-ends-uzbekistan-s-wait-for-100kg-gold-at-the-dushanbe-world-judo-masters-100107/"
+   },
+   {
+    "title": "UzDaily · World Masters · 20.12.2026",
+    "url": "https://www.uzdaily.uz/en/turaboyev-wins-dushanbe-judo-masters-for-a-second-time/"
+   },
+   {
+    "title": "UzDaily · Osiyo öyinlari · 02.10.2026",
+    "url": "https://www.uzdaily.uz/en/turaboyev-wins-second-asian-games-title-zokirov-takes-silver/"
+   },
+   {
+    "title": "Wikipedia · Muzaffarbek Turoboyev",
+    "url": "https://en.wikipedia.org/wiki/Muzaffarbek_Turoboyev"
    }
   ],
   "photo": {
@@ -1664,7 +1699,8 @@
   },
   "achievements": [
    "FIDE ustasi (2019)",
-   "Zulfiya nomidagi Davlat mukofoti laureati"
+   "Zulfiya nomidagi Davlat mukofoti laureati",
+   "Jahon çempionati kumuş medali, qizlar U20, rapid (Al-Ayn, 2026-yil noyabr)"
   ],
   "works": [],
   "international": [],
@@ -1677,6 +1713,10 @@
     "title": "FIDE · Women’s World Blitz Championship · ID 14210363 · Umida Omonova",
     "url": "https://ratings.fide.com/report.phtml?event=440292&t=2",
     "scope": "sport"
+   },
+   {
+    "title": "Gazeta.uz · Yoşlar jahon çempionati, Al-Ayn · 07.11.2026",
+    "url": "https://www.gazeta.uz/oz/2026/11/07/uzb-chess/"
    }
   ],
   "photo": {
@@ -3395,7 +3435,9 @@
   },
   "achievements": [
    "Jahon çempioni U14 (Italiya, 2023) va U16 (Braziliya, 2024)",
-   "Ayollar xalqaro ustasi"
+   "Ayollar grossmeysteri (2025)",
+   "Jahon çempioni, qizlar U18, rapid (Serbiya, 2026-yil aprel)",
+   "Jahon çempionati kumuş medali, qizlar U20, blits (Al-Ayn, 2026-yil noyabr)"
   ],
   "works": [],
   "international": [],
@@ -3415,6 +3457,22 @@
    {
     "title": "FIDE · Champions crowned at 36th FIDE World Youth Championship · Girls U16 · 2024",
     "url": "https://www.fide.com/champions-crowned-at-36th-fide-world-youth-championship/"
+   },
+   {
+    "title": "Gazeta.uz · Yoşlar jahon çempionati, Al-Ayn · 07.11.2026",
+    "url": "https://www.gazeta.uz/oz/2026/11/07/uzb-chess/"
+   },
+   {
+    "title": "UzA · Afruza Hamdamova · 07.11.2026",
+    "url": "https://uza.uz/uz/posts/shaxmat-afruza-hamdamova-zhahon-chempionati-sovrindori_934153"
+   },
+   {
+    "title": "Chessdom · Afruza Khamdamova is now WGM · 30.06.2025",
+    "url": "https://www.chessdom.com/afruza-khamdamova-is-now-wgm/"
+   },
+   {
+    "title": "Wikipedia · Afruza Khamdamova",
+    "url": "https://en.wikipedia.org/wiki/Afruza_Khamdamova"
    }
   ],
   "photo": {
