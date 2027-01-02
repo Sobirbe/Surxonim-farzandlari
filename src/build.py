@@ -89,6 +89,20 @@ PUBLIC_PERSON_FIELDS = [
 def esc(x): return html.escape(str(x), quote=True)
 def load(name): return json.loads((DATA / name).read_text(encoding="utf-8"))
 
+def source_publisher(url):
+    """Publisher key for source-depth labelling: subdomains of one publisher
+    (n.ziyouz.com / ziyouz.com, jurnal.tamaddunnuri.uz, ru.wikipedia.org)
+    count once, so several links from one outlet are not independent depth."""
+    from urllib.parse import urlsplit
+    host = (urlsplit(url).hostname or "").lower().removeprefix("www.")
+    parts = [part for part in host.split(".") if part]
+    return ".".join(parts[-2:]) if len(parts) >= 2 else host
+
+def active_source_publishers(person):
+    sources = {s["url"]: s for s in person.get("sources", []) if s.get("url")}
+    return {source_publisher(url) for url, s in sources.items()
+            if not s.get("unavailable_on")}
+
 def normalize(s):
     s = str(s).lower()
     for k, v in {"ў": "o", "ғ": "g", "қ": "q", "ҳ": "h", "ё": "yo"}.items():
@@ -193,8 +207,10 @@ def name_of(person, lang):
     return n["uz"]
 
 def works_for(person, lang):
-    if lang == "uz_cyrl" and person.get("works_uz"):
-        return [to_cyrl(t) for t in person["works_uz"]]
+    # Atlas titles carry works_en/works_ru glosses and works_uz for Cyrillic;
+    # the Cyrillic fallback transliterates so Latin titles never leak there.
+    if lang == "uz_cyrl":
+        return [to_cyrl(t) for t in person.get("works_uz") or person.get("works", [])]
     return person.get("works_" + lang) or person.get("works", [])
 
 
@@ -383,13 +399,27 @@ class Site:
         canonical = f'<link rel="canonical" href="{SITE_ORIGIN}{self.url(lang, path)}">'
         goup = "" if path in ("","sohalar/","hissa/") or path.startswith("soha/") else '<p class="centre"><button onclick="window.scrollTo({top:0,behavior:\'smooth\'})">' + self.L(lang,"Yuqoriga","Юқорига","Наверх","Go up") + ' ↑</button></p>'
         extra = ""
+        # Warm the Commons/thumb origins only on pages that use them, and
+        # preload the first fetchpriority image with its exact srcset/sizes
+        # so the LCP image is discovered in <head>, not after the header.
+        hints = ""
+        if "Special:FilePath" in body:
+            hints = ('<link rel="preconnect" href="https://commons.wikimedia.org">'
+                     '<link rel="preconnect" href="https://thumb.wikimedia.org">')
+            hero = re.search(r'<img [^>]*fetchpriority="high"[^>]*>', body)
+            if hero:
+                srcset = re.search(r'srcset="([^"]+)"', hero.group(0))
+                sizes = re.search(r'sizes="([^"]+)"', hero.group(0))
+                if srcset and sizes:
+                    hints += (f'<link rel="preload" as="image" fetchpriority="high"'
+                              f' imagesrcset="{srcset.group(1)}" imagesizes="{sizes.group(1)}">')
         if path.startswith("tarix/"):
             extra = f'<link rel="stylesheet" href="{BASE}/assets/history.css">'
             if path == "tarix/":
                 extra += f'<script defer src="{BASE}/assets/history.js"></script>'
         doc = f"""<!DOCTYPE html>
 <html lang="{lang.replace('_', '-')}">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>document.documentElement.classList.add("js")</script>
 <meta name="theme-color" content="#0b5f6b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 fill=%27%230b5f6b%27/%3E%3Ctext x=%2750%27 y=%2768%27 font-size=%2760%27 text-anchor=%27middle%27 fill=%27%23f3c069%27%3ES%3C/text%3E%3C/svg%3E">
 <title>{esc(title)} · {esc(UI['site'][lang])}</title>
@@ -402,7 +432,7 @@ class Site:
 {self.og_tags(lang, path)}
 {self.structured_data(lang, path, title, description)}
 {canonical}{hreflang}
-<link rel="preconnect" href="https://fonts.googleapis.com">
+{hints}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600;800&amp;display=swap">
 <link rel="stylesheet" href="{BASE}/assets/style.css">{extra}</head>
@@ -504,14 +534,18 @@ class Site:
                     f'<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:image" content="{esc(url)}">\n<meta name="twitter:image:alt" content="{alt}">')
         return self.photos.sharing_tags(lang, path, SITE_ORIGIN)
 
-    def img_tag(self, src, photo, cls, alt, widths=(320, 640, 800),
-                sizes="(max-width:760px) 50vw, 400px", priority=False):
+    def img_tag(self, src, photo, cls, alt, widths=(330, 500, 960),
+                sizes="(max-width:760px) 45vw, 400px", priority=False, dims=(960, 640)):
+        # Widths must be Wikimedia standard thumbnail buckets (60/120/250/330/
+        # 500/960/1280): ?width=640 silently serves the 960px file, so a 640w
+        # descriptor both lies to the browser and downloads the large image.
+        # dims reserve the display box (CSS object-fit crops); no CLS on load.
         srcset = commons_srcset(photo, widths)
         load = 'fetchpriority="high"' if priority else 'loading="lazy"'
         fallback = ""
         if srcset and not src.startswith("http"):
             fallback = f' onerror="this.onerror=null;this.removeAttribute(\'srcset\');this.src=\'{esc(src)}\'"'
-        return (f'<img class="{cls}" src="{esc(src)}"'
+        return (f'<img class="{cls}" src="{esc(src)}" width="{dims[0]}" height="{dims[1]}"'
                 + (f' srcset="{esc(srcset)}" sizes="{sizes}"' if srcset else "")
                 + f' alt="{esc(alt)}" {load} decoding="async"{fallback}>')
 
@@ -520,12 +554,13 @@ class Site:
         if not ph:
             return None
         src = ph.get("url") or (BASE + "/assets/photos/" + ph["file"])
-        profiles = {"avatar": ((100, 200), "46px", False),
-                    "avatar big": ((200, 320, 480), "160px", True),
-                    "sc-face": ((320, 500), "(max-width:760px) 50vw, 300px", False),
-                    "story-hero": ((480, 800), "(max-width:760px) 100vw, 420px", True)}
-        widths, sizes, priority = profiles.get(cls, ((320, 640), "300px", False))
-        image = self.img_tag(src, ph, cls + " photo", name_of(p, lang), widths, sizes, priority)
+        profiles = {"avatar": ((60, 120), "46px", False, (92, 92)),
+                    "avatar big": ((250, 330), "160px", True, (320, 320)),
+                    "sc-face": ((330, 500), "(max-width:760px) 45vw, 300px", False, (300, 330)),
+                    "story-hero": ((500, 960), "(max-width:760px) 92vw, 420px", True, (960, 640))}
+        widths, sizes, priority, dims = profiles.get(
+            cls, ((330, 500, 960), "(max-width:760px) 45vw, 360px", False, (960, 640)))
+        image = self.img_tag(src, ph, cls + " photo", name_of(p, lang), widths, sizes, priority, dims)
         if cls == "avatar big" and p.get("research_highlight"):
             return f'<a href="{esc(src)}" class="portrait-full">{image}</a>'
         return image
@@ -971,7 +1006,10 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 
     def original(self, lang, body, source_lang):
         label = self.L(lang, "Asl matn", "Асл матн", "Оригинал", "Original text")
-        language = {"uz": "Özbekça", "en": "English"}.get(source_lang, "")
+        # The source language is named in the page language, not its own.
+        language = {"uz": self.L(lang, "Özbekça", "Ўзбекча", "узбекский", "Uzbek"),
+                    "en": self.L(lang, "Inglizça", "Инглизча", "английский", "English"),
+                    }.get(source_lang, "")
         return (f'<details class="original-note"><summary>{label} · {language}</summary>'
                 f'<div lang="{source_lang}">{body}</div></details>')
 
@@ -982,6 +1020,8 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         translated = p.get("birthplace_translations", {}).get(lang)
         if translated:
             return esc(translated) + self.original(lang, esc(text), "uz")
+        if lang == "uz_cyrl":
+            return esc(to_cyrl(text))
         label = self.L(lang, "Manbadagi matn", "Манбадаги матн", "Сведения из источника", "Birthplace evidence")
         return f'<details class="original-note"><summary>{label}</summary>{esc(text)}</details>'
 
@@ -1048,6 +1088,11 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
                 "Ҳозирча битта манба келтирилган. Айрим тафсилотлар қўшимча тасдиқ талаб қилиши мумкин.",
                 "Пока указан один источник. Отдельные сведения могут требовать дополнительного подтверждения.",
                 "This entry has one active reference. Some details may need independent confirmation.")
+        elif len(active_source_publishers(p)) == 1:
+            caution = self.L(lang,"Hozirça manbalarning barchasi bitta naşriyotga tegishli. Ayrim tafsilotlar mustaqil manba bilan tasdiqlanişi kerak.",
+                "Ҳозирча манбаларнинг барчаси битта нашриётга тегишли. Айрим тафсилотлар мустақил манба билан тасдиқланиши керак.",
+                "Пока все ссылки ведут к одному издателю. Отдельные сведения ещё нужно подтвердить по независимому источнику.",
+                "All references currently come from one publisher. Some details still need confirmation from an independent source.")
         notice = f'<p class="source-note">{caution}</p>' if caution else ""
         if p.get("evidence_note"):
             notice += f'<p class="source-note">{esc(p["evidence_note"][lang])}</p>'
@@ -1244,12 +1289,19 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
                   f'<h1 class="centre">{esc(UI["world"][lang])}</h1><ul class="people">{rows or f"<li class=empty>{esc(UI[chr(110)+chr(111)+chr(110)+chr(101)+chr(95)+chr(121)+chr(101)+chr(116)][lang])}</li>"}</ul>')
 
     def methodology(self, lang):
+        remaining = sum(len(active_source_publishers(p)) == 1 for p in self.people)
+        total = len(self.people)
         secs = [
          (self.L(lang,"Manbalar qanday tanlanadi?","Манбалар қандай танланади?","Как выбираются источники?","How are sources chosen?"),
           self.L(lang,"Har bir yozuv tekşiriladigan manbaga tayanadi: rasmiy hujjatlar, ilmiy naşrlar, ensiklopediyalar, işonçli matbuot va arxiv materiallari. Yagona manbaga tayangan ma'lumot ehtiyotkorlik bilan beriladi, tortişuvli da'volar manbalari bilan birga saqlanadi. Aniqlanmagan sana yoki koordinata taxmin bilan yozilmaydi — böş qoldiriladi.",
                       "Ҳар бир ёзув текшириладиган манбага таянади: расмий ҳужжатлар, илмий нашрлар, энциклопедиялар, ишончли матбуот ва архив материаллари. Ягона манбага таянган маълумот эҳтиёткорлик билан берилади, тортишувли даъволар манбалари билан бирга сақланади. Аниқланмаган сана ёки координата тахмин билан ёзилмайди — бўш қолдирилади.",
                       "Каждая запись опирается на проверяемый источник: официальные документы, научные публикации, энциклопедии, надёжную прессу и архивные материалы. Сведения из единственного источника подаются осторожно, спорные утверждения сохраняются вместе с источниками. Неустановленная дата или координата не выдумывается — поле остаётся пустым.",
-                      "Every entry rests on a checkable source: official documents, scholarly publications, encyclopedias, reliable press and archival material. Single-source information is presented cautiously, and disputed claims are kept together with their sources. An unestablished date or coordinate is never guessed — it stays blank.")),
+                      "Every entry rests on a checkable source: official documents, scholarly publications, encyclopedias, reliable press and archival material. Single-source information is presented cautiously, and disputed claims are kept together with their sources. An unestablished date or coordinate is never guessed — it stays blank.")
+          + " " + self.L(lang,
+                      f"Hozir {total} tarjimai holdan {remaining} tasida manbalar bitta naşriyot bilan çeklangan; bunday sahifalarda «Manbalar» bölimida ogohlantiriş beriladi va mustaqil manba qöşiş işi davom etmoqda.",
+                      f"Ҳозир {total} таржимаи ҳолдан {remaining} тасида манбалар битта нашриёт билан чекланган; бундай саҳифаларда «Манбалар» бўлимида огоҳлантириш берилади ва мустақил манба қўшиш иши давом этмоқда.",
+                      f"Сейчас у {remaining} из {total} биографий источники ограничены одним издателем; на таких страницах в разделе «Источники» стоит предупреждение, а работа по добавлению независимых источников продолжается.",
+                      f"At present, {remaining} of {total} biographies rely on a single publisher; those pages carry a warning under “Sources”, and work to add independent sources is continuing.")),
          (self.L(lang,"Şaxsning voha bilan aloqasi","Шахснинг воҳа билан алоқаси","Связь личности с долиной","A person's connection with the valley"),
           self.L(lang,"Tarjimai holga Surxon vohasida tuğilgani hujjatlaştirilgan şaxslar kiritiladi. Tuğilgan joy familiya, nisba, iş yoki yaşaş joyidan xulosa qilinmaydi. Tarixiy siymolarda aloqa turi alohida belgilanadi: tasdiqlangan tuğilgan joy, ehtimoliy, yaşaş/faoliyat yoki dafn/yodgorlik. Davlat xizmatçilari faqat tuğilgan joyi hujjatlaştirilgan va lavozimi respublika yoki viloyat darajasida ahamiyatli bölganda kiritiladi; mahalliy lavozimning özi yetarli emas.",
                       "Таржимаи ҳолга Сурхон воҳасида туғилгани ҳужжатлаштирилган шахслар киритилади. Туғилган жой фамилия, нисба, иш ёки яшаш жойидан хулоса қилинмайди. Тарихий сиймоларда алоқа тури алоҳида белгиланади: тасдиқланган туғилган жой, эҳтимолий, яшаш/фаолият ёки дафн/ёдгорлик. Давлат хизматчилари фақат туғилган жойи ҳужжатлаштирилган ва лавозими республика ёки вилоят даражасида аҳамиятли бўлганда киритилади; маҳаллий лавозимнинг ўзи етарли эмас.",
@@ -1322,13 +1374,13 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
     def place_story_page(self, lang, st):
         terr = self.tmap.get(st.get("district_id"), {})
         ph = st.get("photo") or {}
-        img = self.img_tag(ph["url"], ph, "story-hero", "", (480, 800),
-                           "(max-width:760px) 100vw, 420px", priority=True) if ph.get("url") else ""
+        img = self.img_tag(ph["url"], ph, "story-hero", "", (500, 960),
+                           "(max-width:760px) 92vw, 420px", priority=True) if ph.get("url") else ""
         if img and ph["url"].startswith(self.photos.assets):
             alt = esc(story_text(st, "place", lang))
             credit = self.photos.credit(lang, self.album_sources[ph['source_url']])
             img = (self.img_tag(ph["url"], ph, "story-hero", story_text(st, "place", lang),
-                                (480, 800), "(max-width:760px) 100vw, 420px", priority=True)
+                                (500, 960), "(max-width:760px) 92vw, 420px", priority=True)
                    + f'<div class="small">{credit}</div>')
         paras = "".join(f"<p>{esc(x)}</p>" for x in story_text(st,"narrative",lang).split("\n\n") if x.strip())
         body = f"""
@@ -1351,8 +1403,8 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
             return f'<div class="{cls} photo-placeholder" aria-hidden="true">{esc(mname(m,lang)[:1])}</div>'
         hero = cls == "story-hero"
         return self.img_tag(ph["url"], ph, cls + " photo", mname(m, lang),
-                            (480, 800) if hero else (320, 640, 800),
-                            "(max-width:760px) 100vw, 420px" if hero else "(max-width:760px) 50vw, 400px",
+                            (500, 960) if hero else (330, 500, 960),
+                            "(max-width:760px) 92vw, 420px" if hero else "(max-width:760px) 45vw, 400px",
                             priority=hero)
 
 
@@ -1421,7 +1473,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
             x=323.45*m["lon"]-21499.2; y=-323.76*m["lat"]+12648.0
             ph=m.get("photo") or {}
             if ph.get("url"):
-                parts.append(f'<a href="{self.url(lang,"yodgorliklar/"+m["slug"]+"/")}"><defs><clipPath id="cp-{m["slug"]}"><circle cx="{x:.0f}" cy="{y:.0f}" r="16"/></clipPath></defs><image href="{esc((commons_base(ph) + "?width=128") if commons_base(ph) else ph["url"])}" x="{x-16:.0f}" y="{y-16:.0f}" width="32" height="32" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-{m["slug"]})"><title>{esc(mname(m,lang))}</title></image><circle class="illus-ring" cx="{x:.0f}" cy="{y:.0f}" r="16"/></a>')
+                parts.append(f'<a href="{self.url(lang,"yodgorliklar/"+m["slug"]+"/")}"><defs><clipPath id="cp-{m["slug"]}"><circle cx="{x:.0f}" cy="{y:.0f}" r="16"/></clipPath></defs><image href="{esc((commons_base(ph) + "?width=120") if commons_base(ph) else ph["url"])}" x="{x-16:.0f}" y="{y-16:.0f}" width="32" height="32" preserveAspectRatio="xMidYMid slice" loading="lazy" decoding="async" clip-path="url(#cp-{m["slug"]})"><title>{esc(mname(m,lang))}</title></image><circle class="illus-ring" cx="{x:.0f}" cy="{y:.0f}" r="16"/></a>')
             else:
                 parts.append(f'<a href="{self.url(lang,"yodgorliklar/"+m["slug"]+"/")}"><circle class="illus-pin" cx="{x:.0f}" cy="{y:.0f}" r="7"><title>{esc(mname(m,lang))}</title></circle></a>')
             if m["slug"] in ("sangardak","darband","fayoztepa","zarautsoy","sulton-saodat","qoratepa","kampirtepa","dalvarzintepa","teshiktosh"):

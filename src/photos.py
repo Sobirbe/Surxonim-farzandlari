@@ -79,7 +79,7 @@ class PhotoHistory:
             href = self.site.url(lang, 'yodgorliklar/' + photo['site'] + '/')
             label = f'<a href="{href}">{caption}</a>'
         img = self.assets + photo['file']
-        tag = self.site.img_tag(img, photo, "", caption, (480, 960), "(max-width:760px) 100vw, 600px")
+        tag = self.site.img_tag(img, photo, "", caption, (500, 960), "(max-width:560px) 92vw, 470px")
         return f'''<figure><a class="ph-open" href="{img}">{tag}</a>
 <figcaption>{label}{self.credit(lang,photo)}</figcaption></figure>'''
 
@@ -97,7 +97,7 @@ class PhotoHistory:
         caption = self.caption(lang,pair[0])
         for p in pair:
             img = self.assets + p['file']
-            tag = self.site.img_tag(img, p, "", f'{caption}, {p["year"]}', (480, 960), "(max-width:760px) 50vw, 500px")
+            tag = self.site.img_tag(img, p, "", f'{caption}, {p["year"]}', (500, 960), "(max-width:560px) 92vw, 360px")
             images.append(f'<div>{tag}<b>{p["year"]}</b></div>')
             credits.append(f'<div><a href="{img}" aria-label="{caption}, {p["year"]}">{caption}</a>{self.credit(lang,p)}</div>')
         route = self.url(lang,'jarqorgon') if overview else self.site.url(lang, 'yodgorliklar/jarqorgon-minorasi/')
@@ -143,7 +143,7 @@ class PhotoHistory:
             count = len(photos)
             cover = self.assets + photos[0]['file']
             credits.append(f'<div>{name}{self.credit(lang,photos[0])}</div>')
-            tag = self.site.img_tag(cover, photos[0], "", "", (320, 640), "(max-width:760px) 50vw, 400px")
+            tag = self.site.img_tag(cover, photos[0], "", "", (330, 500), "(max-width:760px) 45vw, 310px")
             cards.append(f'''<a href="{self.url(lang,key)}">{tag}
 <span>{name} <b>{count}</b></span></a>''')
             note = self.note(lang,key)

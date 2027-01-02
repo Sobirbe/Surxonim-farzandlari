@@ -549,3 +549,14 @@ details:not([open])>:not(summary){display:none}
  .sc-tips h3,.sc-closed h3{font-size:19px}
  .sc-tips p,.sc-closed p{font-size:15px;line-height:1.45}
 }
+
+/* performance: reserve image boxes before load (CLS), bucket srcset in build */
+img{max-width:100%}
+.sc-hero>img{width:100%}
+/* Mobile nav starts collapsed when JS is on, instead of collapsing when
+   deferred app.js runs and shifting <main> up (was CLS 0.299). No-JS keeps
+   the visible menu: the .js class is only set by the inline head script. */
+@media(max-width:1080px){
+ html.js .nav-toggle{display:flex;align-items:center;gap:7px;min-height:44px;padding:6px 10px;background:var(--card);color:var(--accent);border:1px solid var(--rule);border-radius:8px;font:inherit;font-size:15px}
+ html.js .nav-toggle[aria-expanded=false]+#site-menu{display:none}
+}

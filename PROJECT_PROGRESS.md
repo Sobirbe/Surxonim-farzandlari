@@ -95,3 +95,20 @@ Homepage headline "Surxon vohasini kashf eting" + subtitle 4 langs. Phases 12-13
 - Russian names 385/385 Cyrillic via to_ru (stored wins, 2 attested overrides); English beta removed after parity audit; EN name convention Sh/Ch/Gh.
 - Tests 0 failures (+9 checks). Screenshots docs/screenshots/redesign-batch3/. Report docs/REDESIGN_ACCEPTANCE.md (7.8/10, launch candidate after live verify; Lighthouse batch3 unmeasured).
 - Push set: src/build.py src/showcase.py src/photos.py assets/style.css tests/run_tests.py PROJECT_PROGRESS.md docs/REDESIGN_ACCEPTANCE.md (screenshots are binaries — exclude or browser-upload).
+
+## Source depth 2027-01-02 (improvement 3, local checkpoint, not pushed)
+- Remote reconciled first: head 78f166a (Redesign batch3); local key files matched remote, no newer ChatGPT change found. Counts/URLs preserved: 385 people (362 atlas + 23 historical), 5,316 pages.
+- Audit before: 107/385 strict single-source; 112/385 effective single-publisher (incl. 5 multi-link records from one outlet). Historical single-source 7/23.
+- Strengthened 22 prominent/historical biographies with one additional independent-publisher source each (facts+links only, no photos, no inferred birthplace): 5 historical (Farrukhi Sistani, Ibn Farighun, Labibi, al-Shahrastani, Hasan al-Amir) and 17 atlas. Source types: scholarly/encyclopedia/university/institutional 5; national-library/federation records 4; UzA national press 3; literary/publication records 3; arts/profile press 7.
+- Verified fact completions only: Shafoat Rahmatullayev death year 2016; Mahmud Nomozov People's Artist year 2008 (+en/ru achievement translation); Gulom Egamshukur work «Qoğozlar hayqiriği» (2022). Conflicting years found for Rozi Choriyev, Shafoat Rahmatullayev (birth), Lola Ahmedova (Nihol) and Nasir Kasimov were not imported.
+- Audit after: 85/385 strict single-source; 90/385 effective single-publisher (88 atlas + 2 historical: Tahir Chaghani, Badi Balkhi; 3 Wikipedia-only). Largest remaining publisher backlogs: tamaddunnuri.uz 14, ziyouz.com 12, uza.uz 8, daryo.uz 6.
+- Labelling: publisher-aware source note in all 4 languages (subdomains collapse to one publisher), incl. new multi-link/single-publisher warning; methodology states the live remaining count (90/385) in uz/uz_cyrl/ru/en. Existing single-source and Wikipedia-only warnings retained.
+- Build 5,316 pages; tests 0 failures (+5 source-depth checks). style.css untouched.
+- Push set (approved-only staging sync): data/people.json data/achievement_translations.json src/build.py tests/run_tests.py PROJECT_PROGRESS.md. Overlap-prone: src/build.py, tests/run_tests.py.
+
+## English polish 2027-01-02 (improvement 2, local checkpoint, not pushed)
+- Remote reconciled first: head 78f166a (Redesign batch3); improvement 3 (source depth) landed locally during this work and was preserved — edits applied on top of it. Counts/URLs preserved: 385 people (362 atlas + 23 historical), 5,316 pages.
+- Birthplace evidence: 268 atlas records that rendered Uzbek-only under a "Birthplace evidence" label now carry natural en/ru/uz_cyrl translations (362/362 atlas in all three; original Uzbek kept collapsed as "Original text · Uzbek" / «Оригинал · узбекский» / «Асл матн · Ўзбекча»). Dates, villages, family, district-not-stated and source qualifiers preserved; no birthplace inferred. Historical wording untouched (internal research note, not rendered). Fallback labels now 0 in dist en/ru/uz-cyrl (was 275 each incl. story pages).
+- Works: 87 titles for 27 atlas authors glossed — works_en original + English gloss, works_ru Cyrillic title + Russian gloss, works_uz so uz_cyrl renders Cyrillic (was Latin leak). works_for Cyrillic fallback transliterates; original-text language named in page language.
+- Build 5,316 pages; tests 185 PASS, 0 failures (+3 checks). Screenshots docs/screenshots/en-polish/ (binaries — exclude or browser-upload). style.css untouched.
+- Push set: data/people.json src/build.py tests/run_tests.py PROJECT_PROGRESS.md. Overlap-prone: all three code/data files (improvement 3 touched the same files; reconciled). Generator + review table: research/en-polish/ (not pushed).

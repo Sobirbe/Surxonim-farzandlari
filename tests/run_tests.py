@@ -299,6 +299,24 @@ check("all historical evidence notes localized", all(
     for p in hist))
 check("all historical work lists preserved", all(
     len(works_for(p,l)) == len(p.get("works",[])) for p in hist for l in ("uz","ru","uz_cyrl")))
+# English polish: no atlas birthplace block may fall back to Uzbek-only text,
+# and works titles carry a gloss in English/Russian, Cyrillic in Uzbek.
+check("atlas birthplace evidence translated en/ru/uz_cyrl", all(
+    all((p.get("birthplace_translations") or {}).get(l) for l in ("en", "ru", "uz_cyrl"))
+    for p in atlas))
+check("atlas birthplace renders translated, original labelled in page language", all(
+    site.birthplace(l, p).startswith(p["birthplace_translations"][l][:15])
+    and "Birthplace evidence" not in site.birthplace(l, p)
+    and "Сведения из источника" not in site.birthplace(l, p)
+    for p in atlas for l in ("en", "ru", "uz_cyrl"))
+    and "Original text · Uzbek" in site.birthplace("en", atlas[0])
+    and "Асл матн · Ўзбекча" in site.birthplace("uz_cyrl", atlas[0]))
+check("atlas works glossed en/ru and Cyrillic in uz_cyrl", all(
+    len(p.get("works_en") or []) == len(p["works"])
+    and len(p.get("works_ru") or []) == len(p["works"])
+    and all("(" in w for w in p["works_en"])
+    and not any(c in w for w in works_for(p, "uz_cyrl") for c in "ÖĞŞÇöğşç")
+    for p in atlas if p.get("works")))
 check("culture stories have localized evidence and caveats", all(
     st.get(k+"_"+l) and isinstance(story_text(st,k,l),str)
     for st in site.stories if st.get("place") for l in ("ru","en")
@@ -514,6 +532,58 @@ check("commons srcset widths", "width=128 128w" in commons_srcset(
       {"source_url": "https://commons.wikimedia.org/wiki/File%3AX.jpg"}, (128,)))
 _home = show.home("uz"); _travel = show.travel("uz")
 check("home srcset", _home.count("srcset=") >= 10)
+# Wikimedia serves standard buckets only: ?width=640 returns the 960px file.
+check("srcset bucket widths", not _re.search(r"\?width=(320|480|640|800) ", _home + _travel))
+check("home img dims", _home.count('width="') >= 10 and 'height="' in _home)
 check("travel disclosures", _travel.count("sc-more-block") >= 6 and "Yana" in _travel)
+from build import active_source_publishers, source_publisher
+_strengthened = {
+    "farrukhi-sistani", "shaya-ibn-farighun", "labibi", "al-shahrastani",
+    "hasan-abu-muhammad", "shukur-xolmirzayev", "rozi-choriyev",
+    "valery-khalilov", "ibrohim-fayzullayev", "ravilya-salimova-prokopenko",
+    "hosila-rahimova", "mahmud-nomozov", "sayyora-qoziyeva", "lola-ahmedova",
+    "shafoat-rahmatullayev", "gulom-egamshukur",
+    "erkin-norsafar-erkin-mamadaliyev", "xushboq-rahim", "habib-abdunazar",
+    "axtamquli", "madina-toxtayeva", "otkir-mengliyev",
+}
+_by_slug = {p["slug"]: p for p in site.people}
+check("source-depth batch keeps 385 people and independent publishers",
+      len(site.people) == 385 and _strengthened <= set(_by_slug) and all(
+          len(_by_slug[slug]["sources"]) >= 2
+          and len(active_source_publishers(_by_slug[slug])) >= 2
+          for slug in _strengthened))
+check("source publisher subdomains collapse",
+      source_publisher("https://n.ziyouz.com/x") == source_publisher("https://ziyouz.com/y") == "ziyouz.com"
+      and source_publisher("https://jurnal.tamaddunnuri.uz/x") == "tamaddunnuri.uz"
+      and source_publisher("https://ru.wikipedia.org/wiki/X") == "wikipedia.org")
+_single_publisher_notes = {
+    "uz": "manbalarning barchasi bitta naşriyotga tegishli",
+    "uz_cyrl": "манбаларнинг барчаси битта нашриётга тегишли",
+    "ru": "все ссылки ведут к одному издателю",
+    "en": "All references currently come from one publisher",
+}
+check("single-publisher warning in every edition", all(
+    note in site.sources_html(lang, _by_slug["jovli-xushboq"])
+    for lang, note in _single_publisher_notes.items()))
+check("single-source and Wikipedia-only warnings remain", all(
+    text in site.sources_html(lang, _by_slug[slug])
+    for lang, slug, text in (
+        ("uz", "tahir-chagani", "Hozirça bitta manba keltirilgan"),
+        ("en", "mamlakat-begimkulova", "Only Wikipedia is linked so far"),
+    )))
+_remaining = sum(len(active_source_publishers(p)) == 1 for p in site.people)
+with patch.object(site, "page") as _render:
+    _methodology = {}
+    for _lang in LANGS:
+        site.methodology(_lang)
+        _methodology[_lang] = _render.call_args.args[3]
+check("methodology reports live single-publisher backlog in every edition", all(
+    str(_remaining) in _methodology[lang] and "385" in _methodology[lang]
+    for lang in LANGS)
+    and "bitta naşriyot bilan çeklangan" in _methodology["uz"]
+    and "битта нашриёт билан чекланган" in _methodology["uz_cyrl"]
+    and "одним издателем" in _methodology["ru"]
+    and "single publisher" in _methodology["en"])
+
 print(f"\n{len(failures)} failures")
 sys.exit(1 if failures else 0)

@@ -67,8 +67,8 @@ class Showcase:
     # ---------- small pieces ----------
     def img(self, lang, file, cls="", priority=False):
         alt = self.site.photos.caption(lang, self.photos[file])
-        widths = (640, 960, 1280) if priority else (320, 640, 960)
-        sizes = "(max-width:760px) 100vw, 62vw" if priority else "(max-width:760px) 50vw, 430px"
+        widths = (500, 960, 1280) if priority else (330, 500, 960)
+        sizes = "(max-width:760px) 100vw, 60vw" if priority else "(max-width:760px) 45vw, (max-width:1100px) 30vw, 430px"
         return self.site.img_tag(self.site.photos.assets + file, self.photos[file],
                                  cls, alt, widths, sizes, priority)
 
@@ -274,7 +274,7 @@ class Showcase:
                     # Shown from Wikimedia until a local copy is in the album.
                     label = name(stop["site"])
                     top = self.site.img_tag(photo["url"], photo, "", self.mname(sites[stop["site"]], lang),
-                                            (320, 640), "(max-width:760px) 50vw, 400px")
+                                            (330, 500, 960), "(max-width:760px) 45vw, 400px")
                     below = f"<span>{text}</span>"
                     linked += (f'<li>{label}<div class="ph-credit">{escape(photo["author"])} / <a href="{photo["license_url"]}">{photo["license"]}</a>'
                                f' · <a href="{escape(photo["source_url"])}">Wikimedia Commons</a></div></li>')
@@ -387,7 +387,7 @@ class Showcase:
             url = (m.get("photo") or {}).get("url")
             if url:
                 tag = site.img_tag(url, m.get("photo"), "", self.mname(m, lang),
-                                   (320, 640), "(max-width:760px) 50vw, 400px")
+                                   (330, 500, 960), "(max-width:760px) 45vw, 400px")
                 places.append(f'<a href="{href}">{tag}<strong>{label}</strong></a>')
             else:
                 more.append(f'<a href="{href}">{label}</a>')
