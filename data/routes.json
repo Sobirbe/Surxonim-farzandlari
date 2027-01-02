@@ -1,0 +1,378 @@
+[
+ {
+  "id": "termiz",
+  "title": {
+   "uz": "Termizda bir kun",
+   "uz_cyrl": "Термизда бир кун",
+   "ru": "Один день в Термезе",
+   "en": "One day in Termez"
+  },
+  "note": {
+   "uz": "Barça manzillar şahar va uning atrofida. Ertalab ğarbga, tuşdan keyin şarqqa yuring.",
+   "uz_cyrl": "Барча манзиллар шаҳар ва унинг атрофида. Эрталаб ғарбга, тушдан кейин шарққа юринг.",
+   "ru": "Все места в городе и рядом с ним. Утром поезжайте на запад, после обеда на восток.",
+   "en": "Every stop is in or near the city. Go west in the morning and east after lunch."
+  },
+  "stops": [
+   {
+    "site": "termiz-arxeologiya-muzeyi",
+    "photo": "termiz-shahri-b5-7fcd7.jpg",
+    "text": {
+     "uz": "Şundan boşlang: keyingi manzillardan topilgan narsalar şu yerda.",
+     "uz_cyrl": "Шундан бошланг: кейинги манзиллардан топилган нарсалар шу ерда.",
+     "ru": "Начните отсюда: здесь хранятся находки из следующих мест маршрута.",
+     "en": "Start here: it holds finds from the places you will see next."
+    }
+   },
+   {
+    "site": "fayoztepa",
+    "photo": "termiz-tumani-11-5ed25.jpg",
+    "text": {
+     "uz": "I–III asrlardagi buddaviy ibodatxona va monastir.",
+     "uz_cyrl": "I–III асрлардаги буддавий ибодатхона ва монастир.",
+     "ru": "Буддийский храм и монастырь I–III веков.",
+     "en": "A Buddhist temple and monastery of the 1st to 3rd centuries."
+    },
+    "permit": true
+   },
+   {
+    "site": "hakim-at-termiziy-majmuasi",
+    "photo": "termiz-tumani-c7-db22c.jpg",
+    "text": {
+     "uz": "Amudaryo böyidagi ziyoratgoh. Eski Termiz xarobalari yonida.",
+     "uz_cyrl": "Амударё бўйидаги зиёратгоҳ. Эски Термиз харобалари ёнида.",
+     "ru": "Святыня на берегу Амударьи, рядом с руинами Старого Термеза.",
+     "en": "A shrine above the Amu Darya, beside the ruins of Old Termez."
+    }
+   },
+   {
+    "site": "zurmala-stupasi",
+    "photo": "termiz-tumani-5d-399a2.jpg",
+    "text": {
+     "uz": "Dalalar orasida turgan, balandligi 13 metrça bölgan ğiştin inşoot.",
+     "uz_cyrl": "Далалар орасида турган, баландлиги 13 метрча бўлган ғиштин иншоот.",
+     "ru": "Кирпичное сооружение высотой около 13 метров посреди полей.",
+     "en": "A brick monument about 13 metres high, standing among the fields."
+    }
+   },
+   {
+    "site": "sulton-saodat-majmuasi",
+    "photo": "termiz-tumani-7b-0c960.jpg",
+    "text": {
+     "uz": "Termiz sayyidlarining xilxonasi. X asrdan XVII asrgaça qurilgan.",
+     "uz_cyrl": "Термиз саййидларининг хилхонаси. X асрдан XVII асргача қурилган.",
+     "ru": "Усыпальница термезских сейидов. Строилась с X по XVII век.",
+     "en": "Burial place of the Sayyids of Termez, built from the 10th to the 17th century."
+    }
+   },
+   {
+    "site": "kokildor-ota-xonaqohi",
+    "photo": "termiz-tumani-b3-ca0ab.jpg",
+    "text": {
+     "uz": "Ota-onalar farzandining kokilini şu yerda kestiradi.",
+     "uz_cyrl": "Ота-оналар фарзандининг кокилини шу ерда кестиради.",
+     "ru": "Сюда родители привозят детей, чтобы срезать им первую косичку.",
+     "en": "Parents bring their children here to have a lock of hair cut."
+    }
+   },
+   {
+    "site": "qirq-qiz-qalasi",
+    "photo": "termiz-tumani-4a-5867f.jpg",
+    "text": {
+     "uz": "Nima uçun qurilgani hali ham bahsli.",
+     "uz_cyrl": "Нима учун қурилгани ҳали ҳам баҳсли.",
+     "ru": "О том, зачем её построили, спорят до сих пор.",
+     "en": "Scholars still argue about what it was built for."
+    }
+   }
+  ],
+  "video": {
+   "id": "7nZOS5jTUlM",
+   "length": "2:11",
+   "by": "ZIYARAH TOURISM",
+   "photo": "termiz-tumani-dd-8ebac.jpg",
+   "title": {
+    "uz": "Fayoztepa yodgorligi",
+    "uz_cyrl": "Фаёзтепа ёдгорлиги",
+    "ru": "Памятник Фаязтепа",
+    "en": "The Fayaztepa monument"
+   }
+  },
+  "stories": [
+   "qirqqiz-guloyim-kokildor",
+   "kushan-budda-termiz",
+   "hakim-termiziy-termiz-ota"
+  ]
+ },
+ {
+  "id": "boysun",
+  "title": {
+   "uz": "Boysunda bir kun",
+   "uz_cyrl": "Бойсунда бир кун",
+   "ru": "Один день в Байсуне",
+   "en": "One day in Boysun"
+  },
+  "note": {
+   "uz": "Termizdan taxminan 140 km, maşinada 2–2,5 soat. Ertaroq yölga çiqing. Poyezd ham bor.",
+   "uz_cyrl": "Термиздан тахминан 140 км, машинада 2–2,5 соат. Эртароқ йўлга чиқинг. Поезд ҳам бор.",
+   "ru": "Около 140 км от Термеза, 2–2,5 часа на машине. Выезжайте пораньше. Есть и поезд.",
+   "en": "About 140 km from Termez, 2 to 2.5 hours by car. Leave early. There is also a train."
+  },
+  "stops": [
+   {
+    "site": "sayrob-chinori",
+    "photo": "boysun-33-fe217.jpg",
+    "text": {
+     "uz": "Kovagida bir vaqtlar 20 öquvçili maktab bölgan. Hozir kiçik muzey.",
+     "uz_cyrl": "Ковагида бир вақтлар 20 ўқувчили мактаб бўлган. Ҳозир кичик музей.",
+     "ru": "В дупле когда-то была школа на 20 учеников. Теперь там маленький музей.",
+     "en": "The hollow trunk once held a school for 20 pupils. Today it is a small museum."
+    }
+   },
+   {
+    "site": "darband-darasi-temir-darvoza",
+    "photo": "boysun-8d-abf06.jpg",
+    "text": {
+     "uz": "630-yilda Syuan-szan bu yerda temir qoplangan darvozani körgan.",
+     "uz_cyrl": "630 йилда Сюань-цзан бу ерда темир қопланган дарвозани кўрган.",
+     "ru": "В 630 году Сюань-цзан видел здесь ворота, окованные железом.",
+     "en": "In 630 the pilgrim Xuanzang saw iron-clad gates here."
+    }
+   },
+   {
+    "site": "boysun-madaniy-makoni",
+    "photo": "boysun-7c-ea4a1.jpg",
+    "text": {
+     "uz": "Kaşta, qöşiq va marosimlar hali ham tirik. 2008-yilda UNESCO röyxatiga kiritilgan.",
+     "uz_cyrl": "Кашта, қўшиқ ва маросимлар ҳали ҳам тирик. 2008 йилда UNESCO рўйхатига киритилган.",
+     "ru": "Вышивка, песни и обряды здесь живы до сих пор. В списке ЮНЕСКО с 2008 года.",
+     "en": "Embroidery, songs and rituals are still part of life here. On the UNESCO list since 2008."
+    }
+   },
+   {
+    "site": "omonxona-bulogi",
+    "photo": null,
+    "text": {
+     "uz": "Qoyadan çiqadigan suvning harorati yozda ham 13 °C atrofida.",
+     "uz_cyrl": "Қоядан чиқадиган сувнинг ҳарорати ёзда ҳам 13 °C атрофида.",
+     "ru": "Вода бьёт из скалы, и даже летом её температура около 13 °C.",
+     "en": "Water runs from the rock at about 13 °C, even in summer."
+    }
+   },
+   {
+    "site": "qizil-kanon",
+    "photo": null,
+    "text": {
+     "uz": "30 kilometrça çözilgan qizil qoyalar. Yolçisiz bormang.",
+     "uz_cyrl": "30 километрча чўзилган қизил қоялар. Йўлчисиз борманг.",
+     "ru": "Красные скалы тянутся почти на 30 километров. Без проводника не ходите.",
+     "en": "Red cliffs running for about 30 kilometres. Do not go without a guide."
+    }
+   }
+  ],
+  "video": {
+   "id": "pF7GtwTIqqs",
+   "length": "3:31",
+   "by": "UNESCO",
+   "photo": "boysun-7c-ea4a1.jpg",
+   "title": {
+    "uz": "Boysun madaniy makoni",
+    "uz_cyrl": "Бойсун маданий макони",
+    "ru": "Культурное пространство Байсуна",
+    "en": "The Cultural Space of the Boysun District"
+   }
+  },
+  "stories": [
+   "alpomish-dostoni-boysun",
+   "boysun-bahori",
+   "omonxona-sulton-valiy"
+  ]
+ },
+ {
+  "id": "denov",
+  "title": {
+   "uz": "Denov, Sangardak va Töpalangda bir kun",
+   "uz_cyrl": "Денов, Сангардак ва Тўпалангда бир кун",
+   "ru": "Один день: Денау, Сангардак и Тупаланг",
+   "en": "One day: Denov, Sangardak and Topalang"
+  },
+  "note": {
+   "uz": "Termizdan Denovgaça taxminan 140 km, şarşaragaça 200 km atrofida. Yöl uzoq, tongda çiqing.",
+   "uz_cyrl": "Термиздан Деновгача тахминан 140 км, шаршарагача 200 км атрофида. Йўл узоқ, тонгда чиқинг.",
+   "ru": "От Термеза до Денау около 140 км, до водопада около 200 км. Дорога долгая, выезжайте на рассвете.",
+   "en": "Denov is about 140 km from Termez and the waterfall about 200 km. It is a long drive, so leave at dawn."
+  },
+  "stops": [
+   {
+    "site": "jarqorgon-minorasi",
+    "photo": "jarqorgon-26-93371.jpg",
+    "text": {
+     "uz": "Yöl ustida. Me’mor 1108–1109-yillarda öz nomini ğiştda qoldirgan.",
+     "uz_cyrl": "Йўл устида. Меъмор 1108–1109 йилларда ўз номини ғиштда қолдирган.",
+     "ru": "По дороге. В 1108–1109 годах зодчий оставил в кирпиче своё имя.",
+     "en": "On the way. In 1108–1109 the architect left his name in the brick."
+    }
+   },
+   {
+    "site": "dalvarzintepa",
+    "photo": "shorchi-64-51641.jpg",
+    "text": {
+     "uz": "36 kiloça oltin xazina topilgan qadimgi şahar.",
+     "uz_cyrl": "36 килоча олтин хазина топилган қадимги шаҳар.",
+     "ru": "Древний город, где нашли клад: около 36 кг золота.",
+     "en": "An ancient city where a hoard of about 36 kg of gold was found."
+    }
+   },
+   {
+    "site": "said-otaliq-madrasasi",
+    "photo": "denov-2c-1cc84.jpg",
+    "text": {
+     "uz": "Denov markazida, ikki qavatli.",
+     "uz_cyrl": "Денов марказида, икки қаватли.",
+     "ru": "Двухэтажное медресе в центре Денау.",
+     "en": "A two-storey madrasa in the centre of Denov."
+    }
+   },
+   {
+    "site": "denov-dendrariysi",
+    "photo": null,
+    "text": {
+     "uz": "Turli ölkalardan keltirilgan daraxtlar. Lola daraxti ham bor.",
+     "uz_cyrl": "Турли ўлкалардан келтирилган дарахтлар. Лола дарахти ҳам бор.",
+     "ru": "Деревья из разных стран. Растёт здесь и тюльпанное дерево.",
+     "en": "Trees brought from many countries, a tulip tree among them."
+    }
+   },
+   {
+    "site": "sangardak-sharsharasi",
+    "photo": "sariosiyo-8b-8bc34.jpg",
+    "text": {
+     "uz": "Suv daryodan emas, qoya içidagi buloqlardan quyiladi.",
+     "uz_cyrl": "Сув дарёдан эмас, қоя ичидаги булоқлардан қуйилади.",
+     "ru": "Вода падает не из реки, а из родников внутри скалы.",
+     "en": "The water comes from springs inside the cliff, not from a river."
+    },
+    "permit": true
+   },
+   {
+    "site": "topalang-suv-ombori",
+    "photo": "sariosiyo-60-79c80.jpg",
+    "text": {
+     "uz": "Qoyalar orasidagi 25 kilometrlik köm-kök suv.",
+     "uz_cyrl": "Қоялар орасидаги 25 километрлик кўм-кўк сув.",
+     "ru": "Двадцать пять километров синей воды между скалами.",
+     "en": "Twenty-five kilometres of deep blue water between cliffs."
+    }
+   }
+  ],
+  "video": {
+   "id": "t-WeB0n9ZzA",
+   "length": "0:59",
+   "by": "Uzbekistan Travel",
+   "photo": "sariosiyo-8b-8bc34.jpg",
+   "title": {
+    "uz": "Sangardak manzaralari",
+    "uz_cyrl": "Сангардак манзаралари",
+    "ru": "Пейзажи Сангардака",
+    "en": "The landscapes of Sangardak"
+   }
+  },
+  "stories": [
+   "chaghaniyon-denov",
+   "bir-daqiqada-xazina"
+  ]
+ },
+ {
+  "id": "ziyorat",
+  "title": {
+   "uz": "Ziyorat yöli: bir kun",
+   "uz_cyrl": "Зиёрат йўли: бир кун",
+   "ru": "Паломничество за один день",
+   "en": "A one-day pilgrimage"
+  },
+  "note": {
+   "uz": "Termizdan şimolga, Uzungaça boriladi. Yöl uzoq, tongda çiqing.",
+   "uz_cyrl": "Термиздан шимолга, Узунгача борилади. Йўл узоқ, тонгда чиқинг.",
+   "ru": "Из Термеза на север, до Узуна. Дорога долгая, выезжайте на рассвете.",
+   "en": "North from Termez as far as Uzun. It is a long drive, so leave at dawn."
+  },
+  "stops": [
+   {
+    "site": "sulton-saodat-majmuasi",
+    "photo": "termiz-tumani-b6-8e231.jpg",
+    "text": {
+     "uz": "Termiz sayyidlari xilxonasi.",
+     "uz_cyrl": "Термиз саййидлари хилхонаси.",
+     "ru": "Усыпальница термезских сейидов.",
+     "en": "Burial place of the Sayyids of Termez."
+    }
+   },
+   {
+    "site": "hakim-at-termiziy-majmuasi",
+    "photo": "termiz-tumani-c7-db22c.jpg",
+    "text": {
+     "uz": "IX asr mutafakkiri. Xalq uni «Termiz ota» deydi.",
+     "uz_cyrl": "IX аср мутафаккири. Халқ уни «Термиз ота» дейди.",
+     "ru": "Мыслитель IX века. В народе его зовут «Термез-ота».",
+     "en": "A thinker of the 9th century, known locally as Termiz Ota."
+    }
+   },
+   {
+    "site": "abu-iso-at-termiziy-maqbarasi",
+    "photo": "sherobod-d2-e7f7e.jpg",
+    "text": {
+     "uz": "Olti işonçli hadis töplamidan birining muallifi.",
+     "uz_cyrl": "Олти ишончли ҳадис тўпламидан бирининг муаллифи.",
+     "ru": "Автор одного из шести признанных сборников хадисов.",
+     "en": "Author of one of the six canonical hadith collections."
+    }
+   },
+   {
+    "site": "sofi-olloyor-majmuasi",
+    "photo": "oltinsoy-0e-30bbd.jpg",
+    "text": {
+     "uz": "Şoir umrining sönggi yillarini ötkazgan qişloqda, Oltinsoyda.",
+     "uz_cyrl": "Шоир умрининг сўнгги йилларини ўтказган қишлоқда, Олтинсойда.",
+     "ru": "В Алтынсае, в кишлаке, где поэт провёл последние годы.",
+     "en": "In Oltinsoy, in the village where the poet spent his last years."
+    }
+   },
+   {
+    "site": "xoja-alouddin-attor-valiy-ziyoratgohi",
+    "photo": "denov-2e-fb528.jpg",
+    "text": {
+     "uz": "Bahouddin Naqşbandning şogirdi va kuyovi.",
+     "uz_cyrl": "Баҳоуддин Нақшбанднинг шогирди ва куёви.",
+     "ru": "Ученик и зять Бахауддина Накшбанда.",
+     "en": "Pupil and son-in-law of Bahauddin Naqshband."
+    }
+   },
+   {
+    "site": "oqostona-bobo-maqbarasi",
+    "photo": null,
+    "text": {
+     "uz": "Ming yillik naqşli ğişt maqbara.",
+     "uz_cyrl": "Минг йиллик нақшли ғишт мақбара.",
+     "ru": "Мавзолей из узорного кирпича, которому около тысячи лет.",
+     "en": "A patterned-brick mausoleum about a thousand years old."
+    }
+   }
+  ],
+  "video": {
+   "id": "UaIwAPa_hRg",
+   "length": "1:44",
+   "by": "Surxondaryo viloyat Ma'naviyat va ma'rifat bo‘limi",
+   "photo": "termiz-tumani-c7-db22c.jpg",
+   "title": {
+    "uz": "Al-Hakim at-Termiziy majmuasi",
+    "uz_cyrl": "Ал-Ҳаким ат-Термизий мажмуаси",
+    "ru": "Комплекс аль-Хакима ат-Термизи",
+    "en": "The Al-Hakim al-Tirmidhi complex"
+   }
+  },
+  "stories": [
+   "temuriy-termiz-sayyidlar",
+   "hakim-termiziy-termiz-ota"
+  ]
+ }
+]

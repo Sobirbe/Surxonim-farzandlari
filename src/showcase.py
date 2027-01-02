@@ -23,8 +23,15 @@ class Showcase:
     heritage = {"alpomish-dostoni-boysun", "boysun-bahori", "qirqqiz-guloyim-kokildor", "hakim-termiziy-termiz-ota",
                 "xojaipok-sahoba-rivoyati", "omonxona-sulton-valiy", "xoja-gur-gur-ota-bulogi"}
 
-    def __init__(self, site, eras, locales, name_of, mname, story_text, works_for, to_cyrl):
+    gallery = (("yuqori-topalang-milliy-bogi", "sariosiyo-ce-c576c.jpg"), ("kampirtepa", "muzrabot-01-bf2ad.jpg"),
+               ("xoja-gur-gur-ota", "boysun-bb-66bd7.jpg"), ("zarautsoy-qoyatosh-rasmlari", "sherobod-13-a34f3.jpg"),
+               ("jarqorgon-minorasi", "jarqorgon-85-63a89.jpg"), ("eski-termiz", "termiz-tumani-cb-8b38e.jpg"),
+               ("sulton-saodat-majmuasi", "termiz-tumani-73-cf349.jpg"), ("tavka-qorgon", "sherobod-1e-37845.jpg"))
+    travel_photo = "sariosiyo-8b-8bc34.jpg"
+
+    def __init__(self, site, eras, locales, name_of, mname, story_text, works_for, to_cyrl, routes):
         self.site = site
+        self.routes = routes
         self.eras = eras
         self.name_of, self.mname = name_of, mname
         self.story_text, self.works_for = story_text, works_for
@@ -47,6 +54,13 @@ class Showcase:
         needed = {self.hero_photo, self.stories_photo, self.culture_photo, *(f for _, f in self.places)}
         if needed - self.photos.keys():
             raise ValueError("Missing front-page photograph")
+        for route in routes:
+            files = {s["photo"] for s in route["stops"] if s["photo"]} | {route["video"]["photo"]}
+            if files - self.photos.keys() or {s["site"] for s in route["stops"]} - history.sites.keys() or set(route["stories"]) - self.stories.keys():
+                raise ValueError(f"Route {route['id']} points to a missing photo, place or story")
+            for entry in (route["title"], route["note"], route["video"]["title"], *(s["text"] for s in route["stops"])):
+                if any(not entry.get(lang, "").strip() for lang in locales):
+                    raise ValueError(f"Incomplete route {route['id']}")
         if {self.lead_story, *self.picks, *self.heritage} - self.stories.keys():
             raise ValueError("Unknown front-page story")
 
@@ -222,6 +236,75 @@ class Showcase:
 <div class="sc-band sc-gold">{legends}</div>
 <div class="sc-band" id="stories"><div class="sc-filter" role="group" aria-label="{group}">{buttons}</div>
 <div class="story-grid">{cards}</div>{self.credits(lang, [self.stories_photo])}</div></div>"""
+
+    # ---------- travel ----------
+    def travel(self, lang):
+        """Day routes, short films and practical notes placed above the sights map."""
+        site = self.site
+        L = lambda *words: site.L(lang, *words)
+        sites = site.history.sites
+        place = lambda slug: site.url(lang, f"yodgorliklar/{slug}/")
+        name = lambda slug: escape(self.mname(sites[slug], lang))
+        permit = L("Çegara ruxsatnomasi kerak", "Чегара рухсатномаси керак", "Нужен пропуск в погранзону", "Border permit needed")
+        watch = L("Videoni köriş", "Видеони кўриш", "Смотреть видео", "Watch the film")
+        reading = L("Yölda öqing", "Йўлда ўқинг", "Почитать в дороге", "Read on the way")
+        routes, sections, used = self.routes, [], [self.travel_photo]
+        for route, tone in zip(routes, ("", " sc-teal", " sc-gold", "")):
+            cards = ""
+            for number, stop in enumerate(route["stops"], 1):
+                text = escape(stop["text"][lang])
+                badge = f'<em class="sc-permit">{permit}</em>' if stop.get("permit") else ""
+                if stop["photo"]:
+                    used.append(stop["photo"])
+                    top, below = self.img(lang, stop["photo"]), f"<span>{text}</span>"
+                else:
+                    top, below = f'<span class="sc-plain">{text}</span>', ""
+                cards += f'<li><a href="{place(stop["site"])}">{top}<strong>{number}. {name(stop["site"])}</strong>{below}{badge}</a></li>'
+            film = route["video"]
+            used.append(film["photo"])
+            title = escape(film["title"][lang])
+            video = (f'<figure class="sc-film"><a class="sc-video" href="https://www.youtube.com/watch?v={film["id"]}" data-video="{film["id"]}" '
+                     f'data-title="{title}">{self.img(lang, film["photo"])}<span class="sc-play">{watch} · {film["length"]}</span></a>'
+                     f'<figcaption><strong>{title}</strong> YouTube · {escape(film["by"])}</figcaption></figure>')
+            tales = "".join(f'<a href="{self.story_url(lang, k)}"><strong>{escape(self.story_text(self.stories[k], "title", lang))}</strong>'
+                            f'<span>{escape(self.story_text(self.stories[k], "dek", lang))}</span></a>' for k in route["stories"])
+            sections.append(f"""<section class="sc-band sc-route{tone}" id="{route['id']}"><header><h2>{escape(route['title'][lang])}</h2><p>{escape(route['note'][lang])}</p></header>
+<ol class="sc-cards {'four' if len(route['stops']) > 6 else 'three'} sc-stops">{cards}</ol>
+<div class="sc-watch">{video}<div class="sc-rows"><h3>{reading}</h3>{tales}</div></div></section>""")
+        used += [f for _, f in self.gallery]
+        picks = "".join(f'<a href="#{r["id"]}">{escape(r["title"][lang])}</a>' for r in routes)
+        more = "".join(f'<a href="{place(slug)}">{self.img(lang, file)}<strong>{name(slug)}</strong></a>' for slug, file in self.gallery)
+        link = lambda slug, label: f'<a href="{place(slug)}">{label}</a>'
+        closed = L(
+            f'{link("paygambar-oroli", "Payğambar oroli")} va {link("zulkifl-maqbarasi", "Zulkifl maqbarasi")} qöriqxona va davlat çegarasi hududida. {link("surxon-davlat-qoriqxonasi", "Surxon davlat qöriqxonasi")} ham erkin sayyohlik uçun yopiq. {link("qoratepa", "Qoratepa")}ga kiriş çeklangan. {link("xatak-gori", "Xatak ğori")} tik qoyada, 15–20 metr balandda: unga çiqiş xavfli.',
+            f'{link("paygambar-oroli", "Пайғамбар ороли")} ва {link("zulkifl-maqbarasi", "Зулкифл мақбараси")} қўриқхона ва давлат чегараси ҳудудида. {link("surxon-davlat-qoriqxonasi", "Сурхон давлат қўриқхонаси")} ҳам эркин сайёҳлик учун ёпиқ. {link("qoratepa", "Қоратепа")}га кириш чекланган. {link("xatak-gori", "Хатак ғори")} тик қояда, 15–20 метр баландда: унга чиқиш хавфли.',
+            f'{link("paygambar-oroli", "Остров Пайгамбар")} и {link("zulkifl-maqbarasi", "мавзолей Зуль-Кифла")} находятся в заповеднике у государственной границы. {link("surxon-davlat-qoriqxonasi", "Сурханский заповедник")} тоже закрыт для свободного посещения. Доступ на {link("qoratepa", "Каратепа")} ограничен. {link("xatak-gori", "Пещера Хатак")} расположена в отвесной скале на высоте 15–20 метров, подниматься туда опасно.',
+            f'{link("paygambar-oroli", "Aral-Paygambar island")} and the {link("zulkifl-maqbarasi", "Zul-Kifl mausoleum")} lie in a reserve on the state border. The {link("surxon-davlat-qoriqxonasi", "Surkhan State Reserve")} is also closed to casual visits. Access to {link("qoratepa", "Kara-tepe")} is restricted. {link("xatak-gori", "Khatak Cave")} sits 15 to 20 metres up a sheer cliff, and climbing to it is dangerous.')
+        notes = (
+            (L("Çegara ruxsatnomasi", "Чегара рухсатномаси", "Пропуск в погранзону", "Border permit"),
+             L("Fayoztepa va Sangardakka boriş uçun çegara ruxsatnomasi kerak. Uni yölga çiqişdan oldin oling, pasportingiz ham yoningizda bölsin.",
+               "Фаёзтепа ва Сангардакка бориш учун чегара рухсатномаси керак. Уни йўлга чиқишдан олдин олинг, паспортингиз ҳам ёнингизда бўлсин.",
+               "Для поездки на Фаязтепа и в Сангардак нужен пропуск в пограничную зону. Оформите его до выезда и возьмите с собой паспорт.",
+               "You need a border permit for Fayaztepa and Sangardak. Get it before you set out, and carry your passport.")),
+            (L("Qaçon boriş kerak?", "Қачон бориш керак?", "Когда ехать?", "When to go"),
+             L("Termizda yoz juda issiq. Sangardakda esa suv may–sentabrda köp böladi, şuning uçun yozda toğ tomonni tanlang. «Boysun bahori» festivali 2022-yildan beri ikki yilda bir ötadi; 2026-yilda u 1–7-may kunlari böldi.",
+               "Термизда ёз жуда иссиқ. Сангардакда эса сув май–сентябрда кўп бўлади, шунинг учун ёзда тоғ томонни танланг. «Бойсун баҳори» фестивали 2022 йилдан бери икки йилда бир ўтади; 2026 йилда у 1–7 май кунлари бўлди.",
+               "Лето в Термезе очень жаркое. В Сангардаке воды больше всего с мая по сентябрь, поэтому летом выбирайте горы. Фестиваль «Бойсун бахори» с 2022 года проходит раз в два года; в 2026 году он состоялся 1–7 мая.",
+               "Summer in Termez is very hot. Sangardak has most water from May to September, so choose the mountains then. The Boysun Bahori festival has been held every two years since 2022; in 2026 it ran from 1 to 7 May.")),
+            (L("Qanday boriladi?", "Қандай борилади?", "Как добраться?", "How to get there"),
+             L("Toşkentdan Termizga tungi poyezd va samolyot qatnaydi. Jadvalni çipta oliş paytida tekşiring. Viloyat içida eng qulayi maşina: manzillarning köpi şahardan taşqarida.",
+               "Тошкентдан Термизга тунги поезд ва самолёт қатнайди. Жадвални чипта олиш пайтида текширинг. Вилоят ичида энг қулайи машина: манзилларнинг кўпи шаҳардан ташқарида.",
+               "Из Ташкента в Термез ходит ночной поезд и летают самолёты. Расписание проверьте при покупке билета. По области удобнее всего на машине: большинство мест за городом.",
+               "A night train and flights run from Tashkent to Termez. Check times when you book. Within the region a car is easiest, as most places are outside the towns.")))
+        tips = "".join(f"<div><h3>{escape(a)}</h3><p>{escape(b)}</p></div>" for a, b in notes)
+        return f"""<div class="showcase sc-travel">
+<section class="sc-hero sc-teal">{self.img(lang, self.travel_photo)}<div><h1>{L("Surxonga sayohat", "Сурхонга саёҳат", "Путешествие в Сурхан", "Visit Surkhan")}</h1>
+<p>{L("Bir vohada Budda monastiri, sufiy ziyoratgohlari va toğ şarşarasi. Qaysi biridan boşlaysiz?", "Бир воҳада Будда монастири, суфий зиёратгоҳлари ва тоғ шаршараси. Қайси биридан бошлайсиз?", "Буддийский монастырь, суфийские святыни и горный водопад в одной долине. С чего начнёте?", "A Buddhist monastery, Sufi shrines and a mountain waterfall in one valley. Where will you start?")}</p>
+<nav class="sc-picks" aria-label="{L("Yönalişlar", "Йўналишлар", "Маршруты", "Routes")}">{picks}</nav></div></section>
+{"".join(sections)}
+<section class="sc-band sc-red"><header><h2>{L("Yana qayerga?", "Яна қаерга?", "Куда ещё?", "Where else?")}</h2></header><div class="sc-cards four sc-gallery">{more}</div></section>
+<section class="sc-band"><header><h2>{L("Yölga çiqişdan oldin", "Йўлга чиқишдан олдин", "Перед поездкой", "Before you go")}</h2></header><div class="sc-tips">{tips}</div>
+<div class="sc-closed"><h3>{L("Bu yerlarga erkin kirib bölmaydi", "Бу ерларга эркин кириб бўлмайди", "Сюда нельзя попасть свободно", "Not open to casual visitors")}</h3><p>{closed}</p></div>{self.credits(lang, used)}</section></div>"""
 
     # ---------- districts ----------
     def featured(self, people, lang):

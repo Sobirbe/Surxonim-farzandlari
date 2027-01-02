@@ -460,6 +460,13 @@ for lang in LANGS:
         and all("mahalla/" + m["id"] + "/" in page for m in site.mahallas if m["district_id"] == key)
         and site.history.local_url(lang, key) in page and site.photos.url(lang, key) in page
         for key, t in site.tmap.items() for page in [show.district(lang, t, "", "")]))
+    travel = show.travel(lang)
+    check("travel routes show every stop, film and permit notice in " + lang, all(
+        site.url(lang, "yodgorliklar/" + s["site"] + "/") in travel and __import__("html").escape(s["text"][lang]) in travel
+        for r in show.routes for s in r["stops"])
+        and all('data-video="' + r["video"]["id"] + '"' in travel for r in show.routes)
+        and travel.count("sc-permit") == sum(bool(s.get("permit")) for r in show.routes for s in r["stops"])
+        and "<iframe" not in travel)
     menu, foot = site.nav(lang), site.footer(lang)
     check("no section is lost from the menu or footer in " + lang, all(
         'href="' + site.url(lang, path) + '"' in foot and 'href="' + site.url(lang, path) + '"' in menu

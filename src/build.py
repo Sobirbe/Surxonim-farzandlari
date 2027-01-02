@@ -232,7 +232,7 @@ class Site:
                 photo["url"] = self.photos.assets + self.album_sources[photo["source_url"]]["file"]
         self.legends = Legends(self, load("legends.json"), LANGS)
         self.readings = (self.travellers, self.cities, self.everyday, self.women)
-        self.showcase = Showcase(self, load("eras.json"), LANGS, name_of, mname, story_text, works_for, to_cyrl)
+        self.showcase = Showcase(self, load("eras.json"), LANGS, name_of, mname, story_text, works_for, to_cyrl, load("routes.json"))
         self.pages = []  # (relative path) for sitemap
 
     # ---------- helpers ----------
@@ -1352,7 +1352,8 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
         today = pool[_dt.date.today().toordinal() % len(pool)] if pool else None
         terr_opts = "".join(f'<option value="{t["id"]}">{esc(t["name"][lang])}</option>' for t in self.territories)
         body = f"""
-<h1 class="centre">{self.L(lang, "Surxon vohasini kaşf eting", "Сурхон воҳасини кашф этинг", "Откройте Сурханскую долину", "Discover the Surkhan Valley")}</h1>
+{self.showcase.travel(lang)}
+<h2 class="centre sc-map-title">{self.L(lang, "Surxon vohasini kaşf eting", "Сурхон воҳасини кашф этинг", "Откройте Сурханскую долину", "Discover the Surkhan Valley")}</h2>
 <p class="centre lede">{self.L(lang, "Qadimiy tamaddunlar, muqaddas qadamjolar va betakror tabiat maskanlari", "Қадимий тамаддунлар, муқаддас қадамжолар ва бетакрор табиат масканлари", "Древние цивилизации, святыни и уникальная природа", "Ancient civilisations, shrines and unique nature")}</p>
 <div class="cat-tiles">{tiles}</div>{self.illustrated_map(lang)}
 <h2 class="centre">{self.L(lang, "Vohaning betakror maskanlari", "Воҳанинг бетакрор масканлари", "Главные места долины", "Featured destinations")}</h2>

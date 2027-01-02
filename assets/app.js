@@ -1,3 +1,17 @@
+// Films load from YouTube only after a visitor asks for one; without JavaScript the link opens YouTube.
+document.addEventListener('click', function (event) {
+  var link = event.target.closest && event.target.closest('a[data-video]');
+  if (!link || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  event.preventDefault();
+  var frame = document.createElement('iframe');
+  frame.src = 'https://www.youtube-nocookie.com/embed/' + link.dataset.video + '?autoplay=1&rel=0';
+  frame.title = link.dataset.title;
+  frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  frame.referrerPolicy = 'strict-origin-when-cross-origin';
+  frame.allowFullscreen = true;
+  link.replaceWith(frame);
+  frame.focus();
+});
 // Directory / historical filtering with shareable URLs and cross-script search.
 (function () {
   function norm(s) {
