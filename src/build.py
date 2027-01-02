@@ -306,8 +306,8 @@ class Site:
         return (f'<header class="top"><div class="wrap"><a class="wordmark" href="{self.url(lang)}">{esc(UI["site"][lang])}</a>'
                 f'<button hidden type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-menu">'
                 f'<span aria-hidden="true"></span>{t("Menyu","Меню","Меню","Menu")}</button>'
-                f'<div id="site-menu"><nav aria-label="{t("Asosiy menyu","Асосий меню","Главное меню","Main menu")}">{links}</nav>'
-                f'<div class="langs">{lang_links}</div></div></div></header>')
+                f'<div id="site-menu"><nav aria-label="{t("Asosiy menyu","Асосий меню","Главное меню","Main menu")}">{links}</nav></div>'
+                f'<div class="langs" role="group" aria-label="{t("Til","Тил","Язык","Language")}">{lang_links}</div></div></header>')
 
     def page(self, lang, path, title, body, current=None, description=""):
         if current is None: current = path

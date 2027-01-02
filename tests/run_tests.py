@@ -405,6 +405,13 @@ check("one mobile control and native submenus in every edition", all(
     and nav.count('class="nav-group cur"') == 1
     and all(site.url(target, 'tarix/') in nav for target in LANGS)
     for lang in LANGS for nav in [site.nav(lang, "tarix/", "tarix/")]))
+check("linked travel photographs carry their licence and source", all(
+    site.history.sites["qizil-kanon"]["photo"]["source_url"] in page and "CC BY-SA 4.0" in page
+    for lang in LANGS for page in [site.showcase.travel(lang)]))
+check("the four languages stay in view outside the collapsible menu", all(
+    nav.index('</nav></div>') < nav.index('class="langs"')
+    and nav.split('class="langs"')[1].count('<a href=') == 4
+    for lang in LANGS for nav in [site.nav(lang, "tarix/", "tarix/")]))
 check("international profiles have translations for each edition", all(
     entry["translations"][lang].get(field)
     for p in site.atlas for entry in p.get("international", [])

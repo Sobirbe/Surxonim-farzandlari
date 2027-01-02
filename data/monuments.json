@@ -1647,7 +1647,14 @@
   "tradition_uz": null,
   "lat": 38.1525004,
   "lon": 67.246241,
-  "photo": null,
+  "photo": {
+   "author": "Артем Карпов 8б",
+   "commons_title": "File:Сурхандарьинская область 69.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%83%D1%80%D1%85%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%8C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C_69.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A1%D1%83%D1%80%D1%85%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%8C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2069.jpg?width=800"
+  },
   "uncertainty_notes": "Öçirilgan avtomobilning yuqoriga harakatlanişi haqidagi 'anomaliya' da'volari ilmiy tasdiqlanmaganligi uçun kiritilmadi; Böritaxt balandligi ayrim manbalarda 1300 m deb ham beriladi.",
   "sources": [
    {

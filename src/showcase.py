@@ -69,11 +69,11 @@ class Showcase:
         alt = self.site.photos.caption(lang, self.photos[file])
         return f'<img class="{cls}" src="{self.site.photos.assets}{file}" alt="{alt}" loading="lazy">'
 
-    def credits(self, lang, files):
+    def credits(self, lang, files, more=""):
         label = self.site.L(lang, "Suratlar manbalari", "Суратлар манбалари", "Источники фотографий", "Photo credits")
         rows = "".join(f'<li>{self.site.photos.caption(lang, self.photos[f])}{self.site.photos.credit(lang, self.photos[f])}</li>'
                        for f in dict.fromkeys(files))
-        return f'<details class="sc-credits"><summary>{label}</summary><ul>{rows}</ul></details>'
+        return f'<details class="sc-credits"><summary>{label}</summary><ul>{rows}{more}</ul></details>'
 
     def story_url(self, lang, slug):
         return self.site.url(lang, f"hikoyalar/{slug}/")
@@ -248,7 +248,7 @@ class Showcase:
         permit = L("Çegara ruxsatnomasi kerak", "Чегара рухсатномаси керак", "Нужен пропуск в погранзону", "Border permit needed")
         watch = L("Videoni köriş", "Видеони кўриш", "Смотреть видео", "Watch the film")
         reading = L("Yölda öqing", "Йўлда ўқинг", "Почитать в дороге", "Read on the way")
-        routes, sections, used = self.routes, [], [self.travel_photo]
+        routes, sections, used, linked = self.routes, [], [self.travel_photo], ""
         for route, tone in zip(routes, ("", " sc-teal", " sc-gold", "")):
             cards = ""
             for number, stop in enumerate(route["stops"], 1):
@@ -257,6 +257,12 @@ class Showcase:
                 if stop["photo"]:
                     used.append(stop["photo"])
                     top, below = self.img(lang, stop["photo"]), f"<span>{text}</span>"
+                elif photo := sites[stop["site"]].get("photo"):
+                    # Shown from Wikimedia until a local copy is in the album.
+                    label = name(stop["site"])
+                    top, below = f'<img src="{escape(photo["url"])}" alt="{label}" loading="lazy">', f"<span>{text}</span>"
+                    linked += (f'<li>{label}<div class="ph-credit">{escape(photo["author"])} / <a href="{photo["license_url"]}">{photo["license"]}</a>'
+                               f' · <a href="{escape(photo["source_url"])}">Wikimedia Commons</a></div></li>')
                 else:
                     top, below = f'<span class="sc-plain">{text}</span>', ""
                 cards += f'<li><a href="{place(stop["site"])}">{top}<strong>{number}. {name(stop["site"])}</strong>{below}{badge}</a></li>'
@@ -304,7 +310,7 @@ class Showcase:
 {"".join(sections)}
 <section class="sc-band sc-red"><header><h2>{L("Yana qayerga?", "Яна қаерга?", "Куда ещё?", "Where else?")}</h2></header><div class="sc-cards four sc-gallery">{more}</div></section>
 <section class="sc-band"><header><h2>{L("Yölga çiqişdan oldin", "Йўлга чиқишдан олдин", "Перед поездкой", "Before you go")}</h2></header><div class="sc-tips">{tips}</div>
-<div class="sc-closed"><h3>{L("Bu yerlarga erkin kirib bölmaydi", "Бу ерларга эркин кириб бўлмайди", "Сюда нельзя попасть свободно", "Not open to casual visitors")}</h3><p>{closed}</p></div>{self.credits(lang, used)}</section></div>"""
+<div class="sc-closed"><h3>{L("Bu yerlarga erkin kirib bölmaydi", "Бу ерларга эркин кириб бўлмайди", "Сюда нельзя попасть свободно", "Not open to casual visitors")}</h3><p>{closed}</p></div>{self.credits(lang, used, linked)}</section></div>"""
 
     # ---------- districts ----------
     def featured(self, people, lang):
