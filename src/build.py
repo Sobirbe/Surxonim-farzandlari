@@ -25,7 +25,7 @@ DATA, DIST, ASSETS = ROOT / "data", ROOT / "dist", ROOT / "assets"
 
 LANGS = ["uz", "uz_cyrl", "ru", "en"]  # English restored 2026-12-27 for tourists
 LANG_PREFIX = {"uz": "", "uz_cyrl": "uz-cyrl/", "ru": "ru/", "en": "en/"}
-LANG_LABEL = {"uz": "Özbekça", "uz_cyrl": "Ўзбекча", "ru": "Русский", "en": "English (beta)"}
+LANG_LABEL = {"uz": "Özbekça", "uz_cyrl": "Ўзбекча", "ru": "Русский", "en": "English"}
 # Single source of truth for choropleth fills AND legend swatches (review 2026-12-28:
 # legend had drifted from map fills). (upper bound inclusive or None, colour, label)
 CHOROPLETH = [(0, "#ECEEEB", "0"), (4, "#DCEFE8", "1–4"), (9, "#B4DCCE", "5–9"),
@@ -142,11 +142,55 @@ def validate(territories, occupations, people):
                     errors.append(f"{p['id']}: approved atlas record without achievements")
     return errors
 
+RU_NAME_OVERRIDES = {"eldor-shomurodov": "Эльдор Шомуродов",
+                     "bahodir-jalolov": "Баходир Джалолов"}
+
+def to_ru(t):
+    """Russian rendering of an Uzbek Latin name: transliteration, never invention.
+    Stored name.ru always wins; this only fills the gap (359/385 in batch 3 audit)."""
+    t = re.sub(r"(?i)kh", lambda m: "X" if m.group(0)[0].isupper() else "x", t)
+    t = re.sub(r"(?i)x[öo]ja", lambda m: "Xodja" if m.group(0)[0].isupper() else "xodja", t)
+    return (to_cyrl(t).replace("Ў", "У").replace("ў", "у").replace("Ғ", "Г")
+            .replace("ғ", "г").replace("Қ", "К").replace("қ", "к")
+            .replace("Ҳ", "Х").replace("ҳ", "х"))
+
+def to_en(t):
+    """English-convention spelling of an Uzbek Latin name (stored name.en wins)."""
+    for a, b in [("Ş", "Sh"), ("ş", "sh"), ("Ç", "Ch"), ("ç", "ch"),
+                 ("Ğ", "Gh"), ("ğ", "gh"), ("Ö", "O‘"), ("ö", "o‘")]:
+        t = t.replace(a, b)
+    return t
+
+def commons_base(photo):
+    """Special:FilePath base for a photo record, from its Commons source."""
+    url = (photo or {}).get("url") or ""
+    if "Special:FilePath/" in url:
+        return url.split("?")[0]
+    src = (photo or {}).get("source_url") or (photo or {}).get("source") or ""
+    for marker in ("/wiki/File:", "/wiki/File%3A"):
+        if marker in src:
+            return "https://commons.wikimedia.org/wiki/Special:FilePath/" + src.split(marker, 1)[1]
+    if "commons.wikimedia.org/wiki/" in src and src.rsplit(".", 1)[-1].lower() in ("jpg", "jpeg", "png"):
+        return "https://commons.wikimedia.org/wiki/Special:FilePath/" + src.rsplit("/wiki/", 1)[1]
+    return ""
+
+def commons_srcset(photo, widths):
+    base = commons_base(photo)
+    return ", ".join(f"{base}?width={w} {w}w" for w in widths) if base else ""
+
 def name_of(person, lang):
     n = person.get("name", {})
-    if lang == "uz_cyrl" and not n.get(lang) and n.get("uz"):
+    if n.get(lang):
+        return n[lang]
+    if not n.get("uz"):
+        return person["slug"]
+    if lang == "uz_cyrl":
         return to_cyrl(n["uz"])
-    return n.get(lang) or n.get("uz") or person["slug"]
+    if lang == "ru":
+        return RU_NAME_OVERRIDES.get(person.get("slug"), to_ru(n["uz"]))
+    if lang == "en":
+        return to_en(n["uz"])
+    return n["uz"]
 
 def works_for(person, lang):
     if lang == "uz_cyrl" and person.get("works_uz"):
@@ -460,13 +504,28 @@ class Site:
                     f'<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:image" content="{esc(url)}">\n<meta name="twitter:image:alt" content="{alt}">')
         return self.photos.sharing_tags(lang, path, SITE_ORIGIN)
 
+    def img_tag(self, src, photo, cls, alt, widths=(320, 640, 800),
+                sizes="(max-width:760px) 50vw, 400px", priority=False):
+        srcset = commons_srcset(photo, widths)
+        load = 'fetchpriority="high"' if priority else 'loading="lazy"'
+        fallback = ""
+        if srcset and not src.startswith("http"):
+            fallback = f' onerror="this.onerror=null;this.removeAttribute(\'srcset\');this.src=\'{esc(src)}\'"'
+        return (f'<img class="{cls}" src="{esc(src)}"'
+                + (f' srcset="{esc(srcset)}" sizes="{sizes}"' if srcset else "")
+                + f' alt="{esc(alt)}" {load} decoding="async"{fallback}>')
+
     def photo_img(self, p, cls="avatar", lang="uz"):
         ph = p.get("photo")
         if not ph:
             return None
         src = ph.get("url") or (BASE + "/assets/photos/" + ph["file"])
-        image = (f'<img class="{cls} photo" src="{esc(src)}" '
-                 f'alt="{esc(name_of(p, lang))}" loading="lazy">')
+        profiles = {"avatar": ((100, 200), "46px", False),
+                    "avatar big": ((200, 320, 480), "160px", True),
+                    "sc-face": ((320, 500), "(max-width:760px) 50vw, 300px", False),
+                    "story-hero": ((480, 800), "(max-width:760px) 100vw, 420px", True)}
+        widths, sizes, priority = profiles.get(cls, ((320, 640), "300px", False))
+        image = self.img_tag(src, ph, cls + " photo", name_of(p, lang), widths, sizes, priority)
         if cls == "avatar big" and p.get("research_highlight"):
             return f'<a href="{esc(src)}" class="portrait-full">{image}</a>'
         return image
@@ -494,9 +553,9 @@ class Site:
         terr_name = self.association(lang,p) if p.get("association_type") else terr.get("name", {}).get(lang, "")
         summary = (p.get("summary") or {}).get(lang) or (to_cyrl((p.get("summary") or {}).get("uz","")) if lang=="uz_cyrl" else (p.get("summary") or {}).get("uz", ""))
         contemporaries=[q for q in self.atlas if q['id']!=p['id'] and p.get('birth_year') and q.get('birth_year') and abs(q['birth_year']-p['birth_year'])<=10]
-        initials = "".join(w[0] for w in name_of(p, "uz").split()[:2]).upper()
+        initials = "".join(w[0] for w in name_of(p, lang).split()[:2]).upper()
         avatar = self.photo_img(p, lang=lang) or f'<span class="avatar" style="--c:{color}" aria-hidden="true">{esc(initials)}</span>'
-        return (f'<li class="person" data-search="{esc(normalize(name_of(p, lang) + " " + " ".join(p.get("aliases", [])) + " " + terr_name + " " + " ".join(terr.get("aliases", [])) + " " + occ_name))}" '
+        return (f'<li class="person" data-search="{esc(normalize(name_of(p, lang) + " " + name_of(p, "uz") + " " + " ".join(p.get("aliases", [])) + " " + terr_name + " " + " ".join(terr.get("aliases", [])) + " " + occ_name))}" '
                 f'data-territory="{esc(p.get("territory_id") or "")}" data-occupation="{esc(p.get("occupation_id") or "")}">'
                 f'{avatar}'
                 f'<span class="p-main"><a href="{self.person_url(lang, p)}">{esc(name_of(p, lang))}</a>'
@@ -1047,7 +1106,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         same_place = [q for q in self.atlas if q["id"] != p["id"] and q.get("territory_id") == p.get("territory_id")]
         same_field = [q for q in self.atlas if q["id"] != p["id"] and q.get("occupation_id") == p.get("occupation_id")]
         contemporaries=[q for q in self.atlas if q['id']!=p['id'] and p.get('birth_year') and q.get('birth_year') and abs(q['birth_year']-p['birth_year'])<=10]
-        initials = "".join(w[0] for w in name_of(p, "uz").split()[:2]).upper()
+        initials = "".join(w[0] for w in name_of(p, lang).split()[:2]).upper()
         body = f"""
 <p class="centre eyebrow">{esc(occ.get('name', {}).get(lang, ''))}</p>
 <h1 class="centre">{esc(name_of(p, lang))}</h1>
@@ -1224,7 +1283,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
             if not p:
                 terr = self.tmap.get(st.get("district_id"), {})
                 ph = st.get("photo") or {}
-                img = f'<img class="story-img" src="{esc(ph["url"])}" alt="" loading="lazy">' if ph.get("url") else ""
+                img = self.img_tag(ph["url"], ph, "story-img", "") if ph.get("url") else ""
                 cards += (f'<article class="story-card" data-cat="{self.showcase.story_kind(st["slug"])}">{img}<h2><a href="{self.url(lang, "hikoyalar/" + st["slug"] + "/")}">{esc(story_text(st,"title",lang))}</a></h2>'
                           f'<p>{esc(story_text(st,"dek",lang))}</p><p class="small">{esc(story_text(st,"place",lang))}'
                           f'{" · " + esc(terr["name"][lang]) if terr else ""}</p></article>')
@@ -1263,11 +1322,14 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
     def place_story_page(self, lang, st):
         terr = self.tmap.get(st.get("district_id"), {})
         ph = st.get("photo") or {}
-        img = f'<img class="story-hero" src="{esc(ph["url"])}" alt="" loading="lazy">' if ph.get("url") else ""
+        img = self.img_tag(ph["url"], ph, "story-hero", "", (480, 800),
+                           "(max-width:760px) 100vw, 420px", priority=True) if ph.get("url") else ""
         if img and ph["url"].startswith(self.photos.assets):
             alt = esc(story_text(st, "place", lang))
             credit = self.photos.credit(lang, self.album_sources[ph['source_url']])
-            img = f'<img class="story-hero" src="{esc(ph["url"])}" alt="{alt}" loading="lazy"><div class="small">{credit}</div>'
+            img = (self.img_tag(ph["url"], ph, "story-hero", story_text(st, "place", lang),
+                                (480, 800), "(max-width:760px) 100vw, 420px", priority=True)
+                   + f'<div class="small">{credit}</div>')
         paras = "".join(f"<p>{esc(x)}</p>" for x in story_text(st,"narrative",lang).split("\n\n") if x.strip())
         body = f"""
 <p class="centre eyebrow">{esc(story_text(st,"place",lang))}{" · " + esc(terr["name"][lang]) if terr else ""}</p>
@@ -1287,7 +1349,11 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
         ph = m.get("photo")
         if not ph or not ph.get("url"):
             return f'<div class="{cls} photo-placeholder" aria-hidden="true">{esc(mname(m,lang)[:1])}</div>'
-        return f'<img class="{cls} photo" src="{esc(ph["url"])}" alt="{esc(mname(m,lang))}" loading="lazy">'
+        hero = cls == "story-hero"
+        return self.img_tag(ph["url"], ph, cls + " photo", mname(m, lang),
+                            (480, 800) if hero else (320, 640, 800),
+                            "(max-width:760px) 100vw, 420px" if hero else "(max-width:760px) 50vw, 400px",
+                            priority=hero)
 
 
     def md_lite(self, text):
@@ -1355,7 +1421,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
             x=323.45*m["lon"]-21499.2; y=-323.76*m["lat"]+12648.0
             ph=m.get("photo") or {}
             if ph.get("url"):
-                parts.append(f'<a href="{self.url(lang,"yodgorliklar/"+m["slug"]+"/")}"><defs><clipPath id="cp-{m["slug"]}"><circle cx="{x:.0f}" cy="{y:.0f}" r="16"/></clipPath></defs><image href="{esc(ph["url"].replace("width=800","width=200"))}" x="{x-16:.0f}" y="{y-16:.0f}" width="32" height="32" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-{m["slug"]})"><title>{esc(mname(m,lang))}</title></image><circle class="illus-ring" cx="{x:.0f}" cy="{y:.0f}" r="16"/></a>')
+                parts.append(f'<a href="{self.url(lang,"yodgorliklar/"+m["slug"]+"/")}"><defs><clipPath id="cp-{m["slug"]}"><circle cx="{x:.0f}" cy="{y:.0f}" r="16"/></clipPath></defs><image href="{esc((commons_base(ph) + "?width=128") if commons_base(ph) else ph["url"])}" x="{x-16:.0f}" y="{y-16:.0f}" width="32" height="32" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-{m["slug"]})"><title>{esc(mname(m,lang))}</title></image><circle class="illus-ring" cx="{x:.0f}" cy="{y:.0f}" r="16"/></a>')
             else:
                 parts.append(f'<a href="{self.url(lang,"yodgorliklar/"+m["slug"]+"/")}"><circle class="illus-pin" cx="{x:.0f}" cy="{y:.0f}" r="7"><title>{esc(mname(m,lang))}</title></circle></a>')
             if m["slug"] in ("sangardak","darband","fayoztepa","zarautsoy","sulton-saodat","qoratepa","kampirtepa","dalvarzintepa","teshiktosh"):
@@ -1488,7 +1554,7 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
             f'<span class="count">{counts.get(cid, 0)}</span></button>'
             for cid, uz, cy, ru, en in cats)
         featured_slugs = ["sangardak-sharsharasi", "darband-darasi-temir-darvoza", "fayoztepa",
-                           "zarautsoy-qoyatosh-rasmlari", "sulton-saodat-majmuasi"]
+                           "zarautsoy-qoyatosh-rasmlari"]
         featured = [m for slug in featured_slugs for m in self.monuments if m["slug"] == slug]
         pool = sorted(self.monuments, key=lambda m: m["slug"])
         today = pool[_dt.date.today().toordinal() % len(pool)] if pool else None

@@ -86,3 +86,12 @@ Homepage headline "Surxon vohasini kashf eting" + subtitle 4 langs. Phases 12-13
 - Push set: src/build.py src/showcase.py src/history.py assets/style.css assets/app.js data/monuments.json data/stories.json tests/run_tests.py PROJECT_PROGRESS.md (staging synced; history.py exists on remote, was missing from staging).
 - Lighthouse (local, throttled mobile, home): performance 62, accessibility 100, best-practices 96, SEO 100; LCP 6.1s, CLS 0.299, total 2,007 KiB (images dominate; responsive derivatives need binary-upload route). Hero fetchpriority + aspect-ratio added, score unchanged in simulation.
 - Internal link check: 0 broken. Journey spot-checks pass (Termez day route+permit+closed sites EN, Boysun people/mahallas, Buddhist history, RU search data, scholars 219+PDF).
+
+## Redesign 2027-01-02 (batch 3, local checkpoint, not pushed)
+- Remote reconciled: batch 2 live 130eaf3. Counts preserved 385/64/52/724/15, 5,316 pages.
+- Mobile 360px: home uz/ru/en 5,031/5,334/5,168; tourism 4,778/5,092/4,797; Boysun 3,289 — all in target.
+- Footer 2-col mobile, compaction package, travel stops 4+rest + film disclosure, featured 4, details guard.
+- Images: Commons srcset/sizes (hero/cards/avatars/heroes/album), map pins width=128, lazy/decoding, local onerror fallback. No Pillow in CI, workflow owner-only.
+- Russian names 385/385 Cyrillic via to_ru (stored wins, 2 attested overrides); English beta removed after parity audit; EN name convention Sh/Ch/Gh.
+- Tests 0 failures (+9 checks). Screenshots docs/screenshots/redesign-batch3/. Report docs/REDESIGN_ACCEPTANCE.md (7.8/10, launch candidate after live verify; Lighthouse batch3 unmeasured).
+- Push set: src/build.py src/showcase.py src/photos.py assets/style.css tests/run_tests.py PROJECT_PROGRESS.md docs/REDESIGN_ACCEPTANCE.md (screenshots are binaries — exclude or browser-upload).

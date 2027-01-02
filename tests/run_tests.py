@@ -500,5 +500,20 @@ _sd=_json.loads(_re.search(r'application/ld\+json">(.*?)</script>',site.structur
 check("structured data tourist attraction", [x["@type"] for x in _sd["@graph"]]==["BreadcrumbList","TouristAttraction"]
       and _sd["@graph"][1]["geo"]["latitude"]==37.286265)
 check("era disclosures", show.era_list("uz").count("<details class=\"sc-era\"")==len(show.eras))
+from build import to_ru, to_en, name_of, commons_srcset, LANG_LABEL
+check("russian names cyrillic", all(not _re.search(r"[A-Za-zÖĞŞÇЎҒҚҲўғқҳ]", name_of(p, "ru"))
+      for p in site.people))
+check("russian stored names win", all(name_of(p, "ru") == p["name"]["ru"]
+      for p in site.people if p.get("name", {}).get("ru")))
+check("to_ru conventional", to_ru("Tojixon Xöjaqulova") == "Тожихон Ходжакулова"
+      and to_ru("Qulmurod Şodmonov") == "Кулмурод Шодмонов")
+check("english names no house letters", all(not _re.search(r"[ÖĞŞÇöğşç]", name_of(p, "en"))
+      for p in site.people) and to_en("Eldor Şomurodov") == "Eldor Shomurodov")
+check("english not beta", LANG_LABEL["en"] == "English")
+check("commons srcset widths", "width=128 128w" in commons_srcset(
+      {"source_url": "https://commons.wikimedia.org/wiki/File%3AX.jpg"}, (128,)))
+_home = show.home("uz"); _travel = show.travel("uz")
+check("home srcset", _home.count("srcset=") >= 10)
+check("travel disclosures", _travel.count("sc-more-block") >= 6 and "Yana" in _travel)
 print(f"\n{len(failures)} failures")
 sys.exit(1 if failures else 0)

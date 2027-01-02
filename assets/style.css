@@ -515,3 +515,37 @@ details.sc-more-cards>summary{cursor:pointer;font-weight:700;font-size:1.1rem;pa
 }
 .showcase img{aspect-ratio:3/2}
 .sc-hero>img{aspect-ratio:auto}
+
+/* redesign batch 3: home/tourism mobile height (measured package) */
+details:not([open])>:not(summary){display:none}
+.sc-more-block{margin:8px 0}
+.story-hero{aspect-ratio:3/2;object-fit:cover}
+@media(max-width:760px){
+ footer{padding:30px 0}
+ footer .footer-grid{grid-template-columns:1fr 1fr;gap:16px 14px}
+ footer a{padding:3px 0}
+ .sc-band{padding:22px var(--gut);gap:14px}
+ .sc-hero>img{height:160px}
+ .sc-hero>div{padding:20px var(--gut) 18px;gap:11px}
+ .sc-hero h1{font-size:34px}
+ .sc-interest .sc-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 10px}
+ .sc-interest .sc-cards strong{font-size:15px}
+ .sc-interest .sc-cards span{font-size:12px}
+ .sc-cards img,.sc-cards.tall img{height:104px}
+ .sc-lead img{height:150px}
+ .sc-rows a{padding:9px 0}
+ .showcase .sc-face{height:128px}
+ .sc-districts{columns:3;font-size:15px}
+ .sc-districts a{padding:7px 0}
+ .sc-picks{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+ .sc-picks a{font-size:16px;padding:10px 0}
+ .sc-stops img,.sc-stops .sc-plain{height:110px}
+ .sc-stops span{-webkit-line-clamp:2}
+ .story-card p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ .story-card .story-img{height:96px}
+ .cat-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .cat-tile{font-size:13px;padding:7px 4px}
+ .sc-tips{gap:18px}
+ .sc-tips h3,.sc-closed h3{font-size:19px}
+ .sc-tips p,.sc-closed p{font-size:15px;line-height:1.45}
+}

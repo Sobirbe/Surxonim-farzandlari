@@ -67,8 +67,10 @@ class Showcase:
     # ---------- small pieces ----------
     def img(self, lang, file, cls="", priority=False):
         alt = self.site.photos.caption(lang, self.photos[file])
-        load = 'fetchpriority="high"' if priority else 'loading="lazy"'
-        return f'<img class="{cls}" src="{self.site.photos.assets}{file}" alt="{alt}" {load} decoding="async">'
+        widths = (640, 960, 1280) if priority else (320, 640, 960)
+        sizes = "(max-width:760px) 100vw, 62vw" if priority else "(max-width:760px) 50vw, 430px"
+        return self.site.img_tag(self.site.photos.assets + file, self.photos[file],
+                                 cls, alt, widths, sizes, priority)
 
     def credits(self, lang, files, more=""):
         label = self.site.L(lang, "Suratlar manbalari", "Суратлар манбалари", "Источники фотографий", "Photo credits")
@@ -271,7 +273,9 @@ class Showcase:
                 elif photo := sites[stop["site"]].get("photo"):
                     # Shown from Wikimedia until a local copy is in the album.
                     label = name(stop["site"])
-                    top, below = f'<img src="{escape(photo["url"])}" alt="{label}" loading="lazy">', f"<span>{text}</span>"
+                    top = self.site.img_tag(photo["url"], photo, "", self.mname(sites[stop["site"]], lang),
+                                            (320, 640), "(max-width:760px) 50vw, 400px")
+                    below = f"<span>{text}</span>"
                     linked += (f'<li>{label}<div class="ph-credit">{escape(photo["author"])} / <a href="{photo["license_url"]}">{photo["license"]}</a>'
                                f' · <a href="{escape(photo["source_url"])}">Wikimedia Commons</a></div></li>')
                 else:
@@ -287,9 +291,22 @@ class Showcase:
                             f'<span>{escape(self.story_text(self.stories[k], "dek", lang))}</span></a>' for k in route["stories"])
             wrap_open = "" if not sections else f'<details class="sc-more-block"><summary>{escape(route["title"][lang])}</summary>'
             wrap_close = "" if not sections else "</details>"
+            items = cards.split("<li>")
+            kind = 'four' if len(route['stops']) > 6 else 'three'
+            stops_html = f'<ol class="sc-cards {kind} sc-stops">{cards}</ol>'
+            if len(items) - 1 > 4:
+                head = "<li>".join(items[:5])
+                rest = "<li>" + "<li>".join(items[5:])
+                more = L(f"Yana {len(items) - 5} manzil", f"Яна {len(items) - 5} манзил",
+                         f"Ещё остановок: {len(items) - 5}", f"{len(items) - 5} more stops")
+                stops_html = (f'<ol class="sc-cards three sc-stops">{head}</ol>'
+                              f'<details class="sc-more-block"><summary>{more}</summary>'
+                              f'<ol class="sc-cards three sc-stops" start="5">{rest}</ol></details>')
+            film_label = L("Film va öqiş uçun", "Фильм ва ўқиш учун", "Фильм и чтение",
+                           "Film and reading")
             sections.append(wrap_open + f"""<section class="sc-band sc-route{tone}" id="{route['id']}"><header><h2>{escape(route['title'][lang])}</h2><p>{escape(route['note'][lang])}</p></header>
-<ol class="sc-cards {'four' if len(route['stops']) > 6 else 'three'} sc-stops">{cards}</ol>
-<div class="sc-watch">{video}<div class="sc-rows"><h3>{reading}</h3>{tales}</div></div></section>""" + wrap_close)
+{stops_html}
+<details class="sc-more-block"><summary>{film_label}</summary><div class="sc-watch">{video}<div class="sc-rows"><h3>{reading}</h3>{tales}</div></div></details></section>""" + wrap_close)
         used += [f for _, f in self.gallery]
         picks = "".join(f'<a href="#{r["id"]}">{escape(r["title"][lang])}</a>' for r in routes)
         more = "".join(f'<a href="{place(slug)}">{self.img(lang, file)}<strong>{name(slug)}</strong></a>' for slug, file in self.gallery)
@@ -369,7 +386,9 @@ class Showcase:
             label = escape(self.mname(m, lang))
             url = (m.get("photo") or {}).get("url")
             if url:
-                places.append(f'<a href="{href}"><img src="{escape(url)}" alt="{label}" loading="lazy"><strong>{label}</strong></a>')
+                tag = site.img_tag(url, m.get("photo"), "", self.mname(m, lang),
+                                   (320, 640), "(max-width:760px) 50vw, 400px")
+                places.append(f'<a href="{href}">{tag}<strong>{label}</strong></a>')
             else:
                 more.append(f'<a href="{href}">{label}</a>')
         sites = ""
