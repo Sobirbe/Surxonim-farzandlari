@@ -401,7 +401,7 @@ from build import BASE, SITE_ORIGIN, esc, mfield
 
 check("one mobile control and native submenus in every edition", all(
     nav.count('aria-controls="site-menu"') == nav.count('id="site-menu"') == 1
-    and nav.count('<details class="nav-group') == 4
+    and nav.count('<details class="nav-group') == 5
     and nav.count('class="nav-group cur"') == 1
     and all(site.url(target, 'tarix/') in nav for target in LANGS)
     for lang in LANGS for nav in [site.nav(lang, "tarix/", "tarix/")]))
@@ -480,5 +480,12 @@ for lang in LANGS:
         for _name, items in site.sections(lang) for path, _text in items)
         and all('href="' + site.url(lang, path) + '"' in foot for path in ("hikoyalar/", "xarita/", "raqamlarda/", "hissa/", "metodologiya/")))
 
+from build import normalize, to_cyrl
+check("search variants equivalent", normalize("Termez")==normalize("Термез")==normalize("Termiz")
+      and normalize("Baysun")==normalize("Байсун")==normalize("Boysun")
+      and normalize("Denau")==normalize("Denov") and normalize("Sherabad")==normalize("Şerobod")
+      and normalize("Jarkurgan")==normalize("Jarqörğon") and normalize("Sho'rchi")==normalize("Şörçi")
+      and normalize("Teshik-Tash")==normalize("Teşiktoş"))
+check("cyrillic context fixes", to_cyrl("üç")=="уч" and to_cyrl("yüz")=="юз" and to_cyrl("esa")=="эса" and to_cyrl("edi")=="эди")
 print(f"\n{len(failures)} failures")
 sys.exit(1 if failures else 0)

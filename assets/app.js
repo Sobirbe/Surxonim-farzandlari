@@ -19,7 +19,12 @@ document.addEventListener('click', function (event) {
     var repl = {"ş":"sh","ç":"ch","ğ":"g","ö":"o","ü":"u","ʻ":"'","ʼ":"'","‘":"'","’":"'","`":"'",
       "қ":"q","ғ":"g","ҳ":"h","ў":"o","ж":"j","ш":"sh","ч":"ch","х":"x","я":"ya","ю":"yu","ё":"yo","а":"a","б":"b","в":"v","г":"g","д":"d","е":"e","з":"z","и":"i","й":"y","к":"k","л":"l","м":"m","н":"n","о":"o","п":"p","р":"r","с":"s","т":"t","у":"u","ф":"f","ц":"ts","щ":"sh","ъ":"","ы":"i","ь":"","э":"e","'":""};
     Object.keys(repl).forEach(function (k) { s = s.split(k).join(repl[k]); });
-    s=s.normalize("NFKD").replace(/[\u0300-\u036f]/g,""); return s.replace(/[^a-z0-9' ]/g, " ").trim();
+    s=s.normalize("NFKD").replace(/[\u0300-\u036f]/g,""); s=s.replace(/[^a-z0-9 ]/g, " ");
+    [["termez","termiz"],["baysun","boysun"],["denau","denov"],["sherabad","sherobod"],
+     ["jarkurgan","jarqorgon"],["jarqurgan","jarqorgon"],["shurchi","shorchi"],
+     ["teshik tash","teshiktosh"],["teshiktash","teshiktosh"],["surkhandarya","surxondaryo"],["surkhan","surxon"]]
+     .forEach(function(pair){ s=s.replace(new RegExp("\\b"+pair[0]+"\\b","g"), pair[1]); });
+    return s.replace(/\s+/g," ").trim();
   }
   const legends = document.querySelector('.legends');
   if (legends) {
@@ -132,25 +137,33 @@ document.addEventListener('click', function (event) {
         clear = document.getElementById("f-clear"),
         count = document.getElementById("result-count"),
         none = document.getElementById("no-results"),
-        items = Array.prototype.slice.call(list.children);
+        items = Array.prototype.slice.call(list.children), limit = 24;
+    var moreBtn = document.createElement("button");
+    moreBtn.type = "button"; moreBtn.className = "sc-more-btn";
+    moreBtn.textContent = {"uz-cyrl":"Яна кўрсатиш","ru":"Показать ещё","en":"Show more"}[(location.pathname.match(/\/(uz-cyrl|ru|en)\//)||[])[1]] || "Yana körsatiş";
+    list.after(moreBtn);
+    moreBtn.addEventListener("click", function(){ limit += 24; apply(false); });
     function apply(push) {
-      var query = norm(q ? q.value : ""), shown = 0;
+      if (push) limit = 24;
+      var query = norm(q ? q.value : ""), shown = 0, matched = 0;
       items.forEach(function (li) {
         var hay = norm(li.dataset.search);
         var ok = (!query || query.split(" ").every(function (w) { return hay.indexOf(w) !== -1; })) &&
                  (!ft || !ft.value || li.dataset.territory === ft.value) &&
                  (!fo || !fo.value || li.dataset.occupation === fo.value);
-        li.hidden = !ok; if (ok) shown++;
+        if (ok) matched++;
+        li.hidden = !ok || matched > limit; if (!li.hidden) shown++;
       });
+      moreBtn.hidden = matched <= limit;
       if (count) {
         var isPerson = function (li) { return !li.querySelector('a[href*="/hudud/"], a[href*="/yodgorliklar/"]'); };
         var people = items.filter(isPerson);
-        var found = people.filter(function (li) { return !li.hidden; }).length;
+        var found = Math.min(matched, people.length);
         var lang = (location.pathname.match(/\/(uz-cyrl|ru|en)\//) || [])[1];
         var word = {"uz-cyrl": ["шахс", "жой"], ru: ["личности", "места"], en: ["people", "places"]}[lang] || ["şaxs", "joy"];
-        count.textContent = word[0] + ": " + found + " / " + people.length + " · " + word[1] + ": " + (shown - found);
+        count.textContent = word[0] + ": " + matched + " / " + items.length;
       }
-      if (none) none.hidden = shown !== 0;
+      if (none) none.hidden = matched !== 0;
       if (push) {
         var p = new URLSearchParams();
         if (q && q.value) p.set("q", q.value);
@@ -251,19 +264,24 @@ document.addEventListener('click', function (event) {
 (function(){
  var grid=document.getElementById("sight-grid"); if(!grid) return;
  var q=document.getElementById("sight-q"), dist=document.getElementById("sight-dist"), cat="";
- function norm(s){return (s||"").toLowerCase().replace(/[öğşç']/g,function(c){return {"ö":"o","ğ":"g","ş":"s","ç":"c","'":""}[c];});}
+ function norm(s){s=(s||"").toLowerCase();var repl={"ş":"sh","ç":"ch","ğ":"g","ö":"o","ü":"u","ʻ":"","ʼ":"","‘":"","’":"","`":"","қ":"q","ғ":"g","ҳ":"h","ў":"o","ж":"j","ш":"sh","ч":"ch","х":"x","я":"ya","ю":"yu","ё":"yo","а":"a","б":"b","в":"v","г":"g","д":"d","е":"e","з":"z","и":"i","й":"y","к":"k","л":"l","м":"m","н":"n","о":"o","п":"p","р":"r","с":"s","т":"t","у":"u","ф":"f","ц":"ts","щ":"sh","ъ":"","ы":"i","ь":"","э":"e","'":""};
+  Object.keys(repl).forEach(function(k){s=s.split(k).join(repl[k]);});
+  s=s.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9 ]/g," ");
+  [["termez","termiz"],["baysun","boysun"],["denau","denov"],["sherabad","sherobod"],["jarkurgan","jarqorgon"],["shurchi","shorchi"],["shurci","shorchi"],["teshik tash","teshiktosh"],["teshiktash","teshiktosh"],["surkhandarya","surxondaryo"],["surkhan","surxon"]]
+  .forEach(function(pair){s=s.replace(new RegExp("\\b"+pair[0]+"\\b","g"),pair[1]);});
+  return s.replace(/\s+/g," ").trim();}
  function apply(){
   var needle=norm(q?q.value:""), shown=0;
   grid.querySelectorAll(".story-card").forEach(function(card){
    var ok=(!cat||card.dataset.cat===cat)&&(!dist||!dist.value||card.dataset.district===dist.value)
-     &&(!needle||norm(card.dataset.search).indexOf(needle)>-1||norm(card.textContent).indexOf(needle)>-1);
+     &&(!needle||needle.split(" ").every(function(w){return (norm(card.dataset.search)+" "+norm(card.textContent)).indexOf(w)>-1;}));
    card.style.display=ok?"":"none"; if(ok)shown++;
   });
   document.getElementById("sight-none").hidden=shown>0;
  }
  if(q)q.addEventListener("input",apply); if(dist)dist.addEventListener("change",apply);
  document.querySelectorAll(".cat-tile").forEach(function(b){b.addEventListener("click",function(){
-  cat=(cat===b.dataset.cat)?"":b.dataset.cat;
+  cat=(cat===b.dataset.cat)?"":b.dataset.cat; var det=grid.closest("details"); if(det)det.open=true;
   document.querySelectorAll(".cat-tile").forEach(function(x){x.classList.toggle("sel",x.dataset.cat===cat);});
   apply(); grid.scrollIntoView({behavior:"smooth"});
  });});

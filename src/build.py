@@ -93,14 +93,20 @@ def normalize(s):
     s = str(s).lower()
     for k, v in {"ў": "o", "ғ": "g", "қ": "q", "ҳ": "h", "ё": "yo"}.items():
         s = s.replace(k, v)
-    repl = {"ş": "sh", "ç": "ch", "ğ": "g", "ö": "o", "ü": "u", "‘": "", "’": "", "`": "", "'": "",
+    repl = {"ş": "sh", "ç": "ch", "ğ": "g", "ö": "o", "ü": "u", "‘": "", "’": "", "`": "", "'": "", "ʻ": "", "ʼ": "",
             "қ": "q", "ғ": "g", "ҳ": "h", "ў": "o", "ж": "j", "ш": "sh", "ч": "ch", "х": "x",
             "а": "a", "б": "b", "в": "v", "г": "g", "д": "d", "е": "e", "ё": "yo", "з": "z",
             "и": "i", "й": "y", "к": "k", "л": "l", "м": "m", "н": "n", "о": "o", "п": "p",
             "р": "r", "с": "s", "т": "t", "у": "u", "ф": "f", "ц": "ts", "щ": "sh", "ъ": "",
             "ы": "i", "ь": "", "э": "e", "ю": "yu", "я": "ya"}
     for k, v in repl.items(): s = s.replace(k, v)
-    return re.sub(r"[^a-z0-9а-яё' ]", " ", s).strip()
+    s = re.sub(r"[^a-z0-9 ]", " ", s)
+    for a,b in [("termez","termiz"),("baysun","boysun"),("denau","denov"),("sherabad","sherobod"),
+                ("jarkurgan","jarqorgon"),("jarqurgan","jarqorgon"),("shurchi","shorchi"),("shurci","shorchi"),
+                ("teshik tash","teshiktosh"),("teshiktash","teshiktosh"),("surkhandarya","surxondaryo"),
+                ("surkhan","surxon")]:
+        s = re.sub(r"\b"+a+r"\b", b, s)
+    return re.sub(r"\s+", " ", s).strip()
 
 def validate(territories, occupations, people):
     errors = []
@@ -138,6 +144,8 @@ def validate(territories, occupations, people):
 
 def name_of(person, lang):
     n = person.get("name", {})
+    if lang == "uz_cyrl" and not n.get(lang) and n.get("uz"):
+        return to_cyrl(n["uz"])
     return n.get(lang) or n.get("uz") or person["slug"]
 
 def works_for(person, lang):
@@ -160,6 +168,14 @@ def to_cyrl(t):
         return "".join(part if re.fullmatch(r"[IVXLCDM]+", part) else to_cyrl(part)
                        for part in re.split(r"(\b[IVXLCDM]+\b)", t))
     t = re.sub("[‘’ʻʼ]", "'", t)
+    # Context-aware: word-initial e -> э (esa->эса, edi->эди); yü->ю (yüz->юз), ü->у (üç->уч)
+    t = re.sub(r"(?<![A-Za-zÖĞŞÇöğşçÜü])E", "Э", t)
+    t = re.sub(r"(?<![A-Za-zÖĞŞÇöğşçÜü])e", "э", t)
+    t = t.replace("Yü","Ю").replace("yü","ю").replace("Ü","У").replace("ü","у")
+    t = re.sub(r"(?i)\bkh", lambda m: "Х" if m.group(0)[0].isupper() else "х", t)
+    t = re.sub(r"ey\b", "ей", t)
+    for a,b in [("c","ч"),("C","Ч"),("w","в"),("W","В"),("ı","и"),("İ","И"),("ä","а"),("ï","и"),("ŗ","р")]:
+        t = t.replace(a,b)
     pairs=[("Ö","Ў"),("ö","ў"),("Ğ","Ғ"),("ğ","ғ"),("Ş","Ш"),("ş","ш"),("Ç","Ч"),("ç","ч"),
     ("O'","Ў"),("o'","ў"),("G'","Ғ"),("g'","ғ"),("Sh","Ш"),("sh","ш"),("Ch","Ч"),("ch","ч"),
     ("Ng","Нг"),("ng","нг"),("Ya","Я"),("ya","я"),("Yu","Ю"),("yu","ю"),("Yo","Ё"),("yo","ё"),
@@ -187,7 +203,13 @@ def mname(m,lang):
                        for part in re.split(r"(\b[IVXLCDM]+\b)", name))
     return m.get("name_"+lang) or m.get("name_uz","")
 def mfield(m,field,lang):
-    if lang=="uz_cyrl": return m.get(field+"_uz_cyrl") or to_cyrl(m.get(field+"_uz") or m.get(field) or "")
+    if lang=="uz_cyrl":
+        v = m.get(field+"_uz_cyrl")
+        if v:
+            for a,b in [("üч","уч"),("йüз","юз"),("ü","у"),(" еса "," эса "),(" еди "," эди "),(" емас "," эмас ")]:
+                v = v.replace(a,b)
+            return v
+        return to_cyrl(m.get(field+"_uz") or m.get(field) or "")
     return m.get(field+"_"+lang) or m.get(field+"_uz") or m.get(field) or ""
 
 
@@ -258,27 +280,26 @@ class Site:
             ("history", [("tarix/", self.history.title(lang)), ("tarix/hudud/", self.history.local_title(lang)),
                          *((r.path, r.title(lang)) for r in (self.cities, self.travellers, self.everyday)),
                          (self.stats.path, self.stats.title(lang))]),
-            ("places", [("sayyohlik/", t("Sayyohlik", "Сайёҳлик", "Туризм", "Sightseeing")),
-                        ("yonalishlar/", t("Yönalişlar", "Йўналишлар", "Маршруты", "Routes")),
-                        ("yodgorliklar/", t("Tarixiy yodgorliklar", "Тарихий ёдгорликлар", "Памятники", "Monuments"))]),
+            ("places", [("yodgorliklar/", t("Tarixiy yodgorliklar", "Тарихий ёдгорликлар", "Памятники", "Monuments"))]),
+            ("travel", [("sayyohlik/", t("Sayyohlik", "Сайёҳлик", "Туризм", "Sightseeing")),
+                        ("yonalishlar/", t("Yönalişlar", "Йўналишлар", "Маршруты", "Routes"))]),
             ("people", [("katalog/", UI["directory"][lang]), ("tarixiy-siymolar/", UI["historical"][lang]),
                         (self.women.path, self.women.title(lang)),
                         ("davrlar/", t("Asrlar böyiça şaxslar", "Асрлар бўйича шахслар", "Люди по векам", "People by century")),
                         ("sohalar/", UI["occupations"][lang])]),
-            ("culture", [("adabiy-meros/", UI["literature"][lang]), (self.toponyms.path, self.toponyms.title(lang)),
+            ("culture", [("hikoyalar/", self.showcase.stories_title(lang)), ("adabiy-meros/", UI["literature"][lang]), (self.toponyms.path, self.toponyms.title(lang)),
                          (self.photos.path, self.photos.title(lang))]),
         ]
 
     def footer(self, lang):
         t = lambda *words: self.L(lang, *words)
         sections = dict(self.sections(lang))
-        sections["culture"] = [("hikoyalar/", self.showcase.stories_title(lang)), *sections["culture"]]
         columns = [
             (t("Tarix", "Тарих", "История", "History"), sections["history"]),
             (t("Hikoyalar va madaniyat", "Ҳикоялар ва маданият", "Истории и культура", "Stories and culture"), sections["culture"]),
             (t("Şaxslar", "Шахслар", "Личности", "People"), sections["people"]),
             (t("Maskanlar va hududlar", "Масканлар ва ҳудудлар", "Места и районы", "Places and districts"),
-             [*sections["places"], ("xarita/", t("Xarita", "Харита", "Карта", "Map")),
+             [*sections["places"], *sections["travel"], ("xarita/", t("Xarita", "Харита", "Карта", "Map")),
               ("raqamlarda/", t("Surxon raqamlarda", "Сурхон рақамларда", "Сурхан в цифрах", "Surkhan in numbers"))]),
             (t("Loyiha", "Лойиҳа", "Проект", "Project"),
              [("hissa/", t("Hissa qöşiş", "Ҳисса қўшиш", "Внести вклад", "Contribute")), ("metodologiya/", UI["method"][lang])]),
@@ -297,10 +318,10 @@ class Site:
             return f'<details class="nav-group{cur}"><summary>{esc(label)}</summary><div class="nav-menu">{sub}</div></details>'
         sections=dict(self.sections(lang))
         links=(group(t("Tarix","Тарих","История","History"),sections["history"])
-               +direct("hikoyalar/",t("Hikoyalar","Ҳикоялар","Истории","Stories"),("hikoyalar/",))
-               +group(t("Maskanlar","Масканлар","Места","Places"),sections["places"])
                +group(t("Şaxslar","Шахслар","Личности","People"),sections["people"])
+               +group(t("Maskanlar","Масканлар","Места","Places"),sections["places"])
                +group(t("Madaniyat","Маданият","Культура","Culture"),sections["culture"])
+               +group(t("Sayyohlik","Сайёҳлик","Туризм","Travel"),sections["travel"])
                +direct("xarita/",t("Hududlar","Ҳудудлар","Районы","Districts"),("xarita/","hududlar/")))
         lang_links="".join(f'<a href="{self.url(l,path)}" lang="{l.replace("_","-")}"{" aria-current=true" if l==lang else ""}>{esc(LANG_LABEL[l])}</a>' for l in LANGS)
         return (f'<header class="top"><div class="wrap"><a class="wordmark" href="{self.url(lang)}">{esc(UI["site"][lang])}</a>'
@@ -332,13 +353,13 @@ class Site:
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{esc(UI['site'][lang])}">
 <meta property="og:url" content="{SITE_ORIGIN}{self.url(lang, path)}">
-{self.photos.sharing_tags(lang, path, SITE_ORIGIN)}
+{self.og_tags(lang, path)}
 {canonical}{hreflang}
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600;800&amp;display=swap">
 <link rel="stylesheet" href="{BASE}/assets/style.css">{extra}</head>
-<body>{self.nav(lang, current, path)}
-<main class="wrap">{body}{goup}</main>
+<body><a class="skip" href="#main">{self.L(lang,"Asosiy mazmunga ötiş","Асосий мазмунга ўтиш","К основному содержанию","Skip to content")}</a>{self.nav(lang, current, path)}
+<main class="wrap" id="main">{body}{goup}</main>
 <footer><div class="wrap footer-grid">
 <div><strong>{esc(UI["site"][lang])}</strong><p class="small">{self.L(lang,"Surxon vohasining tarixi, tabiati, madaniyati va siymolari haqida raqamli ensiklopediya.","Сурхон воҳасининг тарихи, табиати, маданияти ва сиймолари ҳақида рақамли энциклопедия.","Цифровая энциклопедия об истории, природе, культуре и людях Сурханской долины.","A digital encyclopedia of the history, nature, culture and people of the Surkhan Valley.")}</p></div>
 {self.footer(lang)}
@@ -349,6 +370,22 @@ class Site:
         out.write_text(doc, encoding="utf-8")
         self.pages.append("/" + LANG_PREFIX[lang] + path)
 
+
+    def og_tags(self, lang, path):
+        # Page-specific preview where a verified photo exists; album fallback otherwise.
+        rec = None
+        for prefix, items in (("shaxs/", self.atlas), ("tarixiy-siymolar/", self.historical), ("yodgorliklar/", self.monuments)):
+            if path.startswith(prefix) and path != prefix:
+                slug = path[len(prefix):].strip("/")
+                rec = next((x for x in items if x.get("slug") == slug), None)
+        photo = (rec or {}).get("photo") or {}
+        url = photo.get("url") or (BASE + "/assets/photos/" + photo["file"] if photo.get("file") else None)
+        if url:
+            if url.startswith("/"): url = SITE_ORIGIN + url
+            alt = esc((name_of(rec, lang) if "name" in rec else mname(rec, lang)) + " · " + (photo.get("author","")) + " · " + (photo.get("license","")))
+            return (f'<meta property="og:image" content="{esc(url)}">\n<meta property="og:image:alt" content="{alt}">\n'
+                    f'<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:image" content="{esc(url)}">\n<meta name="twitter:image:alt" content="{alt}">')
+        return self.photos.sharing_tags(lang, path, SITE_ORIGIN)
 
     def photo_img(self, p, cls="avatar", lang="uz"):
         ph = p.get("photo")
@@ -1209,7 +1246,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 <p class="centre lede">{self.L(lang,"Surxon vohasining moddiy merosi — buddaviy Termizdan Sulton Saodatgaça","Сурхон воҳасининг моддий мероси — буддавий Термиздан Султон Саодатгача","Материальное наследие Сурханской долины — от буддийского Термеза до Султан-Саадата","The material heritage of the Surkhan Valley — from Buddhist Termez to Sultan Saodat")}</p>
 <p class="centre"><a href="{self.url(lang,'tarix/')}">{self.history.title(lang)} →</a></p>
 {self.illustrated_map(lang)}
-<div class="story-grid">{cards}</div>"""
+<details class="sc-more-block"><summary>{self.L(lang,"Barça maskanlar","Барча масканлар","Все места","All places")} ({len(self.monuments)})</summary><div class="story-grid">{cards}</div></details>"""
         self.page(lang, "yodgorliklar/", self.L(lang,"Tarixiy yodgorliklar","Тарихий ёдгорликлар","Исторические памятники","Historical Monuments"), body, current="yodgorliklar/")
 
 
@@ -1358,8 +1395,8 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
 <div class="cat-tiles">{tiles}</div>{self.illustrated_map(lang)}
 <h2 class="centre">{self.L(lang, "Vohaning betakror maskanlari", "Воҳанинг бетакрор масканлари", "Главные места долины", "Featured destinations")}</h2>
 <div class="story-grid">{self.monument_cards(lang, featured)}</div>
-<h2 class="centre">{self.L(lang, "Barça maskanlar", "Барча масканлар", "Все места", "All destinations")} ({len(self.monuments)})</h2>
-<div class="story-grid" id="sight-grid">{self.monument_cards(lang, self.monuments)}</div>
+<details class="sc-more-block"><summary>{self.L(lang, "Barça maskanlar", "Барча масканлар", "Все места", "All destinations")} ({len(self.monuments)})</summary>
+<div class="story-grid" id="sight-grid">{self.monument_cards(lang, self.monuments)}</div></details>
 <p class="empty centre" id="sight-none" hidden>—</p>"""
         self.page(lang, "sayyohlik/", self.L(lang, "Sayyohlik", "Сайёҳлик", "Туризм", "Sightseeing"), body, current="sayyohlik/")
 

@@ -113,11 +113,11 @@ class Showcase:
         cards = "".join(
             f'<a href="{history}#{e["id"]}">{self.img(lang, e["photos"][0])}<strong>{escape(e["title"][lang])}</strong>'
             f'<span>{escape(e["short"][lang])} · {escape(e["period"][lang])}</span></a>'
-            for e in (eras[k] for k in self.journey))
+            for e in (eras[k] for k in self.journey[:3]))
         lead = self.stories[self.lead_story]
         rows = "".join(
             f'<a href="{self.story_url(lang, k)}"><strong>{escape(self.story_text(self.stories[k], "title", lang))}</strong>'
-            f'<span>{escape(self.story_text(self.stories[k], "dek", lang))}</span></a>' for k in self.picks)
+            f'<span>{escape(self.story_text(self.stories[k], "dek", lang))}</span></a>' for k in self.picks[:3])
         sites = site.history.sites
         places = "".join(
             f'<a href="{site.url(lang, "yodgorliklar/" + slug + "/")}">{self.img(lang, file)}'
@@ -146,6 +146,14 @@ class Showcase:
 <button type="submit">{L("Qidiriş", "Қидириш", "Найти", "Search")}</button></form>
 </div>{self.img(lang, self.hero_photo)}</section>
 
+<section class="sc-band sc-interest"><div class="sc-cards three">
+<a href="{history}"><strong>{L("Tarix","Тарих","История","History")}</strong><span>{L("Qadimiy tamaddunlar","Қадимий тамаддунлар","Древние цивилизации","Ancient civilisations")}</span></a>
+<a href="{site.url(lang,'katalog/')}"><strong>{L("Şaxslar","Шахслар","Личности","People")}</strong><span>{L("Mashhur insonlar","Машҳур инсонлар","Выдающиеся люди","Remarkable people")}</span></a>
+<a href="{site.url(lang,'yodgorliklar/')}"><strong>{L("Maskanlar","Масканлар","Места","Places")}</strong><span>{L("Arxeologiya va me'morchilik","Археология ва меъморчилик","Археология и архитектура","Archaeology and architecture")}</span></a>
+<a href="{site.url(lang,'hikoyalar/')}"><strong>{L("Madaniyat","Маданият","Культура","Culture")}</strong><span>{L("An'ana va adabiyot","Анъана ва адабиёт","Традиции и литература","Traditions and literature")}</span></a>
+<a href="{site.url(lang,'sayyohlik/')}"><strong>{L("Sayyohlik","Сайёҳлик","Туризм","Travel")}</strong><span>{L("Yönalişlar va manzillar","Йўналишлар ва манзиллар","Маршруты и места","Routes and destinations")}</span></a>
+<a href="#hududlar"><strong>{L("Hududlar","Ҳудудлар","Районы","Districts")}</strong><span>{L("Xarita böyiça tanlang","Харита бўйича танланг","Выберите на карте","Explore geographically")}</span></a>
+</div></section>
 <section class="sc-band"><header><h2>{L("Ğordan boşlangan tarix", "Ғордан бошланган тарих", "История, начавшаяся в пещере", "A history that began in a cave")}</h2></header>
 <div class="sc-cards three">{cards}</div>
 <p><a class="sc-more" href="{history}">{L(f"Barça {len(self.eras)} davr", f"Барча {len(self.eras)} давр", f"Все {len(self.eras)} эпох", f"All {len(self.eras)} eras")}</a></p></section>
@@ -176,15 +184,6 @@ class Showcase:
 <ul class="sc-people">{faces}</ul>
 <p><a class="sc-more" href="{site.url(lang, 'katalog/')}">{L("Barça şaxslar", "Барча шахслар", "Все личности", "Everyone")}</a>
 <a class="sc-more" href="{site.url(lang, 'tarixiy-siymolar/')}">{L("Buyuk tarixiy siymolar", "Буюк тарихий сиймолар", "Великие исторические личности", "Great historical figures")}</a></p></section>
-
-<section class="sc-hero sc-gold">{self.img(lang, self.culture_photo, "sc-top")}<div>
-<h2>{L("Alpomiş yurti, Boysun qöşiği", "Алпомиш юрти, Бойсун қўшиғи", "Земля Алпамыша, песни Байсуна", "Land of Alpomish, songs of Boysun")}</h2>
-<p>{L("Doston baxşilar tilida yaşaydi. Boysunda «Şalola» ansambli xalq qöşiqlarini, sozlar va kiyim-keçaklarni avlodlar uçun yiğib keladi.",
-      "Достон бахшилар тилида яшайди. Бойсунда «Шалола» ансамбли халқ қўшиқларини, созлар ва кийим-кечакларни авлодлар учун йиғиб келади.",
-      "Эпос живёт в голосах бахши. В Байсуне ансамбль «Шалола» собирает для потомков народные песни, инструменты и костюмы.",
-      "The epic lives on in the voices of the bakhshi. In Boysun, the Shalola ensemble gathers folk songs, instruments and costume for the next generations.")}</p>
-<p class="sc-links">{boysun}<a href="{self.story_url(lang, 'alpomish-dostoni-boysun')}">{escape(self.story_text(self.stories['alpomish-dostoni-boysun'], 'title', lang))}</a>
-<a href="{site.url(lang, 'adabiy-meros/')}">{L("Adabiy meros", "Адабий мерос", "Литературное наследие", "Literary heritage")}</a></p></div></section>
 
 <section class="sc-band" id="hududlar"><header><h2>{L("Siz qaysi tumandansiz?", "Сиз қайси тумандансиз?", "Из какого вы района?", "Which district are you from?")}</h2></header>
 <div class="sc-map">{site.bw_map(lang, mahallas=False)}<nav class="sc-districts" aria-label="{L("Hududlar", "Ҳудудлар", "Территории", "Places")}">{districts}</nav></div>
@@ -274,9 +273,11 @@ class Showcase:
                      f'<figcaption><strong>{title}</strong> YouTube · {escape(film["by"])}</figcaption></figure>')
             tales = "".join(f'<a href="{self.story_url(lang, k)}"><strong>{escape(self.story_text(self.stories[k], "title", lang))}</strong>'
                             f'<span>{escape(self.story_text(self.stories[k], "dek", lang))}</span></a>' for k in route["stories"])
-            sections.append(f"""<section class="sc-band sc-route{tone}" id="{route['id']}"><header><h2>{escape(route['title'][lang])}</h2><p>{escape(route['note'][lang])}</p></header>
+            wrap_open = "" if not sections else f'<details class="sc-more-block"><summary>{escape(route["title"][lang])}</summary>'
+            wrap_close = "" if not sections else "</details>"
+            sections.append(wrap_open + f"""<section class="sc-band sc-route{tone}" id="{route['id']}"><header><h2>{escape(route['title'][lang])}</h2><p>{escape(route['note'][lang])}</p></header>
 <ol class="sc-cards {'four' if len(route['stops']) > 6 else 'three'} sc-stops">{cards}</ol>
-<div class="sc-watch">{video}<div class="sc-rows"><h3>{reading}</h3>{tales}</div></div></section>""")
+<div class="sc-watch">{video}<div class="sc-rows"><h3>{reading}</h3>{tales}</div></div></section>""" + wrap_close)
         used += [f for _, f in self.gallery]
         picks = "".join(f'<a href="#{r["id"]}">{escape(r["title"][lang])}</a>' for r in routes)
         more = "".join(f'<a href="{place(slug)}">{self.img(lang, file)}<strong>{name(slug)}</strong></a>' for slug, file in self.gallery)
@@ -361,9 +362,9 @@ class Showcase:
                 more.append(f'<a href="{href}">{label}</a>')
         sites = ""
         if places or more:
-            sites = (f'<section class="sc-band sc-red"><header><h2>{L("Maskanlar", "Масканлар", "Места", "Places to see")}</h2></header>'
+            sites = (f'<details class="sc-more-block"><summary>{L("Maskanlar", "Масканлар", "Места", "Places to see")}</summary>'
                      + (f'<div class="sc-cards three">{"".join(places)}</div>' if places else "")
-                     + (f'<p class="sc-links">{"".join(more)}</p>' if more else "") + "</section>")
+                     + (f'<p class="sc-links">{"".join(more)}</p>' if more else "") + "</details>")
         fields = Counter(p.get("occupation_id") for p in rest if p.get("occupation_id") in site.omap)
         filters = ""
         if len(fields) > 1:
@@ -373,7 +374,7 @@ class Showcase:
                        + "".join(f'<button type="button" data-field="{k}" aria-pressed="false">{escape(site.omap[k]["name"][lang])} {n}</button>'
                                  for k, n in fields.most_common()) + "</div>")
         rows = "".join(site.person_row(lang, p) for p in rest)
-        others = (f'<section class="sc-band"><header><h2>{born_here}</h2></header>{filters}<ul class="people sc-list">{rows}</ul></section>'
+        others = (f'<details class="sc-more-block"><summary>{born_here} ({len(rest)})</summary>{filters}<ul class="people sc-list">{rows}</ul></details>'
                   if rest else "")
         faces = "".join(self.face(lang, p) for p in top) or f'<li class="empty">{none_yet}</li>'
         gallery = "".join(f"<figure>{self.img(lang, f)}<figcaption>{site.photos.caption(lang, self.photos[f])}</figcaption></figure>"
@@ -389,6 +390,6 @@ class Showcase:
 <div class="place-grid">{site.bw_map(lang, highlight=key, mahallas=False, link=False, labels=False)}</div></section>
 <section class="sc-band sc-teal"><header><h2>{proud}</h2></header><ul class="sc-people">{faces}</ul></section>
 {others}{sites}
-<section class="sc-band sc-gold"><header><h2>{L("Suratlar", "Суратлар", "Фотографии", "Photographs")}</h2></header>
-<div class="sc-cards three sc-album">{gallery}</div>{site.photos.link(lang, key)}{self.credits(lang, [cover, *album])}</section>
+<details class="sc-more-block"><summary>{L("Suratlar", "Суратлар", "Фотографии", "Photographs")}</summary>
+<div class="sc-cards three sc-album">{gallery}</div>{site.photos.link(lang, key)}{self.credits(lang, [cover, *album])}</details>
 <details class="sc-mahallas"><summary>{L("Mahallalar", "Маҳаллалар", "Махалли", "Mahallas")} ({len(mahallas)})</summary><ul class="mahalla-list">{names}</ul></details></div>"""
