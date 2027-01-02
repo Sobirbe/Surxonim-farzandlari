@@ -203,16 +203,15 @@ class Showcase:
         return f"""<div class="showcase">
 <section class="sc-hero sc-teal"><div>
 <h1>{region}</h1>
-<p>{L("Teşiktoş ğoridagi neandertal boladan ikki karra Olimpiya çempionigaça. Bu zaminning tarixi, maskanlari va odamlari bir joyda.",
-      "Тешиктош ғоридаги неандертал боладан икки карра Олимпия чемпионигача. Бу заминнинг тарихи, масканлари ва одамлари бир жойда.",
-      "От неандертальского ребёнка из пещеры Тешик-Таш до двукратного олимпийского чемпиона. История, места и люди этой земли.",
-      "From the Neanderthal child of Teshik-Tash cave to a two-time Olympic champion. The history, places and people of this land.")}</p>
+<p>{L("Teşiktoş ğoridagi neandertal boladan ikki karra Olimpiya çempionigaça. Bu zaminning tarixi, maskanlari va odamlari shu joyda; shuningdek, ularga oid matn, surat va video kliplarni ham jamladik.",
+      "Тешиктош ғоридаги неандертал боладан икки карра Олимпия чемпионигача. Бу заминнинг тарихи, масканлари ва одамлари шу жойда; шунингдек, уларга оид матн, сурат ва видео клипларни ҳам жамладик.",
+      "От неандертальского ребёнка из пещеры Тешик-Таш до двукратного олимпийского чемпиона. История, места и люди этой земли — здесь; мы также собрали относящиеся к ним тексты, фотографии и видеоклипы.",
+      "From the Neanderthal child of Teshik-Tash cave to a two-time Olympic champion. The history, places and people of this land are here; we have also gathered the texts, photographs and video clips about them.")}</p>
 <p class="sc-actions"><a class="sc-button" href="{history}">{L("Tarix bölab sayohat", "Тарих бўйлаб саёҳат", "Путешествие по истории", "Travel through history")}</a>
 <a class="sc-button ghost" href="#hududlar">{L("Tumanimni topiş", "Туманимни топиш", "Найти свой район", "Find my district")}</a></p>
 <form class="sc-search" action="{site.url(lang, 'katalog/')}" method="get">
 <input type="search" name="q" placeholder="{L("Ism, tuman yoki kasb", "Исм, туман ёки касб", "Имя, район или профессия", "Name, district or profession")}" aria-label="{L("Qidiriş", "Қидириш", "Поиск", "Search")}">
 <button type="submit">{L("Qidiriş", "Қидириш", "Найти", "Search")}</button></form>
-<p class="small"><a href="{site.url(lang, 'sayyohlik/')}#videolar">{L(f"Matn va suratlar bilan birga {len(self.videos)} ta videolavha ham bor", f"Матн ва суратлар билан бирга {len(self.videos)} та видеолавҳа ҳам бор", f"Вместе с текстами и фотографиями здесь {len(self.videos)} видеоматериалов", f"Alongside the texts and photographs there are {len(self.videos)} films")}</a></p>
 </div>{self.img(lang, self.hero_photo, priority=True)}</section>
 
 <section class="sc-band sc-interest"><div class="sc-cards three">
