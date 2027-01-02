@@ -487,5 +487,18 @@ check("search variants equivalent", normalize("Termez")==normalize("Термез
       and normalize("Jarkurgan")==normalize("Jarqörğon") and normalize("Sho'rchi")==normalize("Şörçi")
       and normalize("Teshik-Tash")==normalize("Teşiktoş"))
 check("cyrillic context fixes", to_cyrl("üç")=="уч" and to_cyrl("yüz")=="юз" and to_cyrl("esa")=="эса" and to_cyrl("edi")=="эди")
+check("cyrillic ch digraph", to_cyrl("barchasi Chori Shorchi")=="барчаси Чори Шорчи")
+import json as _json, re as _re
+_cyrl_bad=[]
+for _f in ("monuments.json","stories.json"):
+    for _it in _json.load(open("data/"+_f)):
+        for _k,_v in _it.items():
+            if _k.endswith("_uz_cyrl") and isinstance(_v,str) and _re.search(r"[üäïŗ]|(?<![А-Яа-я])(еса|еди|емас)(?![А-Яа-я])",_v):
+                _cyrl_bad.append((_f,_it.get("slug"),_k))
+check("stored cyrillic clean", not _cyrl_bad)
+_sd=_json.loads(_re.search(r'application/ld\+json">(.*?)</script>',site.structured_data("en","yodgorliklar/fayoztepa/","Fayaz Tepe"),_re.S).group(1))
+check("structured data tourist attraction", [x["@type"] for x in _sd["@graph"]]==["BreadcrumbList","TouristAttraction"]
+      and _sd["@graph"][1]["geo"]["latitude"]==37.286265)
+check("era disclosures", show.era_list("uz").count("<details class=\"sc-era\"")==len(show.eras))
 print(f"\n{len(failures)} failures")
 sys.exit(1 if failures else 0)

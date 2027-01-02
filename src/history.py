@@ -232,7 +232,10 @@ class History:
 <output aria-live="polite"></output></label>
 <div class="chron-picks">{''.join(f'<p data-story="{k}" hidden>{self.local_link(lang,k)}</p>' for k in places)}</div></aside>
 <div class="chron-stream">
-<ol class="chron-chapters" aria-label="{all_chapters}">{''.join(entries)}</ol>
-<ol class="chron-events" aria-label="{self.event_title(lang)}">{self.event_list(lang)}</ol>
+<ol class="chron-chapters" aria-label="{all_chapters}">{''.join(entries[:6])}</ol>
+<details class="sc-more-cards"><summary>{all_chapters} ({len(entries) - 6})</summary>
+<ol class="chron-chapters" aria-label="{all_chapters}">{''.join(entries[6:])}</ol></details>
+<details class="sc-more-cards" id="voqealar-list"><summary>{self.event_title(lang)} ({len(self.events)})</summary>
+<ol class="chron-events" aria-label="{self.event_title(lang)}">{self.event_list(lang)}</ol></details>
 </div></div>"""
         site.page(lang, 'tarix/', title, site.showcase.era_list(lang) + html, description=intro)

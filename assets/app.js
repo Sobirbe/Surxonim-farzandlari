@@ -22,9 +22,9 @@ document.addEventListener('click', function (event) {
     s=s.normalize("NFKD").replace(/[\u0300-\u036f]/g,""); s=s.replace(/[^a-z0-9 ]/g, " ");
     [["termez","termiz"],["baysun","boysun"],["denau","denov"],["sherabad","sherobod"],
      ["jarkurgan","jarqorgon"],["jarqurgan","jarqorgon"],["shurchi","shorchi"],
-     ["teshik tash","teshiktosh"],["teshiktash","teshiktosh"],["surkhandarya","surxondaryo"],["surkhan","surxon"]]
+     ["teshik tash","teshiktosh"],["teshiktash","teshiktosh"],["djarkurgan","jarqorgon"],["kara tepe","qoratepa"],["fayaz tepe","fayoztepa"],["fayaztepa","fayoztepa"],["surkhandarya","surxondaryo"],["surkhan","surxon"]]
      .forEach(function(pair){ s=s.replace(new RegExp("\\b"+pair[0]+"\\b","g"), pair[1]); });
-    return s.replace(/\s+/g," ").trim();
+    s=s.replace(/dj/g,"j").replace(/aev\b/g,"ayev"); return s.replace(/\s+/g," ").trim();
   }
   const legends = document.querySelector('.legends');
   if (legends) {
@@ -156,12 +156,23 @@ document.addEventListener('click', function (event) {
       });
       moreBtn.hidden = matched <= limit;
       if (count) {
-        var isPerson = function (li) { return !li.querySelector('a[href*="/hudud/"], a[href*="/yodgorliklar/"]'); };
-        var people = items.filter(isPerson);
-        var found = Math.min(matched, people.length);
+        var isPlace = function (li) { return !!li.querySelector('a[href*="/hudud/"], a[href*="/yodgorliklar/"]'); };
+        var peopleTotal = items.filter(function (li) { return !isPlace(li); }).length;
+        var placesTotal = items.length - peopleTotal;
+        var peopleFound = 0, placesFound = 0;
+        items.forEach(function (li) {
+          var hay = norm(li.dataset.search);
+          var ok = (!query || query.split(" ").every(function (w) { return hay.indexOf(w) !== -1; })) &&
+                   (!ft || !ft.value || li.dataset.territory === ft.value) &&
+                   (!fo || !fo.value || li.dataset.occupation === fo.value);
+          if (ok) { if (isPlace(li)) placesFound++; else peopleFound++; }
+        });
         var lang = (location.pathname.match(/\/(uz-cyrl|ru|en)\//) || [])[1];
         var word = {"uz-cyrl": ["шахс", "жой"], ru: ["личности", "места"], en: ["people", "places"]}[lang] || ["şaxs", "joy"];
-        count.textContent = word[0] + ": " + matched + " / " + items.length;
+        var shownWord = {"uz-cyrl":"кўрсатилмоқда", ru:"показано", en:"showing"}[lang] || "körsatilmoqda";
+        count.textContent = shownWord + ": " + shown + " · " + (placesTotal
+          ? word[0] + ": " + peopleFound + " / " + peopleTotal + " · " + word[1] + ": " + placesFound + " / " + placesTotal
+          : word[0] + ": " + peopleFound + " / " + peopleTotal);
       }
       if (none) none.hidden = matched !== 0;
       if (push) {
@@ -267,7 +278,7 @@ document.addEventListener('click', function (event) {
  function norm(s){s=(s||"").toLowerCase();var repl={"ş":"sh","ç":"ch","ğ":"g","ö":"o","ü":"u","ʻ":"","ʼ":"","‘":"","’":"","`":"","қ":"q","ғ":"g","ҳ":"h","ў":"o","ж":"j","ш":"sh","ч":"ch","х":"x","я":"ya","ю":"yu","ё":"yo","а":"a","б":"b","в":"v","г":"g","д":"d","е":"e","з":"z","и":"i","й":"y","к":"k","л":"l","м":"m","н":"n","о":"o","п":"p","р":"r","с":"s","т":"t","у":"u","ф":"f","ц":"ts","щ":"sh","ъ":"","ы":"i","ь":"","э":"e","'":""};
   Object.keys(repl).forEach(function(k){s=s.split(k).join(repl[k]);});
   s=s.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9 ]/g," ");
-  [["termez","termiz"],["baysun","boysun"],["denau","denov"],["sherabad","sherobod"],["jarkurgan","jarqorgon"],["shurchi","shorchi"],["shurci","shorchi"],["teshik tash","teshiktosh"],["teshiktash","teshiktosh"],["surkhandarya","surxondaryo"],["surkhan","surxon"]]
+  [["termez","termiz"],["baysun","boysun"],["denau","denov"],["sherabad","sherobod"],["jarkurgan","jarqorgon"],["shurchi","shorchi"],["shurci","shorchi"],["teshik tash","teshiktosh"],["teshiktash","teshiktosh"],["djarkurgan","jarqorgon"],["kara tepe","qoratepa"],["fayaz tepe","fayoztepa"],["fayaztepa","fayoztepa"],["surkhandarya","surxondaryo"],["surkhan","surxon"]]
   .forEach(function(pair){s=s.replace(new RegExp("\\b"+pair[0]+"\\b","g"),pair[1]);});
   return s.replace(/\s+/g," ").trim();}
  function apply(){
@@ -371,4 +382,48 @@ window.zoomMap=function(btn,f){var svg=btn.parentElement.nextElementSibling,g=sv
   svg.removeAttribute("height");
   svg.style.height = "auto";
   svg.style.maxHeight = "320px";
+})();
+
+// Language switch preserves query + fragment (filters, tabs, anchors).
+(function () {
+  document.querySelectorAll('.langs a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (location.search) a.search = location.search;
+      if (location.hash) a.hash = location.hash;
+    });
+  });
+  // Era disclosures open from jump links / deep links.
+  function openEra() {
+    var el = location.hash && document.querySelector('details.sc-era' + location.hash);
+    if (el) { el.open = true; el.scrollIntoView(); }
+    var det = location.hash && document.getElementById(location.hash.slice(1));
+    if (det && det.tagName === 'DETAILS') det.open = true;
+  }
+  window.addEventListener('hashchange', openEra); openEra();
+  // Story filter reveals collapsed cards.
+  document.querySelectorAll('[data-storycat]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('details.sc-more-cards').forEach(function (d) { d.open = true; });
+    });
+  });
+  // Heritage landing filters.
+  var grid = document.getElementById('heritage-grid');
+  if (grid) {
+    var cat = document.getElementById('heritage-cat'), dist = document.getElementById('heritage-dist'),
+        q = document.getElementById('heritage-q'), out = document.getElementById('heritage-count');
+    var cards = Array.prototype.slice.call(grid.querySelectorAll('.story-card'));
+    function applyH() {
+      var needle = (q && q.value || '').toLowerCase(), shown = 0;
+      cards.forEach(function (c) {
+        var ok = (!cat || !cat.value || c.dataset.cat === cat.value) &&
+                 (!dist || !dist.value || c.dataset.district === dist.value) &&
+                 (!needle || (c.dataset.search + ' ' + c.textContent.toLowerCase()).indexOf(needle) > -1);
+        c.hidden = !ok; if (ok) shown++;
+      });
+      if (out) out.textContent = shown + ' / ' + cards.length;
+      var det = grid.closest('details'); if (det && (cat.value || dist.value || needle)) det.open = true;
+    }
+    [cat, dist, q].forEach(function (el) { if (el) el.addEventListener('input', applyH); });
+    applyH();
+  }
 })();

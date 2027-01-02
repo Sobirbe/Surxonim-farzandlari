@@ -74,3 +74,15 @@ Homepage headline "Surxon vohasini kashf eting" + subtitle 4 langs. Phases 12-13
 - Cyrillic to_cyrl context fixes üч→уч, yüz→юз, esa→эса, edi→эди (tests).
 - Per-page OG image for people/monuments with verified photo; skip link, focus-visible, reduced-motion.
 - Tests 0 failures. Pending: baseline/after heights+screenshots, visitor journeys, Lighthouse (unmeasured).
+
+## Redesign 2027-01-02 (batch 2, local checkpoint, not pushed)
+- Remote head 2954964 (batch 1 live). Counts preserved: 385 people (362+23), 64 sights, 52 stories, 724 mahallas, 5,316 pages.
+- Mobile 360px heights before→after: home 10,365→6,065; Boysun 5,781→3,936; catalogue 6,393→5,202; scholars 3,788→3,758; tourism RU 9,875→7,674; history 17,947→6,421; stories 17,908→4,254; heritage 1,910→2,153 (filters added).
+- Era/chapter/event/story progressive disclosure (details, hash-open), mobile 2-col compact cards, summary clamps.
+- Catalogue counter: showing N · people 385/385 · places 79/79 (was people:464/464).
+- Stored Cyrillic token repair monuments+stories: 116 fields; to_cyrl ch-digraph fix; tradition via mfield. Sobir dictated Cyrillic in build.py untouched by script.
+- SEO JSON-LD: WebSite+SearchAction, BreadcrumbList, Person, TouristAttraction+geo, ItemList; all pages parse. Heritage landing search/category/district filters. Language switch preserves query+hash.
+- Tests 0 failures incl. new cyrillic/structured-data/era checks. Screenshots docs/screenshots/redesign-batch2/.
+- Push set: src/build.py src/showcase.py src/history.py assets/style.css assets/app.js data/monuments.json data/stories.json tests/run_tests.py PROJECT_PROGRESS.md (staging synced; history.py exists on remote, was missing from staging).
+- Lighthouse (local, throttled mobile, home): performance 62, accessibility 100, best-practices 96, SEO 100; LCP 6.1s, CLS 0.299, total 2,007 KiB (images dominate; responsive derivatives need binary-upload route). Hero fetchpriority + aspect-ratio added, score unchanged in simulation.
+- Internal link check: 0 broken. Journey spot-checks pass (Termez day route+permit+closed sites EN, Boysun people/mahallas, Buddhist history, RU search data, scholars 219+PDF).

@@ -65,9 +65,10 @@ class Showcase:
             raise ValueError("Unknown front-page story")
 
     # ---------- small pieces ----------
-    def img(self, lang, file, cls=""):
+    def img(self, lang, file, cls="", priority=False):
         alt = self.site.photos.caption(lang, self.photos[file])
-        return f'<img class="{cls}" src="{self.site.photos.assets}{file}" alt="{alt}" loading="lazy">'
+        load = 'fetchpriority="high"' if priority else 'loading="lazy"'
+        return f'<img class="{cls}" src="{self.site.photos.assets}{file}" alt="{alt}" {load} decoding="async">'
 
     def credits(self, lang, files, more=""):
         label = self.site.L(lang, "Suratlar manbalari", "Суратлар манбалари", "Источники фотографий", "Photo credits")
@@ -144,7 +145,7 @@ class Showcase:
 <form class="sc-search" action="{site.url(lang, 'katalog/')}" method="get">
 <input type="search" name="q" placeholder="{L("Ism, tuman yoki kasb", "Исм, туман ёки касб", "Имя, район или профессия", "Name, district or profession")}" aria-label="{L("Qidiriş", "Қидириш", "Поиск", "Search")}">
 <button type="submit">{L("Qidiriş", "Қидириш", "Найти", "Search")}</button></form>
-</div>{self.img(lang, self.hero_photo)}</section>
+</div>{self.img(lang, self.hero_photo, priority=True)}</section>
 
 <section class="sc-band sc-interest"><div class="sc-cards three">
 <a href="{history}"><strong>{L("Tarix","Тарих","История","History")}</strong><span>{L("Qadimiy tamaddunlar","Қадимий тамаддунлар","Древние цивилизации","Ancient civilisations")}</span></a>
@@ -201,15 +202,15 @@ class Showcase:
             links = "".join(history.link(lang, history.by_slug[k]) for k in e["chapters"])
             sites = " · ".join(f'<a href="{site.url(lang, "yodgorliklar/" + k + "/")}">{escape(self.mname(history.sites[k], lang))}</a>'
                                for k in e["sites"])
-            sections.append(f"""<section class="sc-era" id="{e['id']}"><div class="sc-figures">{figures}</div>
-<div><p class="sc-period">{escape(e['period'][lang])}</p><h2>{escape(e['title'][lang])}</h2>
-<p>{escape(e['text'][lang])}</p><div class="sc-chapters">{links}</div><p class="sc-sites">{sites}</p></div></section>""")
+            open_attr = " open" if not sections else ""
+            sections.append(f"""<details class="sc-era" id="{e['id']}"{open_attr}><summary><span class="sc-period">{escape(e['period'][lang])}</span><strong>{escape(e['title'][lang])}</strong></summary><div class="sc-era-body"><div class="sc-figures">{figures}</div>
+<div><p>{escape(e['text'][lang])}</p><div class="sc-chapters">{links}</div><p class="sc-sites">{sites}</p></div></div></details>""")
         lead = site.L(lang, "Ğordagi boladan boşlab bugungi kungaça. Har davr ostida unga oid boblar va yodgorliklar turadi.",
                       "Ғордаги боладан бошлаб бугунги кунгача. Ҳар давр остида унга оид боблар ва ёдгорликлар туради.",
                       "От ребёнка из пещеры до наших дней. У каждой эпохи свои главы и памятники.",
                       "From the child in the cave to the present day. Each era opens onto its own chapters and monuments.")
         return f"""<div class="showcase">
-<section class="sc-hero sc-red"><div><h1>{title}</h1><p>{lead}</p></div>{self.img(lang, 'sherobod-13-a34f3.jpg')}</section>
+<section class="sc-hero sc-red"><div><h1>{title}</h1><p>{lead}</p></div>{self.img(lang, 'sherobod-13-a34f3.jpg', priority=True)}</section>
 <nav class="sc-band sc-gold sc-jump" aria-label="{title}">{nav}</nav>
 <div class="sc-eras">{''.join(sections)}</div></div>"""
 
@@ -231,10 +232,21 @@ class Showcase:
                  "How is a champion made, where was the hoard found, and did forty girls really live in the fortress?")
         group = L("Hikoya turi", "Ҳикоя тури", "Тема истории", "Story type")
         return f"""<div class="showcase">
-<section class="sc-hero sc-teal">{self.img(lang, self.stories_photo)}<div><h1>{self.stories_title(lang)}</h1><p>{lead}</p></div></section>
+<section class="sc-hero sc-teal">{self.img(lang, self.stories_photo, priority=True)}<div><h1>{self.stories_title(lang)}</h1><p>{lead}</p></div></section>
 <div class="sc-band sc-gold">{legends}</div>
 <div class="sc-band" id="stories"><div class="sc-filter" role="group" aria-label="{group}">{buttons}</div>
-<div class="story-grid">{cards}</div>{self.credits(lang, [self.stories_photo])}</div></div>"""
+{self._split_cards(lang, cards)}{self.credits(lang, [self.stories_photo])}</div></div>"""
+
+    def _split_cards(self, lang, cards, keep=12):
+        parts = cards.split("<article")
+        if len(parts) - 1 <= keep:
+            return f'<div class="story-grid">{cards}</div>'
+        head = "<article".join(parts[:keep + 1])
+        rest = "<article" + "<article".join(parts[keep + 1:])
+        label = self.site.L(lang, "Boşqa hikoyalar", "Бошқа ҳикоялар", "Другие истории", "More stories")
+        return (f'<div class="story-grid">{head}</div>'
+                f'<details class="sc-more-cards"><summary>{label} ({len(parts) - 1 - keep})</summary>'
+                f'<div class="story-grid">{rest}</div></details>')
 
     # ---------- travel ----------
     def travel(self, lang):
@@ -305,11 +317,11 @@ class Showcase:
                "A night train and flights run from Tashkent to Termez. Check times when you book. Within the region a car is easiest, as most places are outside the towns.")))
         tips = "".join(f"<div><h3>{escape(a)}</h3><p>{escape(b)}</p></div>" for a, b in notes)
         return f"""<div class="showcase sc-travel">
-<section class="sc-hero sc-teal">{self.img(lang, self.travel_photo)}<div><h1>{L("Surxonga sayohat", "Сурхонга саёҳат", "Путешествие в Сурхан", "Visit Surkhan")}</h1>
+<section class="sc-hero sc-teal">{self.img(lang, self.travel_photo, priority=True)}<div><h1>{L("Surxonga sayohat", "Сурхонга саёҳат", "Путешествие в Сурхан", "Visit Surkhan")}</h1>
 <p>{L("Bir vohada Budda monastiri, sufiy ziyoratgohlari va toğ şarşarasi. Qaysi biridan boşlaysiz?", "Бир воҳада Будда монастири, суфий зиёратгоҳлари ва тоғ шаршараси. Қайси биридан бошлайсиз?", "Буддийский монастырь, суфийские святыни и горный водопад в одной долине. С чего начнёте?", "A Buddhist monastery, Sufi shrines and a mountain waterfall in one valley. Where will you start?")}</p>
 <nav class="sc-picks" aria-label="{L("Yönalişlar", "Йўналишлар", "Маршруты", "Routes")}">{picks}</nav></div></section>
 {"".join(sections)}
-<section class="sc-band sc-red"><header><h2>{L("Yana qayerga?", "Яна қаерга?", "Куда ещё?", "Where else?")}</h2></header><div class="sc-cards four sc-gallery">{more}</div></section>
+<details class="sc-more-block sc-band"><summary>{L("Yana qayerga?", "Яна қаерга?", "Куда ещё?", "Where else?")}</summary><div class="sc-cards four sc-gallery">{more}</div></details>
 <section class="sc-band"><header><h2>{L("Yölga çiqişdan oldin", "Йўлга чиқишдан олдин", "Перед поездкой", "Before you go")}</h2></header><div class="sc-tips">{tips}</div>
 <div class="sc-closed"><h3>{L("Bu yerlarga erkin kirib bölmaydi", "Бу ерларга эркин кириб бўлмайди", "Сюда нельзя попасть свободно", "Not open to casual visitors")}</h3><p>{closed}</p></div>{self.credits(lang, used, linked)}</section></div>"""
 
@@ -374,7 +386,8 @@ class Showcase:
                        + "".join(f'<button type="button" data-field="{k}" aria-pressed="false">{escape(site.omap[k]["name"][lang])} {n}</button>'
                                  for k, n in fields.most_common()) + "</div>")
         rows = "".join(site.person_row(lang, p) for p in rest)
-        others = (f'<details class="sc-more-block"><summary>{born_here} ({len(rest)})</summary>{filters}<ul class="people sc-list">{rows}</ul></details>'
+        more_label = L(f"Yana {len(rest)} şaxs", f"Яна {len(rest)} шахс", f"Ещё {len(rest)} человек", f"{len(rest)} more people")
+        others = (f'<details class="sc-more-block"><summary>{born_here} — {more_label}</summary>{filters}<ul class="people sc-list">{rows}</ul></details>'
                   if rest else "")
         faces = "".join(self.face(lang, p) for p in top) or f'<li class="empty">{none_yet}</li>'
         gallery = "".join(f"<figure>{self.img(lang, f)}<figcaption>{site.photos.caption(lang, self.photos[f])}</figcaption></figure>"
@@ -382,7 +395,7 @@ class Showcase:
         names = "".join(f'<li><a href="{site.url(lang, "mahalla/" + m["id"] + "/")}">{escape(m["name"])}</a></li>' for m in mahallas)
         proud = L("Şu yerdan çiqqan odamlar", "Шу ердан чиққан одамлар", "Люди этой земли", "People of this place")
         return f"""<div class="showcase sc-district">
-<section class="sc-hero sc-red">{self.img(lang, cover)}<div>
+<section class="sc-hero sc-red">{self.img(lang, cover, priority=True)}<div>
 <p class="crumb"><a href="{site.url(lang, 'hududlar/')}">{L("Hududlar", "Ҳудудлар", "Территории", "Places")}</a> / {escape(name)}</p>
 <h1>{escape(name)}</h1><p>{escape(dek)}</p><p class="sc-facts">{fact_html}</p></div></section>
 <section class="sc-band sc-split"><div>{tale}

@@ -174,7 +174,7 @@ def to_cyrl(t):
     t = t.replace("Yü","Ю").replace("yü","ю").replace("Ü","У").replace("ü","у")
     t = re.sub(r"(?i)\bkh", lambda m: "Х" if m.group(0)[0].isupper() else "х", t)
     t = re.sub(r"ey\b", "ей", t)
-    for a,b in [("c","ч"),("C","Ч"),("w","в"),("W","В"),("ı","и"),("İ","И"),("ä","а"),("ï","и"),("ŗ","р")]:
+    for a,b in [("w","в"),("W","В"),("ı","и"),("İ","И"),("ä","а"),("ï","и"),("ŗ","р")]:
         t = t.replace(a,b)
     pairs=[("Ö","Ў"),("ö","ў"),("Ğ","Ғ"),("ğ","ғ"),("Ş","Ш"),("ş","ш"),("Ç","Ч"),("ç","ч"),
     ("O'","Ў"),("o'","ў"),("G'","Ғ"),("g'","ғ"),("Sh","Ш"),("sh","ш"),("Ch","Ч"),("ch","ч"),
@@ -185,7 +185,7 @@ def to_cyrl(t):
     ("P","П"),("p","п"),("Q","Қ"),("q","қ"),("R","Р"),("r","р"),("S","С"),("s","с"),("T","Т"),("t","т"),
     ("U","У"),("u","у"),("V","В"),("v","в"),("X","Х"),("x","х"),("Y","Й"),("y","й"),("Z","З"),("z","з"),("'","ъ")]
     for a,b in pairs: t=t.replace(a,b)
-    return t
+    return t.replace("c","ч").replace("C","Ч")
 
 
 def story_text(st, field, lang):
@@ -346,6 +346,8 @@ class Site:
         doc = f"""<!DOCTYPE html>
 <html lang="{lang.replace('_', '-')}">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b5f6b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 fill=%27%230b5f6b%27/%3E%3Ctext x=%2750%27 y=%2768%27 font-size=%2760%27 text-anchor=%27middle%27 fill=%27%23f3c069%27%3ES%3C/text%3E%3C/svg%3E">
 <title>{esc(title)} · {esc(UI['site'][lang])}</title>
 <meta name="description" content="{esc(description or title)}">
 <meta property="og:title" content="{esc(title)} · {esc(UI['site'][lang])}">
@@ -354,7 +356,9 @@ class Site:
 <meta property="og:site_name" content="{esc(UI['site'][lang])}">
 <meta property="og:url" content="{SITE_ORIGIN}{self.url(lang, path)}">
 {self.og_tags(lang, path)}
+{self.structured_data(lang, path, title, description)}
 {canonical}{hreflang}
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600;800&amp;display=swap">
 <link rel="stylesheet" href="{BASE}/assets/style.css">{extra}</head>
@@ -370,6 +374,75 @@ class Site:
         out.write_text(doc, encoding="utf-8")
         self.pages.append("/" + LANG_PREFIX[lang] + path)
 
+
+    def structured_data(self, lang, path, title, description=""):
+        """Schema.org JSON-LD from verified record data only; no ratings/reviews."""
+        url = SITE_ORIGIN + self.url(lang, path)
+        graph = []
+        if path == "":
+            graph.append({"@type": "WebSite", "name": UI["site"][lang], "url": url,
+                          "inLanguage": lang.replace("_", "-"),
+                          "potentialAction": {"@type": "SearchAction",
+                                              "target": SITE_ORIGIN + self.url(lang, "katalog/") + "?q={query}",
+                                              "query-input": "required name=query"}})
+        else:
+            crumbs = [{"@type": "ListItem", "position": 1, "name": UI["site"][lang],
+                       "item": SITE_ORIGIN + self.url(lang)}]
+            parts = [x for x in path.split("/") if x]
+            parents = {"shaxs": ("katalog/", UI["directory"][lang]),
+                       "hudud": ("hududlar/", UI["territories"][lang]),
+                       "mahalla": ("hududlar/", UI["territories"][lang]),
+                       "soha": ("sohalar/", UI["occupations"][lang]),
+                       "hikoyalar": ("hikoyalar/", self.showcase.stories_title(lang)),
+                       "yodgorliklar": ("yodgorliklar/", self.L(lang, "Tarixiy yodgorliklar", "Тарихий ёдгорликлар", "Исторические памятники", "Historical Monuments")),
+                       "tarixiy-siymolar": ("tarixiy-siymolar/", UI["historical"][lang]),
+                       "tarix": ("tarix/", self.history.title(lang))}
+            if len(parts) > 1 and parts[0] in parents:
+                ppath, pname = parents[parts[0]]
+                crumbs.append({"@type": "ListItem", "position": 2, "name": pname,
+                               "item": SITE_ORIGIN + self.url(lang, ppath)})
+            crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1,
+                           "name": title, "item": url})
+            graph.append({"@type": "BreadcrumbList", "itemListElement": crumbs})
+        for prefix, items in (("shaxs/", self.atlas), ("tarixiy-siymolar/", self.historical)):
+            if path.startswith(prefix) and path != prefix:
+                slug = path[len(prefix):].strip("/")
+                rec = next((x for x in items if x.get("slug") == slug), None)
+                if rec:
+                    summ = (rec.get("summary") or {}).get(lang) or (to_cyrl((rec.get("summary") or {}).get("uz", "")) if lang == "uz_cyrl" else "")
+                    node = {"@type": "Person", "name": name_of(rec, lang), "url": url}
+                    if summ: node["description"] = summ[:300]
+                    if rec.get("birth_year") and rec["birth_year"] > 0:
+                        node["birthDate"] = str(rec["birth_year"])
+                    if rec.get("death_year") and rec["death_year"] > 0:
+                        node["deathDate"] = str(rec["death_year"])
+                    occ = self.omap.get(rec.get("occupation_id"), {}).get("name", {}).get(lang)
+                    if occ: node["jobTitle"] = occ
+                    graph.append(node)
+        if path.startswith("yodgorliklar/") and path != "yodgorliklar/":
+            slug = path[len("yodgorliklar/"):].strip("/")
+            m = next((x for x in self.monuments if x.get("slug") == slug), None)
+            if m:
+                node = {"@type": "TouristAttraction", "name": mname(m, lang), "url": url,
+                        "description": mfield(m, "description", lang)[:300]}
+                if m.get("lat") and m.get("lon"):
+                    node["geo"] = {"@type": "GeoCoordinates",
+                                   "latitude": m["lat"], "longitude": m["lon"]}
+                terr = self.tmap.get(m.get("district_id"), {}).get("name", {}).get(lang)
+                if terr:
+                    node["address"] = {"@type": "PostalAddress", "addressLocality": terr,
+                                       "addressRegion": self.L(lang, "Surxondaryo", "Сурхондарё", "Сурхандарья", "Surkhandarya"), "addressCountry": "UZ"}
+                graph.append(node)
+        if path in ("yodgorliklar/",):
+            items = self.atlas if path == "katalog/" else self.monuments
+            prefix = "shaxs/" if path == "katalog/" else "yodgorliklar/"
+            graph.append({"@type": "ItemList", "numberOfItems": len(items),
+                          "itemListElement": [
+                              {"@type": "ListItem", "position": i + 1,
+                               "url": SITE_ORIGIN + self.url(lang, prefix + x["slug"] + "/")}
+                              for i, x in enumerate(items)]})
+        payload = {"@context": "https://schema.org", "@graph": graph}
+        return '<script type="application/ld+json">' + json.dumps(payload, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 
     def og_tags(self, lang, path):
         # Page-specific preview where a verified photo exists; album fallback otherwise.
@@ -641,7 +714,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 <p class="centre">{self.L(lang,"Mahalla çegarasi rasmiy kadastr emas.","Маҳалла чегараси расмий кадастр эмас.","Граница махалли не является официальной кадастровой границей.","The mahalla boundary is indicative only.")} · pdlpad/SOATO (CC BY 4.0)</p>
 <p class="centre"><a href="https://ochiq-mahalla.fly.dev/mahalla/{esc(m['id'])}?lang={lang_code}">{self.L(lang,"Ochiq Mahallada batafsil","Очиқ Маҳаллада батафсил","Подробнее в Ochiq Mahalla","Explore on Ochiq Mahalla")} →</a></p>
 """
-        self.page(lang, f"mahalla/{m['id']}/", title, body, current="xarita/")
+        self.page(lang, f"mahalla/{m['id']}/", title + " · " + t["name"][lang], body, current="xarita/")
 
     def territories_index(self, lang):
         counts = self.counts_by_territory()
@@ -778,7 +851,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
             f'<li class="card"><a href="{self.url(lang, "soha/" + o["id"] + "/")}">{esc(o["name"][lang])}</a>'
             f'<span>{counts.get(o["id"], 0)}</span></li>' for o in self.occupations)
         self.page(lang, "sohalar/", UI["occupations"][lang],
-                  f'<h1 class="centre">{esc(UI["occupations"][lang])}</h1><ul class="cards">{cards}</ul>')
+                  f'<h1 class="centre">{esc(UI["occupations"][lang])}</h1><p class="centre">{self.scholars_link(lang)}</p><ul class="cards">{cards}</ul>')
 
     def research_title(self, lang):
         return self.L(lang, "Mustaqillik davridagi tadqiqotlar", "Мустақиллик давридаги тадқиқотлар",
@@ -1241,12 +1314,29 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
                       f'<p class="small">{esc(mfield(m,"era",lang))} · {esc(mfield(m,"centuries",lang))}</p>'
                       f'<p class="small">{esc(terr["name"][lang]) if terr else ""}</p></article>')
             self.monument_page(lang, m)
+        cats = [("arxeologik", "Arxeologik", "Археологик", "Археологические", "Archaeological"),
+                ("ziyorat", "Ziyoratgohlar", "Зиёратгоҳлар", "Святыни", "Shrines"),
+                ("tabiat", "Tabiat", "Табиат", "Природные", "Nature"),
+                ("suv", "Şarşara va buloqlar", "Шаршара ва булоқлар", "Водопады и источники", "Waterfalls & springs"),
+                ("gor", "Ğorlar va daralar", "Ғорлар ва даралар", "Пещеры и ущелья", "Caves & gorges"),
+                ("muzey", "Muzeylar", "Музейлар", "Музеи", "Museums")]
+        cat_opts = "".join(f'<option value="{cid}">{esc(self.L(lang, uz, cy, ru, en))}</option>'
+                           for cid, uz, cy, ru, en in cats)
+        dist_opts = "".join(f'<option value="{t["id"]}">{esc(t["name"][lang])}</option>'
+                            for t in self.territories)
+        heritage_cards = self.monument_cards(lang, self.monuments)
         body = f"""
 <h1 class="centre">{self.L(lang, "Tarixiy yodgorliklar", "Тарихий ёдгорликлар", "Исторические памятники", "Historical Monuments")}</h1>
 <p class="centre lede">{self.L(lang,"Surxon vohasining moddiy merosi — buddaviy Termizdan Sulton Saodatgaça","Сурхон воҳасининг моддий мероси — буддавий Термиздан Султон Саодатгача","Материальное наследие Сурханской долины — от буддийского Термеза до Султан-Саадата","The material heritage of the Surkhan Valley — from Buddhist Termez to Sultan Saodat")}</p>
 <p class="centre"><a href="{self.url(lang,'tarix/')}">{self.history.title(lang)} →</a></p>
 {self.illustrated_map(lang)}
-<details class="sc-more-block"><summary>{self.L(lang,"Barça maskanlar","Барча масканлар","Все места","All places")} ({len(self.monuments)})</summary><div class="story-grid">{cards}</div></details>"""
+<form class="filters" onsubmit="return false">
+<label>{esc(UI['search'][lang])}<input type="search" id="heritage-q" autocomplete="off"></label>
+<label>{self.L(lang, "Tur", "Тур", "Категория", "Category")}<select id="heritage-cat"><option value="">—</option>{cat_opts}</select></label>
+<label>{esc(UI['territories'][lang])}<select id="heritage-dist"><option value="">—</option>{dist_opts}</select></label>
+</form>
+<p class="centre" id="heritage-count" aria-live="polite"></p>
+<details class="sc-more-block"><summary>{self.L(lang,"Barça maskanlar","Барча масканлар","Все места","All places")} ({len(self.monuments)})</summary><div class="story-grid" id="heritage-grid">{heritage_cards}</div></details>"""
         self.page(lang, "yodgorliklar/", self.L(lang,"Tarixiy yodgorliklar","Тарихий ёдгорликлар","Исторические памятники","Historical Monuments"), body, current="yodgorliklar/")
 
 
@@ -1313,6 +1403,20 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
                       f'{esc(terr["name"][lang]) if terr else ""}</p></article>')
         return cards
 
+    ACCESS = {"fayoztepa": "permit", "sangardak-sharsharasi": "permit",
+              "qoratepa": "restricted", "paygambar-oroli": "closed",
+              "zulkifl-maqbarasi": "closed", "surxon-davlat-qoriqxonasi": "closed",
+              "xatak-gori": "danger"}
+    def access_badge(self, lang, m):
+        kind = self.ACCESS.get(m["slug"])
+        if not kind:
+            return ""
+        text = {"permit": self.L(lang, "Çegara ruxsatnomasi kerak", "Чегара рухсатномаси керак", "Нужен пропуск в погранзону", "Border permit needed"),
+                "restricted": self.L(lang, "Kiriş çeklangan", "Кириш чекланган", "Доступ ограничен", "Access restricted"),
+                "closed": self.L(lang, "Erkin sayyohlik uçun yopiq", "Эркин сайёҳлик учун ёпиқ", "Закрыто для свободного посещения", "Not open to casual visitors"),
+                "danger": self.L(lang, "Çiqiş xavfli", "Чиқиш хавфли", "Подниматься опасно", "Climbing is dangerous")}[kind]
+        return f'<p class="centre"><em class="sc-permit">{esc(text)}</em></p>'
+
     def monument_page(self, lang, m):
         terr = self.tmap.get(m.get("district_id"), {})
         ph = m.get("photo") or {}
@@ -1327,11 +1431,12 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
 <p class="centre eyebrow">{esc(terr["name"][lang]) if terr else ""} · {esc(mfield(m,"type",lang))}</p>
 <h1 class="centre">{esc(mname(m,lang))}</h1>
 <p class="centre lede">{esc(mfield(m,"era",lang))} · {esc(mfield(m,"centuries",lang))}</p>
+{self.access_badge(lang, m)}
 <div class="centre">{self.monument_img(m,lang, "story-hero")}
 <p class="small centre"><strong>{self.L(lang, "Manzil", "Манзил", "Адрес", "Address")}:</strong> {esc(terr["name"][lang]) if terr else ""}, {self.L(lang, "Surxondaryo viloyati", "Сурхондарё вилояти", "Сурхандарьинская область", "Surkhandarya region")}{coords}</p>{credit}</div>
 {description}
 {f'<p class="fact"><strong>{self.L(lang,"Qiziqarli fakt","Қизиқарли факт","Интересный факт","Interesting fact")}:</strong> {esc(mfield(m,"fact",lang))}</p>' if m.get("fact_uz") else ""}
-{f'<h2 class="centre">{self.L(lang,"Rivoyat","Ривоят","Предание","Tradition")}</h2><p>{esc(m.get("tradition_"+lang) or (to_cyrl(m.get("tradition_uz","")) if lang=="uz_cyrl" else m.get("tradition_uz","")))}</p>' if m.get("tradition_uz") else ""}
+{f'<h2 class="centre">{self.L(lang,"Rivoyat","Ривоят","Предание","Tradition")}</h2><p>{esc(mfield(m,"tradition",lang))}</p>' if m.get("tradition_uz") else ""}
 {f'<h2 class="centre">{esc(UI["sources"][lang])}</h2><ul>{srcs}</ul>' if srcs else ""}
 {self.legends.related(lang, "site", m["slug"])}
 {self.history.related(lang, "sites", m["slug"])}
