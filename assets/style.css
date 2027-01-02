@@ -535,8 +535,8 @@ details:not([open])>:not(summary){display:none}
  .sc-lead img{height:150px}
  .sc-rows a{padding:9px 0}
  .showcase .sc-face{height:128px}
- .sc-districts{columns:3;font-size:15px}
- .sc-districts a{padding:7px 0}
+ .sc-districts{columns:2;font-size:clamp(13px,3.9vw,15px);column-gap:18px}
+ .sc-districts a{padding:7px 0;white-space:nowrap;overflow-wrap:normal;word-break:normal;hyphens:none}
  .sc-picks{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
  .sc-picks a{font-size:16px;padding:10px 0}
  .sc-stops img,.sc-stops .sc-plain{height:110px}
