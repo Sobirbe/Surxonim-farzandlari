@@ -783,10 +783,6 @@
   "en": "World U14 champion (Italy, 2023) and U16 champion (Brazil, 2024)",
   "ru": "Мировые титулы до 14 лет (Италия, 2023) и до 16 лет (Бразилия, 2024)"
  },
- "Ayollar xalqaro ustasi": {
-  "en": "Woman International Master",
-  "ru": "Международный мастер среди женщин"
- },
  "Jahon çempionati aralaş jamoa bronza (Budapeşt, 2021)": {
   "en": "Mixed team bronze at the World Championships (Budapest, 2021)",
   "ru": "Бронза чемпионата мира в смешанном командном зачёте (Будапешт, 2021)"
@@ -3731,5 +3727,55 @@
   "uz_cyrl": "2026 йилги мақолада муаллифлар реакция ва диффузияни ифодаловчи тенглама учун чегара яқинида ҳисоблаш тўрини зичлаштирдилар. Улар тақрибий ечимнинг ҳамда унинг биринчи ва иккинчи ҳосилаларининг аниқлигини текширдилар.",
   "ru": "В работе 2026 года авторы сгущали расчётную сетку вблизи границы для уравнения реакции и диффузии. Они проверили точность приближённого решения и его первой и второй производных.",
   "en": "In their 2026 paper the researchers used a finer grid near the boundary of a reaction–diffusion problem. They tested the accuracy of the approximate solution and its first and second derivatives."
+ },
+ "Osiyo öyinlari çempioni: 2023 (-100 kg) va 2026 (+100 kg)": {
+  "en": "Asian Games champion in 2023 (−100 kg) and 2026 (+100 kg)",
+  "ru": "Чемпион Азиатских игр 2023 года (до 100 кг) и 2026 года (свыше 100 кг)",
+  "uz_cyrl": "Осиё ўйинлари чемпиони: 2023 (-100 кг) ва 2026 (+100 кг)"
+ },
+ "«World Masters» ğolibi: 2023 (-100 kg) va Duşanbe, 2026-yil 20-dekabr (+100 kg)": {
+  "en": "World Judo Masters winner in 2023 (−100 kg) and in Dushanbe on 20 December 2026 (+100 kg)",
+  "ru": "Победитель World Masters: 2023 год (до 100 кг) и Душанбе, 20 декабря 2026 года (свыше 100 кг)",
+  "uz_cyrl": "«World Masters» ғолиби: 2023 (-100 кг) ва Душанбе, 2026-йил 20-декабрь (+100 кг)"
+ },
+ "Terma jamoada 98 öyinda 47 gol (2026-yil oxiri holatiga köra)": {
+  "en": "47 goals in 98 matches for the national team (as of the end of 2026)",
+  "ru": "47 голов в 98 матчах за сборную (на конец 2026 года)",
+  "uz_cyrl": "Терма жамоада 98 ўйинда 47 гол (2026-йил охири ҳолатига кўра)"
+ },
+ "Turkiya Superligasining eng yaxşi töpurari: «Istanbul Başakşehir», 2025/26, 22 gol": {
+  "en": "Top scorer of the Turkish Süper Lig in 2025–26, with 22 goals for İstanbul Başakşehir",
+  "ru": "Лучший бомбардир турецкой Суперлиги сезона 2025/26: 22 гола за «Истанбул Башакшехир»",
+  "uz_cyrl": "Туркия Суперлигасининг энг яхши тўпурари: «Истанбул Башакшеҳир», 2025/26, 22 гол"
+ },
+ "Jahon çempionatida gol: Kongo DR darvozasiga, 2026-yil 27-iyun": {
+  "en": "World Cup goal, against DR Congo on 27 June 2026",
+  "ru": "Гол на чемпионате мира: в ворота ДР Конго, 27 июня 2026 года",
+  "uz_cyrl": "Жаҳон чемпионатида гол: Конго ДР дарвозасига, 2026-йил 27-июнь"
+ },
+ "Ayollar grossmeysteri (2025)": {
+  "en": "Woman Grandmaster (2025)",
+  "ru": "Гроссмейстер среди женщин (2025)",
+  "uz_cyrl": "Аёллар гроссмейстери (2025)"
+ },
+ "Jahon çempioni, qizlar U18, rapid (Serbiya, 2026-yil aprel)": {
+  "en": "Girls’ U18 world rapid champion (Serbia, April 2026)",
+  "ru": "Чемпионка мира по рапиду среди девушек до 18 лет (Сербия, апрель 2026 года)",
+  "uz_cyrl": "Жаҳон чемпиони, қизлар U18, рапид (Сербия, 2026-йил апрель)"
+ },
+ "Jahon çempionati kumuş medali, qizlar U20, blits (Al-Ayn, 2026-yil noyabr)": {
+  "en": "Silver at the girls’ U20 world blitz championship (Al Ain, November 2026)",
+  "ru": "Серебро чемпионата мира по блицу среди девушек до 20 лет (Аль-Айн, ноябрь 2026 года)",
+  "uz_cyrl": "Жаҳон чемпионати кумуш медали, қизлар U20, блиц (Ал-Айн, 2026-йил ноябрь)"
+ },
+ "Jahon çempionati kumuş medali, qizlar U20, rapid (Al-Ayn, 2026-yil noyabr)": {
+  "en": "Silver at the girls’ U20 world rapid championship (Al Ain, November 2026)",
+  "ru": "Серебро чемпионата мира по рапиду среди девушек до 20 лет (Аль-Айн, ноябрь 2026 года)",
+  "uz_cyrl": "Жаҳон чемпионати кумуш медали, қизлар U20, рапид (Ал-Айн, 2026-йил ноябрь)"
+ },
+ "Professional ringda 18 jangda 18 ğalaba, 15 tasi nokaut bilan (2026-yil 17-oktabr holatiga köra)": {
+  "en": "Unbeaten as a professional: 18 wins in 18 fights, 15 by knockout (as of 17 October 2026)",
+  "ru": "На профессиональном ринге 18 побед в 18 боях, 15 из них нокаутом (на 17 октября 2026 года)",
+  "uz_cyrl": "Профессионал рингда 18 жангда 18 ғалаба, 15 таси нокаут билан (2026-йил 17-октябрь ҳолатига кўра)"
  }
 }
