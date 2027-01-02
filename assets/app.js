@@ -4,9 +4,9 @@ document.addEventListener('click', function (event) {
   if (!link || event.ctrlKey || event.metaKey || event.shiftKey) return;
   event.preventDefault();
   var frame = document.createElement('iframe');
-  frame.src = 'https://www.youtube-nocookie.com/embed/' + link.dataset.video + '?autoplay=1&rel=0';
+  frame.src = 'https://www.youtube-nocookie.com/embed/' + link.dataset.video + '?rel=0';
   frame.title = link.dataset.title;
-  frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  frame.allow = 'encrypted-media; picture-in-picture; fullscreen';
   frame.referrerPolicy = 'strict-origin-when-cross-origin';
   frame.allowFullscreen = true;
   link.replaceWith(frame);

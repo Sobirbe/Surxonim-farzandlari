@@ -112,3 +112,5 @@ Homepage headline "Surxon vohasini kashf eting" + subtitle 4 langs. Phases 12-13
 - Works: 87 titles for 27 atlas authors glossed — works_en original + English gloss, works_ru Cyrillic title + Russian gloss, works_uz so uz_cyrl renders Cyrillic (was Latin leak). works_for Cyrillic fallback transliterates; original-text language named in page language.
 - Build 5,316 pages; tests 185 PASS, 0 failures (+3 checks). Screenshots docs/screenshots/en-polish/ (binaries — exclude or browser-upload). style.css untouched.
 - Push set: data/people.json src/build.py tests/run_tests.py PROJECT_PROGRESS.md. Overlap-prone: all three code/data files (improvement 3 touched the same files; reconciled). Generator + review table: research/en-polish/ (not pushed).
+
+- Curated videos (2027-01-02, checkpoint, not pushed): 7 publisher-verified films in data/videos.json (UNESCO, Aga Khan Music Programme, Uzbekistan Travel x2, BBC News Özbek, regional Manaviyat, ZIYARAH), section on Sayyohlik + sight pages, click-to-load youtube-nocookie, autoplay removed. No official Darband film found.

@@ -560,3 +560,7 @@ img{max-width:100%}
  html.js .nav-toggle{display:flex;align-items:center;gap:7px;min-height:44px;padding:6px 10px;background:var(--card);color:var(--accent);border:1px solid var(--rule);border-radius:8px;font:inherit;font-size:15px}
  html.js .nav-toggle[aria-expanded=false]+#site-menu{display:none}
 }
+
+.sc-videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
+.sc-videos.one{max-width:640px;margin:0 auto}
+.sc-videos .sc-film{flex:none}

@@ -1,3 +1,4 @@
+import pathlib
 #!/usr/bin/env python3
 """Regression tests (spec M11 cases that apply to data/build)."""
 import json, sys
@@ -584,6 +585,17 @@ check("methodology reports live single-publisher backlog in every edition", all(
     and "битта нашриёт билан чекланган" in _methodology["uz_cyrl"]
     and "одним издателем" in _methodology["ru"]
     and "single publisher" in _methodology["en"])
+
+_vids = site.showcase.videos
+check("curated videos verified publishers, sites exist, 4-lang titles",
+      len(_vids) == 7 and all(v["by"] and v["by_url"].startswith("https://www.youtube.com/@")
+      and set(v["sites"]) <= site.history.sites.keys()
+      and all(v["title"].get(l) for l in LANGS) for v in _vids))
+check("video section/block render, no autoplay",
+      "data-video" in site.showcase.videos_section("en")
+      and "data-video" in site.showcase.video_block("ru", "boybuloq-gori")
+      and site.showcase.video_block("en", "darband-darasi-temir-darvoza") == ""
+      and "autoplay" not in pathlib.Path("assets/app.js").read_text())
 
 print(f"\n{len(failures)} failures")
 sys.exit(1 if failures else 0)

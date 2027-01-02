@@ -4,8 +4,10 @@ Everything here is a new way into pages that already exist: each of the history
 chapters, stories and district links stays reachable, and every photograph comes
 from the credited local album or from a record that carries its own licence.
 """
+import json
 from collections import Counter
 from html import escape
+from pathlib import Path
 
 
 class Showcase:
@@ -32,6 +34,7 @@ class Showcase:
     def __init__(self, site, eras, locales, name_of, mname, story_text, works_for, to_cyrl, routes):
         self.site = site
         self.routes = routes
+        self.videos = json.loads((Path(__file__).parent.parent / "data" / "videos.json").read_text())
         self.eras = eras
         self.name_of, self.mname = name_of, mname
         self.story_text, self.works_for = story_text, works_for
@@ -63,6 +66,43 @@ class Showcase:
                     raise ValueError(f"Incomplete route {route['id']}")
         if {self.lead_story, *self.picks, *self.heritage} - self.stories.keys():
             raise ValueError("Unknown front-page story")
+
+        for v in self.videos:
+            if set(v["sites"]) - history.sites.keys() or any(not v["title"].get(l,"").strip() for l in locales):
+                raise ValueError(f"Bad curated video {v.get('id')}")
+
+    # ---------- curated videos ----------
+    def video_card(self, lang, v):
+        site = self.site
+        watch = site.L(lang, "Videoni köriş", "Видеони кўриш", "Смотреть видео", "Watch the film")
+        title = escape(v["title"][lang])
+        if v.get("photo") and v["photo"] in self.photos:
+            thumb = self.img(lang, v["photo"])
+        else:
+            m = site.history.sites[v["sites"][0]]; ph = m.get("photo") or {}
+            thumb = site.img_tag(ph.get("url",""), ph, "", self.mname(m, lang), (330,500,960), "(max-width:760px) 45vw, 400px")
+        length = f' · {v["length"]}' if v.get("length") else ""
+        return (f'<figure class="sc-film"><a class="sc-video" href="https://www.youtube.com/watch?v={v["id"]}" '
+                f'data-video="{v["id"]}" data-title="{title}" rel="noopener">{thumb}'
+                f'<span class="sc-play">{watch}{length}</span></a>'
+                f'<figcaption><strong>{title}</strong>YouTube · <a href="{escape(v["by_url"])}" rel="noopener">{escape(v["by"])}</a></figcaption></figure>')
+
+    def videos_section(self, lang):
+        site = self.site
+        L = lambda *w: site.L(lang, *w)
+        cards = "".join(self.video_card(lang, v) for v in self.videos)
+        note = L("Videolar öz mualliflari sahifasida turadi; bu yerda faqat havola va surat. Bosmasangiz, heç narsa yuklanmaydi.",
+                 "Видеолар ўз муаллифлари саҳифасида туради; бу ерда фақат ҳавола ва сурат. Босмасангиз, ҳеч нарса юкланмайди.",
+                 "Видео остаются на каналах их авторов; здесь только ссылка и кадр. Пока вы не нажмёте, ничего не загружается.",
+                 "Each film stays on its publisher's channel; here there is only a link and a still. Nothing loads until you press play.")
+        return (f'<section class="sc-band" id="videolar"><header><h2>{L("Videolavhalar","Видеолавҳалар","Видеоматериалы","Films")}</h2>'
+                f'<p>{note}</p></header><div class="sc-videos">{cards}</div></section>')
+
+    def video_block(self, lang, slug):
+        vids = [v for v in self.videos if slug in v["sites"]]
+        if not vids: return ""
+        head = self.site.L(lang, "Videolavha", "Видеолавҳа", "Видеоматериал", "Film")
+        return f'<h2 class="centre">{head}</h2><div class="sc-videos one">{"".join(self.video_card(lang, v) for v in vids)}</div>'
 
     # ---------- small pieces ----------
     def img(self, lang, file, cls="", priority=False):
@@ -338,6 +378,7 @@ class Showcase:
 <p>{L("Bir vohada Budda monastiri, sufiy ziyoratgohlari va toğ şarşarasi. Qaysi biridan boşlaysiz?", "Бир воҳада Будда монастири, суфий зиёратгоҳлари ва тоғ шаршараси. Қайси биридан бошлайсиз?", "Буддийский монастырь, суфийские святыни и горный водопад в одной долине. С чего начнёте?", "A Buddhist monastery, Sufi shrines and a mountain waterfall in one valley. Where will you start?")}</p>
 <nav class="sc-picks" aria-label="{L("Yönalişlar", "Йўналишлар", "Маршруты", "Routes")}">{picks}</nav></div></section>
 {"".join(sections)}
+{self.videos_section(lang)}
 <details class="sc-more-block sc-band"><summary>{L("Yana qayerga?", "Яна қаерга?", "Куда ещё?", "Where else?")}</summary><div class="sc-cards four sc-gallery">{more}</div></details>
 <section class="sc-band"><header><h2>{L("Yölga çiqişdan oldin", "Йўлга чиқишдан олдин", "Перед поездкой", "Before you go")}</h2></header><div class="sc-tips">{tips}</div>
 <div class="sc-closed"><h3>{L("Bu yerlarga erkin kirib bölmaydi", "Бу ерларга эркин кириб бўлмайди", "Сюда нельзя попасть свободно", "Not open to casual visitors")}</h3><p>{closed}</p></div>{self.credits(lang, used, linked)}</section></div>"""

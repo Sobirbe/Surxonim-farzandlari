@@ -1556,6 +1556,7 @@ pts.forEach(function(p){{L.circleMarker([p.lat,p.lon],{{radius:6,color:'#164E43'
 {f'<p class="fact"><strong>{self.L(lang,"Qiziqarli fakt","Қизиқарли факт","Интересный факт","Interesting fact")}:</strong> {esc(mfield(m,"fact",lang))}</p>' if m.get("fact_uz") else ""}
 {f'<h2 class="centre">{self.L(lang,"Rivoyat","Ривоят","Предание","Tradition")}</h2><p>{esc(mfield(m,"tradition",lang))}</p>' if m.get("tradition_uz") else ""}
 {f'<h2 class="centre">{esc(UI["sources"][lang])}</h2><ul>{srcs}</ul>' if srcs else ""}
+{self.showcase.video_block(lang, m["slug"])}
 {self.legends.related(lang, "site", m["slug"])}
 {self.history.related(lang, "sites", m["slug"])}
 {''.join(group.related(lang, "sites", m["slug"]) for group in self.readings)}
