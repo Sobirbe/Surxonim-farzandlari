@@ -68,7 +68,7 @@ class Showcase:
             raise ValueError("Unknown front-page story")
 
         for v in self.videos:
-            if set(v["sites"]) - history.sites.keys() or any(not v["title"].get(l,"").strip() for l in locales):
+            if set(v.get("sites",[])) - history.sites.keys() or set(v.get("people",[])) - self.atlas.keys() or not (v.get("sites") or v.get("people")) or any(not v["title"].get(l,"").strip() for l in locales):
                 raise ValueError(f"Bad curated video {v.get('id')}")
 
     # ---------- curated videos ----------
@@ -78,9 +78,12 @@ class Showcase:
         title = escape(v["title"][lang])
         if v.get("photo") and v["photo"] in self.photos:
             thumb = self.img(lang, v["photo"])
-        else:
+        elif v.get("sites"):
             m = site.history.sites[v["sites"][0]]; ph = m.get("photo") or {}
             thumb = site.img_tag(ph.get("url",""), ph, "", self.mname(m, lang), (330,500,960), "(max-width:760px) 45vw, 400px")
+        else:
+            person = self.atlas[v["people"][0]]
+            thumb = site.photo_img(person, "sc-face", lang) or f'<span class="sc-video-blank">{escape(self.name_of(person, lang))}</span>'
         length = f' · {v["length"]}' if v.get("length") else ""
         return (f'<figure class="sc-film"><a class="sc-video" href="https://www.youtube.com/watch?v={v["id"]}" '
                 f'data-video="{v["id"]}" data-title="{title}" rel="noopener">{thumb}'
@@ -90,7 +93,7 @@ class Showcase:
     def videos_section(self, lang):
         site = self.site
         L = lambda *w: site.L(lang, *w)
-        cards = "".join(self.video_card(lang, v) for v in self.videos)
+        cards = "".join(self.video_card(lang, v) for v in self.videos if v.get("sites"))
         note = L("Videolar öz mualliflari sahifasida turadi; bu yerda faqat havola va surat. Bosmasangiz, heç narsa yuklanmaydi.",
                  "Видеолар ўз муаллифлари саҳифасида туради; бу ерда фақат ҳавола ва сурат. Босмасангиз, ҳеч нарса юкланмайди.",
                  "Видео остаются на каналах их авторов; здесь только ссылка и кадр. Пока вы не нажмёте, ничего не загружается.",
@@ -99,7 +102,13 @@ class Showcase:
                 f'<p>{note}</p></header><div class="sc-videos">{cards}</div></section>')
 
     def video_block(self, lang, slug):
-        vids = [v for v in self.videos if slug in v["sites"]]
+        vids = [v for v in self.videos if slug in v.get("sites",[])]
+        if not vids: return ""
+        head = self.site.L(lang, "Videolavha", "Видеолавҳа", "Видеоматериал", "Film")
+        return f'<h2 class="centre">{head}</h2><div class="sc-videos one">{"".join(self.video_card(lang, v) for v in vids)}</div>'
+
+    def person_video_block(self, lang, slug):
+        vids = [v for v in self.videos if slug in v.get("people",[])]
         if not vids: return ""
         head = self.site.L(lang, "Videolavha", "Видеолавҳа", "Видеоматериал", "Film")
         return f'<h2 class="centre">{head}</h2><div class="sc-videos one">{"".join(self.video_card(lang, v) for v in vids)}</div>'

@@ -564,3 +564,4 @@ img{max-width:100%}
 .sc-videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
 .sc-videos.one{max-width:640px;margin:0 auto}
 .sc-videos .sc-film{flex:none}
+.sc-video-blank{display:flex;align-items:center;justify-content:center;min-height:180px;background:#164e43;color:#fff;font-weight:700;text-align:center;padding:1rem}

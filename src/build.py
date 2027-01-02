@@ -1170,6 +1170,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
  {f'<h2 class="centre">{esc(UI["life"][lang])}</h2><ul class="timeline">{tl}</ul>' if tl else ''}
  {f'<h2 class="centre">{esc(UI["works"][lang])}</h2><ul>{works}</ul>' if works else ''}
  {self.women.related(lang, "people", p["slug"])}
+ {self.showcase.person_video_block(lang, p["slug"])}
  {self.sources_html(lang, p)}
  {related_research}
  <p class="share"><a href="https://t.me/share/url?url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Telegram</a>
@@ -1255,6 +1256,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
  {f'<h2 class="centre">{esc(UI["works"][lang])}</h2><ul>{works}</ul>' if works else ''}
  {extras}
  {self.women.related(lang, "people", p["slug"])}
+ {self.showcase.person_video_block(lang, p["slug"])}
  {self.sources_html(lang, p)}
  <p class="share"><a href="https://t.me/share/url?url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Telegram</a>
  <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href)">{self.L(lang,"Havolani nusxalaş","Ҳаволани нусхалаш","Скопировать ссылку","Copy link")}</button></p>
