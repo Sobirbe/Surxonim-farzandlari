@@ -1319,6 +1319,11 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
                       "Харитадаги сонлар — ҳудуд бўйича эълон қилинган таржимаи ҳоллар сони. Каталог эса таржимаи ҳоллар, тарихий сиймолар, масканлар ва ҳудудларни бирга ўз ичига олади, шунинг учун унинг жами каттароқ. Бу сонлар тадқиқот қамровини кўрсатади, ҳудудлар истеъдоди ёки аҳамияти бўйича рейтинг эмас: сони кам ҳудуд ҳали етарлича ўрганилмаган бўлиши мумкин.",
                       "Числа на карте — количество опубликованных биографий по территориям. Каталог же объединяет биографии, исторических личностей, места и территории, поэтому его итог больше. Эти числа отражают охват исследования, а не рейтинг талантов или значимости территорий: территория с малым числом, возможно, ещё недостаточно изучена.",
                       "The map numbers are published biographies by territory. The catalogue combines biographies, historical figures, places and territories, so its total is larger. These counts describe research coverage, not a ranking of districts by talent or importance: a district with few entries may simply be under-researched.")),
+         (self.L(lang,"Videolavhalar","Видеолавҳалар","Видеоматериалы","Films"),
+          self.L(lang,f"Sayt faqat matn va suratlardan iborat emas: şaxs, maskan, tuman va tarixiy mavzularga oid {len(self.showcase.videos)} ta videolavha tegishli sahifalarda va Sayyohlik bölimida toplangan. Videolar öz mualliflari kanallarida turadi, bu yerda faqat havola va surat beriladi; bosmasangiz, heç narsa yuklanmaydi. Faqat rasmiy, teleradio, nashriyot yoki muallifning öz kanallari tanlanadi.",
+                      f"Сайт фақат матн ва суратлардан иборат эмас: шахс, маскан, туман ва тарихий мавзуларга оид {len(self.showcase.videos)} та видеолавҳа тегишли саҳифаларда ва Сайёҳлик бўлимида тўпланган. Видеолар ўз муаллифлари каналларида туради, бу ерда фақат ҳавола ва сурат берилади; босмасангиз, ҳеч нарса юкланмайди. Фақат расмий, телерадио, нашриёт ёки муаллифнинг ўз каналлари танланади.",
+                      f"Сайт состоит не только из текстов и фотографий: {len(self.showcase.videos)} видеоматериалов о людях, местах, районах и исторических темах собраны на соответствующих страницах и в разделе «Туризм». Видео остаются на каналах их авторов, здесь даны только ссылка и кадр; пока вы не нажмёте, ничего не загружается. Отбираются только официальные, вещательные, издательские или авторские каналы.",
+                      f"The site is not only texts and photographs: {len(self.showcase.videos)} films about people, places, districts and historical themes are gathered on the relevant pages and under Travel. Each film stays on its publisher's channel; here there is only a link and a still, and nothing loads until you press play. Only official, broadcaster, label or the subject's own channels are chosen.")),
          (self.L(lang,"Xatoni qanday bildiriş mumkin?","Хатони қандай билдириш мумкин?","Как сообщить об ошибке?","How can I report an error?"),
           self.L(lang,"Xato yoki qöşimça topsangiz, Hissa qöşiş sahifasidagi şaklda «Tuzatiş yoki qöşimça» turini tanlab, manba havolasi bilan yuboring yoki sobirbek@gmail.com manziliga yozing. Tasdiqlangan tuzatişlar kiritiladi.",
                       "Хато ёки қўшимча топсангиз, Ҳисса қўшиш саҳифасидаги шаклда «Тузатиш ёки қўшимча» турини танлаб, манба ҳаволаси билан юборинг ёки sobirbek@gmail.com манзилига ёзинг. Тасдиқланган тузатишлар киритилади.",
@@ -1369,6 +1374,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
  {ach}
 <p class="centre"><a href="{self.person_url(lang, p)}">{esc(name_of(p, lang))} — {self.L(lang,"töliq tarjimai hol va manbalar","тўлиқ таржимаи ҳол ва манбалар","биография и источники","biography and sources")}</a></p>
 {self.women.related(lang, "people", p["slug"])}
+{self.showcase.story_video_block(lang, st["slug"])}
 {self.sources_html(lang, p)}"""
         self.page(lang, f"hikoyalar/{st['slug']}/", story_text(st,"title",lang), body, current="hikoyalar/")
 
@@ -1396,6 +1402,7 @@ layer.eachLayer(function(l){{if(l.feature.properties.id=='{m["id"]}')map.fitBoun
 <h2 class="centre">{self.L(lang,"Manbalarda","Манбаларда","Что говорят источники","What the sources say")}</h2>
 {self.md_lite(story_text(st,"documented_note",lang))}
 {self.legends.related(lang, "story", st["slug"])}
+{self.showcase.story_video_block(lang, st["slug"])}
 {self.sources_html(lang, st)}"""
         self.page(lang, f"hikoyalar/{st['slug']}/", story_text(st,"title",lang), body, current="hikoyalar/")
 

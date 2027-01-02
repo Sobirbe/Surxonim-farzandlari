@@ -27,7 +27,10 @@
    "uz_cyrl": "Шоберди бахши — Бойсун бахшичилик мактаби",
    "ru": "Шоберди-бахши и байсунская школа бахши",
    "en": "Shoberdi Bakhshi and the Boysun bakhshi school"
-  }
+  },
+  "people": [
+   "shoberdi-boltayev"
+  ]
  },
  {
   "id": "7nZOS5jTUlM",
@@ -257,21 +260,6 @@
   }
  },
  {
-  "id": "SFYRUARwTgw",
-  "by": "Aga Khan Music Programme",
-  "by_url": "https://www.youtube.com/@agakhanmusic",
-  "sites": [],
-  "people": [
-   "shoberdi-boltayev"
-  ],
-  "title": {
-   "uz": "Şoberdi baxşi — Boysun baxşiçilik maktabi",
-   "uz_cyrl": "Шоберди бахши — Бойсун бахшичилик мактаби",
-   "ru": "Шоберди-бахши и байсунская школа бахши",
-   "en": "Shoberdi Bakhshi and the Boysun bakhshi school"
-  }
- },
- {
   "id": "Q5i1Yo7CUFs",
   "by": "Mahmud Nomozov",
   "by_url": "https://www.youtube.com/@MahmudNomozov",
@@ -465,5 +453,459 @@
    "ru": "Дело Отабека Сатторий — международное внимание",
    "en": "Otabek Sattoriy's case draws international attention"
   }
+ },
+ {
+  "id": "ERmAIo_30bY",
+  "by": "UFC",
+  "by_url": "https://www.youtube.com/@ufc",
+  "title": {
+   "uz": "Şavkat Rahmonov — UFC lavhasi",
+   "uz_cyrl": "Шавкат Раҳмонов — UFC лавҳаси",
+   "ru": "Шавкат Рахмонов — сюжет UFC",
+   "en": "Shavkat Rakhmonov — UFC feature"
+  },
+  "people": [
+   "shavkat-rakhmonov"
+  ]
+ },
+ {
+  "id": "OGvndqcoLr8",
+  "by": "Chirchiq Davlat Pedagogika Universiteti - Media",
+  "by_url": "https://www.youtube.com/@chdpu-web",
+  "title": {
+   "uz": "Gulandom Töğayeva",
+   "uz_cyrl": "Гуландом Тўғаева",
+   "ru": "Гуландом Тогаева",
+   "en": "Gulandom Togayeva"
+  },
+  "people": [
+   "gulandom-togayeva"
+  ]
+ },
+ {
+  "id": "met8JDNxDQQ",
+  "by": "FIDE chess",
+  "by_url": "https://www.youtube.com/@FIDE_chess",
+  "title": {
+   "uz": "Afruza Hamdamova — Şaxmat Olimpiadasi",
+   "uz_cyrl": "Афруза Ҳамдамова — Шахмат Олимпиадаси",
+   "ru": "Афруза Хамдамова на Шахматной олимпиаде",
+   "en": "Afruza Khamdamova at the Chess Olympiad"
+  },
+  "people": [
+   "afruza-hamdamova"
+  ]
+ },
+ {
+  "id": "9ohO9xs39Cw",
+  "by": "IBA Boxing",
+  "by_url": "https://www.youtube.com/@IBABoxing",
+  "title": {
+   "uz": "Sanjar Tursunov — Jahon çempionati jangi",
+   "uz_cyrl": "Санжар Турсунов — Жаҳон чемпионати жанги",
+   "ru": "Санжар Турсунов — бой чемпионата мира",
+   "en": "Sanjar Tursunov — World Championship bout"
+  },
+  "people": [
+   "sanjar-tursunov"
+  ]
+ },
+ {
+  "id": "BR6tleKYgkE",
+  "by": "IBA Boxing",
+  "by_url": "https://www.youtube.com/@IBABoxing",
+  "title": {
+   "uz": "Dilşod Abdumurodov — yoshlar jahon çempionati",
+   "uz_cyrl": "Дилшод Абдумуродов — ёшлар жаҳон чемпионати",
+   "ru": "Дилшод Абдумуродов — юношеский чемпионат мира",
+   "en": "Dilshod Abdumurodov — Youth World Championships"
+  },
+  "people": [
+   "dilshod-abdumurodov"
+  ]
+ },
+ {
+  "id": "YERL9kz5uu8",
+  "by": "IMMAF",
+  "by_url": "https://www.youtube.com/@IMMAFed",
+  "title": {
+   "uz": "Sora Rahmonova — IMMAF jangi",
+   "uz_cyrl": "Сора Раҳмонова — IMMAF жанги",
+   "ru": "Сора Рахмонова — бой IMMAF",
+   "en": "Sora Rakhmonova — IMMAF bout"
+  },
+  "people": [
+   "sora-rakhmonova"
+  ]
+ },
+ {
+  "id": "Jx_Y7U9qgac",
+  "by": "Хазинаи тиллоии Радиои Тоҷикистон",
+  "by_url": "https://www.youtube.com/@ХазинаитиллоииРадиоиТоҷикистон",
+  "title": {
+   "uz": "Sattor Tursun asari radioarxivda",
+   "uz_cyrl": "Саттор Турсун асари радиоархивда",
+   "ru": "Произведение Саттора Турсуна в радиоархиве",
+   "en": "A work by Sattor Tursun in the radio archive"
+  },
+  "people": [
+   "sattor-tursun"
+  ]
+ },
+ {
+  "id": "3IIY_OtTOnw",
+  "by": "Daryo",
+  "by_url": "https://www.youtube.com/@Daryo_yangiliklari",
+  "title": {
+   "uz": "Olim Toşboyev bilan suhbat",
+   "uz_cyrl": "Олим Тошбоев билан суҳбат",
+   "ru": "Беседа с Олимом Тошбоевым",
+   "en": "An interview with Olim Toshboyev"
+  },
+  "people": [
+   "olim-toshboyev"
+  ]
+ },
+ {
+  "id": "IERHbeVwRgU",
+  "by": "UZREPORT TV",
+  "by_url": "https://www.youtube.com/@uzreport",
+  "title": {
+   "uz": "Mahmud Gaipov — töliq jang",
+   "uz_cyrl": "Маҳмуд Гаипов — тўлиқ жанг",
+   "ru": "Махмуд Гаипов — полный бой",
+   "en": "Mahmud Gaipov — the full bout"
+  },
+  "people": [
+   "mahmud-gaipov"
+  ]
+ },
+ {
+  "id": "gMarBH7bpyU",
+  "by": "UzChess",
+  "by_url": "https://www.youtube.com/@uzchesss",
+  "title": {
+   "uz": "Bobur Sattarov bilan şaxmat darsi",
+   "uz_cyrl": "Бобур Саттаров билан шахмат дарси",
+   "ru": "Урок шахмат с Бобуром Саттаровым",
+   "en": "A chess lesson with Bobur Sattarov"
+  },
+  "people": [
+   "bobur-sattarov"
+  ]
+ },
+ {
+  "id": "HpqydUzSBAw",
+  "by": "Uzbekistan Travel",
+  "by_url": "https://www.youtube.com/@UzbekistanTravel",
+  "title": {
+   "uz": "Kampirtepa virtual qayta tiklanganda",
+   "uz_cyrl": "Кампиртепа виртуал қайта тикланганда",
+   "ru": "Кампыртепа в виртуальной реконструкции",
+   "en": "Kampyrtepa recreated in virtual reality"
+  },
+  "sites": [
+   "kampirtepa"
+  ],
+  "stories": [
+   "kushan-budda-termiz"
+  ]
+ },
+ {
+  "id": "OQlRlQdpmYM",
+  "by": "Organization of Turkic States",
+  "by_url": "https://www.youtube.com/@OrganizationofTurkicStates",
+  "title": {
+   "uz": "«Boysun bahori» folklor festivali",
+   "uz_cyrl": "«Бойсун баҳори» фольклор фестивали",
+   "ru": "Фольклорный фестиваль «Бойсун бахори»",
+   "en": "The Boysun Bahori folklore festival"
+  },
+  "districts": [
+   "boysun"
+  ],
+  "stories": [
+   "boysun-bahori"
+  ]
+ },
+ {
+  "id": "nPuvgPIrEYs",
+  "by": "Embassy of Uzbekistan in Japan",
+  "by_url": "https://www.youtube.com/@embassyofuzbekistaninjapan7087",
+  "title": {
+   "uz": "Surxondaryoga xoş kelibsiz",
+   "uz_cyrl": "Сурхондарёга хуш келибсиз",
+   "ru": "Добро пожаловать в Сурхандарью",
+   "en": "Welcome to Surkhandarya"
+  },
+  "districts": [
+   "termiz-shahri"
+  ],
+  "general": true
+ },
+ {
+  "id": "FeCvMOAS_l4",
+  "by": "euronews",
+  "by_url": "https://www.youtube.com/@euronews",
+  "title": {
+   "uz": "Termizning buddaviy merosi",
+   "uz_cyrl": "Термизнинг буддавий мероси",
+   "ru": "Буддийское наследие Термеза",
+   "en": "The Buddhist legacy of Termez"
+  },
+  "districts": [
+   "termiz-shahri"
+  ],
+  "sites": [
+   "fayoztepa"
+  ]
+ },
+ {
+  "id": "OnE5VrkMbPM",
+  "by": "UNESCO ICHCAP",
+  "by_url": "https://www.youtube.com/@unesco_ichcap",
+  "title": {
+   "uz": "Boysun madaniy makoni — UNESCO ICHCAP",
+   "uz_cyrl": "Бойсун маданий макони — UNESCO ICHCAP",
+   "ru": "Культурное пространство Байсуна — ЮНЕСКО ICHCAP",
+   "en": "Cultural Space of Boysun — UNESCO ICHCAP"
+  },
+  "sites": [
+   "boysun-madaniy-makoni"
+  ],
+  "districts": [
+   "boysun"
+  ]
+ },
+ {
+  "id": "aJ6TZJQoxpY",
+  "by": "Oriental Express CA",
+  "by_url": "https://www.youtube.com/@orientalexpressca",
+  "title": {
+   "uz": "Sulton Saodat majmuasi",
+   "uz_cyrl": "Султон Саодат мажмуаси",
+   "ru": "Комплекс Султан-Саадат",
+   "en": "The Sultan Saodat ensemble"
+  },
+  "sites": [
+   "sulton-saodat-majmuasi"
+  ]
+ },
+ {
+  "id": "IUcfOgya3xI",
+  "by": "Oriental Express CA",
+  "by_url": "https://www.youtube.com/@orientalexpressca",
+  "title": {
+   "uz": "Qoratepa buddaviy ibodatxonasi",
+   "uz_cyrl": "Қоратепа буддавий ибодатхонаси",
+   "ru": "Буддийский храм Каратепа",
+   "en": "The Buddhist temple of Kara-tepe"
+  },
+  "sites": [
+   "qoratepa"
+  ]
+ },
+ {
+  "id": "-upiDvV_wv0",
+  "by": "Oriental Express CA",
+  "by_url": "https://www.youtube.com/@orientalexpressca",
+  "title": {
+   "uz": "Qirq qiz qal'asi",
+   "uz_cyrl": "Қирқ қиз қалъаси",
+   "ru": "Крепость Кырк-Кыз",
+   "en": "The Kirk Kiz fortress"
+  },
+  "sites": [
+   "qirq-qiz-qalasi"
+  ]
+ },
+ {
+  "id": "vIPtEHNeKGg",
+  "by": "Oriental Express CA",
+  "by_url": "https://www.youtube.com/@orientalexpressca",
+  "title": {
+   "uz": "Darband, Qizil kanon va Omonxona",
+   "uz_cyrl": "Дарбанд, Қизил канон ва Омонхона",
+   "ru": "Дарбанд, Красный каньон и Аманхона",
+   "en": "Darband, the Red Canyon and Omonkhona"
+  },
+  "sites": [
+   "darband-darasi-temir-darvoza",
+   "qizil-kanon",
+   "omonxona-bulogi"
+  ],
+  "districts": [
+   "boysun"
+  ]
+ },
+ {
+  "id": "rI9r0fpacrs",
+  "by": "Central Asia Travel",
+  "by_url": "https://www.youtube.com/@TheCATravel",
+  "title": {
+   "uz": "Boysun toğlari urf-odatlari",
+   "uz_cyrl": "Бойсун тоғлари урф-одатлари",
+   "ru": "Обычаи байсунских гор",
+   "en": "Customs of the Boysun mountains"
+  },
+  "districts": [
+   "boysun"
+  ]
+ },
+ {
+  "id": "jabZ7SEcsr4",
+  "by": "Oriental Express CA",
+  "by_url": "https://www.youtube.com/@orientalexpressca",
+  "title": {
+   "uz": "Termiz şahri böylab sayohat",
+   "uz_cyrl": "Термиз шаҳри бўйлаб саёҳат",
+   "ru": "Прогулка по Термезу",
+   "en": "A tour of Termez city"
+  },
+  "districts": [
+   "termiz-shahri"
+  ],
+  "sites": [
+   "kokildor-ota-xonaqohi"
+  ]
+ },
+ {
+  "id": "HChrYDy5Epg",
+  "by": "ÖzA rasmiy xabarlar",
+  "by_url": "https://www.youtube.com/@OzArasmiy",
+  "title": {
+   "uz": "«Boysun bahori» etnofestivali",
+   "uz_cyrl": "«Бойсун баҳори» этнофестивали",
+   "ru": "Этнофестиваль «Бойсун бахори»",
+   "en": "The Boysun Bahori ethno-festival"
+  },
+  "stories": [
+   "boysun-bahori"
+  ],
+  "districts": [
+   "boysun"
+  ]
+ },
+ {
+  "id": "kBfIBdR77TU",
+  "by": "Termiz davlat universiteti",
+  "by_url": "https://www.youtube.com/@Termizdavlatuniversitet",
+  "title": {
+   "uz": "Boysun madaniyati böyiça xalqaro anjuman",
+   "uz_cyrl": "Бойсун маданияти бўйича халқаро анжуман",
+   "ru": "Международная конференция о культуре Байсуна",
+   "en": "International conference on Boysun culture"
+  },
+  "stories": [
+   "boysun-bahori"
+  ],
+  "districts": [
+   "boysun"
+  ]
+ },
+ {
+  "id": "7f8Vf4jOFbU",
+  "by": "Embassy of Uzbekistan Tehran",
+  "by_url": "https://www.youtube.com/@embassyofuzbekistantehran457",
+  "title": {
+   "uz": "Baxşiçilik san'ati",
+   "uz_cyrl": "Бахшичилик санъати",
+   "ru": "Искусство бахши",
+   "en": "The art of the bakhshi"
+  },
+  "stories": [
+   "alpomish-dostoni-boysun"
+  ]
+ },
+ {
+  "id": "-0mE3depqFY",
+  "by": "Imom Termiziy XITM Matbuot xizmati",
+  "by_url": "https://www.youtube.com/@termiziy_matbuot",
+  "title": {
+   "uz": "Al-Hakim at-Termiziy hayoti va merosi",
+   "uz_cyrl": "Ал-Ҳаким ат-Термизий ҳаёти ва мероси",
+   "ru": "Жизнь и наследие аль-Хакима ат-Термизи",
+   "en": "The life and legacy of al-Hakim al-Tirmidhi"
+  },
+  "stories": [
+   "hakim-termiziy-termiz-ota"
+  ],
+  "people": [
+   "al-hakim-al-tirmidhi"
+  ]
+ },
+ {
+  "id": "nL8-K1TckIo",
+  "by": "Imom Termiziy XITM Matbuot xizmati",
+  "by_url": "https://www.youtube.com/@termiziy_matbuot",
+  "title": {
+   "uz": "Hakim Termiziy tavalludining 1200 yilligi",
+   "uz_cyrl": "Ҳаким Термизий таваллудининг 1200 йиллиги",
+   "ru": "1200-летие аль-Хакима ат-Термизи",
+   "en": "The 1200th anniversary of al-Hakim al-Tirmidhi"
+  },
+  "stories": [
+   "hakim-termiziy-termiz-ota"
+  ]
+ },
+ {
+  "id": "k9TyQHKDGkA",
+  "by": "UzA",
+  "by_url": "https://www.youtube.com/@UzAuzb",
+  "title": {
+   "uz": "Hakim Termiziy ziyoratgohi",
+   "uz_cyrl": "Ҳаким Термизий зиёратгоҳи",
+   "ru": "Святыня аль-Хакима ат-Термизи",
+   "en": "The shrine of al-Hakim al-Tirmidhi"
+  },
+  "sites": [
+   "hakim-at-termiziy-majmuasi"
+  ]
+ },
+ {
+  "id": "ZeqYTJzr-Ps",
+  "by": "Surxondaryo MTRK",
+  "by_url": "https://www.youtube.com/@UzSTRK",
+  "title": {
+   "uz": "Al-Hakim at-Termiziy xotirasiga kuraş turniri",
+   "uz_cyrl": "Ал-Ҳаким ат-Термизий хотирасига кураш турнири",
+   "ru": "Турнир по курашу памяти аль-Хакима ат-Термизи",
+   "en": "Kurash tournament in memory of al-Hakim al-Tirmidhi"
+  },
+  "stories": [
+   "hakim-termiziy-termiz-ota"
+  ],
+  "districts": [
+   "termiz-shahri"
+  ]
+ },
+ {
+  "id": "cbsu4fqRWTg",
+  "by": "ÖzA rasmiy xabarlar",
+  "by_url": "https://www.youtube.com/@OzArasmiy",
+  "title": {
+   "uz": "Surxonda Navröz tantanalari",
+   "uz_cyrl": "Сурхонда Наврўз тантаналари",
+   "ru": "Празднование Навруза в Сурхандарье",
+   "en": "Navruz celebrations in Surkhandarya"
+  },
+  "districts": [
+   "termiz-shahri"
+  ],
+  "general": true
+ },
+ {
+  "id": "qF9NQh_e_5Y",
+  "by": "Ozodlik Radiosi",
+  "by_url": "https://www.youtube.com/@ozodlik-radiosi",
+  "title": {
+   "uz": "Qoş Tepa kanali va Amudaryo",
+   "uz_cyrl": "Қўш Тепа канали ва Амударё",
+   "ru": "Канал Кош-Тепа и Амударья",
+   "en": "The Qosh Tepa canal and the Amu Darya"
+  },
+  "stories": [
+   "amu-daryo-chegara"
+  ]
  }
 ]

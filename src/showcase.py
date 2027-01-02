@@ -42,6 +42,8 @@ class Showcase:
         self.photos = {p["file"]: p for album in site.photos.albums.values() for p in album}
         self.stories = {s["slug"]: s for s in site.stories}
         self.atlas = {p["slug"]: p for p in site.atlas}
+        self.all_people = {p["slug"]: p for p in site.people}
+        self.territory_ids = {t["id"] for t in site.territories}
         history = site.history
         listed = [slug for era in eras for slug in era["chapters"]]
         if sorted(listed) != sorted(c["slug"] for c in history.chapters):
@@ -67,8 +69,11 @@ class Showcase:
         if {self.lead_story, *self.picks, *self.heritage} - self.stories.keys():
             raise ValueError("Unknown front-page story")
 
+        seen=set()
         for v in self.videos:
-            if set(v.get("sites",[])) - history.sites.keys() or set(v.get("people",[])) - self.atlas.keys() or not (v.get("sites") or v.get("people")) or any(not v["title"].get(l,"").strip() for l in locales):
+            if v["id"] in seen: raise ValueError(f"Duplicate curated video {v['id']}")
+            seen.add(v["id"])
+            if set(v.get("sites",[])) - history.sites.keys() or set(v.get("people",[])) - self.all_people.keys() or set(v.get("districts",[])) - self.territory_ids or set(v.get("stories",[])) - self.stories.keys() or not (v.get("sites") or v.get("people") or v.get("districts") or v.get("stories") or v.get("general")) or any(not v["title"].get(l,"").strip() for l in locales):
                 raise ValueError(f"Bad curated video {v.get('id')}")
 
     # ---------- curated videos ----------
@@ -81,9 +86,11 @@ class Showcase:
         elif v.get("sites"):
             m = site.history.sites[v["sites"][0]]; ph = m.get("photo") or {}
             thumb = site.img_tag(ph.get("url",""), ph, "", self.mname(m, lang), (330,500,960), "(max-width:760px) 45vw, 400px")
-        else:
-            person = self.atlas[v["people"][0]]
+        elif v.get("people"):
+            person = self.all_people[v["people"][0]]
             thumb = site.photo_img(person, "sc-face", lang) or f'<span class="sc-video-blank">{escape(self.name_of(person, lang))}</span>'
+        else:
+            thumb = f'<span class="sc-video-blank">{title}</span>'
         length = f' · {v["length"]}' if v.get("length") else ""
         return (f'<figure class="sc-film"><a class="sc-video" href="https://www.youtube.com/watch?v={v["id"]}" '
                 f'data-video="{v["id"]}" data-title="{title}" rel="noopener">{thumb}'
@@ -93,7 +100,12 @@ class Showcase:
     def videos_section(self, lang):
         site = self.site
         L = lambda *w: site.L(lang, *w)
-        cards = "".join(self.video_card(lang, v) for v in self.videos if v.get("sites"))
+        place = [v for v in self.videos if v.get("sites") or v.get("districts") or v.get("general")]
+        rest = [v for v in self.videos if v not in place]
+        cards = "".join(self.video_card(lang, v) for v in place)
+        if rest:
+            cards += (f'</div><details class="sc-more-block"><summary>{L(f"Şaxslar va hikoyalar: yana {len(rest)} video", f"Шахслар ва ҳикоялар: яна {len(rest)} видео", f"Люди и истории: ещё {len(rest)} видео", f"People and stories: {len(rest)} more films")}</summary><div class="sc-videos">'
+                      + "".join(self.video_card(lang, v) for v in rest) + "</div></details><div>")
         note = L("Videolar öz mualliflari sahifasida turadi; bu yerda faqat havola va surat. Bosmasangiz, heç narsa yuklanmaydi.",
                  "Видеолар ўз муаллифлари саҳифасида туради; бу ерда фақат ҳавола ва сурат. Босмасангиз, ҳеч нарса юкланмайди.",
                  "Видео остаются на каналах их авторов; здесь только ссылка и кадр. Пока вы не нажмёте, ничего не загружается.",
@@ -107,11 +119,15 @@ class Showcase:
         head = self.site.L(lang, "Videolavha", "Видеолавҳа", "Видеоматериал", "Film")
         return f'<h2 class="centre">{head}</h2><div class="sc-videos one">{"".join(self.video_card(lang, v) for v in vids)}</div>'
 
-    def person_video_block(self, lang, slug):
-        vids = [v for v in self.videos if slug in v.get("people",[])]
+    def _video_block(self, lang, key, slug):
+        vids = [v for v in self.videos if slug in v.get(key,[])]
         if not vids: return ""
         head = self.site.L(lang, "Videolavha", "Видеолавҳа", "Видеоматериал", "Film")
         return f'<h2 class="centre">{head}</h2><div class="sc-videos one">{"".join(self.video_card(lang, v) for v in vids)}</div>'
+
+    def person_video_block(self, lang, slug): return self._video_block(lang, "people", slug)
+    def district_video_block(self, lang, slug): return self._video_block(lang, "districts", slug)
+    def story_video_block(self, lang, slug): return self._video_block(lang, "stories", slug)
 
     # ---------- small pieces ----------
     def img(self, lang, file, cls="", priority=False):
@@ -196,6 +212,7 @@ class Showcase:
 <form class="sc-search" action="{site.url(lang, 'katalog/')}" method="get">
 <input type="search" name="q" placeholder="{L("Ism, tuman yoki kasb", "Исм, туман ёки касб", "Имя, район или профессия", "Name, district or profession")}" aria-label="{L("Qidiriş", "Қидириш", "Поиск", "Search")}">
 <button type="submit">{L("Qidiriş", "Қидириш", "Найти", "Search")}</button></form>
+<p class="small"><a href="{site.url(lang, 'sayyohlik/')}#videolar">{L(f"Matn va suratlar bilan birga {len(self.videos)} ta videolavha ham bor", f"Матн ва суратлар билан бирга {len(self.videos)} та видеолавҳа ҳам бор", f"Вместе с текстами и фотографиями здесь {len(self.videos)} видеоматериалов", f"Alongside the texts and photographs there are {len(self.videos)} films")}</a></p>
 </div>{self.img(lang, self.hero_photo, priority=True)}</section>
 
 <section class="sc-band sc-interest"><div class="sc-cards three">
@@ -474,4 +491,5 @@ class Showcase:
 {others}{sites}
 <details class="sc-more-block"><summary>{L("Suratlar", "Суратлар", "Фотографии", "Photographs")}</summary>
 <div class="sc-cards three sc-album">{gallery}</div>{site.photos.link(lang, key)}{self.credits(lang, [cover, *album])}</details>
+{self.district_video_block(lang, key)}
 <details class="sc-mahallas"><summary>{L("Mahallalar", "Маҳаллалар", "Махалли", "Mahallas")} ({len(mahallas)})</summary><ul class="mahalla-list">{names}</ul></details></div>"""

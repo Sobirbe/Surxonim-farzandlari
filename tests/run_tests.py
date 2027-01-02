@@ -588,13 +588,13 @@ check("methodology reports live single-publisher backlog in every edition", all(
 
 _vids = site.showcase.videos
 check("curated videos verified publishers, sites exist, 4-lang titles",
-      len(_vids) == 31 and all(v["by"] and v["by_url"].startswith("https://www.youtube.com/@")
-      and set(v.get("sites",[])) <= site.history.sites.keys() and set(v.get("people",[])) <= {p["slug"] for p in site.atlas}
+      len(_vids) == 60 and len({v["id"] for v in _vids}) == 60 and all(v["by"] and v["by_url"].startswith("https://www.youtube.com/@")
+      and set(v.get("sites",[])) <= site.history.sites.keys() and set(v.get("people",[])) <= {p["slug"] for p in site.people} and set(v.get("districts",[])) <= {t["id"] for t in site.territories} and set(v.get("stories",[])) <= {x["slug"] for x in site.stories}
       and all(v["title"].get(l) for l in LANGS) for v in _vids))
 check("video section/block render, no autoplay",
       "data-video" in site.showcase.videos_section("en")
       and "data-video" in site.showcase.video_block("ru", "boybuloq-gori")
-      and site.showcase.video_block("en", "darband-darasi-temir-darvoza") == ""
+      and "data-video=\"vIPtEHNeKGg\"" in site.showcase.video_block("en", "darband-darasi-temir-darvoza") and "data-video" in site.showcase.district_video_block("uz", "boysun") and "data-video" in site.showcase.story_video_block("ru", "boysun-bahori")
       and "data-video=\"qRMHfeOD6bw\"" in site.showcase.person_video_block("uz", "hosila-rahimova")
       and "data-video=\"2y-GTxBsCcw\"" in site.showcase.person_video_block("en", "eldor-shomurodov")
       and site.showcase.person_video_block("en", "erkin-azam") == ""

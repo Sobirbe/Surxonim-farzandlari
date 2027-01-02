@@ -114,3 +114,5 @@ Homepage headline "Surxon vohasini kashf eting" + subtitle 4 langs. Phases 12-13
 - Push set: data/people.json src/build.py tests/run_tests.py PROJECT_PROGRESS.md. Overlap-prone: all three code/data files (improvement 3 touched the same files; reconciled). Generator + review table: research/en-polish/ (not pushed).
 
 - Curated videos (2027-01-02, checkpoint, not pushed): 7 publisher-verified films in data/videos.json (UNESCO, Aga Khan Music Programme, Uzbekistan Travel x2, BBC News Özbek, regional Manaviyat, ZIYARAH), section on Sayyohlik + sight pages, click-to-load youtube-nocookie, autoplay removed. No official Darband film found.
+
+- More videos variety (2027-01-02, checkpoint, not pushed): 60 unique curated films (30 new: people, sights, districts, stories/history/culture), oEmbed-verified publishers, on related person/sight/district/story pages + Sayyohlik Videolavhalar (people/stories collapsed), homepage + methodology mention with live count, click-to-play no autoplay. Tests 0 failures, 5,316 pages.
