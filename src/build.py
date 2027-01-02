@@ -38,13 +38,13 @@ def choropleth_fill(n):
 UI = {
  "site": {"uz": "Surxon vohasi", "uz_cyrl": "Сурхон воҳаси", "ru": "Сурханская долина", "en": "Surkhan Valley"},
  "tagline": {"uz": "Surxon vohasini kaşf eting", "uz_cyrl": "Сурхон воҳасини кашф этинг",
-             "ru": "Откройте для себя Сурханскую долину", "en": "Discover the Surkhan Valley"},
+             "ru": "Сурханская долина", "en": "Discover the Surkhan Valley"},
  "home": {"uz": "Boş sahifa", "uz_cyrl": "Бош саҳифа", "ru": "Главная", "en": "Home"},
- "territories": {"uz": "Hududlar", "uz_cyrl": "Ҳудудлар", "ru": "Территории", "en": "Places"},
+ "territories": {"uz": "Hududlar", "uz_cyrl": "Ҳудудлар", "ru": "Районы", "en": "Districts"},
  "directory": {"uz": "Katalog", "uz_cyrl": "Каталог", "ru": "Каталог", "en": "Directory"},
- "occupations": {"uz": "Sohalar", "uz_cyrl": "Соҳалар", "ru": "Области", "en": "Fields"},
+ "occupations": {"uz": "Sohalar", "uz_cyrl": "Соҳалар", "ru": "Сферы деятельности", "en": "Occupations"},
  "historical": {"uz": "Buyuk tarixiy siymolar", "uz_cyrl": "Буюк тарихий сиймолар",
-                "ru": "Великие исторические личности", "en": "Great historical figures"},
+                "ru": "Выдающиеся исторические личности", "en": "Historical figures"},
  "literature": {"uz": "Adabiy meros", "uz_cyrl": "Адабий мерос", "ru": "Литературное наследие", "en": "Literary heritage"},
  "world": {"uz": "Surxondan dunyoga", "uz_cyrl": "Сурхондан дунёга", "ru": "Из Сурхана в мир", "en": "From Surkhan to the world"},
  "method": {"uz": "Metodologiya", "uz_cyrl": "Методология", "ru": "Методология", "en": "Methodology"},
@@ -456,7 +456,7 @@ class Site:
 
     def home(self, lang):
         self.page(lang, "", UI["tagline"][lang], self.showcase.home(lang), current="", description=self.L(lang,
-            "Surxon vohasining tarixi, madaniyati va tabiatini xaritalar, suratlar va tarjimai hollar orqali kaşf eting.",
+            "Surxondaryo — qadimiy Baqtriya va Toxariston zamini: ğorlar, buddaviy ibodatxonalar, Termiz allomalari va Boysun an'analari. Xarita, surat va tarjimai hollar orqali tanishing.",
             "Сурхон воҳасининг тарихи, маданияти ва табиатини хариталар, суратлар ва таржимаи ҳоллар орқали кашф этинг.",
             "Изучайте историю, культуру и природу Сурханской долины по картам, фотографиям и биографиям её жителей.",
             "Explore the Surkhan Valley’s history, culture and landscapes through maps, photographs and the stories of its people."))
